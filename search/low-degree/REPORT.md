@@ -13,32 +13,35 @@ Track `search-lowdeg` (Stage III). Status labels as in the repository README.
    divisor image `V`: they differ by 2-torsion of the Jacobian, which changes nothing in the conclusions.
    The components are defined over `Q(sqrt(kappa))` for explicit relation constants `kappa`. If some `kappa` is
    not a square, the preimage has no rational point with non-zero `A`-entries, apart from points over
-   singular points of `C`. Status: written proof, unrefereed.
+   singular points of `C`. Status: written proof, independently refereed (`reviews/low-degree/REPORT.md`); C2(b) corrected as the referee asked.
 2. **Lines (Theorem L): complete.** There are 69 lines through two crossing points of the arrangement.
    With seven, eight or nine squares, every line that has a lift of genus at most one is one of 56, 8 and
    1 orbits of (line, cell set). Each such line is either degenerate (a cell line or an equal-entries line)
    or has a non-square relation constant. **No line carries a non-degenerate rational seven-square board
    on a lift of genus at most one.** The same holds for six squares on all 263 orbits of lines through two
    crossings. The lines missing from the census have genus at least five on every seven-square surface.
-   Status: computer algebra (exact, two independent implementations) plus written proof, unrefereed.
+   Status: computer algebra (exact, two independent implementations) plus written proof, independently refereed (`reviews/low-degree/REPORT.md`).
 3. **Conics (Theorem K): complete for seven and eight squares.** Lemma K1 reduces every smooth conic
    with `B <= 4` for seven cells to five incidence patterns (tangencies plus passages through crossing
-   points). Solving all 7,216 patterns exactly gives 89 conics over `Q` in 17 orbits, plus conics over
-   118 conics over quadratic fields. Up to symmetry, 35 (rational conic, seven-cell set) pairs and 3
+   points). Solving all 7,216 patterns exactly gives 89 conics over `Q` in 17 orbits, plus 118 conics
+   over quadratic fields. Up to symmetry, 35 (rational conic, seven-cell set) pairs and 3
    (rational conic, eight-cell set) pairs have lifts of genus at most one: 3 of genus 0, the rest genus 1.
    So do 13 and 1 pairs with quadratic-field conics, all of genus 1. For nine cells there are none.
-   **Not one of them has components defined over `Q`.** So no smooth conic carries a non-degenerate rational
+   **Not one of them has components defined over `Q`.** (Over its own quadratic field, a quadratic
+   conic can have components defined over that field. This happens for two of the 13 orbits, on `7e`
+   over `Q(sqrt 2)` and on `7b` over `Q(i)`; such a conic still has at most four rational points,
+   section 4.2.) So no smooth conic carries a non-degenerate rational
    seven- or eight-square board on a lift of genus at most one. This includes Carlson's two conics,
    which have genus-0 lifts for two seven-cell sets but field `Q(sqrt 3)`. The 18 conics tangent to five
    cell lines are reproduced. Status: computer algebra (exact, two implementations) plus written proof,
-   unrefereed.
+   independently refereed (`reviews/low-degree/REPORT.md`), with the field caveat of section 4.2.
 4. **Genus one with `B = 0` (Theorem Q): complete for quartics.** For seven cells, Lemma Q1 gives a
    normal form `sqrt(l_a l_a') +- sqrt(c l_b l_b') +- mu = 0` and leaves 840 polynomial systems. Exactly one
    curve survives up to symmetry: the bicuspidal quartic
    `(m^2 + 4mS - 3S^2 - D^2)^2 = 8S^2((m-S)^2 - D^2)`, with free cells `(0,0), (1,0)`. On it the
    pair products of the cells are `2`, `3` and `6` times squares, so it carries no non-degenerate rational
-   board. No quartic works for eight cells. Cubics are impossible (odd degree). Sextics and higher are
-   open. Status: computer algebra plus written proof, unrefereed.
+   board. No quartic works for eight cells. Cubics with genus-one normalisation are impossible (odd degree); rational cubics are a different case (branch-census track). Sextics and higher are
+   open. Status: computer algebra plus written proof, independently refereed (`reviews/low-degree/REPORT.md`).
 5. **Square classes (section 6, `SQUARE-CLASSES.md`).** For each of the eight seven-cell and three
    eight-cell configurations, the tables list every line, conic and genus-one quartic with a lift of genus
    0 or 1, with the exact field of definition of the lifted components. **No non-degenerate curve has
@@ -89,16 +92,16 @@ neighbouring edge cells `(+-1,0),(0,+-1)`. No four cell lines are concurrent. Th
 
 The eight seven-cell configurations, named by their two free cells (board picture: `X` = square required):
 
-| complement (free cells) | picture | note |
+| complement (free cells) | picture | canonical name (`surfaces/invariants/NAMES.md`) |
 |---|---|---|
-| `(1,0),(1,1)` | `.XX/XXX/X.X` | type of the Bremner-Sallows square (its free cells are `(-1,0),(-1,1)`) |
-| `(1,-1),(1,1)` | `XXX/XX./X.X` | |
-| `(0,1),(1,0)` | `.X./XXX/XXX` | |
-| `(0,1),(1,-1)` | `XX./XX./XXX` | |
-| `(0,0),(1,1)` | `XXX/X.X/X.X` | |
-| `(0,0),(1,0)` | `.XX/X.X/XXX` | |
-| `(0,-1),(0,1)` | `XX./XXX/.XX` | |
-| `(-1,1),(1,-1)` | `XXX/.X./XXX` | |
+| `(1,0),(1,1)` | `.XX/XXX/X.X` | `7b`: type of the Bremner-Sallows square (its free cells are `(-1,0),(-1,1)`) |
+| `(1,-1),(1,1)` | `XXX/XX./X.X` | `7d` |
+| `(0,1),(1,0)` | `.X./XXX/XXX` | `7c` |
+| `(0,1),(1,-1)` | `XX./XX./XXX` | `7e` |
+| `(0,0),(1,1)` | `XXX/X.X/X.X` | `7h` |
+| `(0,0),(1,0)` | `.XX/X.X/XXX` | `7g` |
+| `(0,-1),(0,1)` | `XX./XXX/.XX` | `7a` |
+| `(-1,1),(1,-1)` | `XXX/.X./XXX` | `7f` (hourglass) |
 
 Records in `census.json` are keyed by the explicit cell list; the picture rows are the board rows.
 
@@ -147,7 +150,7 @@ is a constant, which is a square in `F`. Thus `ker(W -> V) -> Pic^0(C~)[2]`, `w 
 rational `C~` the formula follows from (b). (d) follows from (b), (c): if `g(C~) = 1`, then
 `g(Y) = 1 + 2^(r-2) B`. If `g(C~) >= 2`, then `2g(Y) - 2 >= 2g(C~) - 2 > 0` gives `g(Y) >= g(C~)`. For
 rational `C~` with `r >= 1` there are no unramified covers, so `B >= 2`. The even-weight vectors on 2, 3
-or 4 points span spaces of dimension 1, 2 or 3. QED. *Status: written proof, unrefereed.*
+or 4 points span spaces of dimension 1, 2 or 3. QED. *Status: written proof, independently refereed (`reviews/low-degree/REPORT.md`).*
 
 **Correction of the orchestrator's claim.** The claim states `r = dim V`. This holds for rational `C~`,
 the only case where the formula is used with `B > 0`. For `g(C~) >= 1`, `r = dim W >= dim V`; the
@@ -164,8 +167,12 @@ one component iff it fixes all, iff `chi_sigma = 1`, and every component has fie
 `Q(sqrt kappa_n : n in N)`.
 (b) If `kappa` is trivial, all components are defined over `Q` and are `Q`-isomorphic by sign changes.
 For a basis `c_1..c_r` as above, each component is birational over `Q` to
-`Y_Q : z_i^2 = l_ci l_c0 (i = 1..r)` over `C`. A point `t in C(Q)` off the branch locus gives a rational
-point of `X_A` iff all `l_ci(t) l_c0(t)` are squares.
+`Y_Q : z_i^2 = l_ci l_c0 (i = 1..r)` over `C`. A point `t in C(Q)` that is a **smooth point of `C` at
+which every kept entry `l_c(t)`, `c in A`, is non-zero** gives a rational point of `X_A` iff all
+`l_ci(t) l_c0(t)` are squares. At other points the basis test is not valid: compare the square classes of
+all non-zero kept entries directly. (Correction after review: the earlier wording "off the branch locus"
+admitted even-order zeros of a kept cell; the referee gives a smooth conic where `l_c0` has a double zero
+and a nodal cubic where the basis test passes at the node, and in both no rational point lies there.)
 (c) If `kappa` is not trivial, then every rational point of `pi^{-1}(C)` lies over a singular point of `C`
 or over a point where some `l_c`, `c in A`, vanishes. In particular, if `C` is smooth, it carries no
 rational board with non-zero `A`-entries.
@@ -178,7 +185,7 @@ components are the loci `Y_eps : prod y_c^(n_c) = eps(n) sqrt(kappa_n) h'_n` (`n
 are defined over `Q` and induce every character of `N`, which gives (b). (c) Over the smooth locus of `C`
 minus the cell lines of `A`, `pi^{-1}(C)` is étale over `C`, so its components are disjoint there. A
 rational point there lies on exactly one component, which must be Galois-stable. QED. *Status: written
-proof, unrefereed.*
+proof, independently refereed (`reviews/low-degree/REPORT.md`).*
 
 **The routine** (`lowdeg.analyze`, `lowdeg.tower`, `curves_common.follow_up`). Input: a proper
 parametrisation `(m, S, D)(t, u)` by binary forms of one degree, and a cell set `A`. It factors every
@@ -232,7 +239,7 @@ non-zero `A`-entries at all.
 *Status:* computer algebra (exact). The general routine and an independent integer-only implementation
 (`lines_crosscheck.py`, which recomputes `B`, the genus and the group generated by the constants for every
 record, and recounts the orbits from scratch) agree on all 328 records and on the orbit counts
-69 / 263 / 56 / 8 / 1. Lemma L1 and the reduction to finite enumeration are a written proof, unrefereed.
+69 / 263 / 56 / 8 / 1. Lemma L1 and the reduction to finite enumeration are a written proof, independently refereed (`reviews/low-degree/REPORT.md`).
 
 Seven squares, non-degenerate lines of genus at most one (one line per row up to the stabiliser; ratios
 are those of the restricted forms of concurrent cells along the line, `1:a:b` meaning
@@ -300,7 +307,7 @@ points, and the two crossings of a matching between their other cells).
 grid lines whose six pairwise intersections are distinct grid points. They must be pairwise
 non-parallel, hence one horizontal, one vertical and the two diagonals, which forces three of them
 through a common grid point. `rho = 7` needs `sum (mu - 1) >= 10` with `sum mu <= 14`, impossible with
-`mu <= 3`. QED. *Status: written proof, unrefereed.*
+`mu <= 3`. QED. *Status: written proof, independently refereed (`reviews/low-degree/REPORT.md`).*
 
 If `B <= 4` for an eight-cell set `A'`, then `B <= 4` for each of its seven-cell subsets, since the
 support only shrinks. So the conics for eight and nine cells are among those for seven.
@@ -317,8 +324,11 @@ Up to symmetry, the pairs (rational conic, `A`) with a lift of genus at most one
 | 9 | 0 | 0 | 0 | 0 |
 
 No smooth conic defined over `Q` has a lift of genus at most one to a seven- or eight-square surface
-whose components are defined over `Q`. By Proposition C2(c), **no smooth conic carries a rational
-seven-square (or eight-square) board with non-zero square entries on a lift of genus at most one.**
+whose components are defined over `Q`. By Proposition C2(c), **no smooth conic defined over `Q` carries
+a rational seven-square (or eight-square) board with non-zero square entries on a lift of genus at most
+one.** A conic not defined over `Q` has at most four rational points, those on its conjugate. Its lifts
+can nevertheless be defined over the conic's own quadratic field: this happens for two of the 13
+seven-cell orbits (section 4.2).
 
 *Method and status.* `conics_census.py` enumerates the 7,216 incidence patterns of Lemma K1:
 28 of type (i), 84 (ii), 2,088 (iii), 1,332 (iv, 3-2-2), 3,420 (iv, 2-2-2-2) and 264 (v). It solves
@@ -330,7 +340,7 @@ and run through the criterion for every cell set of size 6 to 9. A second implem
 (`conics_sage.py`) uses Singular varieties over `Q`-bar on six affine charts of the conic space. It
 recomputes `B`, `r` and the genus from the intersection points of the conic with the cell lines, and
 evaluates the relation constants at a rational point of the conic. Section 5.2 records its comparison.
-Status: computer algebra (exact), Lemma K1 written proof, unrefereed.
+Status: computer algebra (exact), Lemma K1 written proof; independently refereed (`reviews/low-degree/REPORT.md`).
 
 Checks reproduced. Type (i) gives exactly 18 conics over `Q` in 4 orbits: 2 with six tangencies (Carlson's
 `4(S^2 +- SD + D^2) = 3m^2`) and 16 with five tangencies. This agrees with the owner's earlier squares
@@ -407,11 +417,29 @@ factorisation.
 The 118 conics over quadratic fields give (counted without symmetry reduction) 148 pairs with a
 seven-cell set and 2 pairs with an eight-cell set whose lift has genus one (`B = 4`). None has genus 0.
 The fields are `Q(sqrt -2)`, `Q(sqrt 2)` (32 pairs each), `Q(sqrt 3)` (28), `Q(sqrt -3)` (24),
-`Q(sqrt 6)` and `Q(i)` (16 each). The two eight-cell pairs are over `Q(sqrt -3)`. A conic not defined
-over `Q` meets its conjugate in at most four points, so it carries at most four rational boards. These
-conics matter for the geometric classification (second goal), not for constructions over `Q`.
-`census.json` lists them exactly (entries `a + b sqrt(d)`), one record per orbit under the symmetries
-and Galois conjugation.
+`Q(sqrt 6)` and `Q(i)` (16 each). The two eight-cell pairs are over `Q(sqrt -3)`. Up to the *joint* action
+of the board symmetries on the conic and the cell set, and Galois conjugation, they form 13 and 1
+orbits (`quadratic_conics_relative.py`, after review).
+
+**Field caveat (after review).** Two statements must be kept apart. (i) *Over `Q`:* a conic not
+defined over `Q` meets its conjugate in at most four points, so it carries at most four rational
+boards; no lifted component is defined over `Q`. (ii) *Over the conic's own field `K = Q(sqrt d)`:* the
+relative constants `kappa_n` in `K^*/K^*2`, evaluated at a `K`-point of the conic off the cell lines
+(Lemma F of `PART2.md` over `K`), are **trivial for 32 of the 148 raw seven-cell pairs**. Up to joint
+symmetry and conjugation these are two orbits:
+- `7e`, over `Q(sqrt 2)`: the conic `7m^2 + 2(2 sqrt 2 - 1) m(S + D) - (5 + 4 sqrt 2)(S - D)^2 = 0`, with
+  the cells of `7e` in the orientation `(i,j) != (0,-1), (1,1)`, tangent to `(0,0), (0,1), (1,0)`;
+- `7b` (Bremner's configuration), over `Q(i)`: the conic `5m^2 - 2(3 - i) mS + (1 - 2i)(S^2 - D^2) = 0`, with
+  the cells `(i,j) != (1,0), (1,1)`, tangent to `(-1,0), (0,-1), (0,1)`.
+On these two the lifted genus-one components are defined over `K` itself. They are candidate families of
+boards with entries in `K` and seven entries squares in `K`; their points and ranks are in `PART2.md`,
+section 5. For the other 116 raw pairs (11 orbits) and both eight-cell pairs, some relative constant is
+a non-square in `K`. Every relative constant lies in the subgroup generated by `-1, 2, 3` of
+`K^*/K^*2` (referee's replay).
+
+These conics matter for the geometric classification (second goal), and the two above for families over
+quadratic fields; for rational boards they give at most four points each. `census.json` lists all 14
+joint orbits exactly (entries `a + b sqrt(d)`), with the relative-kappa flag.
 
 ## 5. Plane curves of geometric genus one with `B = 0` (Theorem Q)
 
@@ -446,7 +474,7 @@ rescaling `w` gives `K_i : w'^2 = Q` and `K_j : (w' + mu)^2 = cP`, where the rig
 contours of the cones from `O`, which are the line pairs of (b). Eliminating `w'`
 (`2 mu w' = cP - Q - mu^2`) gives `F`. The member `K_i - lam K_j` has contour `G(lam)` (direct
 computation), and the contour of a quadric from a point not on it is a line pair iff the quadric is a
-cone. QED. *Status: written proof, unrefereed.* A random instance was checked in Sage: genus one, two
+cone. QED. *Status: written proof, independently refereed (`reviews/low-degree/REPORT.md`).* A random instance was checked in Sage: genus one, two
 nodes, and the four lines of `P`, `Q` restrict to squares.
 
 **Theorem Q.** Up to the board symmetries, there is exactly one pair (plane quartic of geometric genus
@@ -462,8 +490,14 @@ lines of `A` through a cusp meets the branch there with order 2 and is tangent t
 point. `l_(-1,0) = m - S` restricts to `(D^2 + 2m^2)^2` and is a bitangent with contact points over
 `Q(sqrt -2)`. The seven lines split into the classes `{(-1,-1),(-1,1)}`, `{(0,-1),(0,1)}`,
 `{(1,-1),(1,1)}`, `{(-1,0)}`. On `Phi`, `l_(-1,-1) l_(-1,1) = (1/8) h1^2`, `l_(0,-1) l_(0,1) = (1/12) h2^2`
-and `l_(1,-1) l_(1,1) = (1/24) h3^2` with `h_i` in `Q(Phi)`. So `kappa` takes the values 2, 3 and 6, and the
-components (16 of them, `r = 2`) are defined only over a field containing `Q(sqrt 2, sqrt 3)`. By
+and `l_(1,-1) l_(1,1) = (1/24) h3^2` with `h_i` in `Q(Phi)`. The relation space has dimension four. The
+fourth relation, one cell from each class, is `{(-1,0), (-1,-1), (0,-1), (1,-1)}`. It has class 2, by the
+identity (found by the referee)
+
+    H^2 - 8 (m-S)(m-S-D)(m-D)(m+S-D) = Phi,   H = D^2 + 4(S-m)D - S^2 + 3m^2.
+
+So `kappa` takes the values 2, 3, 6 and 2 on a basis of the relations, and the components (16 of them,
+`r = 2`) have field of definition **exactly** `Q(sqrt 2, sqrt 3)`. By
 Proposition C2(c), rational points of the lift with non-zero `A`-entries lie over the cusps. Both cusps
 lie on `S = 0`, where the board has repeated entries. **So `Phi` carries no non-degenerate rational board.**
 No genus-one quartic has `B = 0` for an eight-cell set: the centre and `(1,0)` have odd divisors on
@@ -480,7 +514,7 @@ all cell ratios on the function field (so `B = 0` for `A`) and the constants 1/8
 principal half-divisors. Control run (`quartics_b0.py --rotate`), with the roles of the three pairs
 permuted: again 839 systems are inconsistent and one is consistent, the same split. Its solutions
 (`c = 1/3`, `mu^2 = 8S^2/3`) give `(4/9) Phi`. Status: computer algebra (exact) plus written proof
-(Lemma Q1), unrefereed.
+(Lemma Q1), independently refereed (`reviews/low-degree/REPORT.md`).
 
 *Degree six and higher: open.* For `deg C = d >= 6` and a class `D` with `2D ~ H`, the even lines of
 class `D` correspond to the points where the plane of cell forms meets the Veronese image of

@@ -7,9 +7,12 @@ for this `A` (one curve per orbit of the stabiliser of `A`). "Field" is the fiel
 every component of the lift: `Q(sqrt kappa)` for the relation constants `kappa`. Trivial field `Q`
 occurs only on degenerate curves (zero or repeated entries). Conics defined only over a quadratic
 field `Q(sqrt d)` are counted at the end of each block (one per orbit under the stabiliser and
-Galois conjugation); their lifts all have genus one.
+Galois conjugation); their lifts all have genus one. For them the table also says whether the
+relative constants are squares in `Q(sqrt d)` (then the lifted components are defined over the
+conic's own field); their rational points are confined to the intersection with the conjugate
+conic (at most four).
 
-## 7 cells: `.XX/XXX/X.X`, free cells (1,0), (1,1)
+## 7b (7 cells): `.XX/XXX/X.X` in this orientation, free cells (1,0), (1,1)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -28,9 +31,9 @@ Galois conjugation); their lifts all have genus one.
 | conic | `3m^2 - 4S^2 + 4SD - 4D^2 = 0` | 1 | 4 | 2 | Q(sqrt 3) | 6 tangent cell lines |
 | conic | `m^2 - mS - SD + D^2 = 0` | 1 | 4 | 3 | Q(i, sqrt 2) | 3 tangent cell lines |
 
-Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -2), 1 over Q(i).
+Conics over quadratic fields `Q(sqrt d)` (genus-one lifts; joint orbits under the stabiliser and conjugation): 1 over Q(sqrt -2), relative kappa non-trivial, 1 over Q(i), relative kappa TRIVIAL (components over the conic field).
 
-## 7 cells: `XXX/XX./X.X`, free cells (1,-1), (1,1)
+## 7d (7 cells): `XXX/XX./X.X` in this orientation, free cells (1,-1), (1,1)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -44,7 +47,7 @@ Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -2), 1 over Q(i).
 | conic | `3m^2 - 4S^2 - 4SD - 4D^2 = 0` | 1 | 4 | 2 | Q(sqrt 3) | 6 tangent cell lines |
 | conic | `8m^2 - 8mS - 16S^2 - 9D^2 = 0` | 1 | 4 | 2 | Q(sqrt 2, sqrt 3) | 5 tangent cell lines |
 
-## 7 cells: `.X./XXX/XXX`, free cells (0,1), (1,0)
+## 7c (7 cells): `.X./XXX/XXX` in this orientation, free cells (0,1), (1,0)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -57,9 +60,9 @@ Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -2), 1 over Q(i).
 | conic | `12m^2 - 12mS + S^2 + 4SD + 4D^2 = 0` | 1 | 4 | 2 | Q(sqrt(-2), sqrt(-3)) | 5 tangent cell lines |
 | conic | `15m^2 + 6mS + 6mD - 25S^2 + 14SD - 25D^2 = 0` | 1 | 4 | 2 | Q(sqrt 6) | 5 tangent cell lines |
 
-Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -3).
+Conics over quadratic fields `Q(sqrt d)` (genus-one lifts; joint orbits under the stabiliser and conjugation): 1 over Q(sqrt -3), relative kappa non-trivial.
 
-## 7 cells: `XX./XX./XXX`, free cells (0,1), (1,-1)
+## 7e (7 cells): `XX./XX./XXX` in this orientation, free cells (0,1), (1,-1)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -85,9 +88,9 @@ Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -3).
 | conic | `3m^2 - 4S^2 - 4SD - 4D^2 = 0` | 1 | 4 | 2 | Q(sqrt 3) | 6 tangent cell lines |
 | conic | `8m^2 + 8mD - 9S^2 - 16D^2 = 0` | 1 | 4 | 2 | Q(sqrt 2, sqrt 3) | 5 tangent cell lines |
 
-Conics over quadratic fields (genus-one lifts): 2 over Q(sqrt 2), 1 over Q(sqrt 6).
+Conics over quadratic fields `Q(sqrt d)` (genus-one lifts; joint orbits under the stabiliser and conjugation): 1 over Q(sqrt 2), relative kappa non-trivial, 1 over Q(sqrt 2), relative kappa TRIVIAL (components over the conic field), 1 over Q(sqrt 6), relative kappa non-trivial.
 
-## 7 cells: `XXX/X.X/X.X`, free cells (0,0), (1,1)
+## 7h (7 cells): `XXX/X.X/X.X` in this orientation, free cells (0,0), (1,1)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -107,9 +110,9 @@ Conics over quadratic fields (genus-one lifts): 2 over Q(sqrt 2), 1 over Q(sqrt 
 | conic | `8m^2 - 8mS - 16S^2 - 9D^2 = 0` | 1 | 4 | 2 | Q(sqrt 2, sqrt 3) | 5 tangent cell lines |
 | conic | `m^2 - S^2 - D^2 = 0` | 1 | 4 | 3 | Q(sqrt 2) | 4 tangent cell lines |
 
-Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -3), 1 over Q(sqrt 3).
+Conics over quadratic fields `Q(sqrt d)` (genus-one lifts; joint orbits under the stabiliser and conjugation): 1 over Q(sqrt -3), relative kappa non-trivial, 1 over Q(sqrt 3), relative kappa non-trivial.
 
-## 7 cells: `.XX/X.X/XXX`, free cells (0,0), (1,0)
+## 7g (7 cells): `.XX/X.X/XXX` in this orientation, free cells (0,0), (1,0)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -126,9 +129,9 @@ Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -3), 1 over Q(sqrt
 | conic | `3m^2 - 4S^2 - 4SD - 4D^2 = 0` | 1 | 4 | 2 | Q(sqrt 3) | 6 tangent cell lines |
 | conic | `m^2 - S^2 - D^2 = 0` | 1 | 4 | 3 | Q(i, sqrt 2) | 4 tangent cell lines |
 
-Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -3), 1 over Q(sqrt -2), 1 over Q(sqrt 3).
+Conics over quadratic fields `Q(sqrt d)` (genus-one lifts; joint orbits under the stabiliser and conjugation): 1 over Q(sqrt -3), relative kappa non-trivial, 1 over Q(sqrt -2), relative kappa non-trivial, 1 over Q(sqrt 3), relative kappa non-trivial.
 
-## 7 cells: `XX./XXX/.XX`, free cells (0,-1), (0,1)
+## 7a (7 cells): `XX./XXX/.XX` in this orientation, free cells (0,-1), (0,1)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -139,7 +142,7 @@ Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -3), 1 over Q(sqrt
 | conic | `9m^2 - 8S^2 - 8SD + 16D^2 = 0` | 1 | 4 | 3 | Q(i, sqrt 2) | 4 tangent cell lines |
 | conic | `m^2 - S^2 + D^2 = 0` | 1 | 4 | 3 | Q(i, sqrt 2) | 2 tangent cell lines |
 
-## 7 cells: `XXX/.X./XXX`, free cells (-1,1), (1,-1)
+## 7f (7 cells): `XXX/.X./XXX` in this orientation, free cells (-1,1), (1,-1)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -151,9 +154,9 @@ Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -3), 1 over Q(sqrt
 | conic | `5m^2 - 4mS + 4mD - 4SD = 0` | 1 | 4 | 3 | Q(i) | 4 tangent cell lines |
 | conic | `5m^2 - 8mS - 4mD + 4S^2 + 4SD = 0` | 1 | 4 | 3 | Q(i) | 4 tangent cell lines |
 
-Conics over quadratic fields (genus-one lifts): 2 over Q(sqrt 3).
+Conics over quadratic fields `Q(sqrt d)` (genus-one lifts; joint orbits under the stabiliser and conjugation): 2 over Q(sqrt 3), relative kappa non-trivial.
 
-## 8 cells: `XXX/XXX/X.X`, free cells (1,1)
+## 8b (8 cells): `XXX/XXX/X.X` in this orientation, free cells (1,1)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -162,7 +165,7 @@ Conics over quadratic fields (genus-one lifts): 2 over Q(sqrt 3).
 | line | `S - D = 0` | 1 | 4 | 3 | Q | degenerate: cells (-1,0), (0,-1) equal |
 | conic | `3m^2 - 4S^2 + 4SD - 4D^2 = 0` | 1 | 4 | 2 | Q(sqrt 3) | 6 tangent cell lines |
 
-## 8 cells: `.XX/XXX/XXX`, free cells (1,0)
+## 8a (8 cells): `.XX/XXX/XXX` in this orientation, free cells (1,0)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -170,7 +173,7 @@ Conics over quadratic fields (genus-one lifts): 2 over Q(sqrt 3).
 | line | `D = 0` | 0 | 3 | 2 | Q | degenerate: cells (-1,-1), (-1,0) equal |
 | line | `S = 0` | 0 | 3 | 2 | Q | degenerate: cells (-1,-1), (0,-1) equal |
 
-## 8 cells: `XXX/X.X/XXX`, free cells (0,0)
+## 8c (8 cells): `XXX/X.X/XXX` in this orientation, free cells (0,0)
 
 | curve | equation | genus | B | r | field of the components | note |
 |---|---|---|---|---|---|---|
@@ -179,5 +182,5 @@ Conics over quadratic fields (genus-one lifts): 2 over Q(sqrt 3).
 | conic | `3m^2 - 4S^2 - 4SD - 4D^2 = 0` | 1 | 4 | 2 | Q(sqrt 3) | 6 tangent cell lines |
 | conic | `m^2 - S^2 - D^2 = 0` | 1 | 4 | 3 | Q(i, sqrt 2) | 4 tangent cell lines |
 
-Conics over quadratic fields (genus-one lifts): 1 over Q(sqrt -3).
+Conics over quadratic fields `Q(sqrt d)` (genus-one lifts; joint orbits under the stabiliser and conjugation): 1 over Q(sqrt -3), relative kappa non-trivial.
 

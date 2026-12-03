@@ -50,19 +50,15 @@ def main():
              'degenerate': rec['degenerate'], 'complete_list': rec['k'] >= 7}
         r.update({k: rec[k] for k in KEEP if k in rec})
         out.append(r)
-    sage = load('census_conics_sage.json')
-    seen_alg = set()
-    for rec in sage['records']:
-        if rec['conic_field_degree'] == 1:
-            continue  # rational conics: already above (cross-checked in REPORT section 4.2)
-        if rec['canon_key'] in seen_alg:
-            continue
-        seen_alg.add(rec['canon_key'])
-        r = {'curve_type': 'conic', 'equation': None, 'sqrt_d': rec['sqrt_d'],
+    rel = load('quadratic_conics_relative.json')    # joint orbits, relative kappa over Q(sqrt d)
+    for rec in rel['joint_orbits']:
+        r = {'curve_type': 'conic', 'equation': None, 'sqrt_d': rec['d'],
              'conic_matrix_exact': rec['matrix_exact'],
+             'relative_kappa_trivial_over_Q(sqrt d)': rec['relative_kappa_trivial'],
+             'nonsquare_relations_over_Q(sqrt d)': rec['nonsquare_relations'],
              'conic_matrix_note': 'symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); '
                                   'entry [a, b] means a + b*sqrt(d)',
-             'curve_field': rec['conic_field'], 'curve_field_degree': rec['conic_field_degree'],
+             'curve_field': 'Q(sqrt %d)' % rec['d'], 'curve_field_degree': 2, 'configuration': rec['config'],
              'param': None, 'k': rec['k'], 'cells': rec['cells'],
              'free_cells': [list(c) for c in CELLS if list(c) not in rec['cells']],
              'mask': mask(rec['cells']), 'r': rec['r'], 'B': rec['B'], 'genus': rec['genus'],

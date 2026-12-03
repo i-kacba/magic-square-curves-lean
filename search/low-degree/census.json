@@ -114266,9 +114266,33 @@
      "64/153"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 + 2",
+   "curve_field": "Q(sqrt -2)",
    "curve_field_degree": 2,
+   "configuration": "7b",
    "param": null,
    "k": 7,
    "cells": [
@@ -114379,9 +114403,43 @@
      "128/291"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - 6",
+   "curve_field": "Q(sqrt 6)",
    "curve_field_degree": 2,
+   "configuration": "7e",
    "param": null,
    "k": 7,
    "cells": [
@@ -114492,9 +114550,33 @@
      "4/15"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - y + 1",
+   "curve_field": "Q(sqrt -3)",
    "curve_field_degree": 2,
+   "configuration": "7c",
    "param": null,
    "k": 7,
    "cells": [
@@ -114605,9 +114687,43 @@
      "-1/4"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - 3",
+   "curve_field": "Q(sqrt 3)",
    "curve_field_degree": 2,
+   "configuration": "7g",
    "param": null,
    "k": 7,
    "cells": [
@@ -114718,9 +114834,33 @@
      "-80/153"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 + 2",
+   "curve_field": "Q(sqrt -2)",
    "curve_field_degree": 2,
+   "configuration": "7g",
    "param": null,
    "k": 7,
    "cells": [
@@ -114831,9 +114971,51 @@
      "-1/2"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - y + 1",
+   "curve_field": "Q(sqrt -3)",
    "curve_field_degree": 2,
+   "configuration": "7h",
    "param": null,
    "k": 7,
    "cells": [
@@ -114944,9 +115126,33 @@
      "-1/2"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - y + 1",
+   "curve_field": "Q(sqrt -3)",
    "curve_field_degree": 2,
+   "configuration": "7g",
    "param": null,
    "k": 7,
    "cells": [
@@ -115057,9 +115263,51 @@
      "-1/2"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - y + 1",
+   "curve_field": "Q(sqrt -3)",
    "curve_field_degree": 2,
+   "configuration": "8c",
    "param": null,
    "k": 8,
    "cells": [
@@ -115170,9 +115418,12 @@
      "-4/7"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": true,
+   "nonsquare_relations_over_Q(sqrt d)": [],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - 2",
+   "curve_field": "Q(sqrt 2)",
    "curve_field_degree": 2,
+   "configuration": "7e",
    "param": null,
    "k": 7,
    "cells": [
@@ -115279,9 +115530,33 @@
      "1/4"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - 2",
+   "curve_field": "Q(sqrt 2)",
    "curve_field_degree": 2,
+   "configuration": "7e",
    "param": null,
    "k": 7,
    "cells": [
@@ -115388,9 +115663,12 @@
      "2/5"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": true,
+   "nonsquare_relations_over_Q(sqrt d)": [],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 + 1",
+   "curve_field": "Q(sqrt -1)",
    "curve_field_degree": 2,
+   "configuration": "7b",
    "param": null,
    "k": 7,
    "cells": [
@@ -115497,9 +115775,49 @@
      "-1/2"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - 3",
+   "curve_field": "Q(sqrt 3)",
    "curve_field_degree": 2,
+   "configuration": "7h",
    "param": null,
    "k": 7,
    "cells": [
@@ -115602,9 +115920,41 @@
      "0"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - 3",
+   "curve_field": "Q(sqrt 3)",
    "curve_field_degree": 2,
+   "configuration": "7f",
    "param": null,
    "k": 7,
    "cells": [
@@ -115707,9 +116057,41 @@
      "0"
     ]
    ],
+   "relative_kappa_trivial_over_Q(sqrt d)": false,
+   "nonsquare_relations_over_Q(sqrt d)": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
    "conic_matrix_note": "symmetric matrix (row-major) of the conic X^T M X = 0, X = (m, S, D); entry [a, b] means a + b*sqrt(d)",
-   "curve_field": "y^2 - 3",
+   "curve_field": "Q(sqrt 3)",
    "curve_field_degree": 2,
+   "configuration": "7f",
    "param": null,
    "k": 7,
    "cells": [

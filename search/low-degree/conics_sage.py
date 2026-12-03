@@ -169,8 +169,9 @@ def quadratic_repr(M):
     return int(d), out
 
 
-def quad_canon(d, entries):
-    """Canonical key of a conic over Q(sqrt d) under the board symmetries and conjugation."""
+def quad_canon(d, entries, cells=()):
+    """Canonical key of a (conic over Q(sqrt d), cell set) pair under the joint action of the board
+    symmetries (on the conic and the cells simultaneously) and Galois conjugation."""
     from sage.all import QuadraticField
     K = QuadraticField(d, 'r')
     r = K.gen()
@@ -187,7 +188,8 @@ def quad_canon(d, entries):
             N = G * Mc * G.transpose()
             first = next(x for x in N.list() if x != 0)
             N = N / first
-            keys.append(tuple((x.list()[0], x.list()[1]) for x in N.list()))
+            cs = act_cells(g, cells)
+            keys.append((tuple((x.list()[0], x.list()[1]) for x in N.list()), cs))
     return min(keys)
 
 
@@ -374,7 +376,7 @@ def main():
                     rec['sqrt_d'] = dq
                     rec['matrix_exact'] = [[str(a), str(b)] for a, b in ent]
                     rec['matrix_note'] = 'entry = a + b*sqrt(d), normalised'
-                    rec['canon_key'] = str(quad_canon(dq, ent)) + str(min(act_cells(gg, A) for gg in SYMS))
+                    rec['canon_key'] = str(quad_canon(dq, ent, A))   # joint key (after review)
                 out['records'].append(rec)
     with open(os.path.join(HERE, 'census_conics_sage.json'), 'w') as fh:
         json.dump(out, fh, indent=1, default=str)

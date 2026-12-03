@@ -155,6 +155,18 @@ def to_rep(A):
     return rep, [g for g in SYMS if act_set(g, A) == rep]
 
 
+def config_names():
+    d = json.load(open(os.path.join(HERE, '..', '..', 'surfaces', 'invariants', 'configurations.json')))
+    names = {}
+    for c in d['configurations']:
+        for orb in c['orbit']:
+            names[canon([tuple(x) for x in orb])] = c['name']
+    return names
+
+
+NAMES = config_names()
+
+
 def main():
     lines = json.load(open(os.path.join(HERE, 'census_lines.json')))['records']
     conics = [r for r in json.load(open(os.path.join(HERE, 'census_conics.json')))['records'] if 'k' in r]
@@ -181,18 +193,15 @@ def main():
         rows.setdefault(rep, []).append(('conic', fmt_conic(M), r['genus'], r['B'], r['r'],
                                          field_name(r['field_generators']),
                                          '%d tangent cell lines' % len(r['curve']['tangent_cells'])))
-    alg = {}
-    for r in sage:
-        if r['conic_field_degree'] == 1 or r['k'] not in (7, 8):
-            continue
-        rep, gs = to_rep(r['cells'])
-        key = (rep, r['canon_key'])
-        alg.setdefault(key, r)
+    rel = json.load(open(os.path.join(HERE, 'quadratic_conics_relative.json')))['joint_orbits']
     algcount = {}
-    for (rep, ck), r in alg.items():
-        d = r['sqrt_d']
-        algcount.setdefault(rep, {}).setdefault(d, 0)
-        algcount[rep][d] += 1
+    for r in rel:
+        if r['k'] not in (7, 8):
+            continue
+        rep = canon(r['cells'])
+        key = (r['d'], r['relative_kappa_trivial'])
+        algcount.setdefault(rep, {}).setdefault(key, 0)
+        algcount[rep][key] += 1
     q = json.load(open(os.path.join(HERE, 'quartics_b0.json')))['nonempty']
     for rec in q:
         rep = canon(rec['A'])
@@ -207,12 +216,16 @@ def main():
            'every component of the lift: `Q(sqrt kappa)` for the relation constants `kappa`. Trivial field `Q`',
            'occurs only on degenerate curves (zero or repeated entries). Conics defined only over a quadratic',
            'field `Q(sqrt d)` are counted at the end of each block (one per orbit under the stabiliser and',
-           'Galois conjugation); their lifts all have genus one.', '']
+           'Galois conjugation); their lifts all have genus one. For them the table also says whether the',
+           'relative constants are squares in `Q(sqrt d)` (then the lifted components are defined over the',
+           'conic\'s own field); their rational points are confined to the intersection with the conjugate',
+           'conic (at most four).', '']
     for k in (7, 8):
         reps = sorted({canon(A) for A in itertools.combinations(CELLS, k)})
         for rep in reps:
             free = [c for c in CELLS if c not in rep]
-            out.append('## %d cells: `%s`, free cells %s' % (k, mask(rep), ', '.join('(%d,%d)' % c for c in free)))
+            out.append('## %s (%d cells): `%s` in this orientation, free cells %s' % (
+                NAMES.get(rep, '?'), k, mask(rep), ', '.join('(%d,%d)' % c for c in free)))
             out.append('')
             rs = sorted(rows.get(rep, []), key=lambda x: (x[0] != 'line', x[6].startswith('degenerate'), x[2], x[1]))
             if rs:
@@ -225,8 +238,11 @@ def main():
             ac = algcount.get(rep)
             if ac:
                 out.append('')
-                out.append('Conics over quadratic fields (genus-one lifts): ' + ', '.join(
-                    '%d over Q(sqrt %d)' % (n, d) if d != -1 else '%d over Q(i)' % n for d, n in sorted(ac.items())) + '.')
+                out.append('Conics over quadratic fields `Q(sqrt d)` (genus-one lifts; joint orbits under the stabiliser '
+                           'and conjugation): ' + ', '.join(
+                    '%d over %s, relative kappa %s' % (n, 'Q(i)' if d == -1 else 'Q(sqrt %d)' % d,
+                                                     'TRIVIAL (components over the conic field)' if triv else 'non-trivial')
+                    for (d, triv), n in sorted(ac.items())) + '.')
             out.append('')
     with open(os.path.join(HERE, 'SQUARE-CLASSES.md'), 'w') as fh:
         fh.write('\n'.join(out) + '\n')

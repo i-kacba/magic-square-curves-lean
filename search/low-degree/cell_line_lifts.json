@@ -1,0 +1,965 @@
+[
+ {
+  "config": "7a",
+  "cell": [
+   -1,
+   -1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7a",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7a",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "7a",
+  "cell": [
+   0,
+   0
+  ],
+  "B": 3,
+  "genus": 0,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7a",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "7a",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7a",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7b",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7b",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7b",
+  "cell": [
+   0,
+   0
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7b",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "7b",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7b",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7b",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7c",
+  "cell": [
+   -1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7c",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7c",
+  "cell": [
+   0,
+   0
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7c",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7c",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7c",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7c",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 3,
+  "genus": 0,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7d",
+  "cell": [
+   -1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7d",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7d",
+  "cell": [
+   0,
+   0
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7d",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7d",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7d",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "7d",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7e",
+  "cell": [
+   -1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7e",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7e",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": []
+ },
+ {
+  "config": "7e",
+  "cell": [
+   0,
+   0
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7e",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7e",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "7e",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7f",
+  "cell": [
+   -1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7f",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7f",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7f",
+  "cell": [
+   0,
+   0
+  ],
+  "B": 3,
+  "genus": 0,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7f",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7f",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7f",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7g",
+  "cell": [
+   -1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7g",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7g",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7g",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7g",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7g",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7g",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7h",
+  "cell": [
+   -1,
+   0
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": []
+ },
+ {
+  "config": "7h",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7h",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": []
+ },
+ {
+  "config": "7h",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7h",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "7h",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "7h",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8a",
+  "cell": [
+   -1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8a",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8a",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "8a",
+  "cell": [
+   0,
+   0
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "8a",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "8a",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8a",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "8a",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8b",
+  "cell": [
+   -1,
+   0
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8b",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8b",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8b",
+  "cell": [
+   0,
+   0
+  ],
+  "B": 4,
+  "genus": 1,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "8b",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "8b",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8b",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   -1,
+   2
+  ]
+ },
+ {
+  "config": "8b",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8c",
+  "cell": [
+   -1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8c",
+  "cell": [
+   -1,
+   0
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "8c",
+  "cell": [
+   -1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8c",
+  "cell": [
+   0,
+   -1
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "8c",
+  "cell": [
+   0,
+   1
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "8c",
+  "cell": [
+   1,
+   -1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ },
+ {
+  "config": "8c",
+  "cell": [
+   1,
+   0
+  ],
+  "B": 6,
+  "genus": 17,
+  "classes": [
+   -1
+  ]
+ },
+ {
+  "config": "8c",
+  "cell": [
+   1,
+   1
+  ],
+  "B": 5,
+  "genus": 5,
+  "classes": [
+   2
+  ]
+ }
+]
