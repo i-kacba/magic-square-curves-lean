@@ -90,8 +90,9 @@ the four lines `(±1,0), (0,±1)`, 3 + 2 on the four lines `(±1,±1)`, 4 + 0 on
 
 For an irreducible curve `C ⊂ W`, not exceptional: `Γ = π(ρ(C))` of degree `d`; `m_P = mult_P(Γ)` at a triple
 point `P`; `S1 = Σ_P m_P`, `S2 = Σ_P m_P²`; `m_A, m_B, m_O` the sums of `m_P` over the triple points of one type.
-For the `G`-orbit `D = Σ gC`: `D·h = 128 d`, `D·E_x = 4 m_P` for each of the 32 nodes over `P` (Lemma G1-n of
-Carlson's repository; re-derived in 5.4).
+For the `G`-orbit `D = Σ gC` of a curve whose image `Γ` is **not a cell line**: `D·h = 128 d`, `D·E_x = 4 m_P` for
+each of the 32 nodes over `P` (Lemma G1-n of Carlson's repository; re-derived in 5.5). For any `C`, with `n` the
+degree of `C → Γ`: `2·C·h = n·d` and `2·Σ_{x over P} C·E_x = n·m_P` (proof of Proposition 3.3).
 
 `w = x × dx = (x₁dx₂ − x₂dx₁, x₂dx₀ − x₀dx₂, x₀dx₁ − x₁dx₀)`. Every section of `S^mΩ_{ℙ²}(2m + a)`, `a ≥ 0`, is
 `P(x; w)` with `P` bihomogeneous of bidegree `(a, m)`, unique modulo `x·w` (Euler sequence: `Ω(2) ≅ T(−1)` is a
@@ -233,9 +234,19 @@ then `Γ` is a cell line `L_c` with `c ∈ T`, or `Γ` is an integral curve of t
 If `g = 1` and `Σ_P p_P m_P = j·d`, the pull-back of `ω` to the normalisation of `C` is zero or has no zero.
 
 *Proof* (`written proof, unrefereed`). `ν^*ω` is a section of `K^m ⊗ ν^*O(−jh + Σ_x p_x E_x)` on the normalisation,
-of degree `m(2g−2) − j·C·h + Σ_x p_x C·E_x`. `G` permutes the components of the orbit `D` and the nodes over `P`, so
-`C·h = 128d/N'` and `Σ_{x over P} C·E_x = 128 m_P/N'` with `N'` the number of components. Negative degree forces
-`ν^*ω = 0`; then `z^T ≡ 0` on `C` or `ν^*π^*η = 0`. ∎
+of degree `m(2g−2) − j·C·h + Σ_x p_x C·E_x`. Let `n` be the degree of `C → Γ`. Since `2h` is the pull-back of a line,
+`2·C·h = n·d`. Let `ψ : W → Y` be the map to the blow-up `Y` of the plane at the eight triple points, `F_P` its
+exceptional curves and `Γ'` the strict transform of `Γ`; then `ψ^*F_P = 2Σ_{x over P} E_x` and
+`2·Σ_{x over P} C·E_x = C·ψ^*F_P = n·Γ'·F_P = n·m_P`. So the degree is `m(2g − 2) + (n/2)(Σ_P p_P m_P − j·d)`. Negative
+degree forces `ν^*ω = 0`; then `z^T ≡ 0` on `C` or `ν^*π^*η = 0`. ∎
+
+*Correction (after the interim note of the referee of this report; the statement is unchanged).* An earlier
+version of this proof wrote `C·h = 128d/N'` and `Σ_{x over P} C·E_x = 128m_P/N'` with `N'` the number of components
+of the orbit of `C`; that is right when `Γ` is not a cell line and wrong by a factor 2 when it is (then the
+preimage of `Γ` is twice the reduced curve). The factors above hold in both cases. Test on a curve `C` of genus 1
+over the centre line: `d = 1`, `n = 8`, `m_P = 1` at four triple points, so `C·h = 4` and `C·E_x` sums to 4 over
+each of them, 16 crossings of exceptional curves in all, as counted directly (a `(ℤ/2)³`-cover of the line with
+four points over each of its four branch points).
 
 **3.4 Implementation** (`scripts/symdiff.py`, `scripts/modlin.py`). Unknowns: the coefficients of `P` on the
 standard monomials `x^A w^B` (not divisible by `x₀w₀`). (L) and (N) are imposed at sample points, with more points
@@ -648,7 +659,7 @@ Finite or polynomial, formalisable now (none is formalised):
    identities in three variables (the expansions in `scripts/explicit_forms.py`, `verify_form`); the
    factorisation `P₉(1, a, ap − u; u, −p, 1) = (a² − 1)((ap − u)² − 1)·G`.
 8. Proposition 3.3 as a statement about degrees of line bundles is not finite; its numerical core
-   (`−j·128d + 128·Σ p_P m_P < 0 ⟺ Σ p_P m_P < j d`) is trivial.
+   (`(n/2)(Σ p_P m_P − j d) < 0 ⟺ Σ p_P m_P < j d`) is trivial.
 
 9. Section 7.5: the identity `∂κ₃/∂p + a ∂κ₃/∂u = −2p·M₃/(u³(p²−1)²)` cleared of denominators; the conic `K_λ` maps
    into the quartic `Q_λ` under `c_i = 1/Y_i`; the tangent line of `Q_λ` at that point is

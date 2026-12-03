@@ -213,12 +213,14 @@ class Problem:
             out[r] = acc
         return out
 
-    def line_block(self, c):
-        """Condition (L) for the cell line L_c."""
+    def line_block(self, c, wanted=None):
+        """Condition (L) for the cell line L_c.  With wanted = [(i, k), ...] given, returns instead
+        the rows 'coefficient of f^i df^k ds^(m-k)' at every sample point (used by lowq.py)."""
         m, a, R = self.m, self.a, self.R
         e = self.e[c]
         eps = 1 if c in self.T else 0
-        wanted = [(i, k) for k in range(m + 1) for i in range(max(0, e - (k + eps) // 2))]
+        if wanted is None:
+            wanted = [(i, k) for k in range(m + 1) for i in range(max(0, e - (k + eps) // 2))]
         if not wanted:
             return R.zeros((0, self.N0))
         tf = max(i for i, _ in wanted) + 1
@@ -235,12 +237,14 @@ class Problem:
             blocks.append(self._rows(X, W, wanted))
         return np.concatenate(blocks, axis=0)
 
-    def node_block(self, g, mu=0):
-        """Condition (N) at the triple point of the grid line g = (P, M, Q)."""
+    def node_block(self, g, mu=0, kmax=None):
+        """Condition (N) at the triple point of the grid line g = (P, M, Q).  kmax overrides
+        k_0 = 2 e_g - m - tau_g + mu (used by lowq.py, where the weights along the lines are free)."""
         m, a, R = self.m, self.a, self.R
         e = sum(self.e[c] for c in g)
         tau = sum(1 for c in g if c in self.T)
-        kmax = 2 * e - m - tau + mu
+        if kmax is None:
+            kmax = 2 * e - m - tau + mu
         wanted = [(D, l) for D in range(0, (kmax + 1) // 2) for l in range(min(m + 1, kmax - 2 * D))]
         if not wanted:
             return R.zeros((0, self.N0))

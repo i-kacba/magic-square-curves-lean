@@ -1,0 +1,154 @@
+[
+{
+"name": "tau (m=4, twist -h)",
+"step": "tau",
+"j": 1,
+"pA": 2,
+"pB": 2,
+"pO": 8
+},
+{
+"name": "degree 4, twist 0: p = (-2, 4, 4)",
+"step": "degree 4, twist 0",
+"j": 0,
+"pA": -2,
+"pB": 4,
+"pO": 4
+},
+{
+"name": "degree 4, twist 0: p = (4, -2, 8)",
+"step": "degree 4, twist 0",
+"j": 0,
+"pA": 4,
+"pB": -2,
+"pO": 8
+},
+{
+"name": "degree 6, twist 0: p = (-4, 4, 0)",
+"step": "degree 6, twist 0",
+"j": 0,
+"pA": -4,
+"pB": 4,
+"pO": 0
+},
+{
+"name": "degree 7, twist -1h: p = (0, 4, 8)",
+"step": "degree 7, twist -1h",
+"j": 1,
+"pA": 0,
+"pB": 4,
+"pO": 8
+},
+{
+"name": "degree 8, twist -1h: p = (0, 6, 12)",
+"step": "degree 8, twist -1h",
+"j": 1,
+"pA": 0,
+"pB": 6,
+"pO": 12
+},
+{
+"name": "degree 8, twist -1h: p = (2, 2, 8)",
+"step": "degree 8, twist -1h",
+"j": 1,
+"pA": 2,
+"pB": 2,
+"pO": 8
+},
+{
+"name": "degree 8, twist -1h: p = (4, 6, 7)",
+"step": "degree 8, twist -1h",
+"j": 1,
+"pA": 4,
+"pB": 6,
+"pO": 7
+},
+{
+"name": "degree 8, twist -1h: p = (6, 0, 16)",
+"step": "degree 8, twist -1h",
+"j": 1,
+"pA": 6,
+"pB": 0,
+"pO": 16
+},
+{
+"name": "degree 9, twist -1h: p = (1, 8, 14)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 1,
+"pB": 8,
+"pO": 14
+},
+{
+"name": "degree 9, twist -1h: p = (2, 4, 14)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 2,
+"pB": 4,
+"pO": 14
+},
+{
+"name": "degree 9, twist -1h: p = (2, 6, 12)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 2,
+"pB": 6,
+"pO": 12
+},
+{
+"name": "degree 9, twist -1h: p = (2, 8, 10)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 2,
+"pB": 8,
+"pO": 10
+},
+{
+"name": "degree 9, twist -1h: p = (3, 6, 11)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 3,
+"pB": 6,
+"pO": 11
+},
+{
+"name": "degree 9, twist -1h: p = (4, 3, 16)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 4,
+"pB": 3,
+"pO": 16
+},
+{
+"name": "degree 9, twist -1h: p = (4, 5, 12)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 4,
+"pB": 5,
+"pO": 12
+},
+{
+"name": "degree 9, twist -1h: p = (4, 7, 10)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 4,
+"pB": 7,
+"pO": 10
+},
+{
+"name": "degree 9, twist -1h: p = (5, 8, 9)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 5,
+"pB": 8,
+"pO": 9
+},
+{
+"name": "degree 9, twist -1h: p = (6, 6, 10)",
+"step": "degree 9, twist -1h",
+"j": 1,
+"pA": 6,
+"pB": 6,
+"pO": 10
+}
+]

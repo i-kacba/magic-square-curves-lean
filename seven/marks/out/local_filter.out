@@ -1,0 +1,105 @@
+k=7 line  .XX/XXX/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  XXX/XX./X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  XX./XXX/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  .X./XXX/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  XX./XX./XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  XXX/X.X/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  .XX/X.X/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  XX./X.X/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  XX./XXX/.XX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  XXX/.XX/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  .XX/.XX/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  XXX/.X./XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  .XX/XXX/XX. DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=8 line  XXX/XXX/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=8 line  .XX/XXX/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=8 line  XX./XXX/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=8 line  XXX/X.X/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=9 line  XXX/XXX/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 0*S + 1*D = 0
+k=7 line  .XX/XXX/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 1*S + -1*D = 0
+k=7 line  XXX/XX./X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 1*S + -1*D = 0
+k=7 line  .X./XXX/XXX DEGEN kappas=[] U2:yes U3:yes  0*m + 1*S + -1*D = 0
+k=7 line  XXX/X.X/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 1*S + -1*D = 0
+k=7 line  XXX/XXX/..X DEGEN kappas=[] U2:yes U3:yes  0*m + 1*S + -1*D = 0
+k=7 line  X.X/XXX/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 1*S + -1*D = 0
+k=8 line  XXX/XXX/X.X DEGEN kappas=[] U2:yes U3:yes  0*m + 1*S + -1*D = 0
+k=7 line  .X./XXX/XXX       kappas=[2, 6] U2:no  U3:no   1*m + -3*S + -1*D = 0
+k=7 line  .XX/X.X/XXX       kappas=[2, 6] U2:no  U3:no   1*m + -3*S + -1*D = 0
+k=7 line  XX./X.X/XXX       kappas=[2, 6] U2:no  U3:no   1*m + -3*S + -1*D = 0
+k=7 line  .XX/.XX/XXX       kappas=[2, 6] U2:no  U3:no   1*m + -3*S + -1*D = 0
+k=7 line  XX./.XX/XXX       kappas=[2, 6] U2:no  U3:no   1*m + -3*S + -1*D = 0
+k=7 line  XXX/..X/XXX       kappas=[2, 6] U2:no  U3:no   1*m + -3*S + -1*D = 0
+k=7 line  .XX/XXX/X.X       kappas=[2, 3] U2:no  U3:no   1*m + -2*S + -1*D = 0
+k=7 line  XXX/X.X/X.X       kappas=[2, 3] U2:no  U3:no   1*m + -2*S + -1*D = 0
+k=7 line  .XX/X.X/XXX       kappas=[2, 3] U2:no  U3:no   1*m + -2*S + -1*D = 0
+k=7 line  XXX/.XX/X.X       kappas=[2, 3] U2:no  U3:no   1*m + -2*S + -1*D = 0
+k=7 line  .XX/.XX/XXX       kappas=[2, 3] U2:no  U3:no   1*m + -2*S + -1*D = 0
+k=7 line  XXX/..X/XXX       kappas=[2, 3] U2:no  U3:no   1*m + -2*S + -1*D = 0
+k=7 line  ..X/XXX/XXX DEGEN kappas=[2] U2:no  U3:no   1*m + -1*S + -1*D = 0
+k=7 line  XXX/X.X/X.X DEGEN kappas=[-1] U2:no  U3:no   1*m + 0*S + 0*D = 0
+k=7 line  .XX/X.X/XXX DEGEN kappas=[-1] U2:no  U3:no   1*m + 0*S + 0*D = 0
+k=8 line  XXX/X.X/XXX DEGEN kappas=[-1] U2:no  U3:no   1*m + 0*S + 0*D = 0
+k=7 line  .XX/XX./XXX       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + -1*D = 0
+k=7 line  .X./XXX/XXX       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + -1*D = 0
+k=7 line  XX./XX./XXX       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + -1*D = 0
+k=7 line  XXX/.X./XXX       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + -1*D = 0
+k=7 line  .XX/XXX/X.X       kappas=[-1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  XXX/XX./X.X       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  XX./XXX/X.X       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  XX./XX./XXX       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  XXX/X.X/X.X       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  XXX/.XX/X.X       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  XXX/.X./XXX       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  XXX/.XX/.XX       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  XXX/XXX/X..       kappas=[-1, 3] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=8 line  XXX/XXX/X.X       kappas=[-3, -1] U2:no  U3:no   2*m + -1*S + 0*D = 0
+k=7 line  .XX/XXX/X.X       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 line  .XX/XX./XXX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 line  .X./XXX/XXX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 line  XX./XX./XXX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 line  .XX/X.X/XXX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 line  .XX/XXX/.XX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 line  XX./XXX/.XX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 line  XXX/.XX/.XX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 line  ..X/XXX/XXX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=8 line  .XX/XXX/XXX       kappas=[-2] U2:no  U3:yes  3*m + -1*S + -1*D = 0
+k=7 conic XXX/X.X/X.X       kappas=[2] U2:no  U3:no   -D**2 - S**2 + m**2 = 0
+k=7 conic .XX/X.X/XXX       kappas=[-1, 2] U2:no  U3:no   -D**2 - S**2 + m**2 = 0
+k=8 conic XXX/X.X/XXX       kappas=[-1, 2] U2:no  U3:no   -D**2 - S**2 + m**2 = 0
+k=7 conic XX./XXX/.XX       kappas=[-1, 2] U2:no  U3:no   D**2 - S**2 + m**2 = 0
+k=7 conic .XX/XXX/X.X       kappas=[-2, -1, 2] U2:no  U3:no   2*D**2 - 2*D*S - 2*S*m + 2*m**2 = 0
+k=7 conic .XX/XXX/XX.       kappas=[-2, -1, 2] U2:no  U3:no   -D**2 + S**2 - 2*S*m + 2*m**2 = 0
+k=7 conic XXX/XX./X.X       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=7 conic .XX/XX./XXX       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=7 conic XX./XX./XXX       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=7 conic XXX/X.X/X.X       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=7 conic .XX/X.X/XXX       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=7 conic XXX/X../XXX       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=7 conic XXX/.X./XXX       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=8 conic XXX/XX./XXX       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=8 conic XXX/X.X/XXX       kappas=[3] U2:no  U3:no   -4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0
+k=7 conic XXX/.X./XXX       kappas=[-1] U2:no  U3:no   4*D*S - 4*D*m + 4*S**2 - 8*S*m + 5*m**2 = 0
+k=7 conic X.X/XXX/X.X       kappas=[-1] U2:no  U3:no   4*D*S - 4*D*m - 4*S*m + 5*m**2 = 0
+k=7 conic X.X/X.X/XXX       kappas=[2] U2:no  U3:no   -9*D**2 + 14*D*S - 2*D*m - 9*S**2 - 2*S*m + 7*m**2 = 0
+k=7 conic XXX/XX./X.X       kappas=[2, 3] U2:no  U3:no   -9*D**2 - 16*S**2 - 8*S*m + 8*m**2 = 0
+k=7 conic XXX/X.X/X.X       kappas=[2, 3] U2:no  U3:no   -9*D**2 - 16*S**2 - 8*S*m + 8*m**2 = 0
+k=7 conic XXX/XXX/X..       kappas=[2, 3] U2:no  U3:no   -9*D**2 - 16*S**2 - 8*S*m + 8*m**2 = 0
+k=7 conic XXX/X.X/XX.       kappas=[2, 3] U2:no  U3:no   -9*D**2 - 16*S**2 - 8*S*m + 8*m**2 = 0
+k=7 conic XX./XXX/.XX       kappas=[-2, -1, 2] U2:no  U3:no   16*D**2 - 8*D*S - 8*S**2 + 9*m**2 = 0
+k=7 conic .XX/XXX/X.X       kappas=[-3, -2, 6] U2:no  U3:no   4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2 = 0
+k=7 conic XXX/XXX/..X       kappas=[-3, -2, 6] U2:no  U3:no   4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2 = 0
+k=7 conic .XX/XXX/.XX       kappas=[-3, -2, 6] U2:no  U3:no   4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2 = 0
+k=7 conic XXX/.XX/X.X       kappas=[-3, -2, 6] U2:no  U3:no   4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2 = 0
+k=7 conic .XX/.XX/XXX       kappas=[-3, -2, 6] U2:no  U3:no   4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2 = 0
+k=7 conic XXX/.XX/.XX       kappas=[-3, -2, 6] U2:no  U3:no   4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2 = 0
+k=7 conic XXX/X.X/X.X       kappas=[6] U2:no  U3:no   -25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2 = 0
+k=7 conic XXX/XXX/..X       kappas=[6] U2:no  U3:no   -25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2 = 0
+k=7 conic XXX/X.X/.XX       kappas=[6] U2:no  U3:no   -25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2 = 0
+k=7 conic XXX/XXX/.X.       kappas=[6] U2:no  U3:no   -25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2 = 0
+k=7 conic XX./.XX/XXX       kappas=[2] U2:no  U3:no   -D**2 + 16*D*S - 32*D*m - 64*S**2 - 32*S*m + 32*m**2 = 0
+k=7 conic XXX/.XX/.XX       kappas=[2] U2:no  U3:no   -81*D**2 - 144*D*S - 64*S**2 - 32*S*m + 32*m**2 = 0
+k=7 conic XX./XX./XXX       kappas=[-1] U2:no  U3:no   24*D*S - 96*D*m + 25*S**2 - 104*S*m + 160*m**2 = 0
+k=7 conic XXX/..X/XXX       kappas=[2] U2:no  U3:no   -289*D**2 - 256*D*S - 16*D*m - 256*S**2 - 32*S*m + 224*m**2 = 0
+k=7 conic XXX/X.X/X.X       kappas=[-2, -1, 2] U2:no  U3:no   49*D**2 + 226*D*S - 450*D*m + 49*S**2 - 450*S*m + 657*m**2 = 0
+103 curves over Q with k >= 7; pass both local tests: 25
+non-degenerate curves with a locally non-square kappa that still pass: 0
