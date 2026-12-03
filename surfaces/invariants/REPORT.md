@@ -119,6 +119,21 @@ F̄_p for p ≥ 5.
 
 `configurations.py` confirms this by searching all frame maps: exactly 8. ∎
 
+*Relation to the "16 symmetries" of `prior/squares/` (`tangent-conics.md`, `two-axis-*.md`,
+`conic-lists.txt`, `scripts/compare_conic_lists.py`).* Those 16 are **linear** maps of (m, S, D): the 8
+board symmetries acting on (S, D), each with or without m ↦ −m. The map m ↦ −m sends l_{(i,j)} to
+−l_{(−i,−j)}. Projectively, (−m : S : D) = (m : −S : −D), so m ↦ −m is the board rotation by 180°, and
+the extra eight linear maps are −1 times the eight board symmetries. The group has order 16 in GL₃(Q),
+contains −I, and acts on P² through its quotient of order 8.
+
+For the earlier attack's purposes the two counts give the same results:
+- the extra eight act on cells, configurations, plane curves and the surfaces X_A exactly as the board
+  symmetries do;
+- a homogeneous form satisfies f(−m, S, D) = ±f(m, −S, −D);
+- on X_A the overall sign −1 is absorbed by projective scaling.
+
+So closing a list of conics under the 16 or under the 8 gives the same list.
+
 **Configurations.** The orbits of the 8 symmetries on k-subsets number 1, 3, 8, 16, 23, 23, 16, 8, 3, 1
 (k = 0…9). The orbits for k ≥ 6 are named by k and a letter, sorted by number of triple points
 (descending) and then by the lexicographically smallest released set. Each orbit's representative is
@@ -563,6 +578,11 @@ construction has to use curves of plane degree ≥ 2.
 
 We make no novelty claim. The statement is elementary once Proposition 7.1 is in place, and we did not
 search specifically for it.
+
+*Credit.* Theorem 7.2 generalises item A2 of `prior/squares/REPORT.md` (lines through Bremner's point,
+`prior/squares/lines-through-bremner.md`), from the owner's earlier squares attack. That item treats the
+pencil of lines through P₀ = (180625 : −41496 : 138600) on the surface `7b` and finds genus ≥ 5 there.
+Theorem 7.2 covers every line on every configuration with |A| ≥ 7.
 
 **Other known curves.**
 - The 2^{k−4}·t₃ exceptional (−2)-curves.
