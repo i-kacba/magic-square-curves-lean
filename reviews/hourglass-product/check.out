@@ -1,0 +1,4 @@
+# Output of: .venv/bin/python -B reviews/hourglass-product/check.py   (run by the project after the review; exit code 0)
+Product identities, base points and discriminant passed.
+Arrangements, six-set census and arithmetic identities passed.
+Kummer constants and selected finite-field counts passed.
