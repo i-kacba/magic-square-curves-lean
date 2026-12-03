@@ -8,7 +8,6 @@
 # add up to dim H^2(Oct~)^- = 15 - t3).
 # Output: per piece and prime, #Tate roots, hence lower bounds T_chi >= d_chi - #Tate(p).
 R = PolynomialRing(QQ, 'x'); x = R.gen()
-CC200 = ComplexField(200)
 CHARS = {
     '8a': {'p': {'id': 1, 'D->-D': 1}, 'm': {'id': 1, 'D->-D': -1}},
     '8b': {'p': {'id': 1, 'S<->D': 1}, 'm': {'id': 1, 'S<->D': -1}},
@@ -56,13 +55,10 @@ def candidates(s, p, d):
         if any(E[k] != e[k] for k in range(m + 1, min(K, d) + 1)):
             continue
         P = sum((-1)^k * E[k] * x^(d - k) for k in range(d + 1))
-        rts = P.change_ring(CC200).roots()
-        if any(abs(abs(r) - p) > 1e-20 for r, _ in rts):
+        rts = P.roots(QQbar)                       # exact
+        if any(r * r.conjugate() != p^2 for r, _ in rts):
             continue
-        ok = True
-        for k, t in s.items():
-            if abs(sum(mu * r^k for r, mu in rts) - t) > 1e-8:
-                ok = False
+        ok = all(sum(mu * r^k for r, mu in rts) == t for k, t in s.items())
         if ok:
             out.append(P)
     return out

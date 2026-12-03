@@ -7,8 +7,9 @@ the 4-subsets of A containing no collinear triple (four forms in three variables
 unique relation, with all coefficients non-zero).  REPORT.md, Proposition F1:
   * rank 3, triple point p = {P, M, Q}: x_P^2 + x_Q^2 = 2 x_M^2 is a cone with vertex P^{k-4}
     over a conic; X_A -> conic = P^1 is the Stein factorisation of the pencil of lines through
-    p; the fibre is one component of the preimage of a line through p, of genus 1 + 2^{k-5}(k-5)
-    (genus 5 for k = 7); defined over Q (the conic has the rational point (1:1:1)).
+    p; the fibre is one component of the preimage of a line through p, of genus 1 + 2^{k-5}(k-6)
+    (5, 17, 49 for k = 7, 8, 9); the rank-4 fibres have the same genus
+    and the rank-3 fibrations are defined over Q (the conic has the rational point (1:1:1)).
   * rank 4, 4-set Q: the quadric is a cone with vertex P^{k-5} over a smooth quadric surface
     in P^3; its two rulings give two fibrations whose fibres lie over the conics tangent to
     the four lines of Q; the rulings are defined over Q(sqrt(disc)), disc = prod lam_c, and
@@ -78,7 +79,7 @@ def main():
             rank4.append({'cells': [cellname(c) for c in Q], 'relation': lam,
                           'rulings_field': 'Q' if field == 1 else f'Q(sqrt({field}))'})
         nQ = sum(1 for r in rank4 if r['rulings_field'] == 'Q')
-        genus3 = 1 + 2 ** (k - 5) * (k - 5)
+        genus3 = 1 + 2 ** (k - 5) * (k - 6)
         result[name] = {'k': k, 'rank3': rank3, 'rank4': rank4,
                         'n_fibrations': len(rank3) + 2 * len(rank4),
                         'n_fibrations_over_Q': len(rank3) + 2 * nQ,

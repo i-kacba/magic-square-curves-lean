@@ -63,7 +63,7 @@
   "11": {
    "charpoly": "x^3 + 3*x^2 - 33*x - 1331",
    "tate": 1,
-   "artin_tate_class": -1
+   "artin_tate_class": -2
   },
   "13": {
    "charpoly": "x^3 + 9*x^2 - 117*x - 2197",
@@ -82,7 +82,7 @@
   "23": {
    "charpoly": "x^3 - 9*x^2 + 207*x - 12167",
    "tate": 1,
-   "artin_tate_class": -15
+   "artin_tate_class": -30
   },
   "29": {
    "charpoly": "x^3 - 21*x^2 - 609*x + 24389",
@@ -124,7 +124,7 @@
   "11": {
    "charpoly": "x^3 + 3*x^2 - 33*x - 1331",
    "tate": 1,
-   "artin_tate_class": -1
+   "artin_tate_class": -2
   },
   "13": {
    "charpoly": "x^3 + 9*x^2 - 117*x - 2197",
@@ -143,7 +143,7 @@
   "23": {
    "charpoly": "x^3 - 9*x^2 + 207*x - 12167",
    "tate": 1,
-   "artin_tate_class": -15
+   "artin_tate_class": -30
   },
   "29": {
    "charpoly": "x^3 - 21*x^2 - 609*x + 24389",

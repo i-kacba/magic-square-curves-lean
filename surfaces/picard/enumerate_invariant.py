@@ -8,12 +8,13 @@ of the lattice of inv_<NAME>.json with 1 <= d <= DMAX and these numerics, and ke
 every known Galois orbit of curves non-negatively (an irreducible curve that is not one of them must).
 The positive definite form used is 8(-D^2 + (K.D)^2/8) (Hodge index).
 
-Usage: python enumerate_invariant.py NAME DMAX   (writes enum_<NAME>.gp, runs gp, writes enum_<NAME>.txt)
+Usage: python enumerate_invariant.py NAME DMAX   (runs gp, writes enum_<NAME>.txt)
 """
 import json
 import os
 import subprocess
 import sys
+import tempfile
 from fractions import Fraction
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -50,10 +51,11 @@ def main():
     gp.append('print("non-negative on all known orbits: ", #surv);')
     gp.append('for (i = 1, #surv, my(t = surv[i]); print("d = ", t[1], "  D^2 = ", t[2], "  known orbit index (0 = new): ", t[3], "  coords ", t[4]));')
     gp.append('quit;')
-    path = os.path.join(HERE, f'enum_{name}.gp')
-    open(path, 'w').write('\n'.join(gp) + '\n')
-    gpbin = os.environ.get('GP', 'gp')
-    res = subprocess.run([gpbin, '-q', path], capture_output=True, text=True, stdin=subprocess.DEVNULL)
+    with tempfile.NamedTemporaryFile('w', suffix='.gp') as f:
+        f.write('\n'.join(gp) + '\n')
+        f.flush()
+        gpbin = os.environ.get('GP', 'gp')
+        res = subprocess.run([gpbin, '-q', f.name], capture_output=True, text=True, stdin=subprocess.DEVNULL)
     open(os.path.join(HERE, f'enum_{name}.txt'), 'w').write(res.stdout + res.stderr)
     print(res.stdout[-3000:], res.stderr[-2000:])
     # known orbits with these numerics, for comparison

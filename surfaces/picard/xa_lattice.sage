@@ -40,7 +40,7 @@ PT_OF = {}
 for p, cells in POINTS.items():
     PT_OF[frozenset(cells)] = vector(QQ, p)
 TRIP_PT = {t: PT_OF[t] for t in TRIP}
-EVEN = [frozenset(s) for k in (2, 4, 6) for s in combinations(A, k)]
+EVEN = [frozenset(s) for k in range(2, len(A) + 1, 2) for s in combinations(A, k)]
 EMPTY = frozenset()
 t_start = time.time()
 
@@ -53,16 +53,17 @@ def prop(u, v):
     return all(u[i] * v[j] == u[j] * v[i] for i in range(3) for j in range(3))
 
 
-def parametrize(F):
+def parametrize(F, P0=None):
     if F.degree() == 1:
         a = coeffs(F)
         K = matrix(QQ, [a]).right_kernel().basis()
         return [K[0][k] * t0 + K[1][k] * t1 for k in range(3)]
-    P0 = None
-    for p in POINTS:
-        if F(*p) == 0:
-            P0 = vector(QQ, p)
-            break
+    if P0 is None:
+        for p in POINTS:
+            if F(*p) == 0:
+                P0 = vector(QQ, p)
+                break
+    P0 = vector(QQ, P0)
     basis = [vector(QQ, v) for v in ([1, 0, 0], [0, 1, 0], [0, 0, 1])]
     for a, b in combinations(basis, 2):
         if matrix([P0, a, b]).det() != 0:
@@ -76,20 +77,27 @@ def parametrize(F):
 
 
 class Curve:
-    def __init__(self, F, label):
+    def __init__(self, F, label, branch=None, point=None):
+        # branch = c for the ramification curve over the cell line l_c (c in A): its components are
+        # fixed by e_c, only characters T with c not in T occur, and every Delta_T carries a factor 1/2
+        # (X~ -> W_T ramifies along it); see REPORT.md, Lemma S1.
         self.F = F
         self.label = label
+        self.branch = branch
+        self.cellsA = [c for c in A if c != branch]
         self.e = F.degree()
-        self.phi = parametrize(F)
-        self.lc = {c: LF[c](*self.phi) for c in A}
+        self.phi = parametrize(F, point)
+        self.lc = {c: LF[c](*self.phi) for c in self.cellsA}
         # parity vectors over Q-irreducible factors
         facs = {}
-        for c in A:
+        for c in self.cellsA:
             for g, mult in self.lc[c].factor():
                 facs.setdefault(g, {})[c] = mult
         self.facs = facs
         W = [EMPTY]
         for T in EVEN:
+            if branch is not None and branch in T:
+                continue
             if all(sum(d.get(c, 0) for c in T) % 2 == 0 for d in facs.values()):
                 W.append(T)
         self.W = W
@@ -108,15 +116,16 @@ class Curve:
             self.G[T] = G
         self.sqc = {T: QQbar(self.c[T]).sqrt() for T in W}
         # labelling signs e_T at a sample point
-        for tt in range(1, 50):
+        for tt in range(1, 200):
             pt = (QQ(tt), QQ(1))
-            if all(self.lc[c](*pt) != 0 for c in A):
+            if all(self.lc[c](*pt) != 0 for c in self.cellsA):
                 break
-        xs = {c: QQbar(self.lc[c](*pt)).sqrt() for c in A}
+        assert all(self.lc[c](*pt) != 0 for c in self.cellsA), ('no sample point', label)
+        xs = {c: QQbar(self.lc[c](*pt)).sqrt() for c in self.cellsA}
         self.e_sign = {}
         for T in W:
             val = self.sqc[T] * self.G[T](*pt) / prod([xs[c] for c in T], QQbar(1))
-            assert val in (1, -1)
+            assert val in (1, -1), ('labelling sign', label, sorted(T), val)
             self.e_sign[T] = ZZ(val)
         # characters of W as functions T -> +-1: basis of W over F2
         basis = []
@@ -193,25 +202,57 @@ def lines_through(x):
     return [c for c in range(9) if LF[c](*x) == 0]
 
 
+def tangency(C, p, cells):
+    """The cell a in cells such that C is tangent to l_a at the point p, or None."""
+    tl = tangent(C.F, vector(QQbar, p))
+    for a in cells:
+        if a != C.branch and prop(tl, vector(QQbar, coeffs(LF[a]))):
+            return a
+    return None
+
+
+def curvature(C, p, a, b, w):
+    """kappa = lim (l_a/l_w) / (l_b/l_w)^2 along C at p, where C is tangent to l_a at p."""
+    tt, lam = C.locate(vector(QQbar, p))
+    a0, a1 = tt
+    d0, d1 = (QQbar(0), QQbar(1)) if a0 != 0 else (QQbar(1), QQbar(0))
+    U.<s_> = QQbar[]
+    ph = [U(C.phi[k](a0 + s_ * d0, a1 + s_ * d1)) for k in range(3)]
+    Na = LF[a](*ph)
+    Nb = LF[b](*ph)
+    Nw = LF[w](*ph)
+    assert Na[0] == 0 and Na[1] == 0 and Nb[0] == 0 and Nb[1] != 0 and Nw[0] != 0
+    return Na[2] * Nw[0] / Nb[1]^2
+
+
 def delta_self(C, T):
-    """(delta^T_C)^2 on W_T = 2 Cbar^2 - 2 Cbar.B_T (canonical resolution base)."""
+    """(delta^T_C)^2 on the canonical resolution of W_T: 2 Cbar^2 - 2 Cbar.B_T (REPORT.md, Lemma S2).
+    Centres on C: the triple points of A; the double points of A with both lines in T; and, at a triple
+    point p with |T n T_p| odd where C is tangent to a line l_a of T, the point E_p n L_a.  Cbar.B_T counts
+    the contacts of C with the lines of T that are not absorbed by centres."""
     Tset = set(T)
-    s = C.e^2 - len(C.trip_on)
-    # double points of A (crossings of exactly two lines of A) with both lines in T, on C
+    centres = 0
+    sub = {c: 0 for c in T}
     for cells, p in PT_OF.items():
+        if C.F(*p) != 0:
+            continue
         cA = [c for c in cells if c in Aset]
-        if len(cA) == 2 and set(cA) <= Tset and C.F(*p) == 0:
-            s -= 1
-    # Cbar . B_T: intersections of C with lines of T away from crossing points of A
-    b = 0
-    for c in T:
-        cr = 0
-        for cells, p in PT_OF.items():
-            cA = [d for d in cells if d in Aset]
-            if c in cells and len(cA) >= 2 and C.F(*p) == 0:
-                cr += 1
-        b += C.e - cr
-    return 2 * s - 2 * b
+        if len(cA) == 3:
+            centres += 1
+            for c in cA:
+                if c in Tset:
+                    sub[c] += 1
+            a = tangency(C, p, cA)
+            if a is not None and a in Tset and len(set(cA) & Tset) % 2 == 1:
+                centres += 1
+                sub[a] += 1
+        elif len(cA) == 2 and set(cA) <= Tset:
+            centres += 1
+            for c in cA:
+                sub[c] += 1
+    s_ = C.e^2 - centres
+    b_ = sum(C.e - sub[c] for c in T)
+    return 2 * s_ - 2 * b_
 
 
 def pair_data(C, Cp):
@@ -236,6 +277,16 @@ def pair_data(C, Cp):
             blown = is_trip or len(onT) == 2
             if blown:
                 if same_dir:
+                    # common tangent at a crossing point: decided only at a triple point of A where the
+                    # common tangent is a line of T and |T n T_p| is odd (D4-type or smooth branch point
+                    # blown up): the strict transforms separate on the second exceptional curve iff the
+                    # curvatures differ (REPORT.md, Lemma S2)
+                    a = tangency(C, x, onA) if is_trip else None
+                    if a is not None and a in T and len(onT) % 2 == 1 and tangency(Cp, x, onA) == a:
+                        b = next(c for c in onA if c != a)
+                        w = next(c for c in range(9) if LF[c](*x) != 0)
+                        if curvature(C, x, a, b, w) != curvature(Cp, x, a, b, w):
+                            continue
                     flags.add(T)
                 continue
             if len(onT) == 1:
@@ -299,6 +350,37 @@ for lab, rec in sc.items():
                 continue
             seen.add(Fg)
             curves.append(Curve(Fg, str(Fg)))
+# the rational conics of the low-degree census (search/low-degree, Theorem K), with all board images
+CENSUS = os.path.join(HERE, '..', '..', 'search', 'low-degree', 'census_conics.json')
+if os.path.exists(CENSUS) and os.environ.get('NO_CENSUS') is None:
+    for rec in json.load(open(CENSUS))['records']:
+        cv = rec['curve']
+        if cv.get('type') != 'conic' or cv.get('rational_point') is None:
+            continue
+        try:
+            a = [QQ(x) for x in cv['matrix']]
+        except (TypeError, ValueError):
+            continue
+        Q = matrix(QQ, 3, 3, a)
+        F0 = R(vector([m, S, D]) * Q * vector([m, S, D]))
+        P0 = vector(QQ, [QQ(x) for x in cv['rational_point']])
+        if F0 == 0 or F0(*P0) != 0:
+            continue
+        for g in D4:
+            Mx = board_map(g)
+            Fg = R(F0(*list(Mx.inverse() * vector([m, S, D]))))
+            Fg = Fg / Fg.lc()
+            if Fg in seen:
+                continue
+            fac = Fg.factor()
+            if len(fac) > 1 or fac[0][1] > 1:
+                continue
+            seen.add(Fg)
+            curves.append(Curve(Fg, str(Fg), point=Mx * P0))
+# ramification curves over the seven branch lines
+for c in A:
+    F = R(LF[c]) / R(LF[c]).lc()
+    curves.append(Curve(F, 'branch ' + str(F), branch=c))
 print(NAME, 'cells', A, 'triple points', len(TRIP), 'curves', len(curves),
       'components', sum(C.n for C in curves), f'{time.time() - t_start:.0f}s', flush=True)
 
@@ -326,7 +408,7 @@ def node_dot(C, comp, node):
     if t not in C.trip_on:
         return QQ(0)
     p = TRIP_PT[t]
-    if any(prop(tangent(C.F, p), vector(QQbar, coeffs(LF[a]))) for a in t):
+    if any(a != C.branch and prop(tangent(C.F, p), vector(QQbar, coeffs(LF[a]))) for a in t):
         raise ValueError('tangent at triple point')
     s = QQ(0)
     pv = vector(QQbar, p)
@@ -341,7 +423,7 @@ def node_dot(C, comp, node):
         assert sg in (1, -1)
         sig_eps = prod(eps[d] for d in T)
         s += C.e_sign[T] * C.psi(comp, T) * sig_eps * ZZ(sg)
-    return QQ(4) / C.n * s
+    return QQ(4) / C.n * s * (QQ(1) / 2 if C.branch is not None else 1)
 
 
 # ------------------------------------------------------------------ Gram matrix
@@ -377,7 +459,8 @@ for ci, C in enumerate(curves):
     for a in C.comps:
         for b in C.comps:
             v = 64 * c2 + 32 * sum(C.psi(a, T) * C.psi(b, T) * ds[T] for T in ds)
-            M[off[ci] + a, off[ci] + b] = v / C.n^2
+            hb = QQ(1) / 4 if C.branch is not None else 1
+            M[off[ci] + a, off[ci] + b] = hb * v / C.n^2
     for cj in range(ci + 1, len(curves)):
         Cp = curves[cj]
         res, flags = pair_data(C, Cp)
@@ -390,7 +473,8 @@ for ci, C in enumerate(curves):
             for b in Cp.comps:
                 v = 64 * cc + 32 * sum(C.e_sign[T] * C.psi(a, T) * Cp.e_sign[T] * Cp.psi(b, T) * res[T]
                                        for T in res)
-                M[off[ci] + a, off[cj] + b] = M[off[cj] + b, off[ci] + a] = v / (C.n * Cp.n)
+                hb = (QQ(1) / 2)^((C.branch is not None) + (Cp.branch is not None))
+                M[off[ci] + a, off[cj] + b] = M[off[cj] + b, off[ci] + a] = hb * v / (C.n * Cp.n)
     if ci % 10 == 0:
         print('curve', ci, f'{time.time() - t_start:.0f}s', flush=True)
 # diagnostic: rank of the delta^T Gram matrix for every character T (curves only, no node curves)
@@ -457,9 +541,13 @@ for i in keep:
         C = curves[ci]
         meta.append({'kind': 'comp', 'curve': int(ci), 'eq': C.label, 'mask': int(k),
                      'deg': int(C.e), 'n': int(C.n),
-                     'basis_c': [sqf(C.c[T]) for T in C.basis]})
-json.dump(meta, open(os.path.join(HERE, f'xa_{NAME}_gens.json'), 'w'))
+                     'basis_c': [sqf(C.c[T]) for T in C.basis],
+                     'basis_T': [sorted(int(c) for c in T) for T in C.basis],
+                     'branch': (int(C.branch) if C.branch is not None else None),
+                     'tau': {','.join(str(int(c)) for c in sorted(T)): int(C.e_sign[T] * C.psi(k, T))
+                             for T in C.W if T}})
+json.dump(meta, open(os.path.join(HERE, f'xa2_{NAME}_gens.json'), 'w'))
 
 # integer Gram matrix as JSON too (rows/columns in the order of xa_<NAME>_gens.json)
-json.dump([[int(v) for v in row] for row in Mk], open(os.path.join(HERE, f'xa_{NAME}_gram.json'), 'w'))
-json.dump(out, open(os.path.join(HERE, f'xa_{NAME}.json'), 'w'), indent=1, default=str)
+json.dump([[int(v) for v in row] for row in Mk], open(os.path.join(HERE, f'xa2_{NAME}_gram.json'), 'w'))
+json.dump(out, open(os.path.join(HERE, f'xa2_{NAME}.json'), 'w'), indent=1, default=str)

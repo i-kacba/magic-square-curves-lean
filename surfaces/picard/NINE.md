@@ -226,6 +226,58 @@ with invariant function y = S·w (degree adjusted by u). Its branch sextic has s
 
 So **T(8c) = 0 + 2 + 3 + 3 = 8**. *(computer algebra + written proof, unrefereed)*
 
+## N9. Explicit curves spanning NS(X̃_9) ⊗ Q (round 2, unrefereed)
+
+**Proposition N9.** NS(X̃_9) ⊗ Q is spanned by the classes of explicit curves. The spanning system:
+- the 256 node curves;
+- all components over the 60 non-branch lines through two of the 20 crossing points;
+- the ramification curves over the nine cell lines;
+- the split conics of every six-cell type, transported by the board symmetries to all 84 six-subsets;
+- for the 8c character, the circle m² = S² + D² and the conics m² = S² − 3D², m² = D² − 3S².
+
+Their classes have rank **426 = ρ(X̃_9)**. Every one of the 256 characters reaches its algebraic dimension:
+
+| size of T | 0 | 2 | 4 | 6 | 8 | total |
+|---|---|---|---|---|---|---|
+| rank of the explicit classes | 9 | 120 | 198 | 96 | 3 | **426** |
+| algebraic dimension (Theorem E3, K2, N) | 9 | 120 | 198 | 96 | 3 | 426 |
+
+Each character's Gram matrix is negative semidefinite, as the Hodge index theorem requires.
+
+For the 8c character (T = all cells but the centre) the classes on the octic double plane are:
+
+| curve | δ² | sheets over | pairing with the others |
+|---|---|---|---|
+| m = 0 (ramification curve of the centre cell) | −6 | Q | 0 |
+| circle m² = S² + D² | −8 | Q(i) | 0 |
+| conic m² = S² − 3D² | −8 | Q(√3) | 0 (and +8 with the conic m² = D² − 3S², whose class is its negative) |
+
+These span the three algebraic dimensions of the 8c piece (N4). On X̃_9 each class is the alternating
+sum of the components over that curve (Lemma L1, with the factor 1/2 for a ramification curve). The 8a
+and 8b characters have no algebraic classes (N2, N3).
+
+*Method* (`nine_lattice.sage`; output `nine_lattice.json` with the per-character data and the Gram
+matrices of the eight-line characters):
+- For every even T, the script computes the Gram matrix of the node differences E_p⁺ − E_p⁻ and of the
+  split classes δ^T_C on the double cover W_T, with the rules of Lemma K3 / L1.
+- It adds the rules of Lemma S2 (`REPORT.md`) for curves tangent to a line of T at a triple point:
+  - the extra centre E_p ∩ L̃_a counts in C̄²;
+  - two curves with a common tangent there separate on the second exceptional curve when their
+    curvatures differ.
+- The circle and the √3-conics meet only at such points: at (1 : ±1 : 0), with curvatures 1/2 and
+  −3/2 along m ∓ S.
+- Pairs not decided by the rules are dropped. None were needed.
+
+*Status: computer algebra (exact) + Lemmas L1, K3, S2, unrefereed. Provisional: a run on 7g that
+also uses Lemma S2 gave non-integral entries whose cause is not yet found (`REPORT.md`, section S).*
+
+**Relation to the corrected Auel–Singer system (rank 424).** The two classes missing from it are not
+identified here. That needs the character decomposition of their 1204 curves (`reviews/picard-conflict/`
+has the equations). The likely candidates are the two 8c classes from the circle and the √3-conic (the
+χ₀₀ sub-piece of N4). This is a guess suggested by the nine-picard referee, not a statement. The present system answers the question independently:
+the Picard group of X̃_9 is generated rationally by known curves. Whether it is generated integrally is
+the saturation question of `REPORT.md`, section S.
+
 ## Statements for Lean
 
 - **Polynomial identities.** The identity f_8c(0, S, D) = (SD(S+D)(S−D))². The factorisation of f_8c
@@ -250,4 +302,5 @@ All scripts are in this folder (times on a loaded machine).
 | `gp -q octic_8a_check.gp` | essential traces of the elliptic model | 1 s |
 | `gp -q octic_8a_mw.gp` | condition (A) and ranks at λ₀ | 1 s |
 | `gp -q octic_8c_check.gp` | plane sums of the K3 model of χ_S | 1 s |
+| `NO_CENSUS=1 sage nine_lattice.sage 9a` | per-character ranks on X̃_9, `nine_lattice.json` (N9) | 30 s |
 | `sage octic_split.sage` | split lines and conics through crossing points: none for 8a and 8b; for 8c the line m = 0 (piece χ_SD) and one conic (piece χ₀₀), `octic_split.json` | 3 min |

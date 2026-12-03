@@ -35,7 +35,6 @@ for key, row in data.items():
         traces.setdefault(lab, {}).setdefault(p, {})[k] = Integer(t)
 
 R.<x> = QQ[]
-CC200 = ComplexField(200)
 
 
 def candidates(d, p, tr):
@@ -57,16 +56,12 @@ def candidates(d, p, tr):
         if not ok or any(c not in ZZ for c in E):
             continue
         P = sum((-1)^k * E[k] * x^(d - k) for k in range(d + 1))
-        if any(abs(abs(r) - p) > 1e-20 for r in P.change_ring(CC200).roots(multiplicities=False)):
+        # exact: every root has absolute value p (r * conj(r) = p^2 in QQbar)
+        rts = P.roots(QQbar)
+        if any(r * r.conjugate() != p^2 for r, _ in rts):
             continue
-        # every extra trace must agree
-        rts = P.change_ring(CC200).roots()
-        agree = True
-        for k, t in tr.items():
-            if k > m:
-                s = sum(mult * r^k for r, mult in rts)
-                if abs(s - t) > 1e-10:
-                    agree = False
+        # every extra trace must agree (exact power sums)
+        agree = all(sum(mult * r^k for r, mult in rts) == t for k, t in tr.items() if k > m)
         if agree:
             out.append(P)
     return out
@@ -88,8 +83,12 @@ def analyse(P, p):
     info = {'charpoly': str(P), 'factored': str(P.factor()), 'tate_roots': int(tate)}
     if rest.degree() == 2:
         n = lcm(orders) if orders else 1
-        rts = R(rest(x / p) * p^2).change_ring(CC200).roots(multiplicities=False)
-        tn = sum(r^n for r in rts).real().round()
+        q2 = R(rest(x / p) * p^2)
+        a_, b_ = -q2[1] / q2[2], q2[0] / q2[2]
+        s_prev, s_cur = QQ(2), a_
+        for _ in range(n - 1):
+            s_prev, s_cur = s_cur, a_ * s_cur - b_ * s_prev
+        tn = ZZ(s_cur)   # exact power sum of the two non-Tate roots
         val = 2 * p^n - tn
         info['artin_tate'] = {'n': int(n), 't_n': int(tn), '2q-t': int(val),
                               'disc_class': int(-squarefree_part(val))}

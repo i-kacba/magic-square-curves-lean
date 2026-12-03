@@ -31,9 +31,15 @@ for chi, d in degs.items():
         info = f"{name} {chi} p={p}: {P.factor()}  Tate={tate}"
         rec = {'charpoly': str(P), 'tate': int(tate)}
         if rest.degree() == 2:
-            n = lcm(orders) if orders else 1
-            rts = R(rest(x / p) * p^2).change_ring(CC200).roots(multiplicities=False)
-            tn = ZZ(sum(r^n for r in rts).real().round())
+            # all Tate classes of the K3 quotient have quadratic Galois characters: n = 2 kills them
+            # (correction of reviews/nine-picard: the complement of the piece can have eigenvalue -p)
+            n = lcm(orders + [2])
+            q2 = R(rest(x / p) * p^2)
+            a_, b_ = -q2[1] / q2[2], q2[0] / q2[2]
+            s_prev, s_cur = QQ(2), a_
+            for _ in range(n - 1):
+                s_prev, s_cur = s_cur, a_ * s_cur - b_ * s_prev
+            tn = ZZ(s_cur)   # exact power sum of the two non-Tate roots
             val = 2 * p^n - tn
             info += f"  n={n} 2q-t={val} class={-val.squarefree_part()}"
             rec['artin_tate_class'] = int(-val.squarefree_part())

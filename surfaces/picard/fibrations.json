@@ -257,7 +257,7 @@
   ],
   "n_fibrations": 35,
   "n_fibrations_over_Q": 31,
-  "fibre_genus_rank3": 9
+  "fibre_genus_rank3": 5
  },
  "7b": {
   "k": 7,
@@ -572,7 +572,7 @@
   ],
   "n_fibrations": 42,
   "n_fibrations_over_Q": 32,
-  "fibre_genus_rank3": 9
+  "fibre_genus_rank3": 5
  },
  "7c": {
   "k": 7,
@@ -887,7 +887,7 @@
   ],
   "n_fibrations": 42,
   "n_fibrations_over_Q": 30,
-  "fibre_genus_rank3": 9
+  "fibre_genus_rank3": 5
  },
  "7d": {
   "k": 7,
@@ -1257,7 +1257,7 @@
   ],
   "n_fibrations": 49,
   "n_fibrations_over_Q": 31,
-  "fibre_genus_rank3": 9
+  "fibre_genus_rank3": 5
  },
  "7e": {
   "k": 7,
@@ -1627,7 +1627,7 @@
   ],
   "n_fibrations": 49,
   "n_fibrations_over_Q": 29,
-  "fibre_genus_rank3": 9
+  "fibre_genus_rank3": 5
  },
  "7f": {
   "k": 7,
@@ -1997,7 +1997,7 @@
   ],
   "n_fibrations": 49,
   "n_fibrations_over_Q": 33,
-  "fibre_genus_rank3": 9
+  "fibre_genus_rank3": 5
  },
  "7g": {
   "k": 7,
@@ -2367,7 +2367,7 @@
   ],
   "n_fibrations": 49,
   "n_fibrations_over_Q": 33,
-  "fibre_genus_rank3": 9
+  "fibre_genus_rank3": 5
  },
  "7h": {
   "k": 7,
@@ -2792,7 +2792,7 @@
   ],
   "n_fibrations": 56,
   "n_fibrations_over_Q": 32,
-  "fibre_genus_rank3": 9
+  "fibre_genus_rank3": 5
  },
  "8a": {
   "k": 8,
@@ -3432,7 +3432,7 @@
   ],
   "n_fibrations": 86,
   "n_fibrations_over_Q": 60,
-  "fibre_genus_rank3": 25
+  "fibre_genus_rank3": 17
  },
  "8b": {
   "k": 8,
@@ -4142,7 +4142,7 @@
   ],
   "n_fibrations": 95,
   "n_fibrations_over_Q": 61,
-  "fibre_genus_rank3": 25
+  "fibre_genus_rank3": 17
  },
  "8c": {
   "k": 8,
@@ -4922,7 +4922,7 @@
   ],
   "n_fibrations": 104,
   "n_fibrations_over_Q": 64,
-  "fibre_genus_rank3": 25
+  "fibre_genus_rank3": 17
  },
  "9a": {
   "k": 9,
@@ -6142,6 +6142,6 @@
   ],
   "n_fibrations": 164,
   "n_fibrations_over_Q": 108,
-  "fibre_genus_rank3": 65
+  "fibre_genus_rank3": 49
  }
 }
