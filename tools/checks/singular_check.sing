@@ -1,0 +1,40 @@
+// Smoke test for Singular: geometric genus, primary decomposition, elimination.
+LIB "normal.lib";   // also loads primdec.lib
+
+// 1. Geometric genus of singular plane curves (affine charts of projective curves).
+ring r = 0, (x, y), dp;
+// Rational nodal cubic: expected genus 0.
+poly nodal = y^2 - x^2*(x + 1);
+"genus(nodal cubic) =", genus(nodal);
+// A singular plane quartic (arithmetic genus 3): print its singular locus, then the geometric genus.
+poly q = y^4 - 2*x^2*y^2 + x^4 - x^3 - x^2*y + y^3 + x^2;
+"affine singular locus of the quartic (dimension, degree):";
+ideal sl = q, diff(q, x), diff(q, y);
+dim(std(sl)); vdim(std(sl));
+"genus(quartic) =", genus(q);
+// genus() assumes the curve is absolutely irreducible; check that first (absfact.lib comes with normal.lib).
+def AF = absFactorize(q);
+setring AF;
+"absolute factors of the quartic (coefficient, factors, multiplicities, minimal polynomial):";
+absolute_factors;
+
+// Number field and finite field coefficients.
+ring nf = (0, a), (x, y, z), dp;
+minpoly = a^2 - 2;
+"over Q(sqrt 2):", factorize((x^2 - z^2)^2 + (y^2 - z^2)^2 - z^4);
+ring fp = 101, (x, y), dp;
+"genus of the nodal cubic over F_101:", genus(y^2 - x^2*(x + 1));
+
+// 2. Primary decomposition over Q.
+ring s = 0, (a, b, c), dp;
+ideal I = a*b, a*c, b*c*(b - c), a^2 - a;
+list pd = primdecGTZ(I);
+"number of primary components:", size(pd);
+int i;
+for (i = 1; i <= size(pd); i++) { "component", i, ":", pd[i][2]; }
+
+// 3. Elimination: implicit equation of the twisted cubic.
+ring t = 0, (u, x0, x1, x2, x3), dp;
+ideal J = x0 - 1, x1 - u, x2 - u^2, x3 - u^3;
+"eliminate u:", eliminate(J, u);
+quit;
