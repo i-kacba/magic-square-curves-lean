@@ -13,11 +13,11 @@ Stage II, part 1 (geometry track). Everything here is reproducible from the scri
    sub-arrangements are projectively equivalent with all scaling ratios squares in F. No two of the
    eleven seven- and eight-square configurations are equivalent, so these eleven surfaces are pairwise
    non-isomorphic even over Q̄. Among the six-square K3 surfaces, `6a`≅`6c` and `6f`≅`6j` hold over
-   Q(√−2), and `6d`≅`6k` and `6h`≅`6i` hold over Q. *[computer algebra (exact) + written proof, unrefereed]*
+   Q(√−2), and `6d`≅`6k` and `6h`≅`6i` hold over Q. *[computer algebra (exact) + written proof, independently refereed; for k = 6 a polarised statement, §2]*
 2. **Singularities.** X_A is a complete intersection of k − 3 quadrics in P^(k−1). Its only singular
    points are 2^(k−4) ordinary double points over each triple point of the sub-arrangement. That gives
    40 / 32 / 32 / 24 / 24 / 24 / 24 / 16 nodes for `7a`…`7h`, 96 / 80 / 64 for `8a`…`8c`, and 256 for
-   `9a`. *[written proof, unrefereed; checked by brute-force Jacobian computations over F_5, F_7, F_11]*
+   `9a`. *[written proof, independently refereed; checked by brute-force Jacobian computations over F_5, F_7, F_11]*
 3. **Invariants** of the minimal resolution X̃_A depend only on k, not on A. They agree across three
    independent methods and with exact point counts:
    - k = 7: K² = 16, c₂ = 80, χ = 8, p_g = 7, q = 0, h^{1,1} = 64.
@@ -27,27 +27,31 @@ Stage II, part 1 (geometry track). Everything here is reproducible from the scri
 
    For k ≥ 7, X̃_A is minimal of general type and X_A is its canonical model. For k = 7 the canonical
    map is the given embedding in P^6, with an explicit basis of H^0(K) by G-eigenforms.
-   c₁² − c₂ = −64, −128, −192 < 0. *[written proof, unrefereed + computer algebra]*
+   c₁² − c₂ = −64, −128, −192 < 0. *[written proof, independently refereed + computer algebra]*
 4. **Finiteness theorems.** Only `9a` is covered by a published quasi-hyperbolicity theorem
-   (Bruin–Thomas–Várilly-Alvarado, 256 ≥ 217 nodes). For the seven- and eight-square surfaces, no
-   node-count criterion can ever apply. By Miyaoka's bound a nodal complete intersection of these types
-   has at most 49 (k = 7) or 142 (k = 8) nodes, while BTVA needs 73 / 145 and Roulleau–Rousseau needs
-   86 / 171. Bogomolov and Miyaoka 2008 need c₁² > c₂. No finite cover of a seven-square surface that is
-   étale off the nodes has c₁² > c₂: the best case, `7a`, has orbifold K² − c₂^orb = −4. The double cover
-   branched exactly at the nodes exists for `8a` (96 nodes) and `9a` and has c₁² > c₂ there; for `8a`
-   this gives finiteness only for genus ≤ 1 curves that meet the nodes boundedly often. Lu–Miyaoka bound
-   K·C for curves with few ordinary nodes on every surface. *[written proof, unrefereed, from published
-   theorems]*
+   (Bruin–Thomas–Várilly-Alvarado, 256 ≥ 217 nodes). For the seven- and eight-square surfaces, none of
+   the named global sufficient criteria applies: Bogomolov, Miyaoka 2008's uniform genus-only bounds,
+   BTVA, Roulleau–Rousseau and corrected Bogomolov–De Oliveira (§8). By Miyaoka's bound a nodal complete
+   intersection of these types has at most 49 (k = 7) or 142 (k = 8) nodes, while BTVA needs 73 / 145 and
+   Roulleau–Rousseau needs 86 / 171. No finite cover of a seven-square surface that is étale off the
+   nodes has c₁² > c₂: the best case, `7a`, has orbifold K² − c₂^orb = −4. The double cover branched
+   exactly at the nodes exists for `8a` (96 nodes) and `9a` and has c₁² > c₂ there. For `8a` this gives
+   finiteness only for genus ≤ 1 curves that meet the nodes boundedly often; a referee's partial BTVA
+   bound adds finiteness for genus ≤ 1 curves through at most 26 distinct nodes (§8, unrefereed).
+   Lu–Miyaoka bound K·C for curves with few ordinary nodes on every surface. *[written proof,
+   independently refereed, from published theorems]*
 5. **Curves over lines: complete list, and no seven-square family on any line.**
-   - The preimage of every line in the plane splits into isomorphic smooth curves. Explicit formulas
-     give their genus, self-intersection and canonical degree.
-   - For k ≥ 7, exactly 69 special lines can lift to genus ≤ 1. On every seven-square surface, some of
-     them carry non-degenerate curves of genus 1, and on `7c` and `7d` also of genus 0.
-   - **Each such non-degenerate curve has only finitely many rational points.** Over the line, two
-     entries of A are in a fixed non-square ratio, e.g. −1, ±2, ±3 or 6.
+   - The reduced components dominating any line of the plane are isomorphic smooth curves (they may meet
+     each other). Explicit formulas give their genus, self-intersection and canonical degree.
+   - The 69 lines through two multiple points of the arrangement are the candidates for a lift of genus
+     ≤ 1. Exactly 41, 17 and 3 of them have such a lift on some seven-, eight- and nine-square
+     configuration respectively. On every seven-square surface some carry non-degenerate curves of
+     genus 1, and on `7c` and `7d` also of genus 0.
+   - **Each such non-degenerate curve of genus ≤ 1 has only finitely many rational points.** Over the
+     line, two entries of A are in a fixed non-square ratio, e.g. −1, ±2, ±3 or 6.
    - Hence, for |A| ≥ 7, every line of the plane other than the 17 degeneracy lines contains only
-     finitely many rational points that are A-square points. *[written proof, unrefereed + exact
-     computation; Faltings for genus ≥ 5]*
+     finitely many rational points that are A-square points. Isolated boards on lines of high genus are
+     not excluded. *[written proof, independently refereed + exact computation; Faltings for n ≥ 5]*
 6. **Picard numbers.** H²(X̃_A) splits into G-eigenpieces. The transcendental part comes only from the
    six-line K3 double planes (and, for k ≥ 8, the eight-line double planes), so
    ρ(X̃_A) = b₂ − Σ T(pieces).
@@ -99,7 +103,7 @@ collinear triples of the grid (3 rows i = const, 3 columns j = const, the diagon
 
 ## 2. Symmetries and the named configurations
 
-**Proposition 2.1** *(written proof, unrefereed; exact check).* Every projective automorphism of P²
+**Proposition 2.1** *(written proof, independently refereed; exact check).* Every projective automorphism of P²
 preserving the nine cell lines is one of the 8 board symmetries. This holds over Q, over Q̄ and over
 F̄_p for p ≥ 5.
 
@@ -181,7 +185,7 @@ Bremner's square (m : S : D) = (180625 : −41496 : 138600) has non-square cells
 element of the orbit `7b` (eight board images). `7b` and `7e` are the two seven-square configurations
 with trivial stabiliser and trivial Aut(arr).
 
-**Proposition 2.2 (isomorphisms and automorphisms, k ≥ 7)** *(written proof, unrefereed).*
+**Proposition 2.2 (isomorphisms and automorphisms, k ≥ 7)** *(written proof, independently refereed)*.
 
 - (a) X_A ≅ X_A' over a field F ⊇ Q exactly when there is a projective map g with l_{σ(c)} ∘ g = ν_c l_c
   for a bijection σ: A → A' and all ν_c in one square class of F*.
@@ -213,6 +217,21 @@ Diagonal maps with σ = id are the sign changes, which gives (b). ∎
 For k = 7, 8 no two orbits are equivalent, so by Proposition 2.2 the eight seven-square and the three
 eight-square surfaces are pairwise non-isomorphic over Q̄.
 
+**Scope for k = 6 (polarised statement).** The four pairs are exhaustive as projective equivalences of
+the six-line arrangements. By the argument of Proposition 2.2 they are therefore also exhaustive as
+isomorphisms of the K3 surfaces that preserve the hyperplane class H, the "polarised" isomorphisms.
+The field `isomorphic_over_Q` in `configurations.json` is a polarised statement.
+
+For abstract isomorphisms of K3 surfaces, which need not preserve H since K = 0, exhaustiveness is
+**not proved**. Different Picard numbers separate types, so an unpolarised isomorphism could only occur
+within one of these groups:
+- ρ = 20: {6a, 6c, 6d, 6k, 6o, 6p};
+- ρ = 19: {6b, 6f, 6h, 6i, 6j, 6l, 6m};
+- ρ = 18: {6e, 6g, 6n}.
+
+These ranks are from Auel–Singer's Table 2; we prove only some of them (§6.2). Closing the gap needs
+transcendental-lattice or Frobenius comparisons within each group.
+
 Isogeny-like relations show up only through shared K3 pieces of H² (§6.1):
 - `7a`, `7b` and `7c` contain a `6a`/`6c` piece, the K3 shared with the cuboid surface (§10);
 - `7f` and `7h` contain the Kummer piece `6p`;
@@ -220,7 +239,7 @@ Isogeny-like relations show up only through shared K3 pieces of H² (§6.1):
 
 ## 3. Singularities
 
-**Proposition 3.1** *(written proof, unrefereed).*
+**Proposition 3.1** *(written proof, independently refereed).*
 - X_A is a reduced, irreducible, normal complete intersection of dimension 2 and degree 2^{k−3}.
 - Sing X_A is the set of points over the triple points of A: 2^{k−4} points over each, each an ordinary
   double point (A₁).
@@ -259,7 +278,7 @@ Writing f₀ = t₂ + t₃, f₁ = 2t₂ + 3t₃ and ℓ = 2^{k−4} t₃ for th
 | 9 | 576 | 768 | 112 | 111 | 0 | 544 | 766 | −320 | −192 | 768 − ℓ | 2 |
 
 Per configuration the only varying numbers are t₂, t₃ and ℓ (table in §2). The full per-configuration
-table is `invariants_table.md` and `invariants.json`. Status: *written proof, unrefereed; all three
+table is `invariants_table.md` and `invariants.json`. Status: *written proof, independently refereed; all three
 methods and point counts agree exactly.*
 
 **Method H (Hirzebruch).** The (Z/2)^{k−1} Kummer cover Y of P̂ branched along the strict transforms
@@ -302,7 +321,7 @@ Then:
    p·h_I exactly (§6). This independently confirms the piece dimensions and that those pieces are
    algebraic.
 
-**Further properties** *(written proof, unrefereed, standard ingredients)*:
+**Further properties** *(written proof, independently refereed, standard ingredients)*:
 
 - **Minimal, canonical model.** K_X̃ = σ*O(k − 6) is nef, so X̃_A is minimal, of general type for k ≥ 7.
   K_{X_A} = O_{X_A}(k − 6) is ample for k ≥ 7, so X_A is the canonical model.
@@ -317,7 +336,7 @@ Then:
 
 ## 5. Canonical and bicanonical maps
 
-*(written proof, unrefereed; dimensions checked exactly by `canonical.py`)*
+*(written proof, independently refereed; dimensions checked exactly by `canonical.py`)*
 
 - The ideal of X_A has the complete-intersection Hilbert function in degrees 1–3.
 - A complete intersection is projectively normal, so H⁰(O_X(d)) = (R/I)_d.
@@ -505,23 +524,33 @@ Where we think the error lies (untested hypothesis): their intersection numbers 
 
 ## 7. Curves over lines
 
-**Proposition 7.1** *(written proof, unrefereed)*. Let L ⊂ P² be a line and n the number of distinct
-points in which L meets the lines of A other than L. Then:
+**Proposition 7.1** *(written proof, independently refereed)*. Let L ⊂ P² be a line and n the number of
+distinct points in which L meets the lines of A other than L. Consider the reduced irreducible curves
+C ⊂ X̃_A that dominate L. Then:
 
-- The preimage of L in X̃_A is a disjoint union of isomorphic smooth irreducible curves C, permuted
-  transitively by G.
+- They are smooth and isomorphic, permuted transitively by G.
 - Their number is 2^{k−n} if L ∉ A and 2^{k−1−n} if L ∈ A (the branch case).
 - Each C is a (Z/2)^{n−1}-cover of P¹ branched in n points with ramification index 2, so
   g(C) = 1 + 2^{n−3}(n − 4).
 - K·C = (k/2 − 3)·2^{n−1}, C² = 2^{n−2}(n − k + 2), and deg C ⊂ P^{k−1} = 2^{n−2}.
-- C meets the exceptional curves over the triple points of A on L transversally. Two branches through
-  a point over a double point of A on L belong to different components.
+- C meets the exceptional curves over the triple points of A on L transversally. The two branches
+  through a point over a double point of A on L belong to different components.
+
+Two cautions:
+- **The components are not disjoint in general.** The two components through a point over a double
+  point of A on L meet there, transversally, at a smooth point of the surface. The referee's example is
+  `7b`, L = {2m + S + D = 0} through (1 : −1 : −1), where locally x_{(1,0)}² + x_{(0,1)}² = 0.
+- **The total preimage contains more.** Over a triple point of A on L, the total preimage of L in X̃_A
+  also contains exceptional curves.
+
+Self-intersections refer to the individual components.
 
 *Proof.*
 1. On L the forms l_c (c ∈ A) restrict to linear forms. Forms vanishing at the same point of L are
    proportional, so the restricted Kummer extension has rank n − 1.
 2. Through a double point of A on L the two branches of the preimage are exchanged by e_c, which fixes
-   the point. e_c does not stabilise a component, because χ_{{c,d}} is trivial on it.
+   the point. e_c does not stabilise a component, because χ_{{c,d}} is trivial on it. So each component
+   is smooth there, and two different components cross there.
 3. At a triple point p ∈ L the strict transform meets the branch curve E_p once, so the component is
    smooth there.
 4. Riemann–Hurwitz gives g. The canonical degree comes from K = σ*π*((k/2 − 3)H). Adjunction then
@@ -533,12 +562,25 @@ These match the curves known for the nine-square surface:
 - the 16 genus-1 curves over m = 0, with n = 4, C² = −12 (Auel–Singer, Prop. 3.3).
 
 **Lines that can lift to genus ≤ 1.** g ≤ 1 iff n ≤ 4, i.e. Σ_{P∈L} (r_P(A) − 1) ≥ k − 4, where r_P(A)
-is the number of lines of A through P. For k ≥ 7 this needs L to pass through at least two of the 20
-multiple points of the full arrangement. Together with the eight coincidence lines this gives a finite
-list of **69 special lines** (`lines.json`):
+is the number of lines of A through P. For k ≥ 7 a non-branch line therefore needs at least two of the
+20 multiple points of the full arrangement; a branch line is a cell line.
+
+The lines through two multiple points form a finite list of **69 candidate lines** (`lines.json`); it
+contains all eight coincidence lines:
 - 9 cell lines;
-- the coincidence lines S = 0, D = 0, S = ±D, S = ±2D, 2S = ±D;
+- the 8 coincidence lines S = 0, D = 0, S = ±D, S = ±2D, 2S = ±D;
 - 52 further lines such as 2m + S = 0 and 3m + S + D = 0.
+
+Not every candidate is eligible. Testing every configuration with 7, 8 or 9 cells (confirmed by the
+referee's independent census):
+
+| squares required | lines with a lift of genus ≤ 1 for some configuration | of these, outside the 17 degeneracy lines |
+|---|---|---|
+| 7 | 41 | 28 |
+| 8 | 17 | 8 |
+| 9 | 3 (S = 0, D = 0, m = 0) | 0 |
+
+The other candidates have lifts of genus ≥ 5 on every configuration of that size.
 
 **Genus ≤ 1 curves over lines on the seven- and eight-square surfaces.** Numbers of curves (components)
 over the special lines; "degenerate" as in §9.
@@ -562,19 +604,30 @@ Here κ = l_c/l_d|_L for two lines c, d of A meeting L in the same point; it is 
 rational point over L with x_c x_d ≠ 0 forces κ ∈ Q*². For example, on 2m + S = 0 one has
 l_{(0,0)} = −l_{(1,0)}, so two entries are negatives of each other.
 
-**Theorem 7.2** *(written proof, unrefereed + exact computation; uses Faltings)*. Let |A| ≥ 7 and let L
-be a line of P² that is not one of the 17 degeneracy lines of §9. Then L(Q) contains only finitely many
-points P such that, after a common scaling, l_c(P) is a nonzero rational square for every c ∈ A.
+In `lines.json` the field `rational_points_possible` means only "all constant ratios on L are squares".
+That is a necessary condition, not a statement that rational points exist. The name is kept because the
+referee's audit reads it.
 
-*Proof.*
-- If L is not special, every component over L has genus 1 + 2^{n−3}(n − 4) ≥ 5, and Faltings' theorem
-  applies to each component.
-- If L is special and non-degenerate, the table shows a ratio κ of square class ≠ 1 for every
-  configuration. Rational points then lie over the finitely many points of L where that pair vanishes.
+**Theorem 7.2** *(written proof, independently refereed + exact computation; uses Faltings)*. Let
+|A| ≥ 7 and let L be a line of P² that is not one of the 17 degeneracy lines of §9. Then L(Q) contains
+only finitely many points P such that, after a common scaling, l_c(P) is a nonzero rational square for
+every c ∈ A.
+
+*Proof.* Split by the number n of Proposition 7.1.
+- **n ≥ 5.** Every component over L has genus 1 + 2^{n−3}(n − 4) ≥ 5, is defined over a number field,
+  and has finitely many points over that field (Faltings). This covers every line with n ≥ 5, special
+  or not. Example: m − 3S − 2D = 0 is a candidate line outside Δ, but on `7a` it has n = 7, g = 49 and
+  no proportional pair.
+- **n ≤ 4.** L is one of the eligible candidate lines. The census shows a ratio κ of square class ≠ 1
+  for every non-degenerate such pair (A, L); there are 57 pairs among the named configurations, 53 for
+  seven squares and 4 for eight. A rational point would then need x_c x_d = 0, so it lies over the
+  finitely many points of L where l_c l_d vanishes.
+- **Lines defined only over an extension.** These contain at most one rational point.
 ∎
 
-So no line of the plane carries an infinite family of non-degenerate seven-square magic squares. A
-construction has to use curves of plane degree ≥ 2.
+So no line of the plane carries an infinite family of non-degenerate seven-square magic squares. Single
+isolated boards on lines of high genus are not excluded. A construction of a family has to use curves
+of plane degree ≥ 2.
 
 We make no novelty claim. The statement is elementary once Proposition 7.1 is in place, and we did not
 search specifically for it.
@@ -593,7 +646,7 @@ Theorem 7.2 covers every line on every configuration with |A| ≥ 7.
 
 ## 8. Which finiteness theorems apply
 
-*(written proof, unrefereed; every cited theorem is published)*
+*(written proof, independently refereed with the corrections below; every cited theorem is published)*
 
 Thresholds below are for ℓ = number of nodes. Δ = 3c₂ − c₁², and c₂^orb = c₂(X̃) − (3/2)ℓ is the orbifold
 Euler number.
@@ -613,19 +666,32 @@ Euler number.
 | 8c | 64 | 142 | 145 | 171 | 210 | 160 | −32 | −160 | no | no | 64, 256, 320, −64 |
 | 9a | 256 | 384 | 217 | 257 | 315 | 384 | 192 | 0 | **yes** | no (equality) | 256, 1152, 768, **+384** |
 
+The last column optimises only over unions of **full** triple-point fibres of nodes, which are even
+sets exactly when the number of fibres is even (see below). Its maximum over arbitrary even sets of
+nodes is not established. This does not affect the negative entries for k = 7, `8b` and `8c`: even a
+cover branched at **all** nodes fails c₁² > c₂ there.
+
+All criteria below are **sufficient** conditions. Failure means only that the criterion in question
+gives no global finiteness result.
+
 **Theorems that do not apply to k = 7, 8:**
 - **Bogomolov 1977** (c₁² > c₂ ⇒ curves of bounded genus are bounded) fails for all 28 surfaces.
-- **Miyaoka 2008, Theorem 1.1** (explicit bound on K·C for genus-g curves) needs K² > c₂ and fails for
-  all 28. The inequalities of its Theorem 1.3 hold, but give no bound when c₂ > K².
+- **Miyaoka 2008, Theorem 1.1 and Corollary 1.2** (uniform bounds on K·C in terms of the genus alone)
+  need K² > c₂ and fail for all 28. Theorem 1.3 and its consequences still bound special classes of
+  curves; for example Corollary 1.4 bounds smooth curves when K is nef, even with K² < c₂.
 - **Bruin–Thomas–Várilly-Alvarado, §1.4.2/§7** (big cotangent bundle when ℓ > (9/8)(c₂ − c₁²), i.e.
   ℓ_min = 73, 145, 217) applies **only to `9a`**. This is their Theorem 1.5.
 - **Roulleau–Rousseau 2014, Theorem 1** needs s₂(Y) + s₂(X_orb) > 0, i.e. ℓ > (4/3)(c₂ − c₁²). It fails
   for all 28, including `9a`, where 256 meets the threshold with equality.
 - **Corrected Bogomolov–De Oliveira** needs ℓ > (18/11)(c₂ − c₁²) and fails for all 28.
 
-**No node-count criterion can ever apply for k = 7, 8.** Miyaoka 1984 (the orbifold BMY inequality
-c₁² ≤ 3c₂^orb) bounds the number of nodes of any nodal complete intersection of four quadrics in P⁶ by
-(2/9)Δ = 49 < 73. For five quadrics in P⁷ the bound is 142 < 145.
+**The named node-count criteria cannot apply for k = 7, 8 on any nodal complete intersection of these
+types.** Miyaoka 1984 (the orbifold BMY inequality c₁² ≤ 3c₂^orb) bounds the number of nodes of a nodal
+complete intersection of four quadrics in P⁶ by (2/9)Δ = 49. That is below the BTVA threshold of 73 and
+the Roulleau–Rousseau threshold of 86. For five quadrics in P⁷ the bound is 142, below 145 and 171.
+
+This is a statement about these named tests only. Criteria with other local contributions are not
+covered here; `PART2.md` §3 treats De Oliveira–Weiss and quotients.
 
 **Lu–Miyaoka 1995, Theorem 1 and Corollary 1 apply to all twelve general-type surfaces.**
 - For every curve C of geometric genus g with n_ord ordinary nodes and triple points,
@@ -633,7 +699,7 @@ c₁² ≤ 3c₂^orb) bounds the number of nodes of any nodal complete intersect
 - Hence curves of genus ≤ 1 with a bounded number of ordinary singular points are finite in number.
 - For curves on X̃_A over a plane curve of degree e covered δ : 1, K·C = (k/2 − 3)eδ.
 
-**Even sets of nodes and double covers** *(written proof, unrefereed)*.
+**Even sets of nodes and double covers** *(written proof, independently refereed)*.
 - Every grid triple is an arithmetic progression, so for each triple point p of A,
   div(x_a + i x_c) = 2W_p on X_A. Here W_p is half of the ramification curve over the middle line l_b.
   Pulled back to X̃_A this gives 2W̃_p + Σ_{x over p} E_x + 2(…).
@@ -651,6 +717,17 @@ Bogomolov's inequality. The margin is narrow only for `7a`, at −4 per sheet.
 For `8a`: Bogomolov on Z̃ bounds curves of bounded genus on Z̃. A genus ≤ 1 curve C ⊂ X̃ lifts to genus
 ≤ 1 + (C·ΣE)/2, so we only get finiteness of genus ≤ 1 curves with bounded C·ΣE. That is a variant of
 Lu–Miyaoka, not quasi-hyperbolicity.
+
+**Partial BTVA bound on `8a`** (found by the referee; *written proof, unrefereed — needs its own
+check*). BTVA's Proposition 3.1, with r counting the exceptional curves removed, gives a lower bound for
+symmetric differentials whose coefficient of m³ is (18(K² − c₂) + 16ℓ + 11r)/108. On `8a` this is
+(−768 + 11r)/108, positive at r = 70.
+
+Twisting by a smooth hyperplane section costs O(m²). BTVA's Proposition 6.2 then gives finiteness of
+the curves of geometric genus ≤ 1 that avoid a chosen set of 70 exceptional curves, and there are
+finitely many such choices. So `8a` has only finitely many curves of geometric genus ≤ 1 passing
+through at most 26 distinct nodes, with any multiplicities there. For every seven-square surface and
+for `8b` and `8c` the coefficient stays negative even at r = ℓ. Details: `reviews/surfaces-invariants/REPORT.md`.
 
 **k = 6.** Every projective K3 surface contains infinitely many rational curves (Chen–Gounelas–Liedtke,
 Duke Math. J. 171 (2022)). Our K3s also carry elliptic fibrations (§7). So no finiteness statement holds.
@@ -677,7 +754,7 @@ A curve C ⊂ X̃_A (integral, over Q̄) is **degenerate** if F_Δ ∘ π ∘ σ
 either σ contracts C (an exceptional curve; its image is a triple point, which lies on cell lines), or
 π(σ(C)) is one of the 17 lines.
 
-**Lemma 9.2** *(written proof; elementary, ready for Lean).* For P = (m : S : D) ∈ P²(Q), the nine
+**Lemma 9.2** *(written proof, independently refereed; elementary, ready for Lean).* For P = (m : S : D) ∈ P²(Q), the nine
 entries m + iS + jD are pairwise distinct and nonzero iff F_Δ(P) ≠ 0.
 
 *Proof.* Entry c is 0 iff l_c(P) = 0. Entries c, d coincide iff (i − i')S + (j − j')D = 0. The vectors
@@ -690,6 +767,19 @@ cells of A), the classification target "all genus ≤ 1 curves are degenerate or
 list strictly more curves, and the extra curves are useless for the goal.
 
 `lines.json` records both flags (`degenerate_all_nine`, `degenerate_within_A`). We recommend Δ.
+
+**Positivity is a separate condition.** Δ detects zero and repeated entries only. If the entries must
+also be positive, require additionally that the nine values m + iS + jD have a common sign. This is an
+open real condition: a semialgebraic region bounded by cell lines, not an algebraic one. Rescaling by a
+positive rational square then clears denominators while keeping squares and strict inequalities.
+
+**The boundary curves must be listed too.** A complete geometric classification of curves of genus ≤ 1
+on X̃_A consists of two lists:
+- the curves inside the boundary: the exceptional curves and the components of genus ≤ 1 over the 17
+  lines, given by Proposition 7.1 and the incidence data in `lines.json`;
+- the list L_A of curves meeting the open set.
+
+The arithmetic application needs only the second list.
 
 **Arithmetic refinement (optional).** For the finiteness application only curves with infinitely many
 rational points matter. A curve over a line L through a point where two lines c, d ∈ A meet, with
@@ -754,8 +844,13 @@ Run from the repository root:
 Order: `configurations.py` first; then `invariants.py` and `lines.py`; then the rest; `picard.py` after
 `k3pieces.py`.
 
-All arithmetic is exact. The only floating-point step is the root-on-unit-circle test for irreducible
-factors of the Frobenius polynomials, which have simple roots. Cyclotomic factors are detected exactly.
+All arithmetic is exact except two floating-point steps:
+- **Point-count interpolation** (`pointcounts.py`). `numpy.polyfit` only proposes the coefficients of
+  each stratum polynomial from three primes. They are rounded to integers and checked exactly against
+  the integer counts at all five primes. The exact stratum polynomials are also immediate from the
+  combinatorics of §4.
+- **Unit-circle test** for the irreducible factors of the Frobenius polynomials, which have simple roots.
+  Cyclotomic factors are detected exactly.
 
 ## 12. Statements for Lean
 
