@@ -20,10 +20,12 @@ Track `branch-census` (Stage III). Status labels as in the repository README.
    1,228 seven- and eight-cell cubic systems are the unit ideal over `Q`). *Computer algebra (exact).*
 4. **Elliptic quartics: complete.** Exactly one pair (quartic, `|A| >= 7`) up to symmetry, the quartic `Phi`
    on `7g` already found by `search/low-degree`; none on eight or nine cells (Theorem BC7, 1,155 systems).
-5. **Rational quartics and quintics (`d = 4, 5`): running** (§4.5, §5): 3,898 + 1,711 pattern orbits for
-   seven and eight cells in degree 4 (plus 374 on nine cells, which include the 157 four-branch patterns
-   left open by the heights attack) and 1,095 + 287 (+ 31) in degree 5. The two-branch and zero-branch
-   quartic patterns needed the charts of Lemma BC3'; the runs are queued on the shared compute.
+5. **Rational quartics and quintics (`d = 4, 5`): partial; the attack was wound down** (§4.5, §5). Lemma
+   BC9 (a rational quartic has at most four lines restricting to squares) excludes 606, 909 and 345 of the
+   3,898, 1,711 and 374 quartic pattern orbits for seven, eight and nine cells without computation, and no
+   quartic has an unramified rational lift (BC8, BC9). The restricted census of quartics through
+   `P0 = (1:0:0)` (Lemma BC10, the constructive target) ran on `7b` only: 204 of 837 pattern orbits visited (60 excluded by BC9, 63 unit ideals, 81 timed out at 45 s), 633 not run, no solution. Everything else
+   in degrees 4 and 5 is not run; §5 and "State for resumption" give the exact account.
 
 No new magic square with seven square entries was found; every curve found in degrees `<= 3` is either
 degenerate or has a lift whose components are not defined over `Q`.
@@ -126,13 +128,13 @@ map onto a curve of degree `d`); a common zero of `m, S, D` at a singleton place
 is still free, and for `b = 0` all of `PGL_2`. Let `|A| >= 7`. (a) `b = 2`: some `c in A - e` has `F_c(1) = 0`
 after a torus motion; so the systems with the extra linear equation `F_c(1) = 0`, `c in A - e`, cover all
 curves. (b) `b = 0`: with `a` the first cell of `A`, `c2` one of the next three cells and `c3 in A - {a, c2}`,
-the 15 systems with `F_a(oo) = F_c2(0) = F_c3(1) = 0` cover all curves. *Proof.* (a) The kept lines through
+the `3(k - 2)` systems (15, 18, 21 for `k = 7, 8, 9`) with `F_a(oo) = F_c2(0) = F_c3(1) = 0` cover all curves. *Proof.* (a) The kept lines through
 `nu(0)` or `nu(oo)` other than those of `e` number at most 4 (if `|e| = 1`), 1 (if `|e| = 2`, both places at
 the same crossing) or 0 (`|e| = 3`), fewer than `|A - e|`. A cell `c in A - e` missing both points has
 `F_c = q_c^2` with a root outside `{0, oo}`, which the torus moves to 1. (b) Let `r1` be a root of `q_a`. At
 most two other kept lines pass through `nu(r1)`, so one of the three candidates `c2` misses it; its
 roots differ from `r1`; call one `r2`. At most two further kept lines pass through each of `nu(r1)`,
-`nu(r2)` besides `l_a`, `l_c2`, so one of the five candidates `c3` misses both; a root `r3` of `q_c3` is
+`nu(r2)` besides `l_a`, `l_c2`, so one of the `k - 2 >= 5` candidates `c3` misses both; a root `r3` of `q_c3` is
 distinct from `r1, r2`, and `PGL_2` moves `(r1, r2, r3)` to `(oo, 0, 1)`. QED. *Status: written proof,
 unrefereed.* For `b >= 3` the places themselves fix `PGL_2`; for `d <= 3` no pattern has `b <= 2`
 (`d` odd), and the two conic patterns with `b = 2` were solved before the charts were introduced, with the
@@ -187,6 +189,44 @@ the pencil of quadrics through `E` in `P^3`.
 Base points need no saturation in BC4: a base point of `W` of odd multiplicity would put all kept lines
 through one point, and multiplicity `>= 2` leaves `h^0 < 3`.
 
+**Lemma BC9 (at most four pure squares in degree four).** Let binary quartics `(m, S, D)` without common
+zero define a map `phi : P^1 -> P^2` birational onto a quartic. Then at most four lines `l` have `l o phi`
+equal to a constant times the square of a binary quadratic. Hence a degree-4 pattern in which more than
+four kept cells lie in no mask carries no curve. *Proof.* `l -> l o phi` is injective (the image is not a
+line), so the forms `l o phi` fill a plane `N` in the `P^4` of binary quartics. The squares form the image
+`Sq` of `s : P^2 -> P^4`, `q -> q^2`, injective with `s^*O(1) = O(2)`, a surface of degree 4. If `N` met `Sq`
+in a curve `s(C)`: for `C` a line `{a q1 + b q2}`, `s(C)` spans `<q1^2, q1 q2, q2^2> = N`, so `phi` factors
+through `(q1 : q2)` (degree 2, not birational) or has the base point of a common factor of `q1, q2`; for
+`deg C >= 2` the products `q (x) q`, `q in C`, span at least a hyperplane of `Sym^2` of the quadratics, whose
+image under multiplication (kernel of dimension 1) has dimension at least 4, so `s(C)` is not in the
+plane `N`. Hence `N` meets `Sq` in a finite set, of at most `deg N * deg Sq = 4` points (refined Bezout), and
+distinct lines give distinct points. QED. *Status: written proof, unrefereed.* It removes the pattern with
+no branch place, every two-branch pattern except those whose repeated mask is a kept triple, and every
+other pattern with five or more pure cells: per configuration
+`7a`..`7h`, 43, 120, 74, 74, 120, 43, 66, 66 of 273, 837, 467, 452, 797, 248, 423, 401 quartic pattern
+orbits; 398, 394, 117 of 763, 734, 214 for `8a`-`8c`; 345 of 374 for nine cells.
+
+**Lemma BC8 (no branch place, degree four; the conic frame).** If all kept forms are constants times squares
+on a rational quartic, three non-concurrent kept cells give a smooth conic `C'` in the plane of their square
+roots with `B` its image under `(y1 : y2 : y3) -> (y1^2 : y2^2 : y3^2)`; every other kept cell `c` gives
+`D_c + mu_c C' = ell_c^2` for its diagonal conic `D_c` (bitangency), and birationality forces two non-zero
+off-diagonal entries of `C'`. These systems ([`frame.py`](frame.py)) are the unit ideal over `Q` for all
+twelve configurations (at most 15 s each). *Status: written proof (unrefereed) + computer algebra.* For
+seven or more cells this case is also covered by BC9 (all cells are pure); the frame computation is an
+independent check.
+
+**Square condition without square roots.** In the systems of degrees 4 and 5 a quotient `G_c` of degree 4
+that must be a square is imposed by the seven cubics generating the ideal of `{q^2}` in the space of binary
+quartics (elimination of `q`; the image of `q -> q^2` is closed), instead of three unknowns for `q` with
+their sign symmetry ([`systems.py`](systems.py), `PlaneSystem.SQUARE_QUARTIC`).
+
+**Lemma BC10 (curves through P0 = (1:0:0)).** `P0` lies on no cell line, so a place over `P0` is not a branch
+place. Putting it at `t = oo` (`S_d = D_d = 0`, `m_d = 1`, which also fixes the scale) and the branch places
+at `0, 1, l, k` normalises `PGL_2`; the systems with these equations (`census_run.py --origin`) contain
+every rational curve of the pattern with a place over `P0`, in particular every curve over `Q` with a
+rational branch at `P0` (the constructive target of `seven/marks/PART3.md`, Theorem 3). *Status: written
+proof, unrefereed.*
+
 ## 3. Validation
 
 All checks are reproduced by [`validate.py`](validate.py) (items 1-3) and
@@ -206,13 +246,24 @@ All checks are reproduced by [`validate.py`](validate.py) (items 1-3) and
    of rows 0 and 1 with three pair masks at the row-1 triple point `(-1:1:0)`. For this cell set and
    pattern the system is non-empty and finite; extraction gives exactly two plane quartics:
    `012` itself, `3m^4 + 8m^3S + 6m^2S^2 - S^4 - 6m^2D^2 - 8mSD^2 - 2S^2D^2 - D^4`, and
-   `5m^4 + 16m^3S + 18m^2S^2 + 8mS^3 + S^4 - 2m^2D^2 + 2S^2D^2 + D^4`, which is not among the 115 curves
-   of `prior/heights/curves.json` (up to the board group) and is not studied further here.
+   `C1 = 5m^4 + 16m^3S + 18m^2S^2 + 8mS^3 + S^4 - 2m^2D^2 + 2S^2D^2 + D^4`, which is not among the 115
+   curves of `prior/heights/curves.json` up to the board group. `C1` is `012` moved by the automorphism
+   `(m, S, D) -> (m, -2m - S, -D)` of the six lines of rows 0 and 1 (not a board symmetry): it maps
+   `(0, j) -> (0, -j)` and multiplies the row-1 forms by `-1` (`(1, j) -> -(1, -j)`); exactly,
+   `012(m, -2m - S, -D) = -C1`. So `C1` is the `-1` twist of `012`: its lift to the six-square K3 surface of
+   rows 0 and 1 has genus 0 (`r = 2`, three branch places `t = 0, 1, oo`), with square classes generating
+   `<-1>` (components over `Q(i)`), while the lift of `012` has trivial classes and carries the known
+   six-square family. Along `C1` the product of the three row-0 entries is a square and the product of the
+   three row-1 entries is `-4 t^4 (t - 1)^4`, minus a square, so `C1` carries no six-square board with
+   non-zero entries over `Q`. Neither curve has a lift of
+   genus `<= 1` on a seven-cell set. *Computer algebra (exact).*
 4. **Degrees 1 and 2 against [`search/low-degree`](../low-degree/REPORT.md)** (independent method:
    incidence patterns of tangencies and passages). After reducing both lists to orbits of
    (curve, cell set) under the board group, with `|A| >= 7`: lines **65 = 65** (56 seven-cell, 8 eight-cell,
    1 nine-cell), identical sets and identical lift genera; conics over `Q` **38 = 38** (35 + 3), identical
-   sets and genera; conics over quadratic fields 14 (13 + 1) in both. The subgroup of `Q^*/Q^*2` generated
+   sets and genera; conics over quadratic fields 14 (13 + 1) in both (this last comparison is a count
+   only in `compare_lowdeg.py`; the independent referee audit `reviews/branch-census/audit_records.py`
+   matched all 52 conics by exact equation, kept set and genus). The subgroup of `Q^*/Q^*2` generated
    by the square classes `kappa_n` (field of definition of the lifted components) agrees on all 65 lines and
    on the 16 rational conics whose extracted parametrisation is over `Q` here (for the other 22 the branch
    places are irrational and our parametrisation is over a quadratic field; their classes are taken from the
@@ -293,22 +344,47 @@ points all give this quartic over `Q(n = 2)` ([`extract_elliptic.py`](extract_el
 cells `(0,0), (1,0)` to ours), found there by a different method; the two censuses agree completely. Its
 square classes (computed there) are 2, 3 and 6, so it carries no non-degenerate rational board.
 
-### 4.5 Rational quartics and quintics (`d = 4, 5`): in progress
+### 4.5 Rational quartics and quintics (`d = 4, 5`): partial (attack wound down)
 
-| | seven cells | eight cells | nine cells (validation) |
+| | seven cells | eight cells | nine cells |
 |---|---:|---:|---:|
 | degree 4 pattern orbits | 3,898 | 1,711 | 374 (`b = 4, 3, 2, 0`: 329, 30, 14, 1) |
-| degree 5 pattern orbits | 1,095 | 287 | 31 (`b = 4, 3`: 30, 1) |
+| excluded by BC9 (no computation) | 606 | 909 | 345 |
+| remaining, unrestricted census | 3,292: not run | 802: not run | 29: not run |
+| degree 5 pattern orbits | 1,095: not run | 287: not run | 31: not run |
 
-The pattern counts per configuration are in the `.counts.json` files written by `census_run.py`. Before
-the charts of Lemma BC3' the three zero- and two-branch quartic patterns tried on `7a` timed out (60 s per
-strategy); with them the systems are fully normalised. Positive-dimensional components are expected in
-degree 4 for the patterns of the non-empty conic systems (a conic composed with a base point
-`(t - z)^2`, detected by `extract.basepoint_family`) and isolated composites of conics with double covers
-of `P^1` (discarded as non-birational); every other positive-dimensional component would be a family of
-curves of genus at most one, impossible on a surface of general type, and would be reported. Theorem F of
-[`exotic/second`](../../exotic/second/REPORT.md) (negative curves are defined over `Q(zeta_24)`) will be used
-as a check on the fields of the solutions.
+**What was learned about the systems.** In the formulations of §2 most degree-4 and degree-5 systems do
+not finish in 60 s per strategy, even modulo a prime (tested on `7b`). All slow quartic systems tried were
+patterns with five or more pure cells, which BC9 now excludes without computation; a pattern with four
+pure cells took 0.3 s once the square condition was imposed by the seven cubics. The zero-branch case
+is closed twice (BC8, BC9). Degree 5 has no pure cells and its first three-branch systems on `7b` timed
+out; it needs another normalisation (next steps).
+
+**Curves through P0 (Lemma BC10), degree 4, configuration `7b`.** Pattern orbits 0-100, 210-234, 420-461
+and 630-665 were visited (four parallel batches, strategy `pin`, 45 s per system, stopped at an
+18-minute deadline by the wind-down rule): 60 excluded by BC9, 63 unit ideals over `Q`, 81 timeouts (all
+with four branch places); orbits 101-209, 235-419, 462-629 and 666-836 were not run. No visited system has
+a solution: **no rational quartic through `P0` with a lift of genus `<= 1` on `7b` in the 123 settled
+pattern orbits** (*computer algebra, exact; partial*). Per-pattern outcomes: `census.json`, run kind
+"rational, restricted: one parameter value maps to P0 = (1:0:0)". No other configuration and no quintic
+was run in the restricted form, except the check below.
+
+**Check: the quartic Omega on `7a`** (found by `search/origin`): `3m^2(D^2 - 4S^2) = 4(S^2 - D^2)^2`, i.e.
+`12m^2S^2 + 4S^4 - 3m^2D^2 - 8S^2D^2 + 4D^4 = 0`, with its odd places `x = +-i` on the main diagonal triple
+and `x = +-3i` on the anti-diagonal triple: `7a` degree-4 pattern orbit 272 (the two diagonal triples, each
+twice; two pure cells). Both the unrestricted system (43 s) and the restricted one through `P0` (0.06 s)
+were run for this orbit and extracted completely: the only plane quartic is Omega (lift: `r = 2`,
+`b = 4`, genus 1; branch places over `Q(i)`); the other component of the unrestricted system is a composite
+over the conic `m^2 + S^2 - D^2 = 0` (image degree 2, discarded). So the census reproduces Omega, and in this
+pattern orbit Omega is the only curve (*computer algebra, exact*). The rest of `7a` is not run.
+
+**Test curves.** Apart from Omega (reproduced, below), none of the known degree-4 and degree-5 curves lies
+in a pattern orbit that was run: the `7d`
+quartic `Gamma_A2` (`5m^4 + 4m^3S - 2m^2D^2 - 4mSD^2 + D^4` in our representative, genus-0 lift, `b = 3`) and
+the `7d` quintic (`m((m + S)^2 + D^2)^2 - 4(m + S)((m + S)^2 - D^2)D^2`, genus-one lifts, `b = 4`) of
+`surfaces/quotients`, and the `7g` curve of its Proposition 16, which is `Phi` of BC7 (checked:
+`(X + 2)^2 X'^2 + 4(X - 2)(X + 1/2)X' + 4(X - 1/2)^2` with `X = (m+D)/S`, `X' = (m-D)/S` is `Phi` up to
+`S -> -S`). They remain the checks for a resumed run.
 
 ## 5. Account of completeness
 
@@ -319,18 +395,29 @@ as a check on the fields of the solutions.
 | 2 | complete: 35 rational + 13 quadratic-field conic orbits | complete: 3 + 1 | complete: none |
 | 3 | **complete: none** (983 unit ideals) | **complete: none** (245) | complete: none (27) |
 | 4, elliptic | **complete: `Phi` on `7g` only** (840 systems) | **complete: none** (315) | none (BC4) |
-| 4, rational | open: 3,898 pattern systems running | open: 1,711 running | open: 374 running |
-| 5 | open: 1,095 queued | open: 287 queued | open: 31 queued |
+| 4, rational, no branch place | **complete: none** (BC8, BC9) | **complete: none** | **complete: none** |
+| 4, rational | open: 606 orbits excluded by BC9, 3,292 not run | open: 909 excluded, 802 not run | open: 345 excluded, 29 not run |
+| 4, rational, through `P0` | `7b`: 204 of 837 pattern orbits visited (60 excluded by BC9, 63 unit ideals, 81 timed out at 45 s), 633 not run, no solution; the other seven: not run | not run | not run |
+| 5 | open: 1,095 not run | open: 287 not run | open: 31 not run |
 
 In degree 5 only rational curves matter: case (E) needs `d` even.
 
 "Complete" means: every pattern system of Proposition BC2 / Theorem BC4 for that degree was settled
-over `Q` (unit ideal, or solved with all solutions listed), so the curves listed are all curves of
-geometric genus `<= 1` on `X_A` with plane image of that degree, under BC1 (refereed) and BC2-BC4 (written
-proofs, unrefereed). Every timing is in `census.json`; the largest single system in degrees `<= 3` took 57 s.
+over `Q` (unit ideal, or solved with every solution of every chart extracted and accounted for), so the
+curves listed are all curves of geometric genus `<= 1` on `X_A` with plane image of that degree, under BC1
+(refereed) and BC2-BC4, BC8, BC9 (written proofs; BC2-BC4 and BC3' refereed in
+[`reviews/branch-census`](../../reviews/branch-census/REPORT.md)). `make_census.py` marks a
+(configuration, degree) complete only if every pattern orbit has a recorded outcome and every non-empty
+chart has a complete extraction (no error, no truncation; a positive-dimensional prime counts only when
+certified as a base-point family by elimination). Per-pattern manifests (pattern, masks, outcome,
+strategy, seconds, charts) are in `census.json`.
 
-Nothing in degrees `<= 3` needed more than the local compute rules. The degree 4 and 5 runs are long only
-in total (thousands of systems of seconds each); they run as resumable chunks.
+**Referee defects** (`reviews/branch-census/REPORT.md`): 1-2 (chart keys, completeness, truncation) are
+fixed in `extract.py`, `extract_all.py`, `make_census.py`; the degree 1-3 extraction was redone from the
+raw records with the fixed pipeline: all 117 extraction records complete, `census.json` tables, the line
+and conic comparison and the square classes unchanged (no degree `<= 3` pattern has more than one chart).
+3 (base-point certificate) is fixed by elimination (`extract.basepoint_family`); no degree `<= 3` result
+used it. 4 (wording) is fixed in §2 and §3.
 
 ## Reproduction
 
@@ -350,7 +437,8 @@ All computations are exact; times are single-threaded on a loaded machine.
 | `sage-python cell_lines.py > cell_lines.json` | §4.1 cell lines | 1 min |
 | `python compare_lowdeg.py EXT` | §3 item 4 | 1 min |
 | `python make_census.py RAW EXT cell_lines.json --degrees 1,2,3 --out census.json` | this folder's `census.json` | seconds |
-| `python census_run.py --degrees 4 --verbose ...` (then 5) | in progress | hours |
+| `python frame.py 7a,7b,...,9a` | the zero-branch quartic systems (BC8) | 1 min |
+| `python census_run.py --degrees 4 --origin ...` | restricted census through `P0` (BC10), see "State for resumption" | hours |
 
 `census_run.py` tries three saturation strategies per system, in this order, each with a 60 s limit:
 `pin` (the scale and the values of `(m, S, D)` at the pinned places at `t = oo, 0, 1` fixed by linear
@@ -379,17 +467,44 @@ Finite statements worth formalising next (decidable over the 9 cells):
 
 ## Next
 
-1. **Finish degree 4 (rational) and degree 5** for seven and eight cells (running; resumable,
-   `census_run.py --retry-timeouts`). Extract and classify every solution; check fields against Theorem F.
-2. **Nine cells, degree 4 and 5** (in the same run): settles whether any of the 157 four-branch quartic and
-   30 four-branch quintic patterns left open by the heights attack (digest C10, C11) carries a genus-one
-   curve on `X_9` (Stage IV input).
-3. **Degree 6**, and elliptic sextics (`d = 6`, case (E), half-divisors of degree 3 with the 2-torsion
-   classes as in BC4 but `h^0 = 3`): the first degree where `search/low-degree`'s Lemma Q1 no longer
-   applies; the census machinery here extends directly (`e_c <= 3`, square conditions by `q_c`).
-4. **Rank computations over the fields where `kappa` becomes trivial** (the referee note on quadratic conics:
-   seven-square families exist over several quadratic fields): for every genus-1 lift listed in
-   `census.json` with components over a quadratic field, the Mordell-Weil rank there (constructive goal
-   over number fields; not a board over `Q`).
-5. Referee: BC2-BC4 and BC3' (short written proofs), plus a rerun of `validate.py` and one degree-3
-   configuration by an independent agent.
+1. **Finish the restricted census through P0** (BC10) in degree 4 for `7b` (the timed-out four-branch
+   systems first, with a longer limit), then the other seven-cell configurations, then degree 5: any
+   non-degenerate solution over `Q` with a rational place over `P0` is the prize (`seven/marks/PART3.md`,
+   Theorem 3). Cheapest per system of all formulations tried here.
+2. **Unrestricted degree 4** on the 3,292 + 802 + 29 orbits left by BC9, with the square-ideal
+   formulation; the 29 nine-cell orbits settle the remaining four-branch quartic patterns of the heights
+   attack (digest C10).
+3. **Degree 5**: a normalisation that removes the cost of the cells with one odd place (`G_c` a square
+   times a linear form): the analogue of BC9 (the plane of restrictions meets the threefold `{L q^2}` of
+   degree 12 properly) gives no bound for seven cells; try the frame idea on the double cover
+   branched at two odd places, or the dual plane of `search/origin`.
+4. Referee BC8-BC10 (short written proofs) and rerun one batch of each kind independently.
+
+## State for resumption
+
+- **Complete and published:** degrees 1-3 for all eight seven-cell and three eight-cell configurations
+  (and nine cells), elliptic quartics, zero-branch quartics; `census.json` (runs of kind "rational",
+  "elliptic", "rational, unrestricted (open)" with the BC9 exclusion lists, and the restricted `7b` run).
+- **Omega's pattern orbit** (`7a`, degree 4, orbit 272) is done, unrestricted and through `P0`; it gives
+  Omega and nothing else.
+- **Half done:** the restricted degree-4 census on `7b`: orbits 101-209, 235-419, 462-629, 666-836 not run,
+  81 visited orbits timed out (list in `census.json`) (204 of 837 pattern orbits visited (60 excluded by BC9, 63 unit ideals, 81 timed out at 45 s), 633 not run, no solution). Every other (configuration,
+  degree) of degree 4 and 5 is untouched except the BC9 exclusions (lists in `census.json`) and `7a` orbit 272.
+- **Where things are:** the raw per-pattern logs (one JSON line per pattern and chart, last line wins) are
+  private working data of the run, not in the repository; `census.json` carries the per-pattern manifest
+  of every finished run. Scripts are all in this folder.
+- **How to resume** (from `search/branch-census/`, `SINGULAR` set, one job per batch, resumable):
+
+      # restricted census through P0, batch of pattern orbits LO..HI of configuration C in degree D
+      python -B census_run.py --degrees D --configs C --patterns LO:HI --rawdir RAW --origin \
+          --strategies pin --timeout 45 --retry-timeouts --verbose --deadline 1080
+      # unrestricted census (charts for b = 2, frame for b = 0, BC9 exclusions automatic)
+      python -B census_run.py --degrees D --configs C --patterns LO:HI --rawdir RAW --timeout 60 \
+          --strategies pin,rab,seq --retry-timeouts --verbose --deadline 1080
+      sage-python -B extract_all.py RAW EXT --degrees D          # solutions of non-empty systems
+      python -B make_census.py RAW EXT cell_lines.json --degrees 1,2,3 \
+          --origin-glob 'RUNS/{c}_d{d}_o_*/{c}_d{d}_o.jsonl' --out census.json
+
+  A batch interrupted by its deadline prints `partial`. Rerunning the same command without
+  `--retry-timeouts` continues with the pattern orbits not yet recorded; with it, recorded timeouts in the
+  range are retried as well (with a larger `--timeout` this is the way to close them).

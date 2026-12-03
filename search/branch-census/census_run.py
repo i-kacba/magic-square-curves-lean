@@ -36,14 +36,21 @@ def main():
     ap.add_argument('--strategies', default='pin,rab,seq')
     ap.add_argument('--retry-timeouts', action='store_true')
     ap.add_argument('--verbose', action='store_true', help='one progress line per pattern')
+    ap.add_argument('--patterns', default=None, help='index range a:b of pattern orbits (batches)')
+    ap.add_argument('--origin', action='store_true',
+                    help='restricted systems: one parameter value maps to P0 = (1:0:0) (raw files *_o.jsonl)')
+    ap.add_argument('--deadline', type=float, default=None,
+                    help='seconds after which no new pattern is started (the batch stays resumable)')
     args = ap.parse_args()
     os.makedirs(args.rawdir, exist_ok=True)
     cells = config_cells()
+    import time
+    t_start = time.monotonic()
     for d in [int(x) for x in args.degrees.split(',')]:
         for name in args.configs.split(','):
             A = cells[name]
             counts, reps = enumerate_patterns(A, d)
-            base = os.path.join(args.rawdir, '%s_d%d' % (name, d))
+            base = os.path.join(args.rawdir, '%s_d%d%s' % (name, d, '_o' if args.origin else ''))
             with open(base + '.counts.json', 'w') as fh:
                 json.dump({'config': name, 'cells': cells_key(A), 'degree': d,
                            'counts': {'%s_b%d' % k: v for k, v in sorted(counts.items())},
@@ -55,17 +62,52 @@ def main():
                     r = json.loads(line)
                     done[r['pattern']] = r
             fh = open(base + '.jsonl', 'a')
+            partial = False
+            lo, hi = 0, len(reps)
+            if args.patterns:
+                a, b = args.patterns.split(':')
+                lo, hi = int(a or 0), min(int(b or len(reps)), len(reps))
             for idx, key in enumerate(reps):
+                if not lo <= idx < hi:
+                    continue
+                if args.deadline is not None and time.monotonic() - t_start > args.deadline:
+                    print('deadline reached before pattern', idx, flush=True)
+                    partial = True
+                    break
                 prev = done.get(idx)
                 if prev is not None and (prev['status'] == 'ok' or not args.retry_timeouts):
                     continue
                 masks = [decode(c) for c in key]
-                chart_list = charts(A, masks) if d >= 2 else [None]
+                pure = [c for c in A if not any(c in m for m in masks)]
+                if d == 4 and len(pure) > 4:
+                    # Lemma BC9: a rational plane quartic has at most four lines restricting to squares
+                    rec = {'config': name, 'cells': cells_key(A), 'degree': d, 'pattern': idx,
+                           'masks': [sorted(map(list, m)) for m in masks], 'b': len(masks),
+                           'status': 'ok', 'result': 'excluded', 'reason': 'Lemma BC9 (%d pure cells)' % len(pure),
+                           'seconds': 0.0}
+                    fh.write(json.dumps(rec) + '\n')
+                    fh.flush()
+                    if args.verbose:
+                        print(name, d, idx, len(masks), 'ok excluded BC9', flush=True)
+                    continue
+                if d == 4 and len(masks) == 0:
+                    # no branch place: the conic-frame system (frame.py, Lemma BC8) instead of charts
+                    import frame
+                    res = frame.solve(A, timeout=args.timeout * 5)
+                    rec = {'config': name, 'cells': cells_key(A), 'degree': d, 'pattern': idx,
+                           'masks': [], 'b': 0, **res}
+                    fh.write(json.dumps(rec) + '\n')
+                    fh.flush()
+                    if args.verbose:
+                        print(name, d, idx, 0, res['status'], res.get('result'), res['seconds'], flush=True)
+                    continue
+                chart_list = charts(A, masks) if (d >= 2 and not args.origin) else [None]
                 parts = []
                 for ch in chart_list:
                     for strategy in args.strategies.split(','):
                         res, S, out = solve(A, d, masks, char=0, timeout=args.timeout, extract=True,
-                                            formulation='plane', strategy=strategy, chart=ch)
+                                            formulation='plane', strategy=strategy, chart=ch,
+                                            origin=args.origin)
                         res['strategy'] = strategy
                         if res['status'] == 'ok':
                             break
@@ -84,14 +126,17 @@ def main():
                     if res['status'] == 'ok':
                         res['result'] = 'nonempty' if 'nonempty' in rs else 'unit'
                 rec = {'config': name, 'cells': cells_key(A), 'degree': d, 'pattern': idx,
-                       'masks': [sorted(map(list, m)) for m in S.masks], 'b': len(masks), **res}
+                       'masks': [sorted(map(list, m)) for m in S.masks], 'b': len(masks),
+                       'origin': bool(args.origin), **res}
                 fh.write(json.dumps(rec) + '\n')
                 fh.flush()
                 if args.verbose:
                     print(name, d, idx, len(masks), res['status'], res.get('result'), res['seconds'],
                           flush=True)
             fh.close()
-            print(name, d, 'done', flush=True)
+            print(name, d, 'partial' if partial else 'done', '%d:%d' % (lo, hi), flush=True)
+            if partial:
+                break
 
 
 if __name__ == '__main__':

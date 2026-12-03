@@ -27,6 +27,7 @@ The ideal is homogeneous in the q-coefficients and the s_c; the global scale is 
 non-empty answer has Krull dimension >= 1 (in the presence of T, the dimension of the open cone).
 """
 import os
+from itertools import combinations
 import re
 import subprocess
 import time
@@ -223,21 +224,36 @@ class PlaneSystem(System):
     degree 2 e_c, must be a square up to a constant: nothing for e_c = 0, its discriminant
     for e_c = 1, and G_c = q_c^2 for e_c = 2.  Saturations as in System, written in F_c."""
 
-    def __init__(self, A, d, masks, chart=None):
+    # Ideal of the binary quartics g4 t^4 + ... + g0 that are squares of binary quadratics
+    # (elimination of a, b, c from g = (a t^2 + b t + c)^2; the image of this finite map is closed).
+    SQUARE_QUARTIC = ['g3^3-4*g2*g3*g4+8*g1*g4^2', 'g2*g3^2-4*g2^2*g4+2*g1*g3*g4+16*g0*g4^2',
+                      'g1*g3^2-4*g1*g2*g4+8*g0*g3*g4', 'g0*g3^2-g1^2*g4',
+                      'g1^2*g3-4*g0*g2*g3+8*g0*g1*g4', 'g1^2*g2-4*g0*g2^2+2*g0*g1*g3+16*g0^2*g4',
+                      'g1^3-4*g0*g1*g2+8*g0^2*g3']
+
+    def __init__(self, A, d, masks, chart=None, square='ideal', origin=False):
         System.__init__(self, A, d, masks)
         self.chart = list(chart or [])          # [(cell, place index)]: F_cell vanishes there
+        self.square = square                    # 'ideal': 7 cubics; 'roots': G_c = q_c^2
+        # origin: one parameter value maps to P0 = (1 : 0 : 0).  P0 lies on no cell line, so that
+        # value is not a branch place; PGL_2 puts it at t = oo (S_d = D_d = 0, m_d = 1, which also fixes
+        # the scale) and the branch places at 0, 1, l, k (l for b >= 3, k for b = 4).
+        self.origin = origin
+        self.pos = ('0', '1', 'l', 'k') if origin else POSITIONS
         self.vars = []
-        if self.b == 4:
+        if self.b == 4 and not origin:
             self.vars.append('l')
         self.vars += ['m%d' % k for k in range(d + 1)] + ['S%d' % k for k in range(d + 1)] + \
                      ['D%d' % k for k in range(d + 1)]
         self.coef = {}
         for c in self.A:
-            if self.e[c] == 2:
+            if self.e[c] == 2 and self.square == 'roots':
                 self.coef[c] = ['a%d_%d' % (INDEX[c], k) for k in range(3)]
                 self.vars += self.coef[c]
             elif self.e[c] > 2:
                 raise NotImplementedError('deg q_c > 2')
+        if origin:
+            self.vars += [v for v in ('l', 'k') if v in self.pos[:self.b] and v]
 
     def poly(self, name):
         return '(' + '+'.join('%s%d*t^%d' % (name, k, k) for k in range(self.d + 1)) + ')'
@@ -251,29 +267,32 @@ class PlaneSystem(System):
         return '(m%d+(%d)*S%d+(%d)*D%d)' % (k, i, k, j, k)
 
     def Fvalue(self, c, j):
-        pos = POSITIONS[j]
+        pos = self.pos[j]
         if pos == 'oo':
             return self.Fcoef(c, self.d)
         if pos == '0':
             return self.Fcoef(c, 0)
         if pos == '1':
             return '(' + '+'.join(self.Fcoef(c, k) for k in range(self.d + 1)) + ')'
-        return '(' + '+'.join('%s*l^%d' % (self.Fcoef(c, k), k) if k else self.Fcoef(c, k)
+        return '(' + '+'.join('%s*%s^%d' % (self.Fcoef(c, k), pos, k) if k else self.Fcoef(c, k)
                               for k in range(self.d + 1)) + ')'
 
     def data(self):
         """(setup lines in ring R0 building ideal E, principal nonzero list, ideal saturations)."""
         d = self.d
         lines = []
-        principal = ['l', '(l-1)'] if self.b == 4 else []
+        if self.origin:
+            principal = {3: ['l', '(l-1)'], 4: ['l', '(l-1)', 'k', '(k-1)', '(k-l)']}.get(self.b, [])
+        else:
+            principal = ['l', '(l-1)'] if self.b == 4 else []
         implied = []
         ideal_sats = []
         for c in self.A:
             facs = []
             for j, m in enumerate(self.masks):
-                if c in m and POSITIONS[j] != 'oo':
-                    facs.append({'0': 't', '1': '(t-1)', 'l': '(t-l)'}[POSITIONS[j]])
-            atinf = any(c in m and POSITIONS[j] == 'oo' for j, m in enumerate(self.masks))
+                if c in m and self.pos[j] != 'oo':
+                    facs.append({'0': 't', '1': '(t-1)', 'l': '(t-l)', 'k': '(t-k)'}[self.pos[j]])
+            atinf = any(c in m and self.pos[j] == 'oo' for j, m in enumerate(self.masks))
             lines.append('F=%s;' % self.Fexpr(c))
             if atinf:
                 lines.append('E=E+%s;' % self.Fcoef(c, d))
@@ -285,10 +304,19 @@ class PlaneSystem(System):
                 # coefficients of t^0, t^1, t^2 are C[1..3,1] (adding t^3 forces four rows)
                 lines.append('C=coeffs(G+t^3,t);')
                 lines.append('E=E+(C[2,1]^2-4*C[1,1]*C[3,1]);')
-            elif e == 2:
+            elif e == 2 and self.square == 'roots':
                 a0, a1, a2 = self.coef[c]
                 lines.append('G=G-(%s*t^2+%s*t+%s)^2;' % (a0, a1, a2))
                 lines.append('C=coeffs(G,t); for(i=1;i<=nrows(C);i++){E=E+C[i,1];}')
+            elif e == 2:
+                # G is a binary quartic (t-degree <= 4): the seven cubics of SQUARE_QUARTIC in
+                # g0..g4 = C[1..5,1] (adding t^5 forces six rows)
+                lines.append('C=coeffs(G+t^5,t);')
+                sub = {'g%d' % k: '(C[%d,1])' % (k + 1) for k in range(5)}
+                for eq in self.SQUARE_QUARTIC:
+                    for k in range(4, -1, -1):
+                        eq = eq.replace('g%d' % k, sub['g%d' % k])
+                    lines.append('E=E+(%s);' % eq)
         for j, m in enumerate(self.masks):
             p = self.pin[j]
             if p is None:
@@ -306,11 +334,26 @@ class PlaneSystem(System):
             lines.append('E=E+ideal(%s);' % ','.join(implied))
         for c, j in self.chart:
             lines.append('E=E+ideal(%s);' % self.Fvalue(c, j))
-        # the image is not contained in a line: some 3x3 minor of the coefficient matrix is nonzero
+        if self.origin:
+            # the value at t = oo is P0 = (1 : 0 : 0), with the scale m_d = 1
+            lines.append('E=E+ideal(S%d,D%d,m%d-1);' % (d, d, d))
+        # the image is not contained in a line.  The image contains the pinned crossings (and P0 for
+        # origin systems): if three of these points are not collinear nothing is needed; if they all
+        # lie on one known line L, it suffices that L(m, S, D) is not identically zero (an ideal of
+        # linear forms); otherwise some 3x3 minor of the coefficient matrix must be non-zero.
         if d >= 2:
+            known = sorted({p for p in self.pin if p is not None} | ({(1, 0, 0)} if self.origin else set()))
+            from arrangement import det3, cross, primitive
             lines.append('matrix MM[3][%d]=%s;' % (d + 1, ','.join(
                 ['m%d' % k for k in range(d + 1)] + ['S%d' % k for k in range(d + 1)] + ['D%d' % k for k in range(d + 1)])))
-            ideal_sats.append('minor(MM,3)')
+            if any(det3(*tri) != 0 for tri in combinations(known, 3)):
+                pass
+            elif len(known) >= 2:
+                L = primitive(cross(known[0], known[1]))
+                ideal_sats.append('ideal(%s)' % ','.join(
+                    '(%d)*m%d+(%d)*S%d+(%d)*D%d' % (L[0], k, L[1], k, L[2], k) for k in range(d + 1)))
+            else:
+                ideal_sats.append('minor(MM,3)')
         else:
             for c in self.A:
                 ideal_sats.append('ideal(%s)' % ','.join(self.Fcoef(c, k) for k in range(d + 1)))
@@ -321,7 +364,7 @@ class PlaneSystem(System):
 
     def coordvalue(self, name, j):
         """Value at place j of the coordinate polynomial `name` in {m, S, D}."""
-        pos = POSITIONS[j]
+        pos = self.pos[j]
         d = self.d
         if pos == 'oo':
             return '%s%d' % (name, d)
@@ -329,7 +372,7 @@ class PlaneSystem(System):
             return '%s0' % name
         if pos == '1':
             return '(' + '+'.join('%s%d' % (name, k) for k in range(d + 1)) + ')'
-        return '(' + '+'.join('%s%d*l^%d' % (name, k, k) if k else '%s0' % name for k in range(d + 1)) + ')'
+        return '(' + '+'.join('%s%d*%s^%d' % (name, k, pos, k) if k else '%s0' % name for k in range(d + 1)) + ')'
 
     def pinned_normalisation(self):
         """For strategy 'pin': linear equations putting the value of (m, S, D) at a pinned place
@@ -340,9 +383,9 @@ class PlaneSystem(System):
         fixed = False
         for j, m in enumerate(self.masks):
             p = self.pin[j]
-            if p is None or POSITIONS[j] == 'l':
+            if p is None or self.pos[j] in ('l', 'k'):
                 continue
-            if POSITIONS[j] == 'oo':
+            if self.pos[j] == 'oo':
                 u = '1'
                 fixed = True
             else:
@@ -351,7 +394,7 @@ class PlaneSystem(System):
                 prin.append(u)
             for name, pk in zip('mSD', p):
                 eqs.append('%s-(%d)*%s' % (self.coordvalue(name, j), pk, u))
-        return newvars, eqs, prin, fixed
+        return newvars, eqs, prin, fixed or self.origin
 
     def singular_script(self, char=0, extract=False, strategy='seq'):
         lines0, principal, ideal_sats = self.data()
@@ -363,8 +406,9 @@ class PlaneSystem(System):
             pinned_places = [j for j, m in enumerate(self.masks) if self.pin[j] is not None]
             base = principal[:len(principal) - len(pinned_places)]
             tail = principal[len(principal) - len(pinned_places):]
-            principal = base + [f for j, f in zip(pinned_places, tail) if POSITIONS[j] == 'l'] + prin
-            ringvars = ['T'] + [v for v in self.vars if v != 'l'] + newvars + (['l'] if 'l' in self.vars else [])
+            principal = base + [f for j, f in zip(pinned_places, tail) if self.pos[j] in ('l', 'k')] + prin
+            ringvars = ['T'] + [v for v in self.vars if v not in ('l', 'k')] + newvars + \
+                [v for v in ('l', 'k') if v in self.vars]
             self.scale_fixed = fixed
         lines = ['option(redSB);', 'LIB "elim.lib";',
                  'ring R0=%d,(t,%s),(lp(1),dp(%d));' % (char, ','.join(ringvars), len(ringvars)),
@@ -414,6 +458,12 @@ def run_singular(script, timeout=60, memory_kb=2000000):
     return 'ok', r.stdout, secs
 
 
+def chart_key(chart):
+    """Stable key of a chart (None for systems without charts)."""
+    import json
+    return None if not chart else json.dumps(chart, sort_keys=True)
+
+
 def charts(A, masks):
     """Charts removing the residual PGL_2 for b = 0 and b = 2 (REPORT.md, Lemma BC3'): lists of
     (cell, place index) where F_cell must vanish; place indices 0, 1, 2 are t = oo, 0, 1."""
@@ -433,8 +483,10 @@ def charts(A, masks):
     return [None]
 
 
-def solve(A, d, masks, char=0, timeout=60, extract=False, formulation='root', strategy='seq', chart=None):
-    S = PlaneSystem(A, d, masks, chart=chart) if formulation == 'plane' else System(A, d, masks)
+def solve(A, d, masks, char=0, timeout=60, extract=False, formulation='root', strategy='seq', chart=None,
+          square='ideal', origin=False):
+    S = (PlaneSystem(A, d, masks, chart=chart, square=square, origin=origin) if formulation == 'plane'
+         else System(A, d, masks))
     script = (S.singular_script(char=char, extract=extract, strategy=strategy) if formulation == 'plane'
               else S.singular_script(char=char, extract=extract))
     status, out, secs = run_singular(script, timeout=timeout)
