@@ -14,13 +14,16 @@ k = K·Y (canonical degree), g its geometric genus, h = g − 1 and δ(Y) = p_a(
      dominates Theorem N's linear bound for every k ≠ 224.
      - Consequences: Y² > 0 is forced once k ≥ 332 (g = 0) or k ≥ 337 (g = 1).
      - Negative curves have k ≤ 331 (genus 0) and k ≤ 335 (genus 1), instead of 441 and 447.
-       For eight squares the corresponding bounds are 955 and 959, instead of 1280.
+       For eight squares (K·Y even) the corresponding bounds are 954 and 958, instead of 1280.
    - **Lu–Miyaoka.** Their Theorem 1 (2), (4) gives Σ_p(r_p − 1) ≥ k − 220 − 4g extra branches, and as
      many ordinary nodes or ordinary triple points. Unibranch singularities do not help a curve.
    - **Hodge with the node curves.** Y² ≤ k²/16 − ½Σ_x (Y·E_x)².
-   - **Campedelli translates.** For each fixed-point-free H ≅ (Z/2)³ ⊂ G_A (12 to 20 per configuration):
-     - Y meets its seven H-translates in at least (k − 3h)²/14 − 3k + 6h − Y² ≥ k²/112 − 3k points;
-     - a curve disjoint from its translates has k ≤ 289 (g = 0) or k ≤ 336 (g = 1).
+   - **Campedelli translates.** Take a fixed-point-free H ≅ (Z/2)³ ⊂ G_A (12 to 20 per configuration)
+     and Y with trivial stabiliser in H. Let C be the image of Y in the Campedelli quotient. Then:
+     - C² ≥ (k − 3h)²/14 − 3k + 6h;
+     - Y meets its seven translates with total multiplicity T_H ≥ 7C²/8 (Hodge on Y − hY gives
+       Y·hY ≥ Y²);
+     - a curve disjoint from its translates has k ≤ 37 (g = 0) or k ≤ 42 (g = 1).
    - **No global bound, and why.**
      - Neither the nine-square trick (node-branched double cover) nor the Campedelli quotient gives one,
        because c₂ ≥ K² on every smooth or quasi-étale model they produce.
@@ -40,7 +43,8 @@ k = K·Y (canonical degree), g its geometric genus, h = g − 1 and δ(Y) = p_a(
      refereed product-quotient model and the refereed local criterion of `PART3.md` §1.1.
 3. **Catalogue of the known curves of genus ≤ 1 (§3, `curve_catalogue.json`)**, with (K·Y, Y², δ, node
    incidence) on the resolution, as a validation set for the lattice enumerations.
-   - 130 entries on `7a`–`7h`: every census line and smooth conic (over Q and over quadratic fields),
+   - 130 entries on `7a`–`7h` in this round, 154 after `PART5.md` §1–§3 (the lines through P₀ and the
+     two-cusp quartic): every census line and smooth conic (over Q and over quadratic fields),
      the cell-line lifts, and the `7d` quartic.
    - Every census record passes three checks: its r and genus agree with the census, adjunction agrees
      with the orbit formula, and the 91 records over Q agree with `exotic/second/data/negativity.json`.
@@ -69,7 +73,7 @@ geometric genus g ≤ 1, h = g − 1, k = K·Y, and n_x = Y·E_x for the node cu
 - (ii) *Negative curves.* For Y² < 0 the only case with Y² < −k is a smooth rational curve
   (Y² = −2 − k), where α = 1 gives k ≤ 220. Otherwise (i) applies.
   - Genus 0: k ≤ 331. Genus 1: k ≤ 335.
-  - Eight squares (c = 640): 955 and 959.
+  - Eight squares (c = 640; K = 2H there, so K·Y is even): 954 and 958.
   - These replace 441 / 447 / 1280 of Theorem N (b) as the search range for lattice enumerations of
     negative classes.
 - (iii) *Hodge with node curves.* The E_x are orthogonal to K and to each other, with E_x² = −2. So
@@ -113,15 +117,18 @@ Any quasi-étale cover of a nodal model keeps e_orb/K² = (80 − 3ℓ/2)/16 ≥
 
 **The Campedelli quotient.** The cover X̃_A → S = X̃_A/H is étale of degree 8, so σ = c₂/K² = 5 on S as
 on X̃_A.
-- Take Y with H ∩ Stab(Y) = 1, and let C be its image in S. Then K_S·C = k, g(C) = g and
-  C² = Y² + T_H, where T_H = Σ_{h≠1} Y·hY.
-- Miyaoka on S (c = 3·10 − 2 = 28) is Miyaoka on X̃_A for the divisor Σ_h hY (Remark G).
-- It gives **C² ≥ (k − 3h)²/14 − 3k + 6h**, eight times the quadratic coefficient of 1.1 (i). Together
-  with Hodge on X̃_A:
-  - T_H ≥ (k − 3h)²/14 − 3k + 6h − Y² ≥ k²/112 − 3k + O(1);
-  - k ≤ 289 (g = 0) or k ≤ 336 (g = 1) when T_H = 0 (`region.json`).
+- Take Y with H ∩ Stab(Y) = 1, so the seven translates hY (h ≠ 1) are distinct, and let C be its image
+  in S. Then K_S·C = k, g(C) = g and C² = Y² + T_H.
+  - T_H = Σ_{h≠1} Y·hY counts intersection multiplicities.
+  - Hodge index on Y − hY, which is orthogonal to K, gives Y·hY ≥ Y² (referee of this report). Hence
+    C² ≥ 8Y² and T_H ≥ 7C²/8.
+- Miyaoka on S (c = 3·10 − 2 = 28) is Miyaoka on X̃_A for the divisor Σ_h hY (Remark G). It gives
+  **C² ≥ (k − 3h)²/14 − 3k + 6h**, eight times the quadratic coefficient of 1.1 (i). Consequences:
+  - T_H ≥ (7/8)C² ≥ (7/8)((k − 3h)²/14 − 3k + 6h);
+  - if Y meets none of its seven translates (T_H = 0), then C² = Y² ≤ 0, and Miyaoka on S gives
+    **k ≤ 37 (g = 0), k ≤ 42 (g = 1)** (`region.json`). The earlier 289/336 were weaker relaxations.
 - Hodge on S (C² ≤ k²/2) is consistent with this, so no global bound follows. *(written proof,
-  unrefereed)*
+  unrefereed; the strengthening is the referee's)*
 
 The full G_A-orbit (64 elements, Remark G) gives the analogous constraint on the plane image:
 - the orbit divisor has D² = 64d² − 64 Σ_p μ_p² and K·D = 32d (`exotic/second/REPORT.md` §2.3);
@@ -150,7 +157,7 @@ genus ≤ 1 with k_n = K·Y_n → ∞** such that:
 - Y_n² ≥ (k_n − 3h)²/112 − 3k_n + 6h > 0, so δ(Y_n) ≥ k_n²/224 − k_n − O(1);
 - at least k_n − 224 extra branches and k_n − 224 ordinary nodes or triple points;
 - Σ_x (Y_n·E_x)² ≤ (3/28)k_n² + O(k_n);
-- for every free H ≅ (Z/2)³, T_H(Y_n) ≥ k_n²/112 − O(k_n);
+- for every free H ≅ (Z/2)³ with trivial stabiliser of Y_n, T_H(Y_n) ≥ (7/8)C_n² ≥ k_n²/16 − O(k_n);
 - the classes [Y_n] are pairwise distinct. A linear system contains only finitely many members of
   genus ≤ 1, by Theorem M (ii) of `exotic/second/PART2.md`. Each Y_n is either defined over K_A, or
   moves in a pencil whose genus ≤ 1 members are finite in number.

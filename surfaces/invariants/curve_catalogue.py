@@ -166,6 +166,43 @@ def analyse(rec, A):
             "node_incidence": EY, "node_curves_met": nodes, "components": 2 ** (6 - r), "flags": flags}
 
 
+def singular_plane_curve(rec, orb):
+    """Plane data of a singular plane curve: multiplicities mu_p at the kept triple points, K.Y = 2^(r-1) d,
+    the orbit divisor D^2 = 64 (d^2 - sum mu_p^2) and the identity n (Y^2 + I) = D^2 (I = sum of the
+    intersections of Y with the other components).  delta(Y) and Y^2 need the local analysis at the
+    singular points of C and are not computed here: 2 delta + I = D^2/n - 2g + 2 + K.Y."""
+    A = [tuple(c) for c in rec["cells"]]
+    F = sp.sympify(rec["equation"].replace("^", "**").split("=")[0], locals={"m": m, "S": S, "D": D})
+    d = sp.Poly(F, m, S, D).total_degree()
+    L = {c: [1, c[0], c[1]] for c in A}
+    trip = set()
+    for a, b in combinations(A, 2):
+        P = cross(L[a], L[b])
+        cells = [c for c in A if is_zero(sum(x * y for x, y in zip(L[c], P)))]
+        if len(cells) == 3:
+            g = [x for x in P if x != 0][0]
+            trip.add(tuple(sp.Rational(x, g) for x in P))
+    mu = {}
+    e1, e2 = sp.symbols("e1 e2")
+    for P in trip:
+        i = next(k for k in range(3) if P[k] != 0)
+        rest = [k for k in range(3) if k != i]
+        sub = {(m, S, D)[i]: P[i], (m, S, D)[rest[0]]: P[rest[0]] + e1, (m, S, D)[rest[1]]: P[rest[1]] + e2}
+        f = sp.Poly(sp.expand(F.subs(sub, simultaneous=True)), e1, e2)
+        mu[str(P)] = min(sum(mon) for mon in f.monoms()) if not f.is_zero else None
+    r, g = rec["r"], rec["genus"]
+    n = 2 ** (6 - r)
+    KY = 2 ** (r - 1) * d
+    D2 = 64 * (d * d - sum(v * v for v in mu.values() if v))
+    return {"configuration": orb[frozenset(A)], "source": "census (singular plane curve)", "curve": rec["equation"],
+            "field": rec["curve_field"], "plane_degree": d, "cells": rec["cells"], "genus": g, "r": r,
+            "K.Y": KY, "Y^2": None, "delta": None, "components": n,
+            "node_incidence": 2 ** (r - 1) * sum(v for v in mu.values() if v), "node_curves_met": None,
+            "triple_point_multiplicities": mu, "orbit_D^2": D2,
+            "identity": "2 delta + I = %s, I = sum of Y.Y' over the other components" % (D2 // n - 2 * g + 2 + KY),
+            "flags": ["delta and Y^2 need the local analysis at the cusps (PART5.md, State for resumption)"]}
+
+
 def main():
     cfg = json.load(open(os.path.join(HERE, "configurations.json")))["configurations"]
     orb = {frozenset(map(tuple, o)): c["name"] for c in cfg for o in c["orbit"]}
@@ -210,6 +247,24 @@ def main():
                             "K.Y": int(x["KC"]), "Y^2": int(sp.Rational(x["C2"])), "components": x["components"],
                             "delta": (int(sp.Rational(x["C2"])) + int(x["KC"])) // 2 + 1 - x["genus"],
                             "node_incidence": None, "node_curves_met": None, "flags": []})
+    # lifts of the eight coincidence lines through P0 = (1:0:0), canonical cells (origin_lines.py, run first);
+    # each component contains exactly one coset x.H_Y of the 64 points over P0
+    path = os.path.join(HERE, "origin_lines.json")
+    if os.path.exists(path):
+        for name, data in json.load(open(path)).items():
+            for line, x in data["lines"].items():
+                if x["genus"] > 1:
+                    continue
+                out.append({"configuration": name, "source": "origin_lines.json (line through P0)", "curve": line,
+                            "field": "Q", "plane_degree": 1, "cells": data["cells"], "genus": x["genus"],
+                            "r": x["r"], "K.Y": x["K.Y"], "Y^2": x["Y^2"], "delta": x["delta"],
+                            "components": x["components"], "node_incidence": x["node_incidence"],
+                            "node_curves_met": x["node_curves_met"],
+                            "points_over_P0": {"per_component": x["points_per_component"],
+                                               "stabiliser": x["stabiliser"]}, "flags": x["flags"]})
+    # the census quartic of genus one with two cusps: plane data and the orbit identity only
+    rec = next(r for r in census if r["k"] == 7 and r["curve_type"].startswith("quartic"))
+    out.append(singular_plane_curve(rec, orb))
     # the plane quartic of surfaces/quotients on 7d (referee of PART3, section 3)
     out.append({"configuration": "7d", "source": "surfaces/quotients Theorem 7; PART3 referee",
                 "curve": "X^4 + 4X^3 X' + 2X^2 - 4X X' + 1 = 0 (Z = -R(X), progression chart of A2)",

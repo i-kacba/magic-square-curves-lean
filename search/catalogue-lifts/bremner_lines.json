@@ -1,0 +1,876 @@
+{
+ "B": [
+  180625,
+  -41496,
+  138600
+ ],
+ "A_B": [
+  [
+   -1,
+   -1
+  ],
+  [
+   0,
+   -1
+  ],
+  [
+   0,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   -1
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   1,
+   1
+  ]
+ ],
+ "lines": [
+  {
+   "line": [
+    41496,
+    180625,
+    0
+   ],
+   "through_special_points": [
+    [
+     0,
+     0,
+     1
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    336,
+    -625,
+    -625
+   ],
+   "through_special_points": [
+    [
+     0,
+     1,
+     -1
+    ]
+   ],
+   "genus": 5,
+   "k": 4,
+   "b": 5,
+   "field_trivial": true,
+   "quotient_genera": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "genus_one_quotients": [
+    {
+     "equation": "y^2 = 23494717708225*t**4 + 88922180834*t**3*u + 359663*t**2*u**2 - 2*t*u**3",
+     "rank_bounds": [
+      3,
+      3
+     ],
+     "torsion_order": 4,
+     "conductor": "434824104"
+    },
+    {
+     "equation": "y^2 = 3093008103025*t**4 + 11789622916*t**3*u + 362837*t**2*u**2 + 2*t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 8,
+     "conductor": "177072"
+    },
+    {
+     "equation": "y^2 = 1866475447425625*t**4 + 51981989425*t**3*u + 138071*t**2*u**2 - t*u**3",
+     "rank_bounds": [
+      3,
+      3
+     ],
+     "torsion_order": 4,
+     "conductor": "5328960"
+    },
+    {
+     "equation": "y^2 = 7096762800625*t**4 + 26977500050*t**3*u + 553871*t**2*u**2 - 2*t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 8,
+     "conductor": "1503480"
+    },
+    {
+     "equation": "y^2 = 987365511688155625*t**4 + 3760449367257075*t**3*u + 104037018409*t**2*u**2 + 275613*t*u**3 - 2*u**4",
+     "rank_bounds": [
+      4,
+      4
+     ],
+     "torsion_order": 4,
+     "conductor": "2069762735040"
+    }
+   ],
+   "search_height": 10000,
+   "search_points": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "search_boards": [
+    {
+     "mSD": [
+      180625,
+      -41496,
+      138600
+     ],
+     "nonzero": true,
+     "distinct": true,
+     "A_common_square_class": 1,
+     "cells_in_that_class": 7
+    },
+    {
+     "mSD": [
+      0,
+      1,
+      -1
+     ],
+     "nonzero": false,
+     "distinct": false,
+     "A_common_square_class": null,
+     "cells_in_that_class": 0
+    }
+   ]
+  },
+  {
+   "line": [
+    5544,
+    0,
+    -7225
+   ],
+   "through_special_points": [
+    [
+     0,
+     1,
+     0
+    ]
+   ],
+   "genus": 5,
+   "k": 4,
+   "b": 5,
+   "field_trivial": true,
+   "quotient_genera": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "genus_one_quotients": [
+    {
+     "equation": "y^2 = 1707222994423708969*t**4 + 3225241870161194*t**3*u - 4000096296*t**2*u**2 - 333866*t*u**3 - u**4",
+     "rank_bounds": [
+      3,
+      3
+     ],
+     "torsion_order": 4,
+     "conductor": "2944332862240"
+    },
+    {
+     "equation": "y^2 = 3227264639742361*t**4 - 3823761023*t**3*u - 333337*t**2*u**2 - t*u**3",
+     "rank_bounds": [
+      3,
+      3
+     ],
+     "torsion_order": 4,
+     "conductor": "5595817920"
+    },
+    {
+     "equation": "y^2 = 12270791814961*t**4 + 23093467777*t**3*u - 194737*t**2*u**2 - t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "51522240"
+    },
+    {
+     "equation": "y^2 = 6147082207561*t**4 + 11590776577*t**3*u - 56137*t**2*u**2 - t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "2699159232"
+    },
+    {
+     "equation": "y^2 = 20440643603689*t**4 + 38860675923*t**3*u + 417387*t**2*u**2 + t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "379456"
+    }
+   ],
+   "search_height": 10000,
+   "search_points": [
+    [
+     1,
+     0
+    ]
+   ],
+   "search_boards": [
+    {
+     "mSD": [
+      180625,
+      -41496,
+      138600
+     ],
+     "nonzero": true,
+     "distinct": true,
+     "A_common_square_class": 1,
+     "cells_in_that_class": 7
+    }
+   ]
+  },
+  {
+   "line": [
+    180096,
+    180625,
+    -180625
+   ],
+   "through_special_points": [
+    [
+     0,
+     1,
+     1
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    318696,
+    319225,
+    -319754
+   ],
+   "through_special_points": [
+    [
+     1,
+     -2,
+     -1
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    235704,
+    -42025,
+    -319754
+   ],
+   "through_special_points": [
+    [
+     1,
+     -2,
+     1
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    221592,
+    499850,
+    -139129
+   ],
+   "through_special_points": [
+    [
+     1,
+     -1,
+     -2
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    180096,
+    319225,
+    -139129
+   ],
+   "through_special_points": [
+    [
+     1,
+     -1,
+     -1
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    138600,
+    138600,
+    -139129
+   ],
+   "through_special_points": [
+    [
+     1,
+     -1,
+     0
+    ]
+   ],
+   "genus": 5,
+   "k": 4,
+   "b": 5,
+   "field_trivial": true,
+   "quotient_genera": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "genus_one_quotients": [
+    {
+     "equation": "y^2 = 4815822165015625*t**4 + 157068003100*t**3*u + 1083221*t**2*u**2 + 2*t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "5404431333840"
+    },
+    {
+     "equation": "y^2 = 1120470181230625*t**4 + 57002822500*t**3*u + 806021*t**2*u**2 + 2*t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "235867022160"
+    },
+    {
+     "equation": "y^2 = 633988335765625*t**4 + 33777481900*t**3*u + 528821*t**2*u**2 + 2*t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 8,
+     "conductor": "223996080"
+    },
+    {
+     "equation": "y^2 = 202384926484781640625*t**4 + 11416604995293125*t**3*u + 202590365625*t**2*u**2 + 1167271*t*u**3 + 2*u**4",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "2552332771261504"
+    },
+    {
+     "equation": "y^2 = 2423162156640625*t**4 + 78666211875*t**3*u + 541875*t**2*u**2 + t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "379456"
+    }
+   ],
+   "search_height": 10000,
+   "search_points": [
+    [
+     1,
+     0
+    ]
+   ],
+   "search_boards": [
+    {
+     "mSD": [
+      180625,
+      -41496,
+      138600
+     ],
+     "nonzero": true,
+     "distinct": true,
+     "A_common_square_class": 1,
+     "cells_in_that_class": 7
+    }
+   ]
+  },
+  {
+   "line": [
+    97104,
+    -42025,
+    -139129
+   ],
+   "through_special_points": [
+    [
+     1,
+     -1,
+     1
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    55608,
+    -222650,
+    -139129
+   ],
+   "through_special_points": [
+    [
+     1,
+     -1,
+     2
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    41496,
+    319225,
+    41496
+   ],
+   "through_special_points": [
+    [
+     1,
+     0,
+     -1
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    0,
+    825,
+    247
+   ],
+   "through_special_points": [
+    [
+     1,
+     0,
+     0
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    41496,
+    42025,
+    -41496
+   ],
+   "through_special_points": [
+    [
+     1,
+     0,
+     1
+    ]
+   ],
+   "genus": 5,
+   "k": 4,
+   "b": 5,
+   "field_trivial": true,
+   "quotient_genera": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1
+   ],
+   "genus_one_quotients": [
+    {
+     "equation": "y^2 = 12334904450638225*t**4 + 254765266157*t**3*u + 1750424*t**2*u**2 + 4*t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "312793860288"
+    },
+    {
+     "equation": "y^2 = 6979378546155625*t**4 + 139065309916*t**3*u + 917237*t**2*u**2 + 2*t*u**3",
+     "rank_bounds": [
+      3,
+      3
+     ],
+     "torsion_order": 8,
+     "conductor": "32449872"
+    },
+    {
+     "equation": "y^2 = 16013858479515625*t**4 + 304307672525*t**3*u + 1916408*t**2*u**2 + 4*t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "1156908480"
+    },
+    {
+     "equation": "y^2 = 8022180313890625*t**4 + 152333821900*t**3*u + 958733*t**2*u**2 + 2*t*u**3",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "696986319120"
+    },
+    {
+     "equation": "y^2 = 2227992116396529390625*t**4 + 58351880650246350*t**3*u + 570935601157*t**2*u**2 + 2472924*t*u**3 + 4*u**4",
+     "rank_bounds": [
+      2,
+      2
+     ],
+     "torsion_order": 4,
+     "conductor": "34065206346990"
+    }
+   ],
+   "search_height": 10000,
+   "search_points": [
+    [
+     1,
+     0
+    ],
+    [
+     0,
+     1
+    ]
+   ],
+   "search_boards": [
+    {
+     "mSD": [
+      180625,
+      -41496,
+      138600
+     ],
+     "nonzero": true,
+     "distinct": true,
+     "A_common_square_class": 1,
+     "cells_in_that_class": 7
+    },
+    {
+     "mSD": [
+      1,
+      0,
+      1
+     ],
+     "nonzero": false,
+     "distinct": false,
+     "A_common_square_class": null,
+     "cells_in_that_class": 0
+    }
+   ]
+  },
+  {
+   "line": [
+    55608,
+    -499850,
+    -222121
+   ],
+   "through_special_points": [
+    [
+     1,
+     1,
+     -2
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    97104,
+    -319225,
+    -222121
+   ],
+   "through_special_points": [
+    [
+     1,
+     1,
+     -1
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    138600,
+    -138600,
+    -222121
+   ],
+   "through_special_points": [
+    [
+     1,
+     1,
+     0
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    180096,
+    42025,
+    -222121
+   ],
+   "through_special_points": [
+    [
+     1,
+     1,
+     1
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    221592,
+    222650,
+    -222121
+   ],
+   "through_special_points": [
+    [
+     1,
+     1,
+     2
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    235704,
+    -319225,
+    -402746
+   ],
+   "through_special_points": [
+    [
+     1,
+     2,
+     -1
+    ]
+   ],
+   "genus": 17,
+   "k": 5,
+   "b": 6,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    318696,
+    42025,
+    -402746
+   ],
+   "through_special_points": [
+    [
+     1,
+     2,
+     1
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    180096,
+    457825,
+    -97633
+   ],
+   "through_special_points": [
+    [
+     2,
+     -1,
+     -1
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    97104,
+    96575,
+    -97633
+   ],
+   "through_special_points": [
+    [
+     2,
+     -1,
+     1
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    97104,
+    -457825,
+    -263617
+   ],
+   "through_special_points": [
+    [
+     2,
+     1,
+     -1
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  },
+  {
+   "line": [
+    180096,
+    -96575,
+    -263617
+   ],
+   "through_special_points": [
+    [
+     2,
+     1,
+     1
+    ]
+   ],
+   "genus": 49,
+   "k": 6,
+   "b": 7,
+   "field_trivial": true,
+   "quotient_genera": []
+  }
+ ]
+}

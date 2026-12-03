@@ -5,8 +5,8 @@
   "max K.Y, smooth rational": 220
  },
  "k=8": {
-  "max K.Y, negative, genus 0": 955,
-  "max K.Y, negative, genus 1": 959
+  "max K.Y, negative, genus 0": 954,
+  "max K.Y, negative, genus 1": 958
  },
  "k=7, Y^2 >= 0": [
   {
@@ -83,7 +83,7 @@
   }
  ],
  "Campedelli, Y disjoint from its translates: max K.Y": {
-  "genus 0": 289,
-  "genus 1": 336
+  "genus 0": 37,
+  "genus 1": 42
  }
 }

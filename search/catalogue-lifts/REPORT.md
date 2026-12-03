@@ -31,9 +31,15 @@ a seven- or eight-square surface that carries a non-degenerate rational board.**
    to the eight-square surface without `c0` has genus **5** (the two rational quartics), **9** or **17**
    (the six genus-one quartics), 25 (genus two) and 33 or 65 (genus three); the least genus over the
    seven-cell sets avoiding `c0` is the same except for seven genus-three quartics (65 → 33). Every node
-   of the rational and genus-one quartics sits on a crossing of cell lines with both branches transverse,
-   so it ramifies on every seven- and eight-cell surface. *Computer algebra, exact, conditional on C1.*
-4. **Every lift of genus at most one on seven or more cells** (§5): 127 orbits of (curve, cell set).
+   of the rational and genus-one quartics sits on a crossing of cell lines with both branches transverse;
+   a node on a triple point ramifies on every seven- and eight-cell surface, and a node on a double
+   crossing is unramified only on the seven-cell set omitting both of its cells, which then keeps the
+   non-square cell `c0`. *Computer algebra, exact, conditional on C1.*
+4. **Every lift of genus at most one on seven or more cells** of the computed curves (§5; the geometrically
+   integral plane representatives over `Q`; the `p = 1` member, which splits into conjugate conics over
+   `Q(ω)`, is treated in §6 and carries no non-degenerate rational point): 127 orbits of (curve, cell set);
+   131 if the conjugate conics of that split member are included (three more seven-cell and one more
+   eight-cell genus-one orbit, all over `Q(ζ₁₂)`, independent count in `reviews/catalogue-lifts/`).
    52 lie on degenerate lines (cell lines and equal-entries lines: 41 / 9 / 2 on seven / eight / nine
    cells); the other 75 (36 on lines, 38 on conics, 1 on a quartic; 70 on seven and 5 on eight cells)
    all have a non-square relation constant:
@@ -57,13 +63,14 @@ a seven- or eight-square surface that carries a non-degenerate rational board.**
    (`J1` and `2m⁴ − m²(S²+D²) + S²D²` included) the product of the eight non-centre cells is `≤ 0`.
    *Identities: computer algebra, exact (Lean statements drafted); genera: computer algebra, conditional
    on C1; consequences: written proof, unrefereed.*
-6. **Near misses** (§7): on seven cells, 46 orbits of (curve, cell set) have lift genus 3 and 193 have
+6. **Near misses** (§7): on seven cells, over the computed curves over Q, 46 orbits of (curve, cell set) have lift genus 3 and 193 have
    genus 5 (no genus 2 or 4); every one is on a line or conic of `search/low-degree` or on one of the two
    rational C9 quartics, and every one has components defined only over a quadratic or biquadratic field.
    So none is a Chabauty problem over `Q`: they carry no rational board with non-zero `A`-entries over
    smooth points. The least genus of a lift **defined over `Q`** of a non-degenerate catalogued curve to a
-   seven-square surface is **7** (the relation curves `012`, `021`, `102` on `7b` and `7d`, as found in
-   `prior/heights`), then 17 and 25. *Computer algebra, exact.*
+   seven-square surface is **7** (the relation curves `012`, `021` on `7b` and `7d`, and `102` on `7a`
+   and `7g`; `prior/heights` had found the value 7), then 17 and 25. They carry no non-degenerate rational
+   board (`PART2.md`). *Computer algebra, exact.*
 7. **Defect in `prior/heights/curves.json`** (another track's file; reported, not changed): for 38 of the
    76 omission entries (23 corner, 15 side: `omit0-*`, `omit1-*`) the field `omitted_cell` is the earlier
    attack's cell, not the non-square cell of the transformed equation stored in the file; e.g. the only
@@ -101,7 +108,10 @@ over `F_p` and a smooth `F_p`-point (an `F_p`-irreducible curve that splits over
 are the minimal primes of the singular locus; the places above them are found by valuations of the
 generators, and the multiplicity of a branch is the least order of a generator. Every curve is run on all
 130 cell sets. No floating point. Curves over a number field (family members with irrational parameter):
-`lifts_nf.py`, same algorithm, constants in `K^*/K^*2`.
+`lifts_nf.py`, same algorithm, constants in `K^*/K^*2`, with three limitations: it does not certify
+geometric integrality, it needs a valid projection in the chart `m = 1` (so it does not accept a cell line
+or other degenerate input), and its list of non-square constants is a sample of at most six (the constant
+rank it reports is exact under the geometric hypotheses; the sample need not determine the field).
 
 ## 2. Validation
 
@@ -211,14 +221,19 @@ not through it. A seven- or eight-cell set omits at most two cells, while a trip
 cells and misses six; so every node on a triple point ramifies with both branches on every seven- and
 eight-cell surface. A node on a double crossing (`omit0-quartic-7`, `omit0-quartic-12`) is unramified only
 on the seven-cell set that omits exactly its two cells, and that set contains the non-square cell `c0`,
-whose odd contacts at smooth points then ramify. This forces `b = 6` for the rational quartics (genus `1 − 2^k + 2^(k−2)·6 ≥ 5`) and
-`b = 4` for the genus-one quartics (genus `1 + 2^k ≥ 9`). *Computer algebra, exact; the explanation is a
+whose odd contacts at smooth points then ramify (on `XX./XXX/XX.` the double-crossing node of
+`omit0-quartic-7` and of `omit0-quartic-12` is unramified, and the whole covers have `(b, k, g) = (8, 3, 9)`
+and `(6, 3, 13)`). On the sets avoiding `c0` this forces `b = 6` for the rational quartics (genus
+`1 − 2^k + 2^(k−2)·6 ≥ 5`) and `b = 4` for the genus-one quartics (genus `1 + 2^k ≥ 9`). *Computer algebra, exact; the explanation is a
 written argument, unrefereed.*
 
 ## 5. All lifts of genus at most one on seven or eight cells
 
-127 orbits of (curve, cell set) under the stabiliser of the curve, listed in `summary.txt` (section "lifts
-of genus <= 1"):
+127 orbits of (curve, cell set) under the stabiliser of the curve, over the computed geometrically
+integral plane curves over `Q` (not exhaustive over geometric components: the `p = 1` member of §6 splits
+over `Q(ω)` into two conics whose lifts have genus 1 on `8c` and on seven-cell sets, with no
+non-degenerate rational point since rational points force `m² = S² = D²`), listed in `summary.txt`
+(section "lifts of genus <= 1"):
 
 | Kind | seven cells | eight cells | nine | Field | Boards |
 |---|---:|---:|---:|---|---|
@@ -312,7 +327,9 @@ obstruction `κ_all` disappears, but the components have genus 65 and constant `
 
 ## 7. Near misses: genus 2 to 5 on seven cells
 
-239 orbits of (curve, cell set): 46 of genus 3 (all on conics) and 193 of genus 5 (107 on lines, 78 on
+239 orbits of (curve, cell set) over the computed curves over `Q` (242 with the conjugate conics of the
+split member of §6: one more of genus 3 and two of genus 5, over `Q(ζ₁₂)`): 46 of genus 3 (all on conics)
+and 193 of genus 5 (107 on lines, 78 on
 conics, 8 on the two rational C9 quartics); genus 2 and 4 do not occur. **None has components defined
 over `Q`**, so none is a Chabauty problem over `Q`: by Proposition C2(c) they carry no rational point with
 non-zero `A`-entries over smooth points of the curve (for the two quartics, at most finitely many over
@@ -347,7 +364,7 @@ their three nodes). By curve:
 | `omit4-quartic-9`: `4m⁴ − 8m²S² − 3m²D² + 4S⁴ + 12S²D²` | | 3 (5) | `Q(i)`, `Q(i, sqrt 3)`, `Q(i, sqrt −3)` |
 
 Cell sets and records: `summary.txt` (section "near misses") and `lifts.json`. Least genus of a lift
-**over `Q`** on seven cells, non-degenerate curves: 7 (`012`, `021`, `102` on `7b`, `7d`), 17
+**over `Q`** on seven cells, non-degenerate curves: 7 (`012`, `021` on `7b`, `7d`; `102` on `7a`, `7g`), 17
 (`lowdeg-conic-3`), 25 (several genus-two C9 quartics).
 
 ## 8. What is proved and what is computed
@@ -358,7 +375,7 @@ Cell sets and records: `summary.txt` (section "near misses") and `lifts.json`. L
 | The routine computes `g_B`, `k`, `b`, genus, components and the field exactly as defined | computer algebra, exact; validated against all published values and the independent `search/low-degree` censuses (366 records, all agree) |
 | Every number of `lifts.json` (hence §§3–5, 7) | computer algebra, exact, conditional on C1 |
 | No hit of §5 carries a non-degenerate rational board over smooth points | computer algebra (the constants) + Proposition C2(c) (written proof, independently refereed) |
-| §4 "every node ramifies on every seven- and eight-cell surface" | computer algebra (contact orders), with a written explanation, unrefereed |
+| §4 nodes on triple points ramify on every seven- and eight-cell surface; double-crossing nodes only escape on a set that keeps `c0` | computer algebra (contact orders), with a written explanation, unrefereed |
 | Discriminant identities and the four side/corner identities of §6 | computer algebra, exact (polynomial identities, `check_identities.py`); Lean statements drafted (`ring`), not yet compiled |
 | §6 consequences (a), (b) | written proof, unrefereed (elementary from the identities) |
 | §6 fibration, genus 65, base conic, constancy of `k` over smooth members | computer algebra at 7 parameters per family + written argument (étale cover of a smooth proper family), unrefereed |
@@ -406,8 +423,9 @@ Drafted in `CatalogueLifts.lean.draft` (not compiled here; for the Lean track):
 
 ## Next
 
-1. **Seven-square lifts of genus 7 over `Q`** of the relation curves `012`, `021`, `102` on Bremner's
-   configuration `7b` (and on `7d`): the only lifts defined over `Q` of genus below 17 in the catalogue.
+1. **Seven-square lifts of genus 7 over `Q`** of the relation curves `012`, `021` on Bremner's
+   configuration `7b` and on `7d`, and of `102` on `7a` and `7g`: the only lifts defined over `Q` of genus
+   below 17 in the catalogue (done in `PART2.md`: no non-degenerate rational point, 2-adic).
    Each is a `(Z/2)³`-cover of `P¹` branched at seven points (`prior/heights/seven_marks.py`, part 3: the
    points `0, ±1` and the four roots of the seventh-cell quartic), so its Jacobian is isogenous to the
    product of the Jacobians of the seven hyperelliptic quotients `y² = f_χ` (genera summing to 7).

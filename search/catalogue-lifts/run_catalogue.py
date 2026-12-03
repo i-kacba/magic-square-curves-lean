@@ -66,7 +66,7 @@ def catalogue():
         F = L[0] * m_ + L[1] * S_ + L[2] * D_
         out.append({'id': 'xline(%d,%d,%d)' % L, 'family': 'line through two crossings',
                     'equation': str(F), 'omitted_cell': None, 'source': 'crossing lines'})
-    for extra in ('family_members.json', 'track_curves.json'):
+    for extra in ('family_members.json', 'track_curves.json') + tuple(filter(None, os.environ.get('LIFTS_EXTRA', '').split(','))):
         path = os.path.join(HERE, extra)
         if os.path.exists(path):
             for c in json.load(open(path))['curves']:

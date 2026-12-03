@@ -5480,6 +5480,1350 @@
    "flags": []
   },
   {
+   "configuration": "7a",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 4,
+   "node_curves_met": 4,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0001000",
+     "0100101",
+     "0101101"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7a",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "D = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000011",
+     "0011100",
+     "0011111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7b",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0010010",
+     "0100100",
+     "0110110"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7b",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "D = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 4,
+   "node_curves_met": 4,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000111",
+     "0111000",
+     "0111111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7b",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = D",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 1,
+   "r": 3,
+   "K.Y": 4,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 8,
+   "node_incidence": 4,
+   "node_curves_met": 4,
+   "points_over_P0": {
+    "per_component": 8,
+    "stabiliser": [
+     "0000000",
+     "0000001",
+     "0001010",
+     "0001011",
+     "0100000",
+     "0100001",
+     "0101010",
+     "0101011"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7c",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0010010",
+     "0101001",
+     "0111011"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7c",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "D = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000111",
+     "0011000",
+     "0011111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7c",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = D",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 1,
+   "r": 3,
+   "K.Y": 4,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 8,
+   "node_incidence": 4,
+   "node_curves_met": 4,
+   "points_over_P0": {
+    "per_component": 8,
+    "stabiliser": [
+     "0000000",
+     "0000001",
+     "0001010",
+     "0001011",
+     "0110100",
+     "0110101",
+     "0111110",
+     "0111111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7d",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0001001",
+     "0100100",
+     "0101101"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7d",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "D = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 4,
+   "node_curves_met": 4,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000111",
+     "0111000",
+     "0111111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7d",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = D",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 1,
+   "r": 3,
+   "K.Y": 4,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 8,
+   "node_incidence": 0,
+   "node_curves_met": 0,
+   "points_over_P0": {
+    "per_component": 8,
+    "stabiliser": [
+     "0000000",
+     "0000001",
+     "0001010",
+     "0001011",
+     "0010100",
+     "0010101",
+     "0011110",
+     "0011111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7d",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = -D",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 1,
+   "r": 3,
+   "K.Y": 4,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 8,
+   "node_incidence": 0,
+   "node_curves_met": 0,
+   "points_over_P0": {
+    "per_component": 8,
+    "stabiliser": [
+     "0000000",
+     "0000100",
+     "0010001",
+     "0010101",
+     "0100010",
+     "0100110",
+     "0110011",
+     "0110111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7e",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0010100",
+     "0100001",
+     "0110101"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7e",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "D = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000111",
+     "0011000",
+     "0011111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7e",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = D",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 1,
+   "r": 3,
+   "K.Y": 4,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 8,
+   "node_incidence": 4,
+   "node_curves_met": 4,
+   "points_over_P0": {
+    "per_component": 8,
+    "stabiliser": [
+     "0000000",
+     "0000001",
+     "0000010",
+     "0000011",
+     "0101100",
+     "0101101",
+     "0101110",
+     "0101111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7f",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0010010",
+     "0100100",
+     "0110110"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7f",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "D = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000011",
+     "0011100",
+     "0011111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7f",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = D",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000101",
+     "0101010",
+     "0101111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7g",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 4,
+   "node_curves_met": 4,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000010",
+     "0101001",
+     "0101011"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7g",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "D = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000111",
+     "0011000",
+     "0011111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7h",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0010100",
+     "0101001",
+     "0111101"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7h",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "D = 0",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 0,
+   "r": 2,
+   "K.Y": 2,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 16,
+   "node_incidence": 2,
+   "node_curves_met": 2,
+   "points_over_P0": {
+    "per_component": 4,
+    "stabiliser": [
+     "0000000",
+     "0000111",
+     "0011000",
+     "0011111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7h",
+   "source": "origin_lines.json (line through P0)",
+   "curve": "S = D",
+   "field": "Q",
+   "plane_degree": 1,
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 1,
+   "r": 3,
+   "K.Y": 4,
+   "Y^2": -4,
+   "delta": 0,
+   "components": 8,
+   "node_incidence": 0,
+   "node_curves_met": 0,
+   "points_over_P0": {
+    "per_component": 8,
+    "stabiliser": [
+     "0000000",
+     "0000001",
+     "0001010",
+     "0001011",
+     "0100100",
+     "0100101",
+     "0101110",
+     "0101111"
+    ]
+   },
+   "flags": []
+  },
+  {
+   "configuration": "7g",
+   "source": "census (singular plane curve)",
+   "curve": "(m^2 + 4*m*S - 3*S^2 - D^2)^2 - 8*S^2*((m - S)^2 - D^2) = 0",
+   "field": "Q",
+   "plane_degree": 4,
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "genus": 1,
+   "r": 2,
+   "K.Y": 8,
+   "Y^2": null,
+   "delta": null,
+   "components": 16,
+   "node_incidence": 8,
+   "node_curves_met": null,
+   "triple_point_multiplicities": {
+    "(1, 0, 1)": 2,
+    "(1, 1, 0)": 0,
+    "(1, 0, -1)": 2
+   },
+   "orbit_D^2": 512,
+   "identity": "2 delta + I = 40, I = sum of Y.Y' over the other components",
+   "flags": [
+    "delta and Y^2 need the local analysis at the cusps (PART5.md, State for resumption)"
+   ]
+  },
+  {
    "configuration": "7d",
    "source": "surfaces/quotients Theorem 7; PART3 referee",
    "curve": "X^4 + 4X^3 X' + 2X^2 - 4X X' + 1 = 0 (Z = -R(X), progression chart of A2)",

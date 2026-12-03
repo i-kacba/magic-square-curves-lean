@@ -1,0 +1,328 @@
+{
+ "lifts": [
+  {
+   "curve": "012",
+   "mask": "X.X/.XX/XXX",
+   "config": "7d",
+   "genus_one_quotient": {
+    "equation": "y^2 = 2*u**4 + 8*u**2*x**2 - 2*x**4",
+    "real": true,
+    "local": {
+     "2": false,
+     "3": true,
+     "5": false
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "2",
+    "conductor": "320"
+   },
+   "points_on_Y_height_le_1000": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "curve": "012",
+   "mask": "X.X/XXX/XX.",
+   "config": "7b",
+   "genus_one_quotient": {
+    "equation": "y^2 = 2*u**4 - 4*u**3*x + 8*u**2*x**2 + 4*u*x**3 - 2*x**4",
+    "real": true,
+    "local": {
+     "2": false,
+     "3": true,
+     "43": true
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "1",
+    "conductor": "2752"
+   },
+   "points_on_Y_height_le_1000": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "curve": "012",
+   "mask": "XXX/.XX/XX.",
+   "config": "7b",
+   "genus_one_quotient": {
+    "equation": "y^2 = 2*u**4 + 4*u**3*x + 8*u**2*x**2 - 4*u*x**3 - 2*x**4",
+    "real": true,
+    "local": {
+     "2": false,
+     "3": true,
+     "43": true
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "1",
+    "conductor": "2752"
+   },
+   "points_on_Y_height_le_1000": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "curve": "021",
+   "mask": "X.X/.XX/XXX",
+   "config": "7d",
+   "genus_one_quotient": {
+    "equation": "y^2 = -u**4 - 10*u**2*x**2 + 7*x**4",
+    "real": true,
+    "local": {
+     "2": false,
+     "3": true,
+     "5": true,
+     "7": true
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "2",
+    "conductor": "56"
+   },
+   "points_on_Y_height_le_1000": []
+  },
+  {
+   "curve": "021",
+   "mask": "X.X/XXX/XX.",
+   "config": "7b",
+   "genus_one_quotient": {
+    "equation": "y^2 = -u**4 - 4*u**3*x - 10*u**2*x**2 + 4*u*x**3 + 7*x**4",
+    "real": true,
+    "local": {
+     "2": false,
+     "3": true,
+     "5": true,
+     "7": true,
+     "19": true
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "1",
+    "conductor": "304"
+   },
+   "points_on_Y_height_le_1000": []
+  },
+  {
+   "curve": "021",
+   "mask": "XXX/.XX/XX.",
+   "config": "7b",
+   "genus_one_quotient": {
+    "equation": "y^2 = -u**4 + 4*u**3*x - 10*u**2*x**2 - 4*u*x**3 + 7*x**4",
+    "real": true,
+    "local": {
+     "2": false,
+     "3": true,
+     "5": true,
+     "7": true,
+     "19": true
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "1",
+    "conductor": "304"
+   },
+   "points_on_Y_height_le_1000": []
+  },
+  {
+   "curve": "102",
+   "mask": "XX./X.X/XXX",
+   "config": "7g",
+   "genus_one_quotient": {
+    "equation": "y^2 = 2*u**4 + 16*u**3*x - 4*u**2*x**2 - 16*u*x**3 + 10*x**4",
+    "real": true,
+    "local": {
+     "2": false,
+     "3": true,
+     "5": true,
+     "283": true
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "1",
+    "conductor": "18112"
+   },
+   "points_on_Y_height_le_1000": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "curve": "102",
+   "mask": "XX./XXX/.XX",
+   "config": "7a",
+   "genus_one_quotient": {
+    "equation": "y^2 = 2*u**4 - 4*u**2*x**2 + 10*x**4",
+    "real": "True",
+    "local": {
+     "2": false,
+     "3": true,
+     "5": true
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "2",
+    "conductor": "320"
+   },
+   "points_on_Y_height_le_1000": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  },
+  {
+   "curve": "102",
+   "mask": "XXX/X.X/.XX",
+   "config": "7g",
+   "genus_one_quotient": {
+    "equation": "y^2 = 2*u**4 - 16*u**3*x - 4*u**2*x**2 + 16*u*x**3 + 10*x**4",
+    "real": true,
+    "local": {
+     "2": false,
+     "3": true,
+     "5": true,
+     "283": true
+    },
+    "rank_bounds": [
+     0,
+     0
+    ],
+    "torsion": "1",
+    "conductor": "18112"
+   },
+   "points_on_Y_height_le_1000": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     1
+    ]
+   ]
+  }
+ ],
+ "singular_points": {
+  "012": [
+   {
+    "point": [
+     1,
+     -1,
+     0
+    ],
+    "n_points": 1,
+    "branches": 3,
+    "place_degrees": [
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "021": [
+   {
+    "point": [
+     0,
+     1,
+     0
+    ],
+    "n_points": 1,
+    "branches": 3,
+    "place_degrees": [
+     1,
+     1,
+     1
+    ]
+   }
+  ],
+  "102": [
+   {
+    "point": [
+     1,
+     -1,
+     0
+    ],
+    "n_points": 1,
+    "branches": 3,
+    "place_degrees": [
+     1,
+     1,
+     1
+    ]
+   }
+  ]
+ }
+}

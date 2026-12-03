@@ -1,0 +1,7 @@
+{"curves": [
+ {"id": "quotients-Gamma-A2", "family": "quartic (surfaces/quotients Theorem 7; seven/marks PART2 Thm 1.4, 7d)", "equation": "5*m^4 + 4*m^3*S - 2*m^2*D^2 - 4*m*S*D^2 + D^4", "omitted_cell": null, "source": "seven/marks/PART2.md section 1.4"},
+ {"id": "quotients-quintic", "family": "quintic (surfaces/quotients section 4.1, 7d)", "equation": "m*((m-S)^2 + D^2)^2 - 4*(m-S)*((m-S)^2 - D^2)*D^2", "omitted_cell": null, "source": "surfaces/quotients/REPORT.md section 4.1"},
+ {"id": "marks-quintic-7d", "family": "quintic (seven/marks PART2 Thm 1.4, 7d)", "equation": "m*(m+S)^4 - 2*D^2*(m^3 + 4*m^2*S + 5*m*S^2 + 2*S^3) + D^4*(5*m + 4*S)", "omitted_cell": null, "source": "seven/marks/PART2.md section 1.4"},
+ {"id": "marks-quartic-7g", "family": "quartic (seven/marks PART2 Thm 1.4, 7g)", "equation": "m^4 - 2*m^2*D^2 + D^4 - 8*m^3*S + 8*m*D^2*S + 2*m^2*S^2 + 14*D^2*S^2 + 8*m*S^3 + S^4", "omitted_cell": null, "source": "seven/marks/PART2.md section 1.4"},
+ {"id": "marks-conic-7b", "family": "conic (seven/marks PART2 Thm 1.4, 7b)", "equation": "m^2 + m*S + S*D + D^2", "omitted_cell": null, "source": "seven/marks/PART2.md section 1.4"}
+]}
