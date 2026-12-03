@@ -87,10 +87,37 @@ P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
 |---|---|---|---|---|
 | Bea17 | A. Beauville, A tale of two surfaces, in Higher dimensional algebraic geometry (Kawamata 60), Adv. Stud. Pure Math. 74 (2017), 1–10, doi:10.2969/aspm/07410001 | arXiv:1303.1910v2 | Read §1–2 (Prop. 1) | R |
 | Bea14 | A. Beauville, Some surfaces with maximal Picard number, J. Éc. polytech. Math. 1 (2014) | https://www.numdam.org/item/10.5802/jep.5.pdf | Downloaded, not read | R |
-| BCGP12 | I. Bauer, F. Catanese, F. Grunewald, R. Pignatelli, Quotients of products of curves, new surfaces with p_g = 0 and their fundamental groups, Amer. J. Math. 134 (2012), 993–1049 | arXiv:0809.3420 | Read Tables 1–2, §6.7 | R |
-| BP12 | I. Bauer, R. Pignatelli, The classification of minimal product-quotient surfaces with p_g = 0, Math. Comp. 81 (2012), 2389–2418 | arXiv:1006.3209 | Downloaded, not read | R |
+| BCGP12 | I. Bauer, F. Catanese, F. Grunewald, R. Pignatelli, Quotients of products of curves, new surfaces with p_g = 0 and their fundamental groups, Amer. J. Math. 134 (2012), 993–1049 | arXiv:0809.3420 | Read Tables 1–2, §5, §6.7 (page image p. 38) | R |
+| BP12 | I. Bauer, R. Pignatelli, The classification of minimal product-quotient surfaces with p_g = 0, Math. Comp. 81 (2012), 2389–2418 | arXiv:1006.3209 | Read Table 2 | R |
 | BCP11 | I. Bauer, F. Catanese, R. Pignatelli, Surfaces of general type with geometric genus zero: a survey | arXiv:1004.2583 | Read Table 1 | R |
 | MPR09 | M. Mendes Lopes, R. Pardini, M. Reid, Campedelli surfaces with fundamental group of order 8, Geom. Dedicata 139 (2009), 49–55 | arXiv:0805.0006 | Read §1 | R |
 | CMP | A. Calabri, M. Mendes Lopes, R. Pardini, Involutions on numerical Campedelli surfaces (Tohoku Math. J., 2008; journal data not checked) | arXiv:math/0511391 | Read Example 1 and §5 | R |
 | Kul04 | Vik. S. Kulikov, Old examples and a new example of surfaces of general type with p_g = 0, Izv. Math. 68 (2004), 965–1008 | — | Not obtained (cited via CMP, MPR) | R |
 | Miy77 | Y. Miyaoka, On numerical Campedelli surfaces, in Complex Analysis and Algebraic Geometry, Iwanami Shoten, Tokyo 1977, 113–118 | — | Not obtained (Theorem B cited via MPR) | R |
+
+## Added for the Picard prior art (`PICARD-PRIOR-ART.md`)
+
+Journal data are given only where checked against the source; otherwise the arXiv identifier.
+
+| Ref | Citation | URL / id | Read? | Status |
+|---|---|---|---|---|
+| Par98 | R. Pardini, On the period map for abelian covers of projective varieties, Ann. Sc. Norm. Super. Pisa Cl. Sci. (4) 26 (1998), 719–735 | numdam.org | Read §1 (Prop. 1.2) | R |
+| vL07 | R. van Luijk, K3 surfaces with Picard number one and infinitely many rational points | arXiv:math/0506416 | Read §2 | R |
+| EJ11 | A.-S. Elsenhans, J. Jahnel, The Picard group of a K3 surface and its reduction modulo p | arXiv:1006.1972 | Read §1 | R |
+| MP12 | D. Maulik, B. Poonen, Néron-Severi groups under specialization | arXiv:0907.4781 | Read intro | R |
+| Cha14 | F. Charles, On the Picard number of K3 surfaces over number fields | arXiv:1111.4117 | Read Thm 1, Remark 2 | R |
+| Cha13 | F. Charles, The Tate conjecture for K3 surfaces over finite fields | arXiv:1206.4002 | Read intro (Cor. 2) | R |
+| MP15 | K. Madapusi Pera, The Tate conjecture for K3 surfaces in odd characteristic | arXiv:1301.6326 | Read Thm 1 | R |
+| KMP16 | W. Kim, K. Madapusi Pera, 2-adic integral canonical models and the Tate conjecture in characteristic 2 | arXiv:1512.02540 | Read Thm 2 | R |
+| Mil75 | J. S. Milne, On a conjecture of Artin and Tate, Ann. of Math. 102 (1975) | — | Not obtained (cited via EJ11) | R |
+| ST10 | M. Schütt, T. Shioda, Elliptic surfaces (survey) | arXiv:0907.0298 | Read §6 (Cor. 6.13) | R |
+| Hun95 | B. Hunt, A gem of the modular universe | arXiv:alg-geom/9503018 | Read §5.2 | publication status not checked |
+| vGT03 | B. van Geemen, J. Top, An isogeny of K3 surfaces | arXiv:math/0309272 | Read §1–2 | publication status not checked |
+| HLTY19 | S. Hosono, B. H. Lian, H. Takagi, S.-T. Yau, K3 surfaces from configurations of six lines in P2 and mirror symmetry I | arXiv:1810.00606 | Read §1–2 | publication status not checked |
+| HLY19 | S. Hosono, B. H. Lian, S.-T. Yau, … six lines in P2 and mirror symmetry II | arXiv:1903.09373 | Skimmed | publication status not checked |
+| CMS | A. Clingher, A. Malmendier, T. Shaska, Six line configurations and string dualities | arXiv:1806.07460 | Skimmed | publication status not checked |
+| PZ | G. Pearlstein, Z. Zhang, A generic global Torelli theorem for certain Horikawa surfaces | arXiv:1702.06204 | Abstract, §1 | publication status not checked |
+| GPSZ | P. Gallardo, G. Pearlstein, L. Schaffler, Z. Zhang, Unimodal singularities and boundary divisors in the KSBA moduli of a class of Horikawa surfaces | arXiv:2209.08877 | Abstract, §1 | publication status not checked |
+| FNWZ26 | H. Fang, B. Nguyen, X. Wu, Z. Zhang, Moduli of Persson surfaces | arXiv:2605.17223 (May 2026) | Read §2 (Remark 2.4) | P |
+| ILP | C. Ingalls, A. Logan, O. Patashnick, Explicit coverings of families of elliptic surfaces by squares of curves | arXiv:2009.07807 | Skimmed | publication status not checked |
+| Shi82 | T. Shioda, on the Picard number of Fermat surfaces (1982) | — | Not obtained | R |

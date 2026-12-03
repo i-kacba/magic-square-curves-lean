@@ -233,3 +233,57 @@ searches above; BTVA; Carlson's paper (Remarks 9.1–9.2 mention only ω₄ and 
 - **Half-space theorem:** not stated there; Carlson's use of ω₃ is for rational curves with bounded incidence.
   The genus-1 statement m_B ≥ m_A was not found anywhere.
 - **τ:** not found; the repository only proves existence of sections of S^mΩ(−H) for m ≥ 79 by Riemann-Roch.
+
+## 8. The Bauer-Catanese-Grunewald-Pignatelli lead (§2 above)
+
+**Source.** I. Bauer, F. Catanese, F. Grunewald, R. Pignatelli, *Quotients of products of curves, new surfaces with
+p_g = 0 and their fundamental groups*, Amer. J. Math. 134 (2012), 993–1049, arXiv:0809.3420, §6.7 (verbatim,
+with their legend from §6: "G: here we write the Galois group G; Ti: here we specify the respective types of the pair
+of spherical generators of the group G; S1, S2: […] the first [second] set of spherical generators; H1: the first
+homology group of the surface; π1: the fundamental group of the surface; H: the generators of the preimage H of the
+diagonal of G × G; and their images in the fundamental group H/Tors(H)"):
+
+    6.7. K^2 = 2, Galois group Z_4^2:
+      G: Z_4^2
+      Ti: (4, 4, 4) and (4, 4, 4)
+      S1: (1, 3), (1, 0), (2, 1)
+      S2: (3, 2), (0, 1), (1, 1)
+      H1: Z_2^3
+      π1: Z_2^3
+      H: H1 := c1 d2 d1^{-1}, H2 := c2 c1^{-1} d2, H3 := c1 d1^{-1} d2
+         H1 ↦ (1,0,0), H2 ↦ (0,1,0), H3 ↦ (0,0,1)
+
+(Residue-class bars dropped; exponents read on the page image, p. 38, because the text layer loses them.) Construction: C1,
+C2 are (Z/4)^2-covers of P^1 branched at three points with local monodromies given by S1, resp. S2 (each triple
+sums to 0 in Z_4^2); by Riemann-Hurwitz g(C_i) = 3 (Table 2 lists g1 = g2 = 3), so each C_i is the Fermat quartic
+with a (Z/4)^2-action; X = (C1 × C2)/G with the diagonal action. Their §5 search keeps only such X (verbatim: "we only take into consideration the
+surfaces whose singular locus consists of exactly t = 8 − K^2 nodes"), so **X has 6 nodes**; and "K_S^2 = K_X^2 =
+8(g1−1)(g2−1)/|G|" (Remark 5.1) = 8·4/16 = 2. Bauer-Pignatelli, *The classification of minimal product-quotient
+surfaces with p_g = 0*, Math. Comp. 81 (2012), arXiv:1006.3209, Table 2, lists for K_S^2 = 2 a single row with
+π1 = Z_2^3: "2  1/2^6  4^3  4^3  Z_4^2  1  Z_2^3  Z_2^3" (Sing X = six points 1/2(1,1)).
+
+**Verdict on the lead: it is not a seven-square surface.** The universal (degree-8, étale) cover of the
+resolution S of this X contains 8 copies of each of the 6 nodal (−2)-curves, so its canonical model has
+**48 nodes**; every seven-square surface has 16, 24, 32 or 40, and the number of A1 points of the canonical model is
+an invariant (`STOLL-TESTA.md` §4). 48 is the cuboid count; that the BCGP 6.7 surface is the Campedelli quotient of
+the cuboid surface is plausible (the Fermat quartic is the modular curve X(4), and Stoll-Testa's
+X(8)/G0 ≅ X(4)) but **not checked** (our inference). Consequence for the hourglass: Bauer-Pignatelli's Table 2 has no
+minimal product-quotient surface with p_g = 0, K^2 = 2 and π1 = (Z/2)^3 other than this 6-nodal one; the Campedelli
+quotients of the seven-square surfaces (2–5 nodes) are therefore **not** unmixed product-quotient surfaces in
+their sense. For `7f` this means the free (Z/2)^3-action does not lift to an unmixed action on H1 × H2 compatible
+with the product structure, or the lift has a different form (mixed action, or a basket the classification
+excludes) — a consistency check for the hourglass track (our reading of the tables; status `open`).
+
+## 9. Results delivered after the audit
+
+Searches as in the header, plus greps of the four repositories and of the MagicNumbers archive for `Chevalley`,
+`twist`, `tangent to`, `triple point`, `cubic`; Babanskyy aiXiv:2610.00154.
+
+| Result | Verdict | Prior sources | What remains ours |
+|---|---|---|---|
+| Lemma F / Proposition 4: obstruction constants are the products of cell values at a crossing point; no crossing point has all non-zero cell values in one square class | **partially known** | Lemma F itself is elementary (evaluate an identity f = κh^2 at a point). The mechanism was used by MagicNumbers for lines through triple points (`near-miss-curves-20260928`, verbatim: "The genus could drop only on a fiber where that branch point meets another. Then the two vanishing linear forms are proportional on the line. Their ratio is its value at the triple point, which is 1/2, and that is not a square. So those fibers carry no seven-square boards.") | The general statement for all crossing points and all relations, the table `ARRANGEMENT-CLASSES.md`, the explanation of 53 of 71 curves |
+| Lemma T: κ for two cell lines tangent to a conic is 2·(1,i,j)_c adj(M) (1,i,j)_c′ | **partially known** (splitting), formula **not found** | That a curve tangent to branch lines splits or becomes a (−2)-curve in the double cover is classical (Hunt, §5.2.1, verbatim: "Suppose there is a conic which is tangent to all six lines. Then the inverse image of this quadric is a P1 , which, as is easily checked, has self-intersection number 4 − 6 = −2"); the explicit square-class formula was not found | The formula and its use on 1,593 tangent pairs |
+| Theorem P (no trivial patterns off S = 0, D = 0, S = ±D) | **not found** | — | All of it |
+| Explicit Chevalley-Weil twists of the Campedelli quotients (512 twists per L, primes −1, 2, 3); counts 31, 40, 39, 34, 34, 19, 41, 36 of locally soluble twists | **partially known** (method) | Chevalley-Weil is classical; MagicNumbers `explicit-descent-cover-20260914` for the *nine*-square surface (verbatim: "Every hypothetical solution lifts to a twist of an explicit cover built from square roots of 88 functions." and "Infinitely many of these twists have local solutions everywhere, so local tests cannot reduce them to a finite list."); Carlson's repository (`MOONSHOT_M3.md` §1, `experiments/research-pairing/xexc_prior_art/PRIOR_ART.md`, line 419): Chevalley-Weil gives no finite set of twists for the nine-square surface (simply connected; covers not étale) | The étale Campedelli covers, the finite explicit twist list, the local counts, the non-degenerate points on non-trivial twists |
+| No curve of genus ≤ 1 on a seven- or eight-square surface has a plane cubic as image (Theorem BC6) | **not found** for 7, 8 cells; **known** for 9 cells | Nine cells: the owner's earlier heights census (`prior/heights/`, refereed here) and Carlson's repository M3-16, M3-17 (lines, conics, cubics for genus 1 on X_9) | The seven- and eight-cell census |
+| Mordell-Weil rank exactly one over Q(p) of the case-1 section group on the elliptic K3 quotient of `7b`, generated by the known section (specialisation at p = 11) | **not found** | No source treats the K3 quotients of the seven-square surfaces; the nearest rank computations are on other elliptic surfaces (Bremner I §2: rank 2 over C(λ) for λ(λ^2 − 1)Y^2 = X(X^2 − 1); Bremner II §3: rank 2 on Category III) | All of it |
