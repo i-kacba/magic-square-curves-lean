@@ -1,0 +1,8 @@
+CLASS p=5 d=2 A=111111111 degen stab=16 m=0,0,1,0,0 S=0,0,0,0,0 D=1,0,0,0,4
+SUMMARY p=5 d=2 A=111111111 anchors=3 conicCalls=8 free=0 raw=7 based=3 degenerate=4 nondegRaw=0 classes=1 nondegClasses=0
+CLASS p=7 d=2 A=111111111 degen stab=16 m=1,0,1,0,2 S=0,0,0,0,0 D=0,1,0,3,0
+SUMMARY p=7 d=2 A=111111111 anchors=3 conicCalls=13 free=0 raw=26 based=18 degenerate=8 nondegRaw=0 classes=1 nondegClasses=0
+CLASS p=11 d=2 A=111111111 degen stab=16 m=1,0,2,0,1 S=0,0,0,0,0 D=0,4,0,7,0
+SUMMARY p=11 d=2 A=111111111 anchors=3 conicCalls=18 free=0 raw=27 based=15 degenerate=12 nondegRaw=0 classes=1 nondegClasses=0
+CLASS p=13 d=2 A=111111111 degen stab=16 m=0,0,1,0,0 S=0,0,0,0,0 D=1,0,0,0,10
+SUMMARY p=13 d=2 A=111111111 anchors=3 conicCalls=18 free=0 raw=27 based=15 degenerate=12 nondegRaw=0 classes=1 nondegClasses=0

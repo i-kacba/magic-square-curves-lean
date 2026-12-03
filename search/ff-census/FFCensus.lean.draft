@@ -1,0 +1,113 @@
+import Mathlib
+
+/-!
+# Finite statements from the finite-field census (track `ff-census`)
+
+Proposed statements for the Lean track. NOT compiled in this folder (the Lake project at the
+repository root is maintained by the Lean track); proofs are `ring` / `linear_combination` /
+`decide` sketches that should go through as written or with small edits.
+
+Coordinates: the cell `(i, j)` carries `m + i S + j D`.
+-/
+
+namespace MagicSquareCurves.FFCensus
+
+/-! ## Theorem S: no rational board on Carlson's conic with the cells (-1,0), (-1,1) square -/
+
+/-- On Carlson's conic `4(S^2 - SD + D^2) = 3 m^2` the product of the cells `(-1,0)` and `(-1,1)`
+is three times a square. -/
+theorem carlson_product (m S D : ℚ) (hF : 4 * (S ^ 2 - S * D + D ^ 2) = 3 * m ^ 2) :
+    12 * ((m - S) * (m - S + D)) = (4 * S - 3 * m - 2 * D) ^ 2 := by
+  linear_combination (-1 : ℚ) * hF
+
+/-- `3` is not the square of a rational number. -/
+theorem three_not_rat_sq (x : ℚ) : x ^ 2 ≠ 3 := by
+  intro h
+  have hirr : Irrational (Real.sqrt 3) := Nat.prime_three.irrational_sqrt
+  apply hirr
+  refine ⟨|x|, ?_⟩
+  have : ((|x| : ℚ) : ℝ) ^ 2 = 3 := by
+    rw [← Rat.cast_pow, sq_abs, h]; norm_num
+  rw [← this, Real.sqrt_sq (by positivity)]
+
+/-- **Theorem S.** No rational point of Carlson's conic has both cells `(-1,0)` and `(-1,1)` equal to
+non-zero rational squares. Both cells belong to the configurations `7f` and `7h` (and `6p`), so the
+`Q(sqrt 3)`-conics found by the census carry no rational board. -/
+theorem no_board_on_carlson_conic (m S D a b : ℚ)
+    (hF : 4 * (S ^ 2 - S * D + D ^ 2) = 3 * m ^ 2)
+    (ha : m - S = a ^ 2) (hb : m - S + D = b ^ 2) (ha0 : a ≠ 0) (hb0 : b ≠ 0) : False := by
+  have h := carlson_product m S D hF
+  rw [ha, hb] at h
+  apply three_not_rat_sq ((4 * S - 3 * m - 2 * D) / (2 * a * b))
+  field_simp
+  linear_combination h
+
+/-! ## The six tangent cells on Carlson's conic (rational parametrisation) -/
+
+def mC (s t : ℚ) : ℚ := 2 * s ^ 2 - 2 * s * t + 2 * t ^ 2
+def SC (s t : ℚ) : ℚ := -s ^ 2 - 2 * s * t + 2 * t ^ 2
+def DC (s t : ℚ) : ℚ := s ^ 2 - 4 * s * t + t ^ 2
+
+theorem carlson_param (s t : ℚ) :
+    4 * (SC s t ^ 2 - SC s t * DC s t + DC s t ^ 2) = 3 * mC s t ^ 2 := by
+  unfold mC SC DC; ring
+
+theorem carlson_tangent_cells (s t : ℚ) :
+    mC s t - SC s t = 3 * s ^ 2 ∧ mC s t + DC s t = 3 * (s - t) ^ 2 ∧
+    mC s t + SC s t - DC s t = 3 * t ^ 2 ∧ mC s t - SC s t + DC s t = (2 * s - t) ^ 2 ∧
+    mC s t - DC s t = (s + t) ^ 2 ∧ mC s t + SC s t = (s - 2 * t) ^ 2 := by
+  unfold mC SC DC; refine ⟨by ring, by ring, by ring, by ring, by ring, by ring⟩
+
+/-! ## The line on the six-square surface `6p` over `Q(sqrt 3)` and its two double covers
+
+Over any commutative ring with an element `r`, `r^2 = 3`, the six root coordinates below are linear
+in `(u, v)` and their squares are the cells `(-1,0), (-1,1), (0,-1), (0,1), (1,-1), (1,0)` of the plane
+map `(m, S, D)`. The centre (configuration `7f`) and the corner `(1,1)` (configuration `7h`) are the
+quadratic forms `zC`, `zH`; the conics `z^2 = zC` and `z^2 = zH` are the census survivors. -/
+
+section Sqrt3
+variable {R : Type*} [CommRing R] (r : R) (hr : r ^ 2 = 3) (u v : R)
+
+def mL : R := 2 * u ^ 2 - 2 * r * u * v + 2 * v ^ 2
+def SL : R := u ^ 2 - 2 * r * u * v + 2 * v ^ 2
+def DL : R := v ^ 2 - u ^ 2
+
+include hr in
+theorem sqrt3_line_cells :
+    mL r u v - SL r u v = u ^ 2 ∧
+    mL r u v - SL r u v + DL u v = v ^ 2 ∧
+    mL r u v - DL u v = (-(r * u) + v) ^ 2 ∧
+    mL r u v + DL u v = (-u + r * v) ^ 2 ∧
+    mL r u v + SL r u v - DL u v = (2 * u - r * v) ^ 2 ∧
+    mL r u v + SL r u v = (r * u - 2 * v) ^ 2 := by
+  unfold mL SL DL
+  exact ⟨by ring, by ring, by linear_combination (-(u ^ 2)) * hr, by linear_combination (-(v ^ 2)) * hr,
+    by linear_combination (-(v ^ 2)) * hr, by linear_combination (-(u ^ 2)) * hr⟩
+
+theorem sqrt3_centre : mL r u v = 2 * (u ^ 2 - r * u * v + v ^ 2) := by unfold mL; ring
+
+theorem sqrt3_corner : mL r u v + SL r u v + DL u v = 2 * u ^ 2 - 4 * r * u * v + 5 * v ^ 2 := by
+  unfold mL SL DL; ring
+
+end Sqrt3
+
+/-! ## Lemma D (finite): every 3x3 minor of cell vectors is at most 4 in absolute value
+
+So three cell lines are concurrent over `F_p`, `p ≥ 5`, iff they are concurrent over `Q`. -/
+
+def cellVec : Fin 9 → Fin 3 → ℤ := fun c k =>
+  match k with
+  | 0 => 1
+  | 1 => (c.val / 3 : ℤ) - 1
+  | 2 => (c.val % 3 : ℤ) - 1
+
+/-- The 3x3 determinant of the cell vectors of `a, b, c`, written out. -/
+def minor3 (a b c : Fin 9) : ℤ :=
+  cellVec a 0 * (cellVec b 1 * cellVec c 2 - cellVec b 2 * cellVec c 1)
+  - cellVec a 1 * (cellVec b 0 * cellVec c 2 - cellVec b 2 * cellVec c 0)
+  + cellVec a 2 * (cellVec b 0 * cellVec c 1 - cellVec b 1 * cellVec c 0)
+
+theorem minors_small : ∀ a b c : Fin 9, -4 ≤ minor3 a b c ∧ minor3 a b c ≤ 4 := by
+  decide
+
+end MagicSquareCurves.FFCensus
