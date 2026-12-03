@@ -13,14 +13,22 @@ surface (four quadrics in `P^6`), `X~_hg` its minimal resolution. The known Brem
 
 ## Outcome
 
+> **Refereed 2026-12-03** ([`reviews/hourglass-product/REPORT.md`](../reviews/hourglass-product/REPORT.md)):
+> the geometric statements below are confirmed (with the corrections now applied in this file); the arithmetic
+> descent of the first version is **withdrawn**. Where this file and the review differ, the review governs. The
+> classification of low-genus curves continues in [`seven/hourglass/`](../seven/hourglass/REPORT.md).
+
 1. **Main result.** `X_hg` is dominated by a product of two curves of genus 9, by an explicit rational map of
-   degree 16; more precisely it is birational to a product-quotient surface `(H1 x H2)/G`, `|G| = 16`, `G`
-   acting faithfully on each factor. The curves come from two elliptic curves with `j = 0`,
-   `E1: v^2 = u^3 - 1` and `E2: v^2 = u(u^3 - 1)`: `H_i` is the pull-back under multiplication by 2 of the
-   double cover of `E_i` branched at its four 2-torsion points. Status: the map and all identities
-   `computer algebra / numerics only` (exact, rerunnable, and a `ring` identity proposed for Lean); the
-   quotient structure and its singularities `written proof, unrefereed`, cross-checked by both Chern numbers.
-   As far as we found (searches listed below) this structure is not in the literature.
+   degree 16; more precisely it is birational to a product-quotient surface `(H1 x H2)/G`,
+   `G ~ C4 x C2 x C2` of order 16 acting faithfully on each factor. The curves come from two elliptic curves with
+   `j = 0`, `E1: v^2 = u^3 - 1` and `E2: v^2 = u(u^3 - 1)` (both over `Q`, twists of each other by `-1`):
+   `H_i` is the pull-back under multiplication by 2 of the double cover of `E_i` branched at its four 2-torsion
+   points. The explicit group (sign changes of the roots and an order-4 element `tau`) and the invariant-field
+   proof are in the review. Status: `written proof, independently refereed` (geometric statement); the
+   identities are exact computer algebra and a `ring` identity proposed for Lean. Fields: the map to the
+   `(m:S:D)`-plane is over `K = Q(sqrt -3)`, the root map and the group action over `Q(i, sqrt -3)` (with the
+   bare root equations `Q(i, sqrt -3, sqrt 2)`), see the review §1 "Fields". As far as we found (searches listed
+   below) this structure is not in the literature.
 2. **Consequences, all for the one configuration that also sits under the nine-square surface and under the
    corner-released eight-square surface** (both map onto `X_hg` by forgetting cells):
    - every curve of geometric genus <= 1 on `X_hg` meets the branch locus of `H1 x H2 -> X_hg`, which is the
@@ -28,16 +36,20 @@ surface (four quadrics in `P^6`), `X~_hg` its minimal resolution. The known Brem
      unrefereed);
    - the known special curves are recovered structurally: the 8 rational curves over the centre line `m = 0`
      are the reduced special fibres of the two isotrivial fibrations; the curves over the lines `S = 0`,
-     `D = 0`, `S + D = 0` are images of graphs of isomorphisms `E1 -> E2`; Michaud-Rodgers' 32 conics over
-     `Q(sqrt 3)` are the 16 exceptional curves plus 16 images of genus-2 curves;
-   - `H^2_tr(X~_hg)` embeds in `H^1(H1) (x) H^1(H2)`. Exact point counts: the Kummer piece is a singular K3
-     with CM by `Q(sqrt -3)`; the other six K3 pieces are **not** singular K3 surfaces with CM of rank 2
-     (computer algebra / numerics only).
+     `D = 0`, `S + D = 0` are images of graphs of isomorphisms `E1 -> E2` **and of their translates** (16
+     rational components over each line; the six origin-preserving graphs give only half of them, review §2);
+     Michaud-Rodgers' 32 conics over `Q(sqrt 3)` are the 16 exceptional curves plus 16 images of curves lying
+     over four genus-2 curves in `E1 x E2`; their lifts to `H1 x H2` have genus 57 (review §2);
+   - `H^2_tr(X~_hg)` embeds in `H^1(H1) (x) H^1(H2)`. The Kummer piece is a singular K3 with CM by
+     `Q(sqrt -3)` (refereed); the other six K3 pieces have transcendental rank 3 (Picard number 19, from the
+     refereed six-line Picard numbers), not CM of rank 2.
 3. **Kummer structure (seed "modular interpretation").** Exactly two six-subsets of the grid lie on a smooth
    conic, `T0 = {(+-1,0),(0,+-1),(1,1),(-1,-1)}` on `i^2 - ij + j^2 = 1` and its mirror image; they are also the
    only six-subsets with no three collinear. So the only smooth six-square K3 (Auel-Singer orbit 3, "Bremner's
-   octic K3", rho = 20, 32 lines) is the Kummer surface of `Jac(C)`, `C ~ y^2 = z^6 - 1`, and
-   `Jac(C) ~ E1 x E2` with `E1`, `E2` Galois-conjugate over `Q(sqrt -3)`. Of the seven-square
+   octic K3", rho = 20, 32 lines) is geometrically the Kummer surface of `Jac(C)`, `C: y^2 = z^6 - 1`, and
+   `Jac(C)` is `(2,2)`-isogenous over `Q` to `E1 x E2` (geometrically not isomorphic to it; review §3). In the
+   rational branch coordinate the genus-2 curve is a quadratic twist of `C` by `c = 3(2 zeta - 1)` and its
+   Jacobian is `Q`-isogenous to `Res_{K/Q} E1^(c)` (review §3). Of the seven-square
    configurations containing a conic six-set (the hourglass, and the one releasing the centre and a corner),
    only the hourglass has its seventh line through three nodes of the six lines, which is what produces the
    product structure. (Exact enumeration + classical Kummer geometry.)
@@ -74,9 +86,12 @@ six tangent lines of a conic is the Kummer surface of `Jac(C)`, `C: y^2 = s(s-1)
 hexagon (stabiliser `D6`); in the coordinate `z = (s - zeta6)/(s - zeta6bar)` they are the sixth roots of
 unity, so `C ~ y^2 = z^6 - 1` and the centre line becomes `z1 + z2 = 0`, the graph of the involution `z -> -z`.
 The two lifts of that involution give `E1 = C/<(z,y)->(-z,y)>: v^2 = u^3 - 1` and
-`E2 = C/<(z,y)->(-z,-y)>: v^2 = u(u^3 - 1)`, both `j = 0` (Sage). Over `Q` the lift of the involution needs
-`sqrt(-27)` (`f(mu(s)) / f(s) = -27/64 (s - 1/2)^-6`), so `E1`, `E2` are conjugate over `Q(sqrt -3)` and
-`Jac(C) ~ Res_{Q(sqrt -3)/Q} E1`. Since the two conic six-sets are the only six-sets with no collinear triple,
+`E2 = C/<(z,y)->(-z,-y)>: v^2 = u(u^3 - 1)`, both `j = 0` (Sage). *Corrected after review:* `E1` and `E2`
+are both defined over `Q` and are twists of each other by `-1`; they are not Galois-conjugate. In the rational
+coordinate `s` the lift of the involution needs `sqrt(-27)` (`f(mu(s)) / f(s) = -27/64 (s - 1/2)^-6`) because
+`C_s` is the twist of `y^2 = z^6 - 1` by `c = 3(2 zeta - 1)`; its two elliptic quotients are `E1^(c)`, `E2^(c)`,
+which conjugation interchanges, and `Jac(C_s)` is `Q`-isogenous to `Res_{K/Q} E1^(c)` (review §3). Since the two
+conic six-sets are the only six-sets with no collinear triple,
 their K3 is the only smooth six-square K3, which Auel-Singer (Table 2, Remark 4.9) call orbit 3 = Bremner's
 octic K3 (rho = 20, 32 lines): our identification explains Bremner's 32 lines as the 16 nodes and 16 tropes of
 the Kummer configuration. Status: classical theory applied, `written proof, unrefereed`; the coordinates and
@@ -120,15 +135,16 @@ independently: on `E1 x {e2}` for three values of `e2` the odd part of the divis
 `E1[2]` (`exotic/scripts/product_check.sage`, output `exotic/data/product_check.out`). Status of everything in
 this paragraph: `computer algebra / numerics only` (exact) plus Riemann-Hurwitz (`written proof, unrefereed`).
 
-**Quotient structure** (`written proof, unrefereed`). The cover `H1 x H2 -> X_hg` is Galois with a group `G` of
-order 16 acting diagonally and faithfully on each factor: `G` is generated by the deck involution of the
-branched double covers, translations by `ker(E1 x E2 -> Jac C) ~ (Z/2)^2` and `-1`; an element acting trivially
-on `H1` would act trivially on `E1`, hence lie in the deck group of the double covers, which acts on `H1`
-non-trivially. `H_i / G = E_i / (E_i[2] x {+-1}) = P^1`, branched at the four (equianharmonic) 2-torsion images
-with cyclic inertia of order 4. Points with non-trivial stabiliser are the `16 x 16 = 256` pairs of
-ramification points: orbits with stabiliser of order 2 give nodes, of order 4 give `1/4(1,1)` points; matching
-with the 24 nodes of `X_hg` forces `256 = 24 * 8 + 16 * 4`, so `X' = (H1 x H2)/G` has 24 nodes and 16 points
-`1/4(1,1)`, and `X~_hg` is its resolution (each `1/4(1,1)` point resolved by a (-4)-curve). Check against the
+**Quotient structure** (`written proof, independently refereed` in the review's form). The cover
+`H1 x H2 -> X_hg` is Galois with group `G ~ C4 x C2 x C2` acting diagonally and faithfully on each factor. The
+review gives the explicit generators (the three simultaneous sign changes `e_lambda` of the roots `h_{1,lambda}`,
+`h_{2,lambda}`, and `tau: (v_i, h_{i,lambda}) -> (-v_i, i h_{i,lambda})` on both factors, `tau^2 = prod e_lambda`)
+and proves that the invariant field is that of `X_hg`; the description by translations and `-1` in the first
+version of this paragraph was a sketch and is superseded. `H_i / G = P^1` (the `u_i`-line), branched at the four
+(equianharmonic) branch values with cyclic inertia of order 4. Points with non-trivial stabiliser are the
+`16 x 16 = 256` pairs of ramification points: pairs with matching labels have scalar inertia of order 4,
+the others of order 2, so `X' = (H1 x H2)/G` has 24 nodes and 16 points `1/4(1,1)` (derived from the inertia
+in the review, not fitted), and `X~_hg` is its resolution (each `1/4(1,1)` point resolved by a (-4)-curve). Check against the
 known invariants of `X~_hg` (four quadrics in `P^6`, `K = O(1)`):
 `K^2 = 8 (g1-1)(g2-1)/|G| - 16 = 32 - 16 = 16` and
 `c2 = 256/16 + 24 (2 - 1/2) + 16 (2 - 1/4) = 16 + 36 + 28 = 80`, both as they must be. The 16 (-4)-curves are
@@ -151,14 +167,20 @@ preimages of 16 of the 32 lines of the Klein model over `Q*`, i.e. 16 of Michaud
   are the 8 rational curves over `m = 0` (degenerate). (ii) For the six isomorphisms `psi: E1 -> E2`,
   e.g. `psi(u,v) = (1/u, i v/u^2)`, `Phi(graph psi)` lies on `t0 + t2 = 0`, i.e. `S + D = 0`, and the other
   units give `S = 0` and `D = 0` (checked by hand from the formulas): degenerate lines with repeated entries.
-  (iii) The conic `Q*` is `z1 = z2`, whose preimage is the image of `C` itself; its lifts are Michaud-Rodgers'
-  32 conics.
+  *Corrected after review:* these origin-preserving graphs give 8 of the 16 rational components over each line;
+  the other 8 come from translated graphs (for `S + D = 0`: `b = (a-1)/(a+2)` besides `b = 1/a`, review §2).
+  (iii) The conic `Q*` is `T^2 - 4FJ = 4(a - b) prod_r (ab + rb + r^2) = 0` on `E1 x E2`: four genus-2 curves;
+  its 32 lifts are Michaud-Rodgers' conics (16 exceptional (-4)-curves, 16 images of genus-57 curves in
+  `H1 x H2`, review §2).
 - *Hodge structure.* `H^2_tr(X~_hg)` embeds into `H^1(H1) (x) H^1(H2)`; `Jac(H_i) ~ E_i x P_1 x P_w x P_w2 x P_0`
-  with four 2-dimensional Pryms (the branched intermediate covers `w^2 = (u - lambda) v`, `w^2 = v`, genus 3).
-- *Arithmetic.* `E1`, `E2` are conjugate over `Q(sqrt -3)` and `Phi^sigma = tau o Phi` with `tau` the board
-  transpose `S <-> D` (conjugation swaps the two coordinate rows of `M`). So the Q-structure is that of a Weil
-  restriction: rational hourglass points correspond to `Q(sqrt -3)`-points on twists of `H1`. Making this
-  descent exact is the first item of "Next".
+  with four 2-dimensional Pryms (the branched intermediate covers `w^2 = (u - lambda) v`, `w^2 = v`, genus 3;
+  on `E2` the factor `u` belongs in each branched function).
+- *Arithmetic: withdrawn.* The first version claimed that `E1`, `E2` are conjugate over `Q(sqrt -3)` and that
+  rational hourglass points correspond to `Q(sqrt -3)`-points on twists of `H1`. This is false as stated: the
+  two elliptic equations are over `Q` and are distinct twists over `K` (review §3 and "Defects" 2). Conjugating
+  `Phi` does transpose `S` and `D`, but that alone gives no such correspondence. No arithmetic conclusion of this
+  report depends on it; what the structure does give over number fields is in
+  [`seven/hourglass/REPORT.md`](../seven/hourglass/REPORT.md) §4.
 
 **Point counts** (`exotic/scripts/sextic_traces.py hourglass 110`, output
 `exotic/data/sextic_traces_hourglass.out`, exact integers, 17 s). `H^2_tr(X~_hg)` is the sum of the
@@ -168,10 +190,12 @@ one. With `A_T(p) = #Y_T(F_p) - p^2 - p - 1 = sum chi(prod l_c)`:
   transcendental trace at `p = 1 mod 3` (e.g. `A(13) = 30`, `A(37) = 174`): consistent with a singular K3 with
   CM by `Q(sqrt -3)`.
 - The six other pieces (all equal by the hexagon symmetry): `A_T(p) mod p != 0` at primes inert in
-  `Q(sqrt -3)` and at primes inert in `Q(i)` (e.g. `A(11) = 14`, `A(23) = 14`, `A(47) = -34`), and
-  `A_T(5) = 2` is not `+-` a square mod 5, so the transcendental part is neither CM of rank 2 by these fields
-  nor of symmetric-square type; most likely rank 4 (rho = 18). `computer algebra / numerics only`; the
-  Picard numbers are not proven here.
+  `Q(sqrt -3)` and at primes inert in `Q(i)` (e.g. `A(11) = 14`, `A(23) = 14`, `A(47) = -34`), so the
+  transcendental part is not CM of rank 2 by these fields. *Corrected after review:* the first version also
+  concluded "not of symmetric-square type, most likely rank 4" from `A_T(5) = 2`; that inference is withdrawn
+  (the prime 5 is too small to trust the reduction of the arrangement, and resolution terms were not
+  controlled). The pieces are `6h`/`6i` up to symmetry, with refereed Picard number 19, i.e. transcendental
+  rank 3 ([`reviews/picard-k3/REPORT.md`](../reviews/picard-k3/REPORT.md)).
 
 ## 3. The B3 / Deligne-Mostow claim
 
@@ -247,14 +271,11 @@ Proposed in `exotic/lean/HourglassProduct.lean.draft` (not compiled by this trac
    and four Pryms; decide which Pryms are isogenous/CM). Finite output either way; it would be the first
    classification on a seven-square surface and feeds the nine-square surface and one eight-square surface.
    Size: one agent, `complex`.
-2. **Exact descent for rational hourglasses.** Turn the Weil-restriction structure into an explicit statement:
-   a rational hourglass gives a squarefree twist class (expected: of `4(S^2+SD+D^2) - 3m^2`), a point of a
-   quadratic twist of `E1` over `Q(sqrt -3)` divisible by 2 there, and one norm-square condition. Then search
-   by twist class rather than by centre size: a regime disjoint from Buell's and Chaffin's searches. Needs the
-   constants `kappa_c`, the twisting cocycle and a control on the 16 preimages; then `ellrank` per twist.
-3. **Picard numbers of the six non-Kummer double planes** (van Luijk with two primes) and the Prym
-   decomposition of `Jac(H_i)`: confirms or refutes "rank 4" in section 2 and tells item 1 which
-   correspondences exist.
+2. **Exact descent for rational hourglasses** (the first version's Weil-restriction sketch is withdrawn, see
+   section 2). A correct descent must start from the review's fields (`Q(i, sqrt -3)` for the root map) and the
+   Galois action on the root ratios; see `seven/hourglass/REPORT.md` §4 for what holds unconditionally.
+3. **Prym decomposition of `Jac(H_i)`** (the six non-Kummer double planes have refereed Picard number 19):
+   tells item 1 which correspondences exist.
 4. **Same method elsewhere.** The structure came from a cell line through three nodes of a conic six-set; no
    other seven-square configuration has one, but other six-sets give double planes with Shioda-Inose
    structures (rho >= 19 per Auel-Singer's Table 2). Checking which seventh lines pull back to unions of

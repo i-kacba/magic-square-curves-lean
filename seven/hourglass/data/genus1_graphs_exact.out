@@ -1,0 +1,7 @@
+Moebius bijections onto B2 with no matching pair: 6
+mu: (1, -1/2 + sqrt(3)*I/2, (-1/2 + sqrt(3)*I/2)**2, 0)  lies on: ['Q_B']
+mu: (1, (-1/2 + sqrt(3)*I/2)**2, 0, -1/2 + sqrt(3)*I/2)  lies on: ['Q_C']
+mu: (-1/2 + sqrt(3)*I/2, 0, (-1/2 + sqrt(3)*I/2)**2, 1)  lies on: ['Q_C']
+mu: (-1/2 + sqrt(3)*I/2, (-1/2 + sqrt(3)*I/2)**2, 1, 0)  lies on: ['Q_A']
+mu: ((-1/2 + sqrt(3)*I/2)**2, 0, 1, -1/2 + sqrt(3)*I/2)  lies on: ['Q_B']
+mu: ((-1/2 + sqrt(3)*I/2)**2, -1/2 + sqrt(3)*I/2, 0, 1)  lies on: ['Q_A']
