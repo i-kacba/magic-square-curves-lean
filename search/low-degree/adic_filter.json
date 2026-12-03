@@ -1,0 +1,242 @@
+[
+ {
+  "kind": "line",
+  "curve": "1*m + -3*S + -1*D = 0",
+  "F": "-D - 3*S + m",
+  "F(1,0,0)": 1,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "line",
+  "curve": "1*m + -2*S + -1*D = 0",
+  "F": "-D - 2*S + m",
+  "F(1,0,0)": 1,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "line",
+  "curve": "2*m + -1*S + -1*D = 0",
+  "F": "-D - S + 2*m",
+  "F(1,0,0)": 2,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "line",
+  "curve": "2*m + -1*S + 0*D = 0",
+  "F": "-S + 2*m",
+  "F(1,0,0)": 2,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "line",
+  "curve": "3*m + -1*S + -1*D = 0",
+  "F": "-D - S + 3*m",
+  "F(1,0,0)": 3,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": true,
+  "3-adic_note": "Hensel lift from (0, 1) mod 19683"
+ },
+ {
+  "kind": "conic",
+  "curve": "-D**2 - S**2 + m**2 = 0",
+  "F": "-D**2 - S**2 + m**2",
+  "F(1,0,0)": 1,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "D**2 - S**2 + m**2 = 0",
+  "F": "D**2 - S**2 + m**2",
+  "F(1,0,0)": 1,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "2*D**2 - 2*D*S - 2*S*m + 2*m**2 = 0",
+  "F": "D**2 - D*S - S*m + m**2",
+  "F(1,0,0)": 1,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "-D**2 + S**2 - 2*S*m + 2*m**2 = 0",
+  "F": "-D**2 + S**2 - 2*S*m + 2*m**2",
+  "F(1,0,0)": 2,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0",
+  "F": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2",
+  "F(1,0,0)": 3,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "4*D*S - 4*D*m + 4*S**2 - 8*S*m + 5*m**2 = 0",
+  "F": "4*D*S - 4*D*m + 4*S**2 - 8*S*m + 5*m**2",
+  "F(1,0,0)": 5,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "4*D*S - 4*D*m - 4*S*m + 5*m**2 = 0",
+  "F": "4*D*S - 4*D*m - 4*S*m + 5*m**2",
+  "F(1,0,0)": 5,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "-9*D**2 + 14*D*S - 2*D*m - 9*S**2 - 2*S*m + 7*m**2 = 0",
+  "F": "-9*D**2 + 14*D*S - 2*D*m - 9*S**2 - 2*S*m + 7*m**2",
+  "F(1,0,0)": 7,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "-9*D**2 - 16*S**2 - 8*S*m + 8*m**2 = 0",
+  "F": "-9*D**2 - 16*S**2 - 8*S*m + 8*m**2",
+  "F(1,0,0)": 8,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 16",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "16*D**2 - 8*D*S - 8*S**2 + 9*m**2 = 0",
+  "F": "16*D**2 - 8*D*S - 8*S**2 + 9*m**2",
+  "F(1,0,0)": 9,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 27"
+ },
+ {
+  "kind": "conic",
+  "curve": "4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2 = 0",
+  "F": "4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2",
+  "F(1,0,0)": 12,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 8",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "-25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2 = 0",
+  "F": "-25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2",
+  "F(1,0,0)": 15,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "-D**2 + 16*D*S - 32*D*m - 64*S**2 - 32*S*m + 32*m**2 = 0",
+  "F": "-D**2 + 16*D*S - 32*D*m - 64*S**2 - 32*S*m + 32*m**2",
+  "F(1,0,0)": 32,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 64",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "-81*D**2 - 144*D*S - 64*S**2 - 32*S*m + 32*m**2 = 0",
+  "F": "-81*D**2 - 144*D*S - 64*S**2 - 32*S*m + 32*m**2",
+  "F(1,0,0)": 32,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 64",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "24*D*S - 96*D*m + 25*S**2 - 104*S*m + 160*m**2 = 0",
+  "F": "24*D*S - 96*D*m + 25*S**2 - 104*S*m + 160*m**2",
+  "F(1,0,0)": 160,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 64",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "-289*D**2 - 256*D*S - 16*D*m - 256*S**2 - 32*S*m + 224*m**2 = 0",
+  "F": "-289*D**2 - 256*D*S - 16*D*m - 256*S**2 - 32*S*m + 224*m**2",
+  "F(1,0,0)": 224,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 64",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "conic",
+  "curve": "49*D**2 + 226*D*S - 450*D*m + 49*S**2 - 450*S*m + 657*m**2 = 0",
+  "F": "49*D**2 + 226*D*S - 450*D*m + 49*S**2 - 450*S*m + 657*m**2",
+  "F(1,0,0)": 657,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 27"
+ },
+ {
+  "kind": "quartic",
+  "curve": "Phi",
+  "F": "D**4 + 14*D**2*S**2 - 8*D**2*S*m - 2*D**2*m**2 + S**4 - 8*S**3*m + 2*S**2*m**2 + 8*S*m**3 + m**4",
+  "F(1,0,0)": 1,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ },
+ {
+  "kind": "quintic",
+  "curve": "marks 7d quintic",
+  "F": "4*D**4*S + 5*D**4*m - 4*D**2*S**3 - 10*D**2*S**2*m - 8*D**2*S*m**2 - 2*D**2*m**3 + S**4*m + 4*S**3*m**2 + 6*S**2*m**3 + 4*S*m**4 + m**5",
+  "F(1,0,0)": 1,
+  "2-adic": false,
+  "2-adic_note": "no solution mod 4",
+  "3-adic": false,
+  "3-adic_note": "no solution mod 9"
+ }
+]

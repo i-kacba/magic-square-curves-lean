@@ -13,23 +13,30 @@ on `7b`, the hourglass is `7f`). Status labels as in the repository README.
    `{-2, ..., 4}` (`ARRANGEMENT-CLASSES.md`). *Lemma T*: two cell lines tangent to a conic `M` have
    constant `2 l_c^T adj(M) l_c'`. Together they account for **every** obstruction found:
    - all 65 line records (Lemma F);
-   - all 38 rational conic records (Lemma T);
+   - all 38 rational conic records (Lemma T gives a non-trivial constant on every one, and the full
+     constant group on 35 of them, 36 together with Lemma F; on the two circle records `m^2 = S^2 + D^2`
+     dropping `{(0,0), (1,0)}` and `{(0,0)}` the missing relation is the product of the four corner
+     cells, `(m+S+D)(m-S-D)(m+S-D)(m-S+D) = (-2SD)(2SD)` on the circle, of class `-1`; referee's
+     observation);
    - the quartic `Phi`;
    - the quotients track's quartic and quintic (Lemma F at their crossing places).
    *Lemma P* bounds the primes in a constant by the degree. That all constants lie in `<-1, 2, 3>` is now
    a theorem in every degree for negative curves: Theorem F of `exotic/second/REPORT.md`, unrefereed, with
    `<-1, 2>` on `7a` and `<-1, 3>` on `7f`, which the census agrees with. The lemmas here say which value
    occurs on a given curve. **Every non-trivial class of `<-1, 2, 3>` is a 2-adic non-square, so every
-   obstruction found by any track is 2-adic**: the lifted curve has no 2-adic
-   point off the degenerate locus. It is also real for negative classes and 3-adic for all but `-2`.
-   Status: written proofs, unrefereed; checks are computer algebra.
+   obstruction found by any track is 2-adic**: the raw lift has no 2-adic point over a **smooth** point of
+   the plane curve at which all kept entries are non-zero (any valuations), and the normalised lift has no
+   2-adic point at all. Over singular plane points the raw lift can have rational points even with a
+   non-square constant (referee's example). It is also real for negative classes and 3-adic for all but
+   `-2`.
+   Status: written proofs, independently refereed (`reviews/low-degree-part2/REPORT.md`); checks are computer algebra.
 2. **Theorem P (patterns, no degree bound).** For seven or eight cells, let `C` be a rational curve over
    `Q` with a lift of genus at most one and at most two odd places that are not Q-rational places over
    crossing points. If its forced classes are trivial, then all its crossing odd places lie on one of the
    four lines `S = 0`, `D = 0`, `S = D`, `S = -D`. Every other such pattern is inconsistent or has a
    non-trivial forced class. **Answer to (c): there is no pattern off these four lines with trivial
    classes.** The survivors are listed in `PATTERNS.md`. Status: exhaustive enumeration (`patterns.py`)
-   plus written proof, unrefereed.
+   plus written proof, independently refereed (`reviews/low-degree-part2/REPORT.md`), scope as stated in section 3.
 3. **Reducible images (task 3).** Every irreducible curve on `X_A` lies over an irreducible plane curve
    or is an exceptional curve over a node. So line pairs, double lines and unions of lines and conics add
    nothing. Lifts of the cell lines of `A` itself have genus at most one in 29 cases, all degenerate.
@@ -55,7 +62,11 @@ on `7b`, the hourglass is `7f`). Status labels as in the repository README.
      (whose image is a cubic, not a sextic), there is one mod-7 solution, on `7d`. It does not lift to
      `Z_7`, and the same basis has no solution mod 11 or 13. This is evidence, not proof.
    - Case S2 (`2+2+2+1`) is open.
-6. **Corrections after review of part 1**, applied to `REPORT.md` and `SQUARE-CLASSES.md`:
+6. **Corrections after review of part 1**, applied to `REPORT.md` and `SQUARE-CLASSES.md`, and confirmed by
+   the referee of this part (`reviews/low-degree-part2/REPORT.md`). That referee also checked the stronger
+   summary of Theorem K by the conjugate-intersection test: a quadratic-field conic meets its conjugate in
+   at most four rational points, and none of the nine non-degenerate such points gives the required
+   squares over `Q`.
    - C2(b) is now stated on the smooth locus where all kept entries are non-zero;
    - the quadratic-conic field caveat is stated (32 raw pairs, 2 joint orbits, with trivial relative
      classes);
@@ -198,7 +209,9 @@ have the same `O`.
 
 `patterns.py` enumerates every pattern with `B <= 4` for each of the eleven configurations. For each it
 decides whether the forced classes are consistent (they extend to a homomorphism on `N`) and whether
-they are all trivial. Results (`PATTERNS.md`; counts of patterns, survivors up to the stabiliser):
+they are all trivial. Results (`PATTERNS.md`). The table counts **raw patterns**. "Survive" includes the
+patterns with no forced class at all (zero forced rank: those without a rational crossing odd place; for
+`7b`, 32 of the 181). `PATTERNS.md` lists the survivors of positive forced rank up to the stabiliser.
 
 | configuration | crossing places only: patterns / inconsistent / forced non-trivial / survive | at most two free places: patterns / survive |
 |---|---|---|
@@ -227,19 +240,24 @@ obstruction is 2-adic (Proposition L), or the pattern is inconsistent and no cur
 number: at most four places, each with a crossing point (20) and an odd set, or free. `patterns.py`
 enumerates them exhaustively, with the parity condition that every cell is odd at a number of places of
 the same parity as `deg C`. For each it solves the forced-class system over `F_2`. Every survivor has its
-crossing places on one coincidence line. *Status: computer algebra (exact, exhaustive) plus written
-proof, unrefereed.* The count excludes patterns with three or four free places, where at most one
-crossing place forces anything.
+crossing places on one coincidence line. *Status: written proof, independently refereed
+(`reviews/low-degree-part2/REPORT.md`), with an exact enumeration reproduced by the referee.* The scope
+is exactly as stated: Q-rational odd places of the normalisation over crossing points. Even contacts at
+other crossing points, and irrational places over rational crossings (which count as free), are not
+restricted. `B = 0` satisfies the theorem vacuously. Patterns with three or four free places are not
+covered, although one crossing place can still force a class there (referee's example on `7a`: one
+centre-odd place over `(0:0:1)`, one free centre-odd place and two free places odd only for `(-1,1)`;
+the relation `{(0,-1), (0,1)}` avoids the crossing and is forced to `-1`).
 
 Remarks.
-1. The survivors are the patterns of the degenerate lines `S = 0`, `D = 0`, `S = +-D` and their
-   sub-patterns. On a coincidence line `l_c = l_c'`, the cells pair off as equal, and the values at its
-   crossing points make every relation avoiding a point trivial. **The guidance for the searches is
-   therefore:** a rational curve with trivial square classes and at least two rational odd places over
-   crossing points must meet the arrangement at crossing points of one coincidence line only (two or
-   three of the three crossing points of `S = 0`, `D = 0`, `S = D` or `S = -D`). Its other odd places must
-   be free: over points of a single cell line, or irrational. Everything else is excluded in every
-   degree. Of the surviving orbits with at least two crossing points, 270 use `D = 0`, 144 use `S = 0`,
+1. The survivors are necessary conditions, not realised patterns. Most are patterns of the degenerate
+   lines `S = 0`, `D = 0`, `S = +-D` or sub-patterns of them; some repeat a crossing over different places
+   and cannot be patterns of the lines themselves. On a coincidence line `l_c = l_c'`, the cells pair off
+   as equal, and the values at its crossing points make every relation avoiding a point trivial. **The
+   guidance for the searches is therefore:** in a rational curve with trivial square classes and at most
+   two free odd places, the Q-rational odd places of the normalisation that lie over crossing points all lie
+   over crossing points of one of `S = 0`, `D = 0`, `S = D`, `S = -D`. Even contacts at other crossings,
+   irrational odd places, and curves with `B = 0` are not restricted by this. Of the surviving orbits with at least two crossing points, 270 use `D = 0`, 144 use `S = 0`,
    17 `S = D` and 1 `S = -D` (counts summed over the three enumeration modes, which overlap;
    `PATTERNS.md`).
 2. Test cases. Every non-degenerate line of Theorem L has at least two crossing places off a coincidence
@@ -250,11 +268,11 @@ Remarks.
 3. Genus-one curves with `B = 0` have no odd places. Lemma F still applies at their rational places over
    crossing points, for example the cusps of `Phi`.
 4. **The answer to question (c) is: no.** There is no pattern with at least two crossing places not
-   on one of the four lines `S = 0`, `D = 0`, `S = +-D` whose forced classes are trivial. The surviving patterns (`PATTERNS.md`) are all of
-   the coincidence-line type. Classes are not forced at free places, so curves whose odd places are mostly
-   free (such as tangent conics) are governed by other constants (Lemma T for conics). For them no
-   pattern-level statement can exist: on six-cell surfaces the same shapes come in families with varying
-   constants.
+   on one of the four lines `S = 0`, `D = 0`, `S = +-D` whose forced classes are trivial (within the scope
+   above). Free places carry no forced class. Curves whose odd places are mostly free (such as tangent
+   conics) are therefore governed by constants at their even places: Lemma T for conics, and Lemma T' of
+   `PART3.md` in general. For them no purely combinatorial statement can exist: on six-cell surfaces the
+   same shapes come in families with varying constants.
 
 ## 4. Reducible plane images, singular conics and curves in the branch locus (task 3)
 
@@ -282,9 +300,10 @@ image of an irreducible curve), and `Y` lies in `pi^{-1}(C)`, a curve with finit
 Being irreducible of dimension one, it is one of them. QED. *Status: written proof, unrefereed.*
 
 *Lifts of the cell lines of `A`* (`cell_line_lifts.py`). For `c` in `A`, the preimage of `l_c = 0`
-lies in `{x_c = 0}`. Over it, the other cells of `A` give a `(Z/2)^(k-2)`-cover of the line branched at
-the `B'` distinct points where the other cell lines of `A` meet `l_c`. By Lemma L1 its genus is
-`1 + 2^(B'-3)(B'-4)`. Genus at most one occurs for 29 of the 80 pairs (configuration, cell of `A`) with
+lies in `{x_c = 0}`. Over it, the reduced generic preimage has total degree `2^(k-2)` over the line,
+with the sign group acting. It is branched at the `B'` distinct points where the other cell lines of `A`
+meet `l_c`, and each geometric component has degree `2^(B'-1)` over the line (geometric rank `B' - 1`).
+By Lemma L1 every component has genus `1 + 2^(B'-3)(B'-4)`. Genus at most one occurs for 29 of the 80 pairs (configuration, cell of `A`) with
 seven or eight cells. Genus 0 occurs on `7a` and `7f` (the centre line, `B' = 3`) and `7c` (cell
 `(1,1)`). The relation constants are `-1` or `2` throughout. All these curves are degenerate (a zero
 entry). The genus-one curves over the centre line `m = 0` of `9a` (Auel-Singer's sixteen) are the
@@ -298,7 +317,9 @@ and rational conics give `K = Q(sqrt G)` for the group `G` of relation constants
 quadratic-field conics of `REPORT.md` 4.2 with trivial relative classes give `K` = the conic's field. For
 genus one, the components are unramified covers of the quotient `Y' : z^2 = prod_{c in n} l_c` (`n` a
 product of cells whose odd support is all four branch places). So their Jacobian is isogenous over `K` to
-`E = Jac(Y')`, which is defined over `Q`, and `rank E(K) = sum_{delta in G} rank E^(delta)(Q)`.
+`E = Jac(Y')`, which is defined over `Q`, and `rank E(K) = sum_{delta in G} rank E^(delta)(Q)`. This
+applies to the rationally parametrised lines and conics over `Q`. It does not apply to the quadratic-field
+conics: the `7b` one has a non-rational `j`.
 
 Two kinds of family are distinguished.
 - **Rational boards with entries square in `K`.** These are boards with rational entries, nine distinct
@@ -388,7 +409,8 @@ and the cells are not concurrent. If the `s_i` were dependent, the three squares
 them. (d) is counting. QED. *Status: written proof, unrefereed.*
 
 So case S3 is a finite, explicit problem: for each configuration `A` and each non-concurrent triple
-`c1, c2, c3` in `A` (32 per configuration, 256 in all), find the smooth plane cubics totally tangent to
+`c1, c2, c3` in `A` (253 in all: 30, 31, 31, 32, 32, 32, 32, 33 for `7a`..`7h`, per the referee), find the
+smooth plane cubics totally tangent to
 four given diagonal conics. The problem is overdetermined by three (nine parameters against twelve
 conditions), so solutions are rigid and should be rare.
 
@@ -398,8 +420,12 @@ a fixed lift. The scan runs through all `(G, L)` over `F_p` and tests the other 
 exactly (square test of binary sextics). It keeps the smooth cubics: those with no rational singular
 point and a point count in the Hasse interval, which excludes the reducible ones. A positive control
 (a random smooth cubic with two totally tangent diagonal conics, rediscovered by the scan) passes.
-Results at `p = 7` (`sextic_s3_scan_p7.json`): 253 of the 256 (configuration, basis) pairs have good
-reduction at 7 and were scanned completely. Smooth solutions occur for 10 bases. In all but one case
+Results at `p = 7` (`sextic_s3_scan_p7.json`): all 253 (configuration, basis) pairs were scanned
+completely. A characteristic-zero S3 solution is caught by this sieve at a degree-one prime only when the
+split cubic model has good reduction there and the squaring map stays birational onto a sextic. A
+non-invariant cubic can specialise to a sign-invariant one, and the diagonal rescaling to split
+coordinates can need an extension of the residue field. The same qualifications apply to the negative
+scans at 11 and 13. Smooth solutions occur for 10 bases. In all but one case
 every solution cubic is invariant under a sign change `x -> -x`, `y -> -y` or `z -> -z`. Then
 `(x:y:z) -> (x^2:y^2:z^2)` is 2:1 on it and the image is a cubic, not a sextic, so these are not genus-one
 sextics. **The one exception is on `7d`** (basis `(0,1), (1,0), (1,1)` and its mirror image under the
@@ -450,13 +476,14 @@ plane, and is not done here.
 
 Ordered by expected value.
 
-1. **Search where Theorem P points.** Rational curves with trivial classes and two or more rational odd
-   places over crossing points must meet the arrangement only at crossing points of `S = 0`, `D = 0` or
-   `S = +-D`, with all other odd places free. The branch-census and ff-census tracks can restrict their
-   degree 3-5 patterns accordingly. Every other pattern with at most two free places is excluded in all
-   degrees.
-2. **Patterns with three or four free places.** Lemma F forces nothing there. The analogue of Lemma T
-   for curves of higher degree (constants of pairs of totally tangent cells) is the missing tool.
+1. **Search where Theorem P points.** In a rational curve with trivial classes and at most two free odd
+   places, the Q-rational odd places of the normalisation over crossing points lie over crossing points of
+   one of `S = 0`, `D = 0`, `S = +-D`. Even contacts elsewhere, irrational odd places and `B = 0` are not
+   restricted. The branch-census and ff-census tracks can restrict their rational-curve patterns
+   accordingly (a necessary condition). This is done in `PART3.md`.
+2. **Patterns with three or four free places.** Lemma F can still force a class through a single
+   crossing place, but most constants are not combinatorial. The analogue of Lemma T at tangency places
+   is Lemma T' of `PART3.md`.
 3. **Case S2 of the sextics** (`2+2+2+1`), and an exact (Groebner) confirmation of the S3 scan.
 4. **Curves outside Theorem F.** Lifts of genus at most one with `Y^2 >= 0` are singular, and
    Lemmas F and T still apply to them. The one census example is a genus-one conic lift on `7h`. The next

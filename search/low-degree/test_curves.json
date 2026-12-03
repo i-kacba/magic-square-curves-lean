@@ -1,0 +1,2810 @@
+[
+ {
+  "curve": "marks 7d quintic",
+  "equation": "m^5 + 4*m^4*S + 6*m^3*S^2 + 4*m^2*S^3 + m*S^4 - 2*m^3*D^2 - 8*m^2*S*D^2 - 10*m*S^2*D^2 - 4*S^3*D^2 + 5*m*D^4 + 4*S*D^4",
+  "cells": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "factorisation_over_Q": "m^5 + 4*m^4*S + 6*m^3*S^2 + 4*m^2*S^3 + m*S^4 - 2*m^3*D^2 - 8*m^2*S*D^2 - 10*m*S^2*D^2 - 4*S^3*D^2 + 5*m*D^4 + 4*S*D^4",
+  "geometric_genus": 0,
+  "B": 4,
+  "odd_places": [
+   {
+    "degree": 1,
+    "odd_cells_vs_c0": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "image": [
+     "0",
+     "1",
+     "0"
+    ],
+    "crossing_point": true,
+    "coincidence_lines": [
+     "D=0"
+    ]
+   },
+   {
+    "degree": 1,
+    "odd_cells_vs_c0": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "image": [
+     "0",
+     "0",
+     "1"
+    ],
+    "crossing_point": true,
+    "coincidence_lines": [
+     "S=0"
+    ]
+   },
+   {
+    "degree": 1,
+    "odd_cells_vs_c0": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "image": [
+     "0",
+     "1",
+     "1"
+    ],
+    "crossing_point": true,
+    "coincidence_lines": [
+     "S=D"
+    ]
+   },
+   {
+    "degree": 1,
+    "odd_cells_vs_c0": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "image": [
+     "0",
+     "1",
+     "-1"
+    ],
+    "crossing_point": true,
+    "coincidence_lines": [
+     "S=-D"
+    ]
+   }
+  ],
+  "relations": [
+   {
+    "cells": [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": -1
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": -1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": -1
+   },
+   {
+    "cells": [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": -1
+   }
+  ],
+  "kappa_classes": [
+   -1,
+   1
+  ],
+  "trivial": false,
+  "config": "7d"
+ },
+ {
+  "curve": "marks 7g quartic",
+  "equation": "m^4 - 8*m^3*S + 2*m^2*S^2 + 8*m*S^3 + S^4 - 2*m^2*D^2 + 8*m*S*D^2 + 14*S^2*D^2 + D^4",
+  "cells": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "factorisation_over_Q": "m^4 - 8*m^3*S + 2*m^2*S^2 + 8*m*S^3 + S^4 - 2*m^2*D^2 + 8*m*S*D^2 + 14*S^2*D^2 + D^4",
+  "geometric_genus": 1,
+  "B": 0,
+  "odd_places": [],
+  "relations": [
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    "kappa": 6
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": 3
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 2
+   },
+   {
+    "cells": [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": 2
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 3
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 2
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 6
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 3
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 3
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 6
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 2
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 6
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   }
+  ],
+  "kappa_classes": [
+   1,
+   2,
+   3,
+   6
+  ],
+  "trivial": false,
+  "config": "7g"
+ },
+ {
+  "curve": "Phi (search-lowdeg Theorem Q), S -> -S",
+  "equation": "m^4 - 8*m^3*S + 2*m^2*S^2 + 8*m*S^3 + S^4 - 2*m^2*D^2 + 8*m*S*D^2 + 14*S^2*D^2 + D^4",
+  "cells": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "factorisation_over_Q": "m^4 - 8*m^3*S + 2*m^2*S^2 + 8*m*S^3 + S^4 - 2*m^2*D^2 + 8*m*S*D^2 + 14*S^2*D^2 + D^4",
+  "geometric_genus": 1,
+  "B": 0,
+  "odd_places": [],
+  "relations": [
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    "kappa": 6
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": 3
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 2
+   },
+   {
+    "cells": [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    "kappa": 2
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 3
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 2
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 6
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 3
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 3
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 6
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 2
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 6
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": 1
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   },
+   {
+    "cells": [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    "kappa": "not a relation (2-torsion half-divisor)"
+   }
+  ],
+  "kappa_classes": [
+   1,
+   2,
+   3,
+   6
+  ],
+  "trivial": false,
+  "config": "7g"
+ }
+]
