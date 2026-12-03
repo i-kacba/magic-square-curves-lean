@@ -1,0 +1,24 @@
+import Mathlib
+
+namespace CarlsonSecondReview
+
+/-- Polynomial form of the cancellation in the numerator on the incidence variety.
+    The vector paired with (m,s,d) on the right is the cross product of the
+    two pencil gradients, in dual coordinates (z,p,q). -/
+theorem incidence_numerator {R : Type*} [CommRing R] (m s d z p q : R)
+    (incident : m*z + s*p + d*q = 0) :
+    3 * (m^2*z^4 - s^2*p^4 - d^2*q^4 - 3*(s^2+d^2)*p^2*q^2
+      - 4*s*d*p*q*(p^2+q^2) + 3*m^2*p^2*q^2)
+    = m * (m*(3*p^2-z^2)*(3*q^2-z^2)
+      + 2*s*z*p*(3*q^2-z^2) + 2*d*z*q*(3*p^2-z^2)) := by
+  linear_combination
+    (2*m*z^3 + 3*m*z*(p^2+q^2) - 6*(s*p*q^2+d*q*p^2)
+      - 3*(p^2+q^2)*(s*p+d*q)) * incident
+
+/-- A common factor in two polynomials contributes its square to their Wronskian.
+    The variables with suffix 1 represent first derivatives in an affine chart. -/
+theorem common_factor {R : Type*} [CommRing R] (l l1 f f1 g g1 : R) :
+    (l*f)*(l1*g + l*g1) - (l*g)*(l1*f + l*f1) = l^2*(f*g1 - g*f1) := by
+  ring
+
+end CarlsonSecondReview

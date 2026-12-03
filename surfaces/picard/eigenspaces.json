@@ -1,0 +1,14011 @@
+{
+ "7a": {
+  "cells": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   8
+  ],
+  "triple_points": 5,
+  "euler_number": 80,
+  "b2": 78,
+  "p_g": 7,
+  "h11": 64,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 6,
+     "triples_inside": 0,
+     "triples_disjoint": 5,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      0,
+      2
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "II"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    }
+   ]
+  }
+ },
+ "7b": {
+  "cells": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 4,
+  "euler_number": 80,
+  "b2": 78,
+  "p_g": 7,
+  "h11": 64,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 5,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIII"
+    }
+   ]
+  }
+ },
+ "7c": {
+  "cells": [
+   0,
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 4,
+  "euler_number": 80,
+  "b2": 78,
+  "p_g": 7,
+  "h11": 64,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 5,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      0,
+      2
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    }
+   ]
+  }
+ },
+ "7d": {
+  "cells": [
+   1,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 3,
+  "euler_number": 80,
+  "b2": 78,
+  "p_g": 7,
+  "h11": 64,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      1,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIII"
+    }
+   ]
+  }
+ },
+ "7e": {
+  "cells": [
+   1,
+   2,
+   3,
+   4,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 3,
+  "euler_number": 80,
+  "b2": 78,
+  "p_g": 7,
+  "h11": 64,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      1,
+      2
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    }
+   ]
+  }
+ },
+ "7f": {
+  "cells": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "triple_points": 3,
+  "euler_number": 80,
+  "b2": 78,
+  "p_g": 7,
+  "h11": 64,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      1,
+      2
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 6,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": "III"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    }
+   ]
+  }
+ },
+ "7g": {
+  "cells": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 3,
+  "euler_number": 80,
+  "b2": 78,
+  "p_g": 7,
+  "h11": 64,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      0,
+      2
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "II"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    }
+   ]
+  }
+ },
+ "7h": {
+  "cells": [
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 2,
+  "euler_number": 80,
+  "b2": 78,
+  "p_g": 7,
+  "h11": 64,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      1,
+      2
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 6,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": "III"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    }
+   ]
+  }
+ },
+ "8a": {
+  "cells": [
+   0,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 6,
+  "euler_number": 256,
+  "b2": 254,
+  "p_g": 31,
+  "h11": 192,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 7,
+     "triples_inside": 0,
+     "triples_disjoint": 6,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      0,
+      2
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "II"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIII"
+    }
+   ],
+   "|T|=8": [
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 9,
+     "triples_inside": 6,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ]
+  }
+ },
+ "8b": {
+  "cells": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 5,
+  "euler_number": 256,
+  "b2": 254,
+  "p_g": 31,
+  "h11": 192,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 6,
+     "triples_inside": 0,
+     "triples_disjoint": 5,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      1,
+      2
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 6,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": "III"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIII"
+    }
+   ],
+   "|T|=8": [
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 10,
+     "triples_inside": 5,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ]
+  }
+ },
+ "8c": {
+  "cells": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 4,
+  "euler_number": 256,
+  "b2": 254,
+  "p_g": 31,
+  "h11": 192,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 5,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      0,
+      1
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "II"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 6,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": "III"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "II"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 6,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": "III"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    }
+   ],
+   "|T|=8": [
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 11,
+     "triples_inside": 4,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ]
+  }
+ },
+ "9a": {
+  "cells": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8
+  ],
+  "triple_points": 8,
+  "euler_number": 768,
+  "b2": 766,
+  "p_g": 111,
+  "h11": 544,
+  "eigenspaces": {
+   "|T|=0": [
+    {
+     "T": [],
+     "dim": 9,
+     "triples_inside": 0,
+     "triples_disjoint": 8,
+     "K3_label": null
+    }
+   ],
+   "|T|=2": [
+    {
+     "T": [
+      0,
+      1
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 0,
+     "triples_disjoint": 5,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5
+     ],
+     "dim": 5,
+     "triples_inside": 0,
+     "triples_disjoint": 5,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    },
+    {
+     "T": [
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 3,
+     "K3_label": null
+    },
+    {
+     "T": [
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 0,
+     "triples_disjoint": 4,
+     "K3_label": null
+    }
+   ],
+   "|T|=4": [
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      4
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      4,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      4,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      6,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      3,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      4,
+      7,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      5,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      3,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      4,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      5,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 0,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      7
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      6,
+      8
+     ],
+     "dim": 0,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      4,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 2,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 0,
+     "triples_disjoint": 2,
+     "K3_label": null
+    },
+    {
+     "T": [
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    },
+    {
+     "T": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 1,
+     "triples_inside": 1,
+     "triples_disjoint": 1,
+     "K3_label": null
+    }
+   ],
+   "|T|=6": [
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "dim": 5,
+     "triples_inside": 2,
+     "triples_disjoint": 1,
+     "K3_label": "XIII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      7
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 2,
+     "triples_disjoint": 1,
+     "K3_label": "II"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 2,
+     "triples_disjoint": 1,
+     "K3_label": "XIII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 7,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": "III"
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      0,
+      1,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      0,
+      1,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      1,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 2,
+     "triples_disjoint": 1,
+     "K3_label": "II"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      0,
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "VI"
+    },
+    {
+     "T": [
+      0,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XII"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      0,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    },
+    {
+     "T": [
+      0,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      0,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "V"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7
+     ],
+     "dim": 7,
+     "triples_inside": 0,
+     "triples_disjoint": 1,
+     "K3_label": "III"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "IX"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 2,
+     "triples_disjoint": 1,
+     "K3_label": "XIII"
+    },
+    {
+     "T": [
+      1,
+      2,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "I"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XIV"
+    },
+    {
+     "T": [
+      1,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 1,
+     "triples_disjoint": 0,
+     "K3_label": "XVI"
+    },
+    {
+     "T": [
+      1,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "XI"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "VIII"
+    },
+    {
+     "T": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "X"
+    },
+    {
+     "T": [
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 4,
+     "triples_inside": 2,
+     "triples_disjoint": 0,
+     "K3_label": "XV"
+    },
+    {
+     "T": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 3,
+     "triples_inside": 3,
+     "triples_disjoint": 0,
+     "K3_label": "IV"
+    },
+    {
+     "T": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 5,
+     "triples_inside": 2,
+     "triples_disjoint": 1,
+     "K3_label": "XIII"
+    }
+   ],
+   "|T|=8": [
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "dim": 10,
+     "triples_inside": 5,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "dim": 9,
+     "triples_inside": 6,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      7,
+      8
+     ],
+     "dim": 10,
+     "triples_inside": 5,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8
+     ],
+     "dim": 9,
+     "triples_inside": 6,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 11,
+     "triples_inside": 4,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 9,
+     "triples_inside": 6,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 10,
+     "triples_inside": 5,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 9,
+     "triples_inside": 6,
+     "triples_disjoint": 0,
+     "K3_label": null
+    },
+    {
+     "T": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "dim": 10,
+     "triples_inside": 5,
+     "triples_disjoint": 0,
+     "K3_label": null
+    }
+   ]
+  }
+ }
+}

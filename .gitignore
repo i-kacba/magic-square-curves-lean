@@ -14,3 +14,4 @@ venv/
 
 # tooling
 .seszat-source-recording/
+*.sobj
