@@ -1,0 +1,26 @@
+# NMAX = 18: 284 elliptic subgroups (phi0 : phi1), 16 two-torsion twists each
+HIT type a: phi0=-I - 1 phi1=-1 T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type a: phi0=-I - 1 phi1=-I T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type a: phi0=-I - 1 phi1=I T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type a: phi0=-I - 1 phi1=1 T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=-1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type b: phi0=-1 phi1=-1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type c: phi0=-1 phi1=-1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type d: phi0=-1 phi1=-1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type b: phi0=-1 phi1=-2*I T=(O,O) b_B=0 b_A=0 degenerate=False
+HIT type a: phi0=-1 phi1=-I T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=-I T=(O,O) b_B=0 b_A=0 degenerate=False
+HIT type c: phi0=-1 phi1=-I T=(O,O) b_B=0 b_A=4 degenerate=True
+HIT type a: phi0=-1 phi1=I T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=I T=(O,O) b_B=0 b_A=0 degenerate=False
+HIT type c: phi0=-1 phi1=I T=(O,O) b_B=0 b_A=4 degenerate=True
+HIT type b: phi0=-1 phi1=2*I T=(O,O) b_B=0 b_A=0 degenerate=False
+HIT type a: phi0=-1 phi1=1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type b: phi0=-1 phi1=1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type c: phi0=-1 phi1=1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type d: phi0=-1 phi1=1 T=(O,O) b_B=0 b_A=0 degenerate=True
+type a: histogram of b_A: [(0, 2), (4, 6), (8, 4), (16, 16), (20, 16), (24, 8), (32, 32), (36, 20), (40, 12), (48, 40), (52, 32), (56, 16), (64, 56), (68, 24)]
+type b: histogram of b_A: [(0, 6), (8, 8), (16, 22), (24, 16), (32, 40), (40, 24), (48, 56), (56, 32), (64, 80)]
+type c: histogram of b_A: [(0, 2), (4, 2), (8, 8), (16, 16), (20, 8), (24, 16), (32, 32), (36, 8), (40, 24), (48, 40), (52, 16), (56, 32), (64, 56), (68, 24)]
+type d: histogram of b_A: [(0, 2), (8, 16), (16, 16), (24, 24), (32, 32), (40, 40), (48, 40), (56, 56), (64, 56)]
+# 20 hits; time 128.0s

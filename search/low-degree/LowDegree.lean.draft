@@ -1,0 +1,63 @@
+/-
+Proposed Lean statements from the low-degree search (search/low-degree/REPORT.md).
+NOT compiled here (only the Lean track builds in this repository); the proofs are meant to be
+`ring` / elementary.  Cells: entry m + i*S + j*D at (i, j).
+
+Each statement is an "obstruction identity": on a curve of the census, a product of two cell
+values equals a fixed non-square constant times a square, so the two cells can never be
+non-zero rational squares at the same time.  Together with the census (computer algebra),
+these are the arithmetic half of Theorems L, K and Q.
+-/
+import Mathlib
+
+namespace LowDegree
+
+/-- Carlson's conic `4(S^2 + SD + D^2) = 3m^2`: `3 (m+S)(m-S)` is the square `(S + 2D)^2`. -/
+theorem carlson_identity (m S D : ℚ) :
+    (S + 2 * D) ^ 2 - 3 * ((m + S) * (m - S)) = 4 * (S ^ 2 + S * D + D ^ 2) - 3 * m ^ 2 := by
+  ring
+
+/-- The conic `m^2 = S^2 + D^2` (through the four outer triple points):
+`2 (m+S)(m+D) = (m+S+D)^2` on it. -/
+theorem circle_identity (m S D : ℚ) :
+    (m + S + D) ^ 2 - 2 * ((m + S) * (m + D)) = S ^ 2 + D ^ 2 - m ^ 2 := by
+  ring
+
+/-- The genus-one quartic `Phi` of Theorem Q and its three representations. -/
+def Phi (m S D : ℚ) : ℚ :=
+  (m ^ 2 + 4 * m * S - 3 * S ^ 2 - D ^ 2) ^ 2 - 8 * S ^ 2 * ((m - S) ^ 2 - D ^ 2)
+
+theorem Phi_repr_two (m S D : ℚ) :
+    Phi m S D = (m ^ 2 + 4 * m * S - S ^ 2 - D ^ 2) ^ 2 - 12 * S ^ 2 * ((m - D) * (m + D)) := by
+  unfold Phi; ring
+
+theorem Phi_repr_three (m S D : ℚ) :
+    Phi m S D = (m ^ 2 + 4 * m * S + 5 * S ^ 2 - D ^ 2) ^ 2
+      - 24 * S ^ 2 * ((m + S - D) * (m + S + D)) := by
+  unfold Phi; ring
+
+/-- Non-squareness of 2 over ℚ (Mathlib has `irrational_sqrt_two`; any proof will do). -/
+theorem two_not_sq : ¬ ∃ q : ℚ, q ^ 2 = 2 := by
+  sorry -- elementary; e.g. via `irrational_sqrt_two` and `Real.sqrt_sq_eq_abs`
+
+/-- On `Phi = 0` with `S ≠ 0`, the cells `(-1,-1)` and `(-1,1)` are not both non-zero squares. -/
+theorem Phi_obstruction (m S D x y : ℚ) (h : Phi m S D = 0) (hS : S ≠ 0)
+    (hx : m - S - D = x ^ 2) (hy : m - S + D = y ^ 2) (hxy : x * y ≠ 0) : False := by
+  -- 8 S^2 x^2 y^2 = G^2, so 2 = (G / (2 S x y))^2.  (Proof sketch, untested.)
+  have hQ : (m - S) ^ 2 - D ^ 2 = x ^ 2 * y ^ 2 := by
+    rw [show (m - S) ^ 2 - D ^ 2 = (m - S - D) * (m - S + D) by ring, hx, hy]; ring
+  have hG : (m ^ 2 + 4 * m * S - 3 * S ^ 2 - D ^ 2) ^ 2 = 8 * S ^ 2 * (x ^ 2 * y ^ 2) := by
+    unfold Phi at h; rw [hQ] at h; linarith
+  have hx0 : x ≠ 0 := left_ne_zero_of_mul hxy
+  have hy0 : y ≠ 0 := right_ne_zero_of_mul hxy
+  apply two_not_sq
+  refine ⟨(m ^ 2 + 4 * m * S - 3 * S ^ 2 - D ^ 2) / (2 * S * x * y), ?_⟩
+  rw [div_pow, hG]
+  field_simp
+  ring
+
+/-- Seven-cell boards on `Phi`: the board at a rational point with `S = 0` has repeated entries. -/
+theorem Phi_singular_points_degenerate : Phi 1 0 1 = 0 ∧ Phi (-1) 0 1 = 0 := by
+  unfold Phi; norm_num
+
+end LowDegree

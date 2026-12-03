@@ -1,0 +1,29 @@
+| this folder | canonical |
+|---|---|
+| A1 | `7b` |
+| A2 | `7d` |
+| A3 | `7h` |
+| A4 | `7e` |
+| A5 | `7f` |
+| A6 | `7c` |
+| A7 | `7g` |
+| A8 | `7a` |
+
+| Bremner | canonical |
+|---|---|
+| I | `6m` |
+| II | `6k` |
+| III | `6p` |
+| IV | `6a` |
+| V | `6o` |
+| VI | `6c` |
+| VII | `6h` |
+| VIII | `6g` |
+| IX | `6n` |
+| X | `6f` |
+| XI | `6b` |
+| XII | `6j` |
+| XIII | `6d` |
+| XIV | `6i` |
+| XV | `6e` |
+| XVI | `6l` |
