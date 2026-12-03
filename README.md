@@ -4,8 +4,9 @@
 entries: classification, search for new seven-square examples, conditional finiteness.** Developed with
 Lean 4 verification from the first day.
 
-Started 3 Dec 2026. This is a live attack log, not a finished paper: the status table below is the
-authoritative summary and is updated as work lands.
+Started 3 Dec 2026 and paused the same evening, to be resumed later. This is an attack log, not a
+finished paper: the status table below is the authoritative summary, and the section
+"Where the project stands" says what is open and where each line of work can be picked up.
 
 Credit: [@i-kacba](https://github.com/i-kacba) (owner); work done by AI agents under his direction.
 License: Apache-2.0.
@@ -61,6 +62,43 @@ Nothing here proves that a magic square of nine distinct squares does not exist,
 finiteness theorem would give neither non-existence nor a height bound. A statement is called proven only
 after an independent referee has read it; computations are labelled as computations.
 
+## Where the project stands
+
+**No new magic square with seven square entries was found.** What exists:
+
+- **Geometry (refereed).** The 28 surfaces, their singularities and invariants; the exact Picard numbers of
+  all of them (20/19/18 for the sixteen K3 surfaces; 60, 57, 61, 56, 56, 58, 54, 54 for seven squares;
+  164, 157, 150 for eight; 426 for nine, replacing the published bound 518 ≤ ρ ≤ 544); explicit generators
+  for seven squares; the Galois action on the Néron–Severi groups (everything splits over Q(ζ₂₄)).
+- **Why known curves carry no boards (refereed).** The obstruction constants of a curve are cell values at
+  special points; the pattern theorem; negative curves of genus ≤ 1 are finite in number and defined over
+  Q(ζ₂₄); seven-square boards are confined 2-adically and 3-adically to a small ball around the all-equal
+  point (1 : 0 : 0).
+- **Classification so far.** On seven- and eight-square surfaces: all lines, conics, plane cubics and
+  elliptic plane quartics (refereed); curves of degree ≤ 3 and quartics spanning a P³ in the ambient space
+  (refereed); rational quartics only partly. On the nine-square surface: Carlson's theorem on rational
+  curves verified twice; genus one open from plane degree 6 on.
+- **The constructive lead (the place to resume).** A curve with a rational branch at (1 : 0 : 0), or at
+  any other rational point over which the surface has a rational point, has all obstruction classes
+  trivial (refereed). In degree 4 exactly three such curves with lifts of genus ≤ 1 exist (on `7a`, `7e`,
+  `7c`); all three lifts are elliptic curves of rank 0, so they carry no board, but nothing forces rank 0
+  in general. Degrees 5 and 6 and other seed points are not searched:
+  [`search/origin/REPORT.md`](search/origin/REPORT.md).
+- **Open main questions.** A curve of genus 0, or genus 1 of positive rank, with trivial classes; finiteness
+  of curves of genus ≤ 1 with non-negative self-intersection on a seven-square surface; the list of
+  genus-one curves on the nine-square surface.
+
+Every line of work ends with a section "State for resumption" (what is complete, what is half-done with
+exact pointers, next steps, commands): `search/origin/REPORT.md`, `search/branch-census/REPORT.md`,
+`search/low-degree/PART3.md`, `search/linear-sections/PART2.md`, `search/ff-census/PART2.md`,
+`search/catalogue-lifts/PART2.md`, `seven/marks/PART4.md`, `seven/campedelli/PART2.md`,
+`seven/hourglass/PART2.md`, `surfaces/picard/REPORT.md`, `surfaces/quotients/PART4.md`,
+`surfaces/invariants/PART5.md`, `surfaces/differentials/PART2.md`, `nine/genus-one/PART4.md`,
+`exotic/second/PART3.md`, `general/PART2.md`, `MagicSquareCurves/INDEX.md` (Lean, including the list of
+unbuilt `*.lean.draft` files). Corrections that referees asked for after a track had closed are listed at
+the end of the corresponding report under `reviews/`. Rows of the table marked "unrefereed" have not had
+an independent read.
+
 ## Status
 
 Levels: **Lean** (Lean-verified, axioms audited) · **Lean mod H** (Lean-verified modulo named hypotheses) ·
@@ -72,7 +110,7 @@ Levels: **Lean** (Lean-verified, axioms audited) · **Lean mod H** (Lean-verifie
 | Item | Status | Where |
 |---|---|---|
 | A new magic square with seven distinct square entries | open | — |
-| Curves of genus ≤ 1 on the eight seven-square surfaces | open (in progress); none of the published global finiteness criteria decides any seven- or eight-square surface ([`surfaces/invariants/REPORT.md`](surfaces/invariants/REPORT.md) §8, refereed) | `search/`, `surfaces/` |
+| Curves of genus ≤ 1 on the eight seven-square surfaces | open; none of the published global finiteness criteria decides any seven- or eight-square surface ([`surfaces/invariants/REPORT.md`](surfaces/invariants/REPORT.md) §8, refereed) | `search/`, `surfaces/` |
 | **No line carries infinitely many non-degenerate seven-square boards.** A line has lifts of genus ≤ 1 only if it passes through two multiple points of the arrangement (69 candidate lines; 41, 17, 3 of them qualify for 7, 8, 9 cells); in all 57 non-degenerate low-genus cases two square cells keep a fixed non-square ratio along the line, so there are no admissible rational points at all | **refereed** (independent referee, different model family: confirmed; found independently by two tracks) | [`reviews/surfaces-invariants/`](reviews/surfaces-invariants/REPORT.md), [`surfaces/invariants/REPORT.md`](surfaces/invariants/REPORT.md) §7, [`search/low-degree/REPORT.md`](search/low-degree/REPORT.md) |
 | **No smooth conic and no plane quartic of geometric genus one carries infinitely many non-degenerate seven- or eight-square boards over Q.** Complete classification for 7 and 8 cells: all 38 conic records over Q with a lift of genus ≤ 1 have a non-square obstruction (classes in the group generated by −1, 2, 3); conics defined over quadratic fields meet Q only in their intersection with a conjugate, although over their own field 32 of 148 pairs have trivial obstruction (so seven-square families exist over Q(i), Q(√2), Q(√3)); exactly one genus-one quartic with unramified lifts, with component field Q(√2, √3). The genus criterion with its square-class refinement is the tool used by all search tracks | **refereed** (independent referee, different model family: confirmed, with a corrected domain in one auxiliary statement) | [`reviews/low-degree/`](reviews/low-degree/REPORT.md), [`search/low-degree/REPORT.md`](search/low-degree/REPORT.md), [`SQUARE-CLASSES.md`](search/low-degree/SQUARE-CLASSES.md) |
 | **The hourglass seven-square surface (`7f`) is a product-quotient surface**: birational to (H₁ × H₂)/G with H₁, H₂ of genus 9 built from two elliptic curves with j = 0, G ≅ C₄ × C₂² of order 16 acting with 24 nodes and 16 points of type ¼(1,1) on the quotient, by an explicit map of degree 16 (defined over Q(i, √−3) after a twist of the first factor); every curve of genus ≤ 1 on it meets the branch locus; the known special curves (the rational curves over m = 0, the hourglass conics over Q(√3)) are recovered from the structure. Not found in the literature | **refereed** for the geometric statements (independent referee, different model family: confirmed, with the explicit group); the arithmetic descent to Q claimed in the first report is withdrawn pending a separate proof | [`reviews/hourglass-product/`](reviews/hourglass-product/REPORT.md), [`exotic/REPORT.md`](exotic/REPORT.md) |
@@ -97,7 +135,7 @@ Levels: **Lean** (Lean-verified, axioms audited) · **Lean mod H** (Lean-verifie
 | Normal form of Bremner's configuration `7b`: a board is a rational pair (P, Q) with P, Q, 2 − P, 2Q − 1, P(Q − 1) + 1 and 2(P − 1)(Q − 1) + 1 all squares (the known board is P = (289/205)², Q = (373/527)²); `7b` has five K3 quotients of degree 4, over which the surface is étale except at two points, the remaining square roots branching only along one special fibre of each of two pencils; no non-degenerate curve of bidegree (1,1) with coefficients ≤ 12 in this model (plane degree up to 16) lifts to genus ≤ 1; every obstruction of constant class found is local (real place for −1, −2; 2-adic for 2). The elliptic fibration of the first quotient has Mordell–Weil rank exactly 1 over Q(p), and the known board lies on none of its sections | **refereed** (independent referee, different model family: confirmed with stated caveats; the rank statement proved by the referee, the reproduction of all 175,728 census cases independent; the étale locus corrected: ramification over eight points of type ¼(1,1)) | [`reviews/quotients-part2/`](reviews/quotients-part2/REPORT.md), [`surfaces/quotients/PART2.md`](surfaces/quotients/PART2.md) |
 | Bremner's point lies on no rational curve of the Kummer family and on no section of the line fibrations of its configuration (its fibre points have infinite order) | **refereed** (rank 2 and the full basis confirmed by PARI and eclib independently; infinite order on all 16 fibres; the exclusion of sections on seven pencils uses the Picard numbers of `surfaces/picard/`) | [`surfaces/quotients/REPORT.md`](surfaces/quotients/REPORT.md) §5 |
 | Rational curves through the non-degenerate locus of a seven-square surface exist over Q(√3): 32 conics on the "magic hourglass" surface (Michaud-Rodgers 2019) | literature (unrefereed dissertation), one family re-verified exactly here | [`literature/REPORT.md`](literature/REPORT.md) §E |
-| Curves of genus ≤ 1 on the three eight-square surfaces | open (in progress). **Refereed partial finiteness on `8a`** (96 nodes): only finitely many curves of geometric genus ≤ 1 pass through at most 26 distinct nodes, with any multiplicities (Bruin–Thomas–Várilly-Alvarado, Props 3.1 and 6.2, applied to the node-branched double cover) | `search/`, `surfaces/`, [`reviews/surfaces-invariants-part2/`](reviews/surfaces-invariants-part2/REPORT.md) |
+| Curves of genus ≤ 1 on the three eight-square surfaces | open. **Refereed partial finiteness on `8a`** (96 nodes): only finitely many curves of geometric genus ≤ 1 pass through at most 26 distinct nodes, with any multiplicities (Bruin–Thomas–Várilly-Alvarado, Props 3.1 and 6.2, applied to the node-branched double cover) | `search/`, `surfaces/`, [`reviews/surfaces-invariants-part2/`](reviews/surfaces-invariants-part2/REPORT.md) |
 | Routes to finiteness for seven squares that are closed: bigness criteria of quotient-singularity type fail on the twelve nodal models except the nine-square one, and also after contracting isolated (−2)- and (−4)-curves (including the product-quotient model of the hourglass surface); no surface, quotient or node-branched cover maps to a curve of positive genus or has irregularity | **refereed** (with corrections: the smooth node-branched cover of `8a` does pass the test; mixed contractions and reflection quotients remain undecided) | [`reviews/surfaces-invariants-part2/`](reviews/surfaces-invariants-part2/REPORT.md), [`surfaces/invariants/PART2.md`](surfaces/invariants/PART2.md) |
 | The same routes after arbitrary contractions: on a seven-square surface only chains and dihedral stars of rational curves can be contracted (there are no (−3)-curves), and the bigness test then fails for every contraction model (Σh¹ ≤ 8.97 < 32/3; scanned range of chains and stars); for eight squares it fails for all cyclic models. On the hourglass the product structure gives deg C ≤ 4g − 4 + N₁ for a curve of genus g meeting the exceptional curves in N₁ points, hence finiteness only for bounded N₁; bigness of the cotangent sheaf on the hourglass: **open**. Known smooth rational curves on the resolutions have squares −4 (the conic lifts), −6 (16 curves on `7g`) and −10 (16 curves on `7d`) | **refereed** within the scanned range (independent referee, different model family: the hourglass inequality confirmed, with N₁ counted on the normalisation; the 4,608 chains and 304 stars reproduced; the catalogue of negative curves corrected by the referee: curves through nodes with separated branches had been missed) | [`reviews/surfaces-invariants-part3/`](reviews/surfaces-invariants-part3/REPORT.md), [`surfaces/invariants/PART3.md`](surfaces/invariants/PART3.md) |
 | Novelty audit of every result listed here against the literature and public repositories (what is new, what is known, what is partially known), with the search record | literature audit | [`literature/NOVELTY.md`](literature/NOVELTY.md) |
@@ -126,7 +164,7 @@ Levels: **Lean** (Lean-verified, axioms audited) · **Lean mod H** (Lean-verifie
 | The elliptic marks model for seven squares: on a primitive seven-square board 24 divides S and D and all nine entries are ≡ 1 mod 24 (known: Pierrat–Thiriet–Zimmermann 2015); four configurations are double covers of the Kummer surface of E×E with the twist class of an axis as a coordinate; the Bremner–Sallows board (its two marks are twice the generators of a rank-2 curve) lies on no curve of genus ≤ 1 over Q along which that class stays fixed; a pair Gram identity and the inequality a dependent pair must satisfy | **refereed** (confirmed after the referee completed one step of the proof of the fixed-class theorem; corrections being applied) | [`reviews/seven-marks/`](reviews/seven-marks/REPORT.md), [`seven/marks/REPORT.md`](seven/marks/REPORT.md) |
 | Reproducible computer algebra environment (Sage, Singular, PARI/GP) | done | [`tools/`](tools/) |
 | **Field of definition of negative curves (all degrees).** Every irreducible curve with negative self-intersection on a seven-square surface (this includes every smooth curve of genus ≤ 1; such curves of geometric genus ≤ 1 form a finite set, with K·Y ≤ 441 in genus 0 and ≤ 447 in genus 1) is defined over Q(ζ₂₄) = Q(√−1, √2, √3) — over Q(ζ₈) on `7a`, over Q(ζ₁₂) on the hourglass `7f` — because the Néron–Severi group is spanned by classes defined there and two distinct conjugate curves cannot have negative intersection. Corollary: the square-class obstructions of such curves always lie in the group generated by −1, 2, 3 (by −1, 2 on `7a`; by −1, 3 on `7f`), which explains the pattern seen in every census | **refereed** (independent referee, different model family: confirmed in every degree; the stated fields are the exact splitting fields of the Galois representation on the Néron–Severi group; the square class −6 never occurs; corrections to the companion statements F3 and F4 are listed in the review) | [`reviews/ns-field/`](reviews/ns-field/REPORT.md), [`exotic/second/REPORT.md`](exotic/second/REPORT.md) |
-| Unconventional approaches (ranking of ideas, dead ends in one line each); the claimed link of the arrangement with B3 and a ball quotient is refuted | in progress | [`exotic/IDEAS.md`](exotic/IDEAS.md) |
+| Unconventional approaches (ranking of ideas, dead ends in one line each); the claimed link of the arrangement with B3 and a ball quotient is refuted | done (paused) | [`exotic/IDEAS.md`](exotic/IDEAS.md) |
 
 ## Layout
 
