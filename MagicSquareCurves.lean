@@ -2,4 +2,9 @@ import MagicSquareCurves.Layout
 import MagicSquareCurves.Example
 import MagicSquareCurves.Symmetry
 import MagicSquareCurves.Arrangement
+import MagicSquareCurves.Configurations
 import MagicSquareCurves.Conics
+import MagicSquareCurves.SquareClass
+import MagicSquareCurves.Lines
+import MagicSquareCurves.ConicCensus
+import MagicSquareCurves.Quartics

@@ -78,7 +78,7 @@ private theorem cellDet_mem : ∀ a b c : Cell,
     cellDet a b c ∈ ({-4, -3, -2, -1, 0, 1, 2, 3, 4} : Finset ℤ) := by
   decide +kernel
 
-private theorem cellDet_cast_eq_zero_iff {K : Type*} [Field K] (h2 : (2 : K) ≠ 0)
+theorem cellDet_cast_eq_zero_iff {K : Type*} [Field K] (h2 : (2 : K) ≠ 0)
     (h3 : (3 : K) ≠ 0) (a b c : Cell) : (cellDet a b c : K) = 0 ↔ cellDet a b c = 0 := by
   have h4 : (4 : K) ≠ 0 := by
     have : (4 : K) = 2 * 2 := by norm_num
@@ -87,7 +87,7 @@ private theorem cellDet_cast_eq_zero_iff {K : Type*} [Field K] (h2 : (2 : K) ≠
   simp only [Finset.mem_insert, Finset.mem_singleton] at this
   rcases this with h | h | h | h | h | h | h | h | h <;> rw [h] <;> norm_num [h2, h3, h4]
 
-private theorem exists_eq_smul_of_cross_eq_zero {K : Type*} [Field K] {w p : Fin 3 → K}
+theorem exists_eq_smul_of_cross_eq_zero {K : Type*} [Field K] {w p : Fin 3 → K}
     (hw : w ≠ 0) (h : w ⨯₃ p = 0) : ∃ t : K, p = t • w := by
   obtain ⟨k, hk⟩ := Function.ne_iff.mp hw
   have e0 := congrFun h 0
@@ -108,7 +108,7 @@ private theorem exists_eq_smul_of_cross_eq_zero {K : Type*} [Field K] {w p : Fin
 private theorem exists_cellDet_ne_zero : ∀ a b : Cell, a ≠ b → ∃ c, cellDet c a b ≠ 0 := by
   decide +kernel
 
-private theorem dot_cross_cellVec {K : Type*} [CommRing K] (a b c : Cell) :
+theorem dot_cross_cellVec {K : Type*} [CommRing K] (a b c : Cell) :
     cellVec K c ⬝ᵥ (cellVec K a ⨯₃ cellVec K b) = (cellDet c a b : K) := by
   rw [triple_product_eq_det]
   exact det_cellVec c a b

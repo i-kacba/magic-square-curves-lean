@@ -69,10 +69,11 @@ theorem bremnerSallows_card_squares :
 theorem bremnerSallows_injective : Function.Injective bremnerSallows := by
   decide
 
-/-- Its square cells form the seven-square configuration `sevenSquareRep 3`, up to symmetry:
-the released cells `(1, 0)` and `(2, 2)` are the image of `{(0, 0), (1, 2)}`. -/
+/-- **Bremner's square is on `7b`.** Its square cells are a symmetric image of the configuration
+`7b = sevenSquareRep 1`: the released cells `(1, 0)` and `(2, 2)` (grid points `(-1, 1)`,
+`(-1, 0)`) are the image of `{(0, 1), (2, 2)}` (grid points `(-1, -1)`, `(-1, 0)`). -/
 theorem bremnerSallows_configuration :
-    ∃ g : Sym, g • sevenSquareRep 3 = Finset.univ.filter fun c => IsSquare (bremnerSallows c) := by
+    ∃ g : Sym, g • sevenSquareRep 1 = Finset.univ.filter fun c => IsSquare (bremnerSallows c) := by
   simp only [bremnerSallows_isSquare_iff]
   decide +kernel
 

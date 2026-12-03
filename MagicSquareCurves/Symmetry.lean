@@ -10,7 +10,10 @@ that fixes the centre `m`.
 For `k = 6, 7, 8, 9` we give explicit representatives of the orbits of the group on the
 `k`-element sets of cells (the sets of cells required to be squares), and prove that there are
 16, 8, 3 and 1 orbits. The representatives are stated through their complements, the
-`9 - k` released cells.
+`9 - k` released cells. They are the named configurations of
+`surfaces/invariants/configurations.json`, in its order: index `i` of `sixSquareRep` is `6a`, `6b`,
+..., `6p`; of `sevenSquareRep` `7a`, ..., `7h`; of `eightSquareRep` `8a`, `8b`, `8c`; and
+`nineSquareRep 0` is `9a`. So the dictionary between the two namings is the identity.
 -/
 
 open Pointwise
@@ -134,50 +137,53 @@ theorem card_orbits (h : IsOrbitTransversal k rep) :
 
 end IsOrbitTransversal
 
-/-- Released cells of the 16 six-square configurations. -/
+/-- Released cells of the 16 six-square configurations `6a`, ..., `6p`, in the order and with the
+representatives of `surfaces/invariants/configurations.json`. -/
 def releasedSix : Fin 16 → Finset Cell :=
-  ![{(0, 0), (0, 1), (0, 2)},
-    {(0, 0), (0, 1), (1, 0)},
-    {(0, 0), (0, 1), (1, 1)},
-    {(0, 0), (0, 1), (1, 2)},
-    {(0, 0), (0, 1), (2, 0)},
-    {(0, 0), (0, 1), (2, 1)},
-    {(0, 0), (0, 1), (2, 2)},
-    {(0, 0), (0, 2), (1, 1)},
-    {(0, 0), (0, 2), (2, 0)},
-    {(0, 0), (0, 2), (2, 1)},
-    {(0, 0), (1, 1), (1, 2)},
-    {(0, 0), (1, 1), (2, 2)},
-    {(0, 0), (1, 2), (2, 1)},
-    {(0, 1), (1, 0), (1, 1)},
-    {(0, 1), (1, 0), (1, 2)},
-    {(0, 1), (1, 1), (2, 1)}]
+  ![{(0, 1), (2, 0), (2, 2)},  -- 6a: released (i, j) = (-1,-1) (-1,0) (0,-1); board `S.S/SSS/.S.`
+    {(0, 0), (0, 1), (2, 2)},  -- 6b: released (i, j) = (-1,-1) (-1,0) (1,0); board `..S/SSS/SS.`
+    {(0, 2), (2, 0), (2, 2)},  -- 6c: released (i, j) = (-1,0) (0,-1) (0,1); board `SS./SSS/.S.`
+    {(0, 1), (1, 0), (2, 2)},  -- 6d: released (i, j) = (-1,-1) (-1,0) (-1,1); board `S.S/.SS/SS.`
+    {(0, 1), (1, 1), (2, 2)},  -- 6e: released (i, j) = (-1,-1) (-1,0) (0,0); board `S.S/S.S/SS.`
+    {(0, 1), (0, 2), (2, 2)},  -- 6f: released (i, j) = (-1,-1) (-1,0) (0,1); board `S../SSS/SS.`
+    {(0, 1), (1, 2), (2, 2)},  -- 6g: released (i, j) = (-1,-1) (-1,0) (1,-1); board `S.S/SS./SS.`
+    {(0, 1), (2, 1), (2, 2)},  -- 6h: released (i, j) = (-1,-1) (-1,0) (1,1); board `S.S/SSS/S..`
+    {(0, 1), (1, 0), (1, 2)},  -- 6i: released (i, j) = (-1,-1) (-1,1) (1,-1); board `S.S/.S./SSS`
+    {(1, 1), (2, 0), (2, 2)},  -- 6j: released (i, j) = (-1,0) (0,-1) (0,0); board `SSS/S.S/.S.`
+    {(0, 0), (1, 1), (2, 2)},  -- 6k: released (i, j) = (-1,0) (0,0) (1,0); board `.SS/S.S/SS.`
+    {(0, 1), (1, 0), (1, 1)},  -- 6l: released (i, j) = (-1,-1) (-1,1) (0,0); board `S.S/..S/SSS`
+    {(0, 0), (0, 1), (1, 0)},  -- 6m: released (i, j) = (-1,-1) (-1,1) (1,0); board `..S/.SS/SSS`
+    {(0, 1), (0, 2), (1, 1)},  -- 6n: released (i, j) = (-1,-1) (0,0) (0,1); board `S../S.S/SSS`
+    {(0, 0), (0, 1), (0, 2)},  -- 6o: released (i, j) = (-1,-1) (0,1) (1,0); board `.../SSS/SSS`
+    {(0, 1), (1, 1), (2, 1)}]  -- 6p: released (i, j) = (-1,-1) (0,0) (1,1); board `S.S/S.S/S.S`
 
-/-- Released cells of the 8 seven-square configurations. -/
+/-- Released cells of the 8 seven-square configurations `7a`, ..., `7h`. -/
 def releasedSeven : Fin 8 → Finset Cell :=
-  ![{(0, 0), (0, 1)},
-    {(0, 0), (0, 2)},
-    {(0, 0), (1, 1)},
-    {(0, 0), (1, 2)},
-    {(0, 0), (2, 2)},
-    {(0, 1), (1, 0)},
-    {(0, 1), (1, 1)},
-    {(0, 1), (2, 1)}]
+  ![{(0, 0), (2, 2)},  -- 7a: released (i, j) = (-1,0) (1,0); board `.SS/SSS/SS.`
+    {(0, 1), (2, 2)},  -- 7b: released (i, j) = (-1,-1) (-1,0); board `S.S/SSS/SS.`
+    {(2, 0), (2, 2)},  -- 7c: released (i, j) = (-1,0) (0,-1); board `SSS/SSS/.S.`
+    {(0, 1), (1, 0)},  -- 7d: released (i, j) = (-1,-1) (-1,1); board `S.S/.SS/SSS`
+    {(0, 1), (0, 2)},  -- 7e: released (i, j) = (-1,-1) (0,1); board `S../SSS/SSS`
+    {(0, 1), (2, 1)},  -- 7f: released (i, j) = (-1,-1) (1,1); board `S.S/SSS/S.S`
+    {(1, 1), (2, 2)},  -- 7g: released (i, j) = (-1,0) (0,0); board `SSS/S.S/SS.`
+    {(0, 1), (1, 1)}]  -- 7h: released (i, j) = (-1,-1) (0,0); board `S.S/S.S/SSS`
 
-/-- Released cells of the 3 eight-square configurations. -/
+/-- Released cells of the 3 eight-square configurations `8a`, `8b`, `8c`. -/
 def releasedEight : Fin 3 → Finset Cell :=
-  ![{(0, 0)}, {(0, 1)}, {(1, 1)}]
+  ![{(2, 2)},  -- 8a: released (i, j) = (-1,0); board `SSS/SSS/SS.`
+    {(0, 1)},  -- 8b: released (i, j) = (-1,-1); board `S.S/SSS/SSS`
+    {(1, 1)}]  -- 8c: released (i, j) = (0,0); board `SSS/S.S/SSS`
 
-/-- Representatives of the six-square configurations: the square cells. -/
+/-- The six-square configuration `6(a + i)`: its square cells. -/
 def sixSquareRep (i : Fin 16) : Finset Cell := Finset.univ \ releasedSix i
 
-/-- Representatives of the seven-square configurations: the square cells. -/
+/-- The seven-square configuration `7(a + i)`: its square cells. -/
 def sevenSquareRep (i : Fin 8) : Finset Cell := Finset.univ \ releasedSeven i
 
-/-- Representatives of the eight-square configurations: the square cells. -/
+/-- The eight-square configuration `8(a + i)`: its square cells. -/
 def eightSquareRep (i : Fin 3) : Finset Cell := Finset.univ \ releasedEight i
 
-/-- The single nine-square configuration. -/
+/-- The single nine-square configuration `9a`. -/
 def nineSquareRep (_ : Fin 1) : Finset Cell := Finset.univ
 
 theorem sixSquareRep_transversal : IsOrbitTransversal 6 sixSquareRep :=
