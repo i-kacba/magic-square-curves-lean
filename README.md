@@ -122,5 +122,6 @@ Levels: **Lean** (Lean-verified, axioms audited) · **Lean mod H** (Lean-verifie
 | `search/` | constructive search for curves of genus ≤ 1 and for new examples |
 | `nine/` | the nine-square surface beyond genus 0 |
 | `exotic/` | unconventional approaches |
+| `general/` | Stage V: the general method for Kummer covers of arrangements; the cube fourfold as test case |
 | `reviews/` | referee reports |
 | `tools/` | how to reproduce the computer algebra environment |
