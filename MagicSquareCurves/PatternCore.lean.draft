@@ -1,0 +1,101 @@
+/-
+DRAFT, not built (kept out of the Lake build on purpose; see `MagicSquareCurves/INDEX.md`,
+"State for resumption").
+
+Theorem P of `search/low-degree/PART2.md` (section 3), finite core: for each seven- or eight-cell
+configuration, every pattern of 2 to 4 odd places (crossing places at the 20 crossing points, odd for a
+non-empty set of cells of A through the point; at most two free places; a free place odd for two or
+more cells occurs at least twice; parity: the XOR of the odd sets is 0 or A) whose forced classes are
+all trivial has all its crossing places on one of the lines S = 0, D = 0, S = D, S = -D.
+
+Definitions here, as 9-bit masks (bit 3 * row + column of the board cell):
+* `pts`: for each crossing point, (cells through it, the three bit-masks of the square classes
+  (sign, 2, 3) of the cell values there, mask of the four good lines through it). This table was
+  generated from `search/low-degree/ARRANGEMENT-CLASSES.md`; it still needs a Lean proof that it equals
+  the values computed from `cellVecZ` and the 20 points (cheap, by `decide`).
+* forced class of a relation `n` at a crossing place `p`: the parities of `n` against the three class
+  masks of `p` (the XOR of the class vectors of the cells of `n`), for every `n` that is even, has even
+  intersection with every odd set of the pattern, and avoids the cells through `p` (`survives`).
+
+What is missing:
+1. Speed. `check 254` (configuration 7a) did not finish in the kernel within about 10 CPU minutes, even
+   with the type and subset tables given as literals. There are about 28,000 valid patterns per
+   configuration (eleven configurations). Two ways forward: let an external program supply, for each
+   failing pattern, the failing place and a witness relation `n`, so that the kernel only checks the
+   witness (a few parity tests); and enumerate 4-patterns from 3-patterns plus the parity-forced fourth
+   odd set (as below), split into one module per configuration.
+2. A cheaper mathematical reduction was tested and FAILS: the statement is not true pair by pair
+   without the parity condition (for two crossing points not on a common good line, a pair of extra odd
+   sets can satisfy both forced-class conditions in hundreds of cases per configuration). Parity and
+   the free-place rules are genuinely needed.
+3. Soundness glue: a statement over all multisets of place types (for example through `Multiset` or
+   `Finset.sym`) and the proof that the enumeration below covers it.
+An independent Python re-implementation of these definitions (the Lean track's, not the search
+track's) confirmed the claim on all eleven configurations with no violation, including patterns with a
+single crossing point.
+-/
+import Mathlib
+
+namespace PatternCore
+
+def par (n : Nat) : Bool :=
+  let a := n ^^^ (n >>> 8)
+  let b := a ^^^ (a >>> 4)
+  let c := b ^^^ (b >>> 2)
+  let d := c ^^^ (c >>> 1)
+  d &&& 1 == 1
+
+/-- (through, comp0, comp1, comp2, goodLines) for the 20 crossing points. -/
+def pts : List (Nat × Nat × Nat × Nat × Nat) :=
+  [(273, 98, 0, 0, 1), (146, 268, 40, 0, 8), (84, 266, 0, 0, 2), (56, 322, 130, 0, 4), (36, 129, 200, 256, 0), (192, 33, 38, 256, 0), (9, 132, 416, 64, 0), (5, 128, 320, 2, 4), (161, 0, 266, 0, 2), (65, 32, 260, 8, 8), (3, 96, 416, 4, 0), (140, 0, 98, 0, 1), (98, 0, 140, 0, 1), (384, 12, 11, 64, 0), (260, 8, 65, 32, 8), (266, 0, 161, 0, 2), (320, 2, 5, 128, 4), (288, 66, 11, 4, 0), (6, 264, 200, 1, 0), (72, 258, 38, 1, 0)]
+
+/-- place type: (O, point data) with point = none for free. -/
+abbrev PT := Nat × Option (Nat × Nat × Nat × Nat × Nat)
+
+def submasks (m : Nat) : List Nat := (List.range 512).filter fun s => s &&& m == s && s != 0
+
+def popGe2 (s : Nat) : Bool := (s &&& (s - 1)) != 0
+
+def types (A : Nat) : List PT :=
+  (pts.flatMap fun q => (submasks (q.1 &&& A)).map fun O => (O, some q)) ++
+  ((List.range 9).filterMap fun i => if (A >>> i) &&& 1 == 1 then some (2 ^ i, none) else none) ++
+  (pts.flatMap fun q => ((submasks (q.1 &&& A)).filter popGe2).map fun O => (O, none))
+
+def evenSubs (A : Nat) : List Nat := (List.range 512).filter fun s => s &&& A == s && !par s
+
+def survives (A : Nat) (ps : List PT) : Bool :=
+  ps.all fun
+    | (_, none) => true
+    | (_, some (th, c0, c1, c2, _)) =>
+      (evenSubs A).all fun n =>
+        !(n &&& th == 0 && ps.all (fun q => !par (n &&& q.1))) ||
+          (!par (n &&& c0) && !par (n &&& c1) && !par (n &&& c2))
+
+def concl (ps : List PT) : Bool :=
+  (ps.foldl (fun acc q => match q.2 with | none => acc | some (_, _, _, _, g) => acc &&& g) 15) != 0
+
+def valid (A : Nat) (ps : List PT) : Bool :=
+  let x := ps.foldl (fun acc q => acc ^^^ q.1) 0
+  (x == 0 || x == A) &&
+  (ps.filter fun q => q.2.isNone).length ≤ 2 &&
+  ps.all fun q => !(q.2.isNone && popGe2 q.1) || (ps.filter fun r => r == q).length ≥ 2
+
+def ok (A : Nat) (ps : List PT) : Bool := !valid A ps || !survives A ps || concl ps
+
+def check (A : Nat) : Bool :=
+  let ts := types A
+  ts.tails.all fun
+    | [] => true
+    | a :: r1 => (a :: r1).tails.all fun
+      | [] => true
+      | b :: r2 => ok A [a, b] && (b :: r2).tails.all fun
+        | [] => true
+        | c :: r3 =>
+          let x := a.1 ^^^ b.1 ^^^ c.1
+          ok A [a, b, c] &&
+            ((c :: r3).filter fun d => d.1 == x || d.1 == (x ^^^ A)).all fun d => ok A [a, b, c, d]
+
+-- Too slow in the kernel (see the header):
+-- theorem check7a : check 254 = true := by decide +kernel
+
+end PatternCore

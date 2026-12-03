@@ -4,7 +4,7 @@
 # A line family is P(t) = P1 + t*P2 (t = oo is P2). On the cover y_c^2 = d_c l_c(P) (c in A, up to a common
 # factor) the fibre over t0 has a rational point iff the leading coefficients d_c u_c of the cells
 # (l_c = (t - t0)^{e_c} u_c + ..., e_c in {0,1}) fall into one square class within each parity e_c.
-# Run: PRIV/run6 timeout 600 sage degenerate_points.sage
+# Run (from this folder): sage degenerate_points.sage
 R.<t> = QQ[]
 COINC = [(1, 0), (0, 1), (1, 1), (1, -1), (1, 2), (1, -2), (2, 1), (2, -1)]
 ALL = [(i, j) for i in (-1, 0, 1) for j in (-1, 0, 1)]

@@ -5,7 +5,7 @@
 # there has a rational point (leading coefficients of the cells in one square class within each parity of
 # the vanishing order). Also: does the curve pass through P0 = (1:0:0), and does the lift have a rational
 # non-degenerate point (search |num|,|den| <= 30).
-# Run: PRIV/run6 timeout 600 sage profile_families.sage
+# Run (from this folder): sage profile_families.sage
 from itertools import combinations
 R.<x> = QQ[]
 F = FractionField(R)

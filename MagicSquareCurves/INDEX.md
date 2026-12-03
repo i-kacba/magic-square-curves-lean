@@ -81,3 +81,55 @@ only input left outside.
 | `MagicSquareCurves.gaussianBoard_injective` | Its nine entries are distinct. | `surfaces/quotients/REPORT.md` Theorem 7 | — | Lean-verified |
 | `MagicSquareCurves.isSquare_intCast_gaussianInt_iff` | An integer is a square in `ℤ[i]` iff it is plus or minus a perfect square. | — | — | Lean-verified |
 | `MagicSquareCurves.gaussianBoard_isSquare_iff` | An entry of the Gaussian board is a square in `ℤ[i]` (equivalently `±` a perfect square) exactly in the seven cells of A2. | `surfaces/quotients/REPORT.md` Theorem 7 | — | Lean-verified |
+| `MagicSquareCurves.sixType_spec` | `sixType` names correctly the type `6a`..`6p` of every six-set of cells (it is a symmetric image of that configuration). | `surfaces/invariants/configurations.json` | — | Lean-verified |
+| `MagicSquareCurves.eightType_spec` | `eightType` names correctly the type `8a`..`8c` of every eight-set. | `surfaces/invariants/configurations.json` | — | Lean-verified |
+| `MagicSquareCurves.sixTypeCount_seven` | The types of the seven six-subsets of `7a`..`7h` (for example `7a`: `6b⁴ 6c² 6k`), the table of Corollary P1. | `surfaces/picard/REPORT.md` Corollary P1 | — | Lean-verified |
+| `MagicSquareCurves.typeCount_eight` | The types of the 28 six-subsets and of the eight-subset of `8a`, `8b`, `8c`. | `surfaces/picard/REPORT.md` Corollary P1 | — | Lean-verified |
+| `MagicSquareCurves.typeCount_nine` | The nine cells have 84 six-subsets, of types `6a`..`6p` with multiplicities 4, 8, 4, 4, 8, 8, 8, 8, 4, 4, 2, 4, 4, 8, 4, 2, and 9 eight-subsets, of types `8a`, `8b`, `8c` with multiplicities 4, 4, 1. | `surfaces/picard/NINE.md` | — | Lean-verified |
+| `MagicSquareCurves.b2_values` | The closed form of Proposition E2 summed over the even subsets gives `b₂ = 78, 254, 766` for every named seven-, eight- and nine-cell configuration. | `surfaces/picard/REPORT.md` Proposition E2 | — | Lean-verified (the closed form itself is a hypothesis of `picard_numbers`) |
+| `MagicSquareCurves.nine_defect` | For the nine cells, `Σ_{six-subsets} (22 - ρ(K3_T)) = 256` and `Σ_{eight-subsets} t(Oct_T) = 4·9 + 4·10 + 8 = 84`, with the values of Theorems K2 and N. | `surfaces/picard/NINE.md` | — | Lean-verified (arithmetic) |
+| `MagicSquareCurves.picard_numbers` | `ρ = 60, 57, 61, 56, 56, 58, 54, 54` for `7a`..`7h`; `164, 157, 150` for `8a`..`8c`; `426` for `9a`. | `surfaces/picard/REPORT.md` Corollary P1; `surfaces/picard/NINE.md` | `PicardHypotheses`: (1) `decomposition`: for every set `A` of at least seven cells, `ρ(X̃_A) = b₂ − Σ_{six-subsets T} (22 − ρ(K3_T)) − Σ_{eight-subsets T} t(Oct_T)`, with `b₂` given by the closed form of Proposition E2 (Proposition E2 and Theorem E3; written proof, refereed in `reviews/picard-k3/`); (2) `rhoK3_eq`: the sixteen six-line K3 surfaces `6a`..`6p` have Picard numbers 20, 19, 20, 20, 18, 19, 18, 19, 19, 19, 20, 19, 19, 18, 20, 20 (Theorem K2; refereed); (3) `transOct_eq`: the eight-line double planes `8a`, `8b`, `8c` have transcendental ranks 9, 10, 8 (Theorem N of `NINE.md`; refereed in `reviews/nine-picard/`) | Lean-verified modulo named hypotheses |
+
+## State for resumption
+
+The library builds with `scripts/check.sh` (no `sorry`, no `native_decide`, axiom audit equal to
+`AXIOMS.md`; every headline theorem uses at most `propext`, `Classical.choice`, `Quot.sound`). Pinned
+toolchain `leanprover/lean4:v4.33.1`, Mathlib `v4.33.1` (`0df444a360eaa60ab8c11dca51a86af692955474`).
+
+**Build time.** Locally, on a heavily loaded shared machine, a full `scripts/check.sh` takes about
+25 minutes of wall time and roughly 12 minutes of CPU, with the Mathlib cache. The heaviest modules
+are `Lines` (kernel `decide` over the 552 (line, cell set) pairs), `Symmetry` (orbit transversals),
+`Picard` and `Configurations`. CI (GitHub Actions, `.github/workflows/lean.yml`) ran in 4 to 9 minutes
+per push on the last runs before the wind-down.
+
+**CI.** One run failed during the day on a transient Mathlib cache download; it is no longer visible
+as a failure. Such failures are not caused by the sources: rerun the failed job (`gh run rerun <id>
+--failed`). A retry step is not needed unless the failure recurs; if it does, run
+`lake exe cache get` a second time in the workflow before `scripts/check.sh`.
+
+**Open Lean work, in order of value.**
+- Theorem P's finite core (`search/low-degree/PART2.md` §3): `MagicSquareCurves/PatternCore.lean.draft`
+  holds explicit definitions (place types, relations, forced classes as parities, parity and
+  free-place rules) and an exhaustive Boolean check. Blocked by kernel time (configuration `7a`
+  alone did not finish in about 10 CPU minutes); a pairwise reduction without the parity rule is false.
+  Next: witness-based checking (an external program supplies the failing place and relation for
+  each pattern, the kernel only verifies it), one module per configuration. An independent Python
+  check of the claim (eleven configurations, no violation) exists; the Lean statement is not proved.
+- Lemma F's table (cell values at the 20 crossing points lie in `{-4, ..., 4}`, their classes in
+  `⟨-1, 2, 3⟩`): not started as a module; the draft `exotic/second/lean/NSField.lean.draft`
+  (`crossing_values`) states it and is the natural starting point.
+- Ports from the earlier squares attack: not started.
+
+**Drafts of other tracks (not built; every one needs checking before anything is called verified).**
+- `carlson/CarlsonStatements.lean.draft`: polynomial identities and finite enumerations of Carlson's proof; two `sorry`, needs porting to our definitions.
+- `exotic/lean/HourglassProduct.lean.draft`: hourglass parametrisation identities; one `sorry` (irrationality of √3, now available as `eq_zero_of_three_mul_sq_eq_sq`).
+- `exotic/second/lean/NSField.lean.draft`: crossing-point values in `{-4..4}`, del Pezzo characters on lines, the abstract core of Theorem F (named hypotheses); generated, not compiled.
+- `exotic/second/lean/Part2.lean.draft`: Miyaoka-type degree bounds (`omega`-level arithmetic) of `exotic/second/PART2.md`; not compiled.
+- `general/lean/LatinFamily.lean.draft`: Latin family of lines on the semi-magic cube fourfold; one `sorry` (needs Mathlib's Fermat n = 3).
+- `nine/genus-one/lean/Statements.lean.draft`: finite statements of the nine-square genus-one report (index-grid collinearity etc.); not compiled.
+- `reviews/carlson-second/Wronskian.lean.draft`: one polynomial identity on the incidence variety (Carlson's numerator); expected to close by `linear_combination`.
+- `search/branch-census/BranchCensus.lean.draft`: identities for the quartic of Theorem BC7 (configuration `7g`); expected `ring`.
+- `search/ff-census/FFCensus.lean.draft`: identities and `decide` sketches of the finite-field census; not compiled.
+- `search/linear-sections/LinearSections.lean.draft`: linear-section statements; two `sorry`.
+- `search/low-degree/LowDegree.lean.draft`: superseded by `Quartics.lean` (`Phi_repr`, `Phi_obstruction`) and `not_isSquare_of_mem_nonSquares`.
+- `surfaces/quotients/QuotientsSnippets.lean.draft`: the Gaussian board (done in `Quartics.lean`), the duplication and tangent identities and Bremner's Kummer data (still to port, `ring`/`norm_num`).

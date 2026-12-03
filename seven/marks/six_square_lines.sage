@@ -10,7 +10,7 @@
 # rank E_L(Q) > 0. We print: complete rows/columns of A6 (hypothesis of Theorem L), whether the line
 # meets P0, the order of the image of P_B on E_L, rank bounds, and which DEGENERATE points of the line
 # (t = oo, i.e. q_L where L's cells vanish; t = t_k where c_k vanishes) lift to rational points.
-# Run: PRIV/run6 timeout 600 sage six_square_lines.sage
+# Run (from this folder): sage six_square_lines.sage
 m0, S0, D0 = 180625, -41496, 138600            # Bremner orientation: non-squares at (-1,0), (-1,1)
 CELLS = [(i, j) for i in (-1, 0, 1) for j in (-1, 0, 1)]
 SEVEN = [c for c in CELLS if c not in [(-1, 0), (-1, 1)]]

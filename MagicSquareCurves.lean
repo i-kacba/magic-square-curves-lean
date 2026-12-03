@@ -8,3 +8,4 @@ import MagicSquareCurves.SquareClass
 import MagicSquareCurves.Lines
 import MagicSquareCurves.ConicCensus
 import MagicSquareCurves.Quartics
+import MagicSquareCurves.Picard
