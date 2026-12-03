@@ -683,7 +683,7 @@ recent claims on genus 1 and on families, and the project must not redo them bli
   refereed`.
 - **Setting.** E: y^2 = x^3 + Ax^2 + Bx + C over C, e_E its origin, (c1, c2, c3) non-zero; X_{c1,c2,c3} ⊂ E^3 is the
   preimage under x × x × x: E^3 → (P^1)^3 of the closure of c1x1 + c2x2 + c3x3 = 0 ("a projective surface, and
-  F|X : X → (P^1)^3 is a surjective, flat, and finite morphism of degree 8", Lemma 2.1).
+  F|X : X → (P^1)^3 is a surjective, flat, and finite morphism of degree 8", Lemma 2.1). (As printed; the target must be read as the projective closure of the linear relation, a surface: a map from a surface cannot be surjective onto (P^1)^3. The definition and Theorem 1.2 use the surface target. Noted by the referee of [`reviews/prior-two-axis`](../reviews/prior-two-axis/REPORT.md).)
 - **Theorem 1.2 (verbatim).** "Let E be an elliptic curve defined over C and let (c1, c2, c3) be a triple of
   non-zero complex numbers. Then, the images of all the non-constant morphisms Φ: E → X_{c1,c2,c3} ⊂ E^3 are
   classified into the following cases:
