@@ -1,0 +1,172 @@
+{
+ "curves": [
+  {
+   "id": "fam113276-poo-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "-D^4 + 2*D^2*S^2 - 6*D^2*m^2 - S^4 - 6*S^2*m^2 + 3*m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "oo",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam113276-p0-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "-D^2 + 3*S^2 + m^2",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "0",
+   "multiplicity_in_member": 2
+  },
+  {
+   "id": "fam113276-p1-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "D^4 - D^2*S^2 - D^2*m^2 + S^4 - S^2*m^2 + m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "1",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam113276-p2-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "3*D^2 - S^2 + m^2",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "2",
+   "multiplicity_in_member": 2
+  },
+  {
+   "id": "fam113276-p-1-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "3*D^2*S^2 - 3*D^2*m^2 - 4*S^4 - 7*S^2*m^2 + 2*m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "-1",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam113276-p3-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "-4*D^4 + 3*D^2*S^2 - 7*D^2*m^2 - 3*S^2*m^2 + 2*m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "3",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam113276-p5-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "-9*D^4 + 9*D^2*S^2 - 27*D^2*m^2 - S^4 - 19*S^2*m^2 + 11*m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "5",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam119883-poo-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "9*D^4 - 2*D^2*S^2 - 10*D^2*m^2 + 9*S^4 - 10*S^2*m^2 + 5*m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "oo",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam119883-p0-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "-D^2 - S^2 + m^2",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "0",
+   "multiplicity_in_member": 2
+  },
+  {
+   "id": "fam119883-p1-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "D^4 - D^2*S^2 - D^2*m^2 + S^4 - S^2*m^2 + m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "1",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam119883-p2_5-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "-D^2 - S^2 + 5*m^2",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "2/5",
+   "multiplicity_in_member": 2
+  },
+  {
+   "id": "fam119883-p1_2-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "D^4 - 2*D^2*S^2 - 2*D^2*m^2 + S^4 - 2*S^2*m^2 + 5*m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "1/2",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam119883-p1_3-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "D^2*S^2 - D^2*m^2 - S^2*m^2 + 2*m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "1/3",
+   "multiplicity_in_member": 1
+  },
+  {
+   "id": "fam119883-p5-f0",
+   "family": "even family member (omitted centre)",
+   "equation": "49*D^4 - 17*D^2*S^2 - 53*D^2*m^2 + 49*S^4 - 53*S^2*m^2 + 29*m^4",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "source": "families.py",
+   "parameter": "5",
+   "multiplicity_in_member": 1
+  }
+ ]
+}

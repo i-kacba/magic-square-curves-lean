@@ -1,0 +1,1667 @@
+{
+ "curves": [
+  {
+   "id": "lowdeg-conic-0",
+   "family": "conic (search/low-degree)",
+   "equation": "(3)*m^2 + (-4)*S^2 + (-4)*D^2 + (-4)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 2,
+     "r": 1,
+     "genus": 0,
+     "kappa": [
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 2,
+     "r": 1,
+     "genus": 0,
+     "kappa": [
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-1",
+   "family": "conic (search/low-degree)",
+   "equation": "(12)*m^2 + (1)*S^2 + (4)*D^2 + (-12)*m*S + (-4)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      -3,
+      -2,
+      6
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      -3,
+      -2,
+      6
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      -3,
+      -2,
+      6
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      -3,
+      -2,
+      6
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      -3,
+      -2,
+      6
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      -3,
+      -2,
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-2",
+   "family": "conic (search/low-degree)",
+   "equation": "(8)*m^2 + (-9)*S^2 + (-16)*D^2 + (-8)*m*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      2,
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      2,
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 3,
+     "r": 2,
+     "genus": 0,
+     "kappa": [
+      2,
+      3
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      2,
+      3
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-3",
+   "family": "conic (search/low-degree)",
+   "equation": "(15)*m^2 + (-25)*S^2 + (-25)*D^2 + (6)*m*S + (-6)*m*D + (-14)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      6
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      6
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      6
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 2,
+     "genus": 1,
+     "kappa": [
+      6
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-4",
+   "family": "conic (search/low-degree)",
+   "equation": "(32)*m^2 + (-64)*S^2 + (-1)*D^2 + (32)*m*S + (-32)*m*D + (-16)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-5",
+   "family": "conic (search/low-degree)",
+   "equation": "(32)*m^2 + (-64)*S^2 + (-81)*D^2 + (32)*m*S + (-144)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-6",
+   "family": "conic (search/low-degree)",
+   "equation": "(224)*m^2 + (-256)*S^2 + (-289)*D^2 + (32)*m*S + (-16)*m*D + (256)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-7",
+   "family": "conic (search/low-degree)",
+   "equation": "(160)*m^2 + (25)*D^2 + (-96)*m*S + (-104)*m*D + (24)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-8",
+   "family": "conic (search/low-degree)",
+   "equation": "(9)*m^2 + (-8)*S^2 + (16)*D^2 + (8)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -2,
+      -1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-9",
+   "family": "conic (search/low-degree)",
+   "equation": "(7)*m^2 + (-9)*S^2 + (-9)*D^2 + (2)*m*S + (2)*m*D + (14)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-10",
+   "family": "conic (search/low-degree)",
+   "equation": "(5)*m^2 + (4)*S^2 + (8)*m*S + (4)*m*D + (4)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-11",
+   "family": "conic (search/low-degree)",
+   "equation": "(2)*m^2 + (1)*S^2 + (-1)*D^2 + (2)*m*S",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -2,
+      -1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-12",
+   "family": "conic (search/low-degree)",
+   "equation": "(1)*m^2 + (-1)*S^2 + (-1)*D^2",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      2
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -1,
+      2
+     ]
+    },
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-13",
+   "family": "conic (search/low-degree)",
+   "equation": "(657)*m^2 + (49)*S^2 + (49)*D^2 + (-450)*m*S + (-450)*m*D + (226)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -2,
+      -1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-14",
+   "family": "conic (search/low-degree)",
+   "equation": "(5)*m^2 + (4)*m*S + (4)*m*D + (4)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -1
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-15",
+   "family": "conic (search/low-degree)",
+   "equation": "(2)*m^2 + (2)*D^2 + (-2)*m*S + (2)*S*D",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -2,
+      -1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-conic-16",
+   "family": "conic (search/low-degree)",
+   "equation": "(1)*m^2 + (-1)*S^2 + (1)*D^2",
+   "omitted_cell": null,
+   "source": "search/low-degree/census_conics_sage.json",
+   "their_records": [
+    {
+     "cells": [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "B": 4,
+     "r": 3,
+     "genus": 1,
+     "kappa": [
+      -1,
+      2
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lowdeg-bicuspidal-quartic",
+   "family": "quartic (search/low-degree Theorem Q)",
+   "equation": "(m^2 + 4*m*S - 3*S^2 - D^2)^2 - 8*S^2*((m-S)^2 - D^2)",
+   "omitted_cell": null,
+   "source": "search/low-degree/REPORT.md",
+   "their_records": [
+    {
+     "free_cells": [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     "genus": 1,
+     "kappa": [
+      2,
+      3,
+      6
+     ]
+    }
+   ]
+  }
+ ]
+}

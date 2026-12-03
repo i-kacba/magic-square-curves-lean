@@ -1,0 +1,557 @@
+curves (board orbits): 108  computed: 107  records: 13910
+  not computed: fam113276-p1-f0 degree 4 - error: ValueError('no absolute irreducibility certificate for fam113276-p1-f0')
+  degenerate curves (cell lines, equal-entries lines): ['line-S-2D', 'line-S-D', 'line-S0', 'line-cell-1+0', 'line-cell-1-1', 'line-m0']
+
+== least lift genus on 9 / 8 / 7 / 6 cells (g_B; aliases) ==
+  line-S-2D                  deg 1  g_B 0  [49, 17, 5, 1]       line-S+2D,line-2S-D,line-2S+D,xline(0,1,-2),xline(0,1,2),xline(0,2,-1),xline(0,2
+  line-S-D                   deg 1  g_B 0  [5, 1, 0, 0]         line-S+D,xline(0,1,-1),xline(0,1,1)
+  line-S0                    deg 1  g_B 0  [0, 0, 0, 0]         line-D0,xline(0,0,1),xline(0,1,0)
+  line-cell-1+0              deg 1  g_B 0  [17, 5, 1, 0]        line-cell+0-1,line-cell+0+1,line-cell+1+0
+  line-cell-1-1              deg 1  g_B 0  [5, 1, 0, 0]         line-cell-1+1,line-cell+1-1,line-cell+1+1
+  line-m0                    deg 1  g_B 0  [1, 1, 0, 0]         
+  xline(1,-2,-1)             deg 1  g_B 0  [17, 5, 1, 0]        xline(1,-2,1),xline(1,-1,-2),xline(1,-1,2),xline(1,1,-2),xline(1,1,2),xline(1,2,
+  xline(1,-3,-1)             deg 1  g_B 0  [17, 5, 1, 0]        xline(1,-3,1),xline(1,-1,-3),xline(1,-1,3),xline(1,1,-3),xline(1,1,3),xline(1,3,
+  xline(1,-3,-2)             deg 1  g_B 0  [49, 17, 5, 1]       xline(1,-3,2),xline(1,-2,-3),xline(1,-2,3),xline(1,2,-3),xline(1,2,3),xline(1,3,
+  xline(2,-1,-1)             deg 1  g_B 0  [17, 5, 1, 0]        xline(2,-1,1),xline(2,1,-1),xline(2,1,1)
+  xline(2,-1,0)              deg 1  g_B 0  [5, 1, 0, 0]         xline(2,0,-1),xline(2,0,1),xline(2,1,0)
+  xline(3,-1,-1)             deg 1  g_B 0  [5, 1, 0, 0]         xline(3,-1,1),xline(3,1,-1),xline(3,1,1)
+  xline(3,-2,-1)             deg 1  g_B 0  [49, 17, 5, 1]       xline(3,-2,1),xline(3,-1,-2),xline(3,-1,2),xline(3,1,-2),xline(3,1,2),xline(3,2,
+  xline(5,-3,-1)             deg 1  g_B 0  [49, 17, 5, 1]       xline(5,-3,1),xline(5,-1,-3),xline(5,-1,3),xline(5,1,-3),xline(5,1,3),xline(5,3,
+  fam113276-p0-f0            deg 2  g_B 0  [65, 17, 17, 5]      fam113276-p2-f0
+  fam119883-p0-f0            deg 2  g_B 0  [9, 1, 1, 0]         lowdeg-conic-12
+  fam119883-p2_5-f0          deg 2  g_B 0  [193, 65, 65, 25]    
+  lowdeg-conic-0             deg 2  g_B 0  [5, 1, 0, 0]         
+  lowdeg-conic-1             deg 2  g_B 0  [17, 5, 1, 0]        
+  lowdeg-conic-10            deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-11            deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-13            deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-14            deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-15            deg 2  g_B 0  [33, 9, 1, 1]        
+  lowdeg-conic-16            deg 2  g_B 0  [33, 9, 1, 1]        
+  lowdeg-conic-2             deg 2  g_B 0  [13, 3, 0, 0]        
+  lowdeg-conic-3             deg 2  g_B 0  [17, 5, 1, 0]        
+  lowdeg-conic-4             deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-5             deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-6             deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-7             deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-8             deg 2  g_B 0  [33, 9, 1, 0]        
+  lowdeg-conic-9             deg 2  g_B 0  [33, 9, 1, 0]        
+  cubic-wronskian-0          deg 3  g_B 1  [129, 65, 57, 21]    
+  cubic-wronskian-1          deg 3  g_B 1  [129, 65, 57, 21]    
+  J0                         deg 4  g_B 1  [9, 9, 9, 3]         omit0-quartic-8,omit1-quartic-2,omit4-quartic-7,profile-111,fam113276-poo-f0
+  J1                         deg 4  g_B 1  [9, 9, 9, 3]         omit0-quartic-15,omit1-quartic-7,omit4-quartic-14,fam119883-p1_2-f0
+  fam113276-p5-f0            deg 4  g_B 3  [193, 65, 65, 33]    
+  fam119883-p5-f0            deg 4  g_B 3  [193, 65, 65, 33]    
+  lowdeg-bicuspidal-quartic  deg 4  g_B 1  [33, 9, 1, 1]        
+  omit0-quartic-0            deg 4  g_B 2  [81, 25, 25, 13]     
+  omit0-quartic-1            deg 4  g_B 3  [193, 65, 65, 33]    
+  omit0-quartic-10           deg 4  g_B 1  [33, 9, 9, 9]        
+  omit0-quartic-11           deg 4  g_B 2  [81, 25, 25, 13]     
+  omit0-quartic-12           deg 4  g_B 1  [33, 9, 9, 3]        
+  omit0-quartic-13           deg 4  g_B 2  [81, 25, 25, 9]      
+  omit0-quartic-16           deg 4  g_B 3  [193, 65, 65, 33]    
+  omit0-quartic-17           deg 4  g_B 3  [193, 65, 33, 33]    
+  omit0-quartic-18           deg 4  g_B 2  [81, 25, 25, 13]     
+  omit0-quartic-19           deg 4  g_B 2  [81, 25, 25, 13]     
+  omit0-quartic-2            deg 4  g_B 3  [193, 65, 33, 33]    
+  omit0-quartic-20           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit0-quartic-22           deg 4  g_B 2  [65, 25, 25, 9]      
+  omit0-quartic-23           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit0-quartic-24           deg 4  g_B 2  [81, 25, 25, 13]     
+  omit0-quartic-25           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit0-quartic-26           deg 4  g_B 1  [65, 17, 17, 9]      
+  omit0-quartic-27           deg 4  g_B 3  [193, 65, 33, 33]    
+  omit0-quartic-28           deg 4  g_B 3  [193, 65, 65, 33]    
+  omit0-quartic-4            deg 4  g_B 3  [193, 65, 65, 33]    
+  omit0-quartic-5            deg 4  g_B 2  [81, 25, 25, 13]     
+  omit0-quartic-6            deg 4  g_B 3  [97, 33, 33, 17]     
+  omit0-quartic-7            deg 4  g_B 0  [25, 5, 5, 1]        
+  omit0-quartic-9            deg 4  g_B 2  [81, 25, 25, 13]     
+  omit1-quartic-1            deg 4  g_B 3  [97, 33, 33, 17]     
+  omit1-quartic-10           deg 4  g_B 2  [81, 25, 25, 13]     
+  omit1-quartic-11           deg 4  g_B 1  [33, 9, 9, 9]        
+  omit1-quartic-12           deg 4  g_B 2  [81, 25, 25, 13]     
+  omit1-quartic-13           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit1-quartic-14           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit1-quartic-16           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit1-quartic-17           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit1-quartic-18           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit1-quartic-19           deg 4  g_B 3  [193, 65, 65, 33]    
+  omit1-quartic-20           deg 4  g_B 3  [193, 65, 33, 17]    
+  omit1-quartic-3            deg 4  g_B 2  [81, 25, 25, 13]     
+  omit1-quartic-4            deg 4  g_B 3  [193, 65, 65, 33]    
+  omit1-quartic-5            deg 4  g_B 2  [81, 25, 25, 13]     
+  omit1-quartic-8            deg 4  g_B 2  [65, 25, 25, 9]      
+  omit1-quartic-9            deg 4  g_B 3  [97, 33, 33, 17]     
+  omit4-quartic-0            deg 4  g_B 3  [97, 33, 33, 17]     
+  omit4-quartic-1            deg 4  g_B 2  [81, 25, 25, 13]     
+  omit4-quartic-10           deg 4  g_B 2  [65, 25, 25, 9]      
+  omit4-quartic-11           deg 4  g_B 2  [81, 25, 25, 13]     
+  omit4-quartic-13           deg 4  g_B 3  [193, 65, 65, 33]    fam119883-poo-f0
+  omit4-quartic-15           deg 4  g_B 1  [65, 17, 17, 9]      
+  omit4-quartic-16           deg 4  g_B 3  [97, 33, 33, 17]     
+  omit4-quartic-17           deg 4  g_B 3  [193, 65, 33, 33]    
+  omit4-quartic-18           deg 4  g_B 3  [193, 65, 65, 33]    
+  omit4-quartic-19           deg 4  g_B 2  [81, 25, 25, 13]     
+  omit4-quartic-2            deg 4  g_B 1  [33, 9, 9, 9]        
+  omit4-quartic-21           deg 4  g_B 3  [193, 65, 65, 33]    
+  omit4-quartic-22           deg 4  g_B 2  [65, 25, 25, 9]      
+  omit4-quartic-23           deg 4  g_B 3  [193, 65, 33, 17]    
+  omit4-quartic-24           deg 4  g_B 3  [193, 65, 65, 33]    
+  omit4-quartic-25           deg 4  g_B 3  [193, 65, 33, 17]    
+  omit4-quartic-3            deg 4  g_B 2  [65, 25, 25, 9]      fam113276-p-1-f0,fam113276-p3-f0
+  omit4-quartic-5            deg 4  g_B 3  [97, 33, 33, 17]     
+  omit4-quartic-6            deg 4  g_B 3  [97, 33, 33, 17]     
+  omit4-quartic-8            deg 4  g_B 3  [193, 65, 65, 33]    
+  omit4-quartic-9            deg 4  g_B 0  [17, 5, 5, 1]        
+  profile-012                deg 4  g_B 0  [89, 29, 7, 0]       
+  profile-021                deg 4  g_B 0  [89, 29, 7, 0]       
+  profile-102                deg 4  g_B 0  [89, 29, 7, 0]       
+  pure-quartic-0             deg 4  g_B 1  [9, 9, 9, 3]         omit0-quartic-3,omit1-quartic-0,omit4-quartic-4,fam119883-p1_3-f0
+  pure-quartic-2             deg 4  g_B 3  [33, 33, 33, 17]     omit0-quartic-14,omit1-quartic-6,omit4-quartic-12
+  pure-quartic-4             deg 4  g_B 3  [33, 33, 33, 17]     omit0-quartic-21,omit1-quartic-15,omit4-quartic-20
+
+== quartics with exactly one non-square cell c0: lift to X_(9 - c0), and least over seven cells without c0 ==
+  curve | g_B | c0 | k | k_div | b | genus | field | singular points (point, mult, branches, cells through) | least 7-cell genus
+  fam113276-p5-f0 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(5), sqrt(15)) | [] | 65
+  fam119883-p5-f0 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-115), sqrt(115)) | [] | 65
+  omit0-quartic-0 | 2 | (1, -1) | 4 | 1 | 2 | 25 | Q(sqrt(2)) | [([0, 0, 1], 2, 2, 3)] | 25
+  omit0-quartic-1 | 3 | (1, 1) | 5 | 0 | 0 | 65 | Q(sqrt(2), sqrt(6)) | [] | 65
+  omit0-quartic-10 | 1 | (1, 1) | 3 | 2 | 4 | 9 | Q(sqrt(2)) | [([1, 1, 0], 2, 2, 3), ([1, 0, 1], 2, 2, 3)] | 9
+  omit0-quartic-11 | 2 | (1, -1) | 4 | 1 | 2 | 25 | Q(sqrt(-1)) | [([1, 1, 0], 2, 2, 3)] | 25
+  omit0-quartic-12 | 1 | (1, -1) | 3 | 2 | 4 | 9 | Q(sqrt(-1)) | [([1, 1, 0], 2, 2, 3), ([1, 1, -1], 2, 2, 2)] | 9
+  omit0-quartic-13 | 2 | (1, 1) | 4 | 1 | 2 | 25 | Q(sqrt(-1)) | [([1, 1, 1], 2, 2, 2)] | 25
+  omit0-quartic-16 | 3 | (-1, 1) | 5 | 0 | 0 | 65 | Q(sqrt(-2), sqrt(-6)) | [] | 65
+  omit0-quartic-17 | 3 | (1, -1) | 5 | 0 | 0 | 65 | Q | [] | 33
+  omit0-quartic-18 | 2 | (1, 1) | 4 | 1 | 2 | 25 | Q(sqrt(2)) | [([1, 1, 0], 2, 2, 3)] | 25
+  omit0-quartic-19 | 2 | (1, 1) | 4 | 1 | 2 | 25 | Q(sqrt(2)) | [([0, 1, 1], 2, 2, 3)] | 25
+  omit0-quartic-2 | 3 | (1, -1) | 5 | 0 | 0 | 65 | Q(sqrt(2), sqrt(-2)) | [] | 33
+  omit0-quartic-20 | 3 | (1, 1) | 4 | 0 | 0 | 33 | Q(sqrt(-2)) | [] | 33
+  omit0-quartic-22 | 2 | (1, 1) | 4 | 1 | 2 | 25 | Q | [([0, 1, -1], 2, 2, 3)] | 25
+  omit0-quartic-23 | 3 | (-1, 1) | 4 | 0 | 0 | 33 | Q(sqrt(-2), sqrt(2)) | [] | 33
+  omit0-quartic-24 | 2 | (1, -1) | 4 | 1 | 2 | 25 | Q(sqrt(-2), sqrt(2)) | [([0, 1, -1], 2, 2, 3)] | 25
+  omit0-quartic-25 | 3 | (1, 1) | 4 | 0 | 0 | 33 | Q(sqrt(-1)) | [] | 33
+  omit0-quartic-26 | 1 | (-1, -1) | 4 | 2 | 4 | 17 | Q(sqrt(3), sqrt(-2)) | [([0, 1, 0], 2, 2, 3), ([0, 0, 1], 2, 2, 3)] | 17
+  omit0-quartic-27 | 3 | (-1, 1) | 5 | 0 | 0 | 65 | Q(sqrt(6), sqrt(-2)) | [] | 33
+  omit0-quartic-28 | 3 | (1, 1) | 5 | 0 | 0 | 65 | Q(sqrt(-2)) | [] | 65
+  omit0-quartic-4 | 3 | (1, 1) | 5 | 0 | 0 | 65 | Q(sqrt(3)) | [] | 65
+  omit0-quartic-5 | 2 | (1, -1) | 4 | 1 | 2 | 25 | Q(sqrt(6), sqrt(-3)) | [([0, 0, 1], 2, 2, 3)] | 25
+  omit0-quartic-6 | 3 | (1, -1) | 4 | 0 | 0 | 33 | Q | [] | 33
+  omit0-quartic-7 | 0 | (-1, 1) | 3 | 3 | 6 | 5 | Q(sqrt(3)) | [([1, -1, 0], 2, 2, 3), ([1, 0, 1], 2, 2, 3), ([1, 1, -1], 2, 2, 2)] | 5
+  omit0-quartic-9 | 2 | (1, 1) | 4 | 1 | 2 | 25 | Q(sqrt(2)) | [([1, 0, 1], 2, 2, 3)] | 25
+  omit1-quartic-1 | 3 | (1, 0) | 4 | 0 | 0 | 33 | Q | [] | 33
+  omit1-quartic-10 | 2 | (0, -1) | 4 | 1 | 2 | 25 | Q(sqrt(2), sqrt(-1)) | [([0, 0, 1], 2, 2, 3)] | 25
+  omit1-quartic-11 | 1 | (0, 1) | 3 | 2 | 4 | 9 | Q(sqrt(2), sqrt(-1)) | [([0, 1, -1], 2, 2, 3), ([1, 1, 0], 2, 2, 3)] | 9
+  omit1-quartic-12 | 2 | (0, 1) | 4 | 1 | 2 | 25 | Q(sqrt(2), sqrt(-2)) | [([1, 1, 0], 2, 2, 3)] | 25
+  omit1-quartic-13 | 3 | (1, 0) | 4 | 0 | 0 | 33 | Q(sqrt(-2)) | [] | 33
+  omit1-quartic-14 | 3 | (1, 0) | 4 | 0 | 0 | 33 | Q(sqrt(-2)) | [] | 33
+  omit1-quartic-16 | 3 | (1, 0) | 4 | 0 | 0 | 33 | Q(sqrt(-3), sqrt(-1)) | [] | 33
+  omit1-quartic-17 | 3 | (0, 1) | 4 | 0 | 0 | 33 | Q(sqrt(-2), sqrt(2)) | [] | 33
+  omit1-quartic-18 | 3 | (1, 0) | 4 | 0 | 0 | 33 | Q(sqrt(2), sqrt(-1)) | [] | 33
+  omit1-quartic-19 | 3 | (1, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-1)) | [] | 65
+  omit1-quartic-20 | 3 | (1, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-1), sqrt(2)) | [] | 33
+  omit1-quartic-3 | 2 | (0, -1) | 4 | 1 | 2 | 25 | Q(sqrt(2)) | [([0, 1, 1], 2, 2, 3)] | 25
+  omit1-quartic-4 | 3 | (1, 0) | 5 | 0 | 0 | 65 | Q(sqrt(3)) | [] | 65
+  omit1-quartic-5 | 2 | (1, 0) | 4 | 1 | 2 | 25 | Q(sqrt(-1)) | [([1, 1, 0], 2, 2, 3)] | 25
+  omit1-quartic-8 | 2 | (-1, 0) | 4 | 1 | 2 | 25 | Q(sqrt(2)) | [([1, 1, 0], 2, 2, 3)] | 25
+  omit1-quartic-9 | 3 | (1, 0) | 4 | 0 | 0 | 33 | Q(sqrt(2)) | [] | 33
+  omit4-quartic-0 | 3 | (0, 0) | 4 | 0 | 0 | 33 | Q(sqrt(2)) | [] | 33
+  omit4-quartic-1 | 2 | (0, 0) | 4 | 1 | 2 | 25 | Q(sqrt(-1), sqrt(2)) | [([1, 0, 1], 2, 2, 3)] | 25
+  omit4-quartic-10 | 2 | (0, 0) | 4 | 1 | 2 | 25 | Q | [([0, 1, -1], 2, 2, 3)] | 25
+  omit4-quartic-11 | 2 | (0, 0) | 4 | 1 | 2 | 25 | Q(sqrt(-1)) | [([1, 0, 1], 2, 2, 3)] | 25
+  omit4-quartic-13 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-5), sqrt(5)) | [] | 65
+  omit4-quartic-15 | 1 | (0, 0) | 4 | 2 | 4 | 17 | Q(sqrt(-6), sqrt(3)) | [([1, 1, 0], 2, 2, 3), ([1, 0, 1], 2, 2, 3)] | 17
+  omit4-quartic-16 | 3 | (0, 0) | 4 | 0 | 0 | 33 | Q(sqrt(2), sqrt(-3)) | [] | 33
+  omit4-quartic-17 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-2)) | [] | 33
+  omit4-quartic-18 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-1)) | [] | 65
+  omit4-quartic-19 | 2 | (0, 0) | 4 | 1 | 2 | 25 | Q(sqrt(6), sqrt(-2)) | [([1, 0, 1], 2, 2, 3)] | 25
+  omit4-quartic-2 | 1 | (0, 0) | 3 | 2 | 4 | 9 | Q(sqrt(2), sqrt(-1)) | [([1, 1, 0], 2, 2, 3), ([1, 0, 1], 2, 2, 3)] | 9
+  omit4-quartic-21 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-6), sqrt(-2)) | [] | 65
+  omit4-quartic-22 | 2 | (0, 0) | 4 | 1 | 2 | 25 | Q(sqrt(-2)) | [([0, 1, -1], 2, 2, 3)] | 25
+  omit4-quartic-23 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-1), sqrt(2)) | [] | 33
+  omit4-quartic-24 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-3)) | [] | 65
+  omit4-quartic-25 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-3), sqrt(6)) | [] | 33
+  omit4-quartic-3 | 2 | (0, 0) | 4 | 1 | 2 | 25 | Q(sqrt(3)) | [([0, 0, 1], 2, 2, 3)] | 25
+  omit4-quartic-5 | 3 | (0, 0) | 4 | 0 | 0 | 33 | Q(sqrt(6), sqrt(-2)) | [] | 33
+  omit4-quartic-6 | 3 | (0, 0) | 4 | 0 | 0 | 33 | Q(sqrt(-2)) | [] | 33
+  omit4-quartic-8 | 3 | (0, 0) | 5 | 0 | 0 | 65 | Q(sqrt(-3), sqrt(-1)) | [] | 65
+  omit4-quartic-9 | 0 | (0, 0) | 3 | 3 | 6 | 5 | Q(sqrt(-1), sqrt(-3)) | [([1, -1, 0], 2, 2, 3), ([1, 1, 0], 2, 2, 3), ([0, 0, 1], 2, 2, 3)] | 5
+  (g_B, genus on X_(9-c0), least seven-cell genus) -> count: [((0, 5, 5), 2), ((1, 9, 9), 4), ((1, 17, 17), 2), ((2, 25, 25), 20), ((3, 33, 33), 15), ((3, 65, 33), 7), ((3, 65, 65), 13)]
+
+== lifts of genus <= 1 on seven or more cells (one per board orbit of (curve, cell set)) ==
+  line-S-D                   8b X.X/XXX/XXX n=8 g_B=0 k=3 b=4 genus=1 comps=16 field=Q (degenerate)
+  line-S-D                   7e ..X/XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q (degenerate)
+  line-S-D                   7c .X./XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q (degenerate)
+  line-S-D                   7b .XX/XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q (degenerate)
+  line-S-D                   7d X.X/.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q (degenerate)
+  line-S-D                   7h X.X/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q (degenerate)
+  line-S-D                   7f X.X/XXX/X.X n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    9a XXX/XXX/XXX n=9 g_B=0 k=2 b=3 genus=0 comps=64 field=Q (degenerate)
+  line-S0                    8a .XX/XXX/XXX n=8 g_B=0 k=2 b=3 genus=0 comps=32 field=Q (degenerate)
+  line-S0                    8b X.X/XXX/XXX n=8 g_B=0 k=2 b=3 genus=0 comps=32 field=Q (degenerate)
+  line-S0                    8a XX./XXX/XXX n=8 g_B=0 k=2 b=3 genus=0 comps=32 field=Q (degenerate)
+  line-S0                    8c XXX/X.X/XXX n=8 g_B=0 k=2 b=3 genus=0 comps=32 field=Q (degenerate)
+  line-S0                    7e ..X/XXX/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7c .X./XXX/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7g .XX/X.X/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7b .XX/XX./XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7a .XX/XXX/XX. n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7e X../XXX/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7d X.X/.XX/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7h X.X/X.X/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7d X.X/XX./XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7b X.X/XXX/.XX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7f X.X/XXX/X.X n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7g XX./X.X/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-S0                    7a XX./XXX/.XX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q (degenerate)
+  line-cell-1+0              7e XX./XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2), sqrt(-1)) (degenerate)
+  line-cell-1+0              7a XX./XXX/.XX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2), sqrt(-1)) (degenerate)
+  line-cell-1+0              7b XX./XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2), sqrt(-1)) (degenerate)
+  line-cell-1+0              7d XXX/XX./X.X n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2), sqrt(-1)) (degenerate)
+  line-cell-1-1              8a .XX/XXX/XXX n=8 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7e ..X/XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7c .X./XXX/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=8 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7e .XX/.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7g .XX/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7b .XX/XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7c .XX/XXX/.XX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7b .XX/XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7a .XX/XXX/XX. n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7b XXX/.XX/XX. n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2)) (degenerate)
+  line-cell-1-1              7h XXX/X.X/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(2)) (degenerate)
+  line-m0                    9a XXX/XXX/XXX n=9 g_B=0 k=3 b=4 genus=1 comps=16 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    8a .XX/XXX/XXX n=8 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    8b X.X/XXX/XXX n=8 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    8c XXX/X.X/XXX n=8 g_B=0 k=3 b=4 genus=1 comps=16 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    7e ..X/XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    7c .X./XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    7g .XX/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    7b .XX/XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    7a .XX/XXX/XX. n=7 g_B=0 k=2 b=3 genus=0 comps=8 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    7d X.X/.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=4 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    7h X.X/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1)) (degenerate)
+  line-m0                    7f X.X/XXX/X.X n=7 g_B=0 k=2 b=3 genus=0 comps=8 field=Q(sqrt(-1)) (degenerate)
+  xline(1,-2,-1)             7e .XX/.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(3), sqrt(2)) 
+  xline(1,-2,-1)             7g .XX/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(3), sqrt(2)) 
+  xline(1,-2,-1)             7b .XX/XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(3), sqrt(2)) 
+  xline(1,-2,-1)             7h XXX/..X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(3), sqrt(2)) 
+  xline(1,-2,-1)             7d XXX/.XX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(3), sqrt(2)) 
+  xline(1,-2,-1)             7h XXX/X.X/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(3), sqrt(2)) 
+  xline(1,-3,-1)             7c .X./XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(6)) 
+  xline(1,-3,-1)             7e .XX/.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(6)) 
+  xline(1,-3,-1)             7g .XX/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(6)) 
+  xline(1,-3,-1)             7b XX./.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(6)) 
+  xline(1,-3,-1)             7g XX./X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(6)) 
+  xline(1,-3,-1)             7h XXX/..X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(6)) 
+  xline(2,-1,-1)             7c .X./XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-3), sqrt(-1)) 
+  xline(2,-1,-1)             7e .XX/.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-3), sqrt(-1)) 
+  xline(2,-1,-1)             7b .XX/XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-3), sqrt(-1)) 
+  xline(2,-1,-1)             7f XXX/.X./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-3), sqrt(-1)) 
+  xline(2,-1,0)              8b XXX/XX./XXX n=8 g_B=0 k=3 b=4 genus=1 comps=16 field=Q(sqrt(-1), sqrt(3)) 
+  xline(2,-1,0)              7b .XX/XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1)) 
+  xline(2,-1,0)              7e X../XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-3), sqrt(-1)) 
+  xline(2,-1,0)              7d X.X/XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-3), sqrt(-1)) 
+  xline(2,-1,0)              7f X.X/XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-3), sqrt(-1)) 
+  xline(2,-1,0)              7e XX./XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(3), sqrt(-1)) 
+  xline(2,-1,0)              7b XX./XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(3), sqrt(-1)) 
+  xline(2,-1,0)              7h XXX/X../XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1), sqrt(-3)) 
+  xline(2,-1,0)              7d XXX/XX./X.X n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q(sqrt(-1), sqrt(3)) 
+  xline(2,-1,0)              7e XXX/XX./XX. n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1), sqrt(3)) 
+  xline(3,-1,-1)             8a .XX/XXX/XXX n=8 g_B=0 k=3 b=4 genus=1 comps=16 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7e ..X/XXX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7c .X./XXX/XXX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7e .XX/.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7g .XX/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7b .XX/XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7c .XX/XXX/.XX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7b .XX/XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7a .XX/XXX/XX. n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-2)) 
+  xline(3,-1,-1)             7e XXX/.XX/.XX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-2)) 
+  fam119883-p0-f0            8c XXX/X.X/XXX n=8 g_B=0 k=3 b=4 genus=1 comps=16 field=Q(sqrt(2), sqrt(-1)) 
+  fam119883-p0-f0            7g .XX/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1), sqrt(2)) 
+  fam119883-p0-f0            7h X.X/X.X/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2)) 
+  lowdeg-conic-0             8b XXX/.XX/XXX n=8 g_B=0 k=2 b=4 genus=1 comps=32 field=Q(sqrt(3)) 
+  lowdeg-conic-0             8c XXX/X.X/XXX n=8 g_B=0 k=2 b=4 genus=1 comps=32 field=Q(sqrt(3)) 
+  lowdeg-conic-0             7e .XX/.XX/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(3)) 
+  lowdeg-conic-0             7g .XX/X.X/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(3)) 
+  lowdeg-conic-0             7b .XX/XX./XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(3)) 
+  lowdeg-conic-0             7d X.X/.XX/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(3)) 
+  lowdeg-conic-0             7h X.X/X.X/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(3)) 
+  lowdeg-conic-0             7h XXX/..X/XXX n=7 g_B=0 k=1 b=2 genus=0 comps=32 field=Q(sqrt(3)) 
+  lowdeg-conic-0             7f XXX/.X./XXX n=7 g_B=0 k=1 b=2 genus=0 comps=32 field=Q(sqrt(3)) 
+  lowdeg-conic-1             7e .XX/.XX/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(-3), sqrt(-2)) 
+  lowdeg-conic-1             7c .XX/XXX/.XX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(-3), sqrt(-2)) 
+  lowdeg-conic-1             7b .XX/XXX/X.X n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(-3), sqrt(-2)) 
+  lowdeg-conic-1             7e XXX/.XX/.XX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(-3), sqrt(-2)) 
+  lowdeg-conic-1             7d XXX/.XX/X.X n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(-3), sqrt(-2)) 
+  lowdeg-conic-1             7e XXX/XXX/..X n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(-3), sqrt(-2)) 
+  lowdeg-conic-10            7f XXX/.X./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1)) 
+  lowdeg-conic-11            7a .XX/XXX/XX. n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1), sqrt(2)) 
+  lowdeg-conic-13            7h XXX/X.X/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(-2)) 
+  lowdeg-conic-14            7f X.X/XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1)) 
+  lowdeg-conic-15            7b .XX/XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(-1)) 
+  lowdeg-conic-16            7a XX./XXX/.XX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(-1)) 
+  lowdeg-conic-2             7h XXX/..X/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(2), sqrt(3)) 
+  lowdeg-conic-2             7e XXX/.XX/.XX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(2), sqrt(3)) 
+  lowdeg-conic-2             7d XXX/.XX/X.X n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(2), sqrt(3)) 
+  lowdeg-conic-2             7g XXX/X.X/.XX n=7 g_B=0 k=2 b=3 genus=0 comps=16 field=Q(sqrt(2), sqrt(3)) 
+  lowdeg-conic-3             7e .XX/.XX/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(6)) 
+  lowdeg-conic-3             7g .XX/X.X/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(6)) 
+  lowdeg-conic-3             7c .XX/XXX/.XX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(6)) 
+  lowdeg-conic-3             7h XXX/..X/XXX n=7 g_B=0 k=2 b=4 genus=1 comps=16 field=Q(sqrt(6)) 
+  lowdeg-conic-4             7b XX./XXX/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2)) 
+  lowdeg-conic-5             7e XX./XX./XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2)) 
+  lowdeg-conic-6             7h XXX/X.X/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2)) 
+  lowdeg-conic-7             7e .XX/.XX/XXX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(-1)) 
+  lowdeg-conic-8             7a XX./XXX/.XX n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2), sqrt(-2)) 
+  lowdeg-conic-9             7h XXX/X.X/X.X n=7 g_B=0 k=3 b=4 genus=1 comps=8 field=Q(sqrt(2)) 
+  lowdeg-bicuspidal-quartic  7g .XX/X.X/XXX n=7 g_B=1 k=2 b=0 genus=1 comps=16 field=Q(sqrt(6), sqrt(3)) 
+  counts: {('degenerate', 8, 'line'): 9, ('degenerate', 7, 'line'): 41, ('degenerate', 9, 'line'): 2, ('field', 7, 'line'): 34, ('field', 8, 'line'): 2, ('field', 8, 'curve'): 3, ('field', 7, 'curve'): 36}
+
+== near misses: genus 2..5 on seven cells, non-degenerate curves ==
+  genus 3  fam119883-p0-f0            7d X.X/.XX/XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-10            7d X.X/.XX/XXX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-10            7d X.X/XX./XXX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-10            7b XXX/.XX/XX. g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-10            7e XXX/XX./XX. g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-11            7e ..X/XXX/XXX g_B=0 k=3 b=5 field=Q(sqrt(-1), sqrt(2))
+  genus 3  lowdeg-conic-11            7b X.X/XXX/XX. g_B=0 k=3 b=5 field=Q(sqrt(-1), sqrt(2))
+  genus 3  lowdeg-conic-13            7g .XX/X.X/XXX g_B=0 k=3 b=5 field=Q(sqrt(2), sqrt(-2))
+  genus 3  lowdeg-conic-13            7b .XX/XXX/X.X g_B=0 k=3 b=5 field=Q(sqrt(2), sqrt(-2))
+  genus 3  lowdeg-conic-14            7b X.X/XXX/.XX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-14            7e XXX/XXX/..X g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-2             7g .XX/X.X/XXX g_B=0 k=3 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 3  lowdeg-conic-2             7c .XX/XXX/.XX g_B=0 k=3 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 3  lowdeg-conic-2             7h X.X/X.X/XXX g_B=0 k=3 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 3  lowdeg-conic-2             7b X.X/XXX/.XX g_B=0 k=3 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 3  lowdeg-conic-2             7g XX./X.X/XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-2             7a XX./XXX/.XX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-4             7e X../XXX/XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-4             7f X.X/XXX/X.X g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-4             7b XX./.XX/XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-4             7c XX./XXX/XX. g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-4             7d XXX/.XX/X.X g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-4             7e XXX/XXX/X.. g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-5             7e X../XXX/XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-5             7d X.X/XX./XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-5             7b XX./.XX/XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-5             7c XX./XXX/XX. g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-5             7f XXX/.X./XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-5             7e XXX/XX./XX. g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-6             7h X.X/X.X/XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-6             7f X.X/XXX/X.X g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-6             7h XXX/..X/XXX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-6             7d XXX/.XX/X.X g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-6             7g XXX/X.X/XX. g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-6             7e XXX/XXX/X.. g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-7             7c .X./XXX/XXX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-7             7g .XX/X.X/XXX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-7             7c .XX/XXX/.XX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-7             7b XX./.XX/XXX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-7             7h XXX/..X/XXX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-7             7e XXX/.XX/.XX g_B=0 k=3 b=5 field=Q(sqrt(-1))
+  genus 3  lowdeg-conic-8             7e X../XXX/XXX g_B=0 k=3 b=5 field=Q(sqrt(-1), sqrt(-2))
+  genus 3  lowdeg-conic-8             7b X.X/XXX/.XX g_B=0 k=3 b=5 field=Q(sqrt(-1), sqrt(-2))
+  genus 3  lowdeg-conic-8             7g XX./X.X/XXX g_B=0 k=3 b=5 field=Q(sqrt(2), sqrt(-2))
+  genus 3  lowdeg-conic-9             7g XXX/X.X/.XX g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 3  lowdeg-conic-9             7e XXX/XXX/..X g_B=0 k=3 b=5 field=Q(sqrt(2))
+  genus 5  fam119883-p0-f0            7f X.X/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-0             7e ..X/XXX/XXX g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  lowdeg-conic-0             7c .X./XXX/XXX g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  lowdeg-conic-0             7c .XX/XXX/.XX g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  lowdeg-conic-0             7b .XX/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  lowdeg-conic-0             7a .XX/XXX/XX. g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  lowdeg-conic-0             7f X.X/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  lowdeg-conic-1             7e ..X/XXX/XXX g_B=0 k=3 b=6 field=Q(sqrt(-2), sqrt(-3))
+  genus 5  lowdeg-conic-1             7c .X./XXX/XXX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7g .XX/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(6))
+  genus 5  lowdeg-conic-1             7b .XX/XX./XXX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7a .XX/XXX/XX. g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7d X.X/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(-2), sqrt(-3))
+  genus 5  lowdeg-conic-1             7b X.X/XXX/.XX g_B=0 k=3 b=6 field=Q(sqrt(-2), sqrt(-3))
+  genus 5  lowdeg-conic-1             7f X.X/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(-2), sqrt(-3))
+  genus 5  lowdeg-conic-1             7b XX./.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7a XX./XXX/.XX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7b XX./XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7h XXX/..X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(6))
+  genus 5  lowdeg-conic-1             7f XXX/.X./XXX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7b XXX/.XX/XX. g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7g XXX/X.X/.XX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(6))
+  genus 5  lowdeg-conic-1             7h XXX/X.X/X.X g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(6))
+  genus 5  lowdeg-conic-1             7b XXX/XX./.XX g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7d XXX/XX./X.X g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7c XXX/XXX/.X. g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-1             7e XXX/XXX/X.. g_B=0 k=3 b=6 field=Q(sqrt(-3), sqrt(-2))
+  genus 5  lowdeg-conic-10            7h X.X/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-10            7b X.X/XXX/XX. g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-10            7h XXX/..X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-10            7h XXX/X../XXX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-10            7g XXX/X.X/XX. g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-11            7g .XX/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(2))
+  genus 5  lowdeg-conic-11            7d X.X/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(2))
+  genus 5  lowdeg-conic-11            7h X.X/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(2))
+  genus 5  lowdeg-conic-11            7g XXX/X.X/XX. g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(2))
+  genus 5  lowdeg-conic-13            7e ..X/XXX/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(-2))
+  genus 5  lowdeg-conic-13            7c .X./XXX/XXX g_B=0 k=3 b=6 field=Q(sqrt(2), sqrt(-2))
+  genus 5  lowdeg-conic-13            7h X.X/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(-2))
+  genus 5  lowdeg-conic-13            7f X.X/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(-2))
+  genus 5  lowdeg-conic-14            7h X.X/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-14            7g XXX/X.X/.XX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-14            7h XXX/X.X/X.X g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-14            7c XXX/XXX/.X. g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-2             7e .XX/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(3), sqrt(2))
+  genus 5  lowdeg-conic-2             7b .XX/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(3), sqrt(2))
+  genus 5  lowdeg-conic-2             7d X.X/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(2), sqrt(6))
+  genus 5  lowdeg-conic-2             7f X.X/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(2), sqrt(6))
+  genus 5  lowdeg-conic-2             7b XX./.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-3             7e ..X/XXX/XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7c .X./XXX/XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7b .XX/XX./XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7b .XX/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7a .XX/XXX/XX. g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7d X.X/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7h X.X/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7b XX./.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7g XX./X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7f XXX/.X./XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-3             7h XXX/X../XXX g_B=0 k=3 b=6 field=Q(sqrt(6))
+  genus 5  lowdeg-conic-4             7d X.X/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-4             7b X.X/XXX/XX. g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-4             7b XXX/.XX/XX. g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-5             7d X.X/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-5             7b X.X/XXX/XX. g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-5             7b XXX/.XX/XX. g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-6             7d X.X/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-6             7b X.X/XXX/XX. g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-6             7b XXX/.XX/XX. g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-7             7g XX./X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-7             7a XX./XXX/.XX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-7             7g XXX/X.X/.XX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  lowdeg-conic-8             7h X.X/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(-2))
+  genus 5  lowdeg-conic-8             7f X.X/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(-2))
+  genus 5  lowdeg-conic-9             7h X.X/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-9             7b X.X/XXX/.XX g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-9             7f X.X/XXX/X.X g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  lowdeg-conic-9             7c XXX/XXX/.X. g_B=0 k=3 b=6 field=Q(sqrt(2))
+  genus 5  omit0-quartic-7            7e .XX/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  omit0-quartic-7            7d X.X/.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  omit0-quartic-7            7b XX./.XX/XXX g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  omit0-quartic-7            7h XXX/..X/XXX g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  omit0-quartic-7            7f XXX/.X./XXX g_B=0 k=3 b=6 field=Q(sqrt(3))
+  genus 5  omit4-quartic-9            7g .XX/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1))
+  genus 5  omit4-quartic-9            7h X.X/X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(3))
+  genus 5  omit4-quartic-9            7g XX./X.X/XXX g_B=0 k=3 b=6 field=Q(sqrt(-1), sqrt(-3))
+  genus 5  xline(1,-2,-1)             7e ..X/XXX/XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-2,-1)             7c .X./XXX/XXX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7b .XX/XX./XXX g_B=0 k=4 b=5 field=Q(sqrt(2))
+  genus 5  xline(1,-2,-1)             7c .XX/XXX/.XX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7a .XX/XXX/XX. g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7d X.X/.XX/XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-2,-1)             7h X.X/X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-2,-1)             7f X.X/XXX/X.X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-2,-1)             7b XX./.XX/XXX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7g XX./X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7b XX./XXX/X.X g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7c XX./XXX/XX. g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7f XXX/.X./XXX g_B=0 k=4 b=5 field=Q(sqrt(2))
+  genus 5  xline(1,-2,-1)             7e XXX/.XX/.XX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7b XXX/.XX/XX. g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7h XXX/X../XXX g_B=0 k=4 b=5 field=Q(sqrt(2))
+  genus 5  xline(1,-2,-1)             7g XXX/X.X/.XX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7g XXX/X.X/XX. g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7d XXX/XX./X.X g_B=0 k=4 b=5 field=Q(sqrt(2))
+  genus 5  xline(1,-2,-1)             7e XXX/XXX/..X g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-2,-1)             7e XXX/XXX/X.. g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(2))
+  genus 5  xline(1,-3,-1)             7e ..X/XXX/XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(3))
+  genus 5  xline(1,-3,-1)             7b .XX/XX./XXX g_B=0 k=4 b=5 field=Q(sqrt(6), sqrt(2))
+  genus 5  xline(1,-3,-1)             7c .XX/XXX/.XX g_B=0 k=4 b=5 field=Q(sqrt(2))
+  genus 5  xline(1,-3,-1)             7b .XX/XXX/X.X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-1)             7a .XX/XXX/XX. g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-1)             7e X../XXX/XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(3))
+  genus 5  xline(1,-3,-1)             7d X.X/.XX/XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(3))
+  genus 5  xline(1,-3,-1)             7h X.X/X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(3))
+  genus 5  xline(1,-3,-1)             7e XX./XX./XXX g_B=0 k=4 b=5 field=Q(sqrt(6), sqrt(2))
+  genus 5  xline(1,-3,-1)             7a XX./XXX/.XX g_B=0 k=4 b=5 field=Q(sqrt(2))
+  genus 5  xline(1,-3,-1)             7b XX./XXX/X.X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-1)             7c XX./XXX/XX. g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-1)             7f XXX/.X./XXX g_B=0 k=4 b=5 field=Q(sqrt(6), sqrt(2))
+  genus 5  xline(1,-3,-1)             7e XXX/.XX/.XX g_B=0 k=4 b=5 field=Q(sqrt(2))
+  genus 5  xline(1,-3,-1)             7d XXX/.XX/X.X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-1)             7b XXX/.XX/XX. g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-1)             7h XXX/X../XXX g_B=0 k=4 b=5 field=Q(sqrt(6), sqrt(2))
+  genus 5  xline(1,-3,-1)             7g XXX/X.X/.XX g_B=0 k=4 b=5 field=Q(sqrt(2))
+  genus 5  xline(1,-3,-1)             7h XXX/X.X/X.X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-1)             7g XXX/X.X/XX. g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-1)             7e XXX/XXX/X.. g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7h XXX/..X/XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7f XXX/.X./XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7e XXX/.XX/.XX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7d XXX/.XX/X.X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7h XXX/X../XXX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7g XXX/X.X/.XX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7h XXX/X.X/X.X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7b XXX/XX./.XX g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7d XXX/XX./X.X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(1,-3,-2)             7e XXX/XXX/..X g_B=0 k=4 b=5 field=Q(sqrt(2), sqrt(6))
+  genus 5  xline(2,-1,-1)             7e ..X/XXX/XXX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(-1))
+  genus 5  xline(2,-1,-1)             7g .XX/X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,-1)             7c .XX/XXX/.XX g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,-1)             7b .XX/XXX/X.X g_B=0 k=4 b=5 field=Q(sqrt(-1))
+  genus 5  xline(2,-1,-1)             7a .XX/XXX/XX. g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,-1)             7d X.X/.XX/XXX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(-1))
+  genus 5  xline(2,-1,-1)             7h XXX/..X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,-1)             7e XXX/.XX/.XX g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,-1)             7d XXX/.XX/X.X g_B=0 k=4 b=5 field=Q(sqrt(-1))
+  genus 5  xline(2,-1,-1)             7b XXX/.XX/XX. g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,-1)             7c XXX/XXX/.X. g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,0)              7e ..X/XXX/XXX g_B=0 k=4 b=5 field=Q(sqrt(-1))
+  genus 5  xline(2,-1,0)              7c .X./XXX/XXX g_B=0 k=4 b=5 field=Q(sqrt(-1))
+  genus 5  xline(2,-1,0)              7g .XX/X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-1))
+  genus 5  xline(2,-1,0)              7a .XX/XXX/XX. g_B=0 k=4 b=5 field=Q(sqrt(-1))
+  genus 5  xline(2,-1,0)              7d X.X/.XX/XXX g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,0)              7h X.X/X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,0)              7b X.X/XXX/.XX g_B=0 k=4 b=5 field=Q(sqrt(-3), sqrt(-1))
+  genus 5  xline(2,-1,0)              7b X.X/XXX/XX. g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(-1))
+  genus 5  xline(2,-1,0)              7g XX./X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-1), sqrt(-3))
+  genus 5  xline(2,-1,0)              7a XX./XXX/.XX g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(-3))
+  genus 5  xline(2,-1,0)              7c XX./XXX/XX. g_B=0 k=4 b=5 field=Q(sqrt(3), sqrt(-1))
+  genus 5  xline(2,-1,0)              7g XXX/X.X/XX. g_B=0 k=4 b=5 field=Q(sqrt(-1))
+  genus 5  xline(3,-1,-1)             7d X.X/.XX/XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7h X.X/X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7b X.X/XXX/.XX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7f X.X/XXX/X.X g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7h XXX/..X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7f XXX/.X./XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7d XXX/.XX/X.X g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7b XXX/.XX/XX. g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7g XXX/X.X/.XX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7h XXX/X.X/X.X g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7e XXX/XXX/..X g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-1,-1)             7c XXX/XXX/.X. g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7e .XX/.XX/XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7g .XX/X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7b .XX/XX./XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7b .XX/XXX/X.X g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7h XXX/..X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7f XXX/.X./XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7d XXX/.XX/X.X g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7h XXX/X../XXX g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7h XXX/X.X/X.X g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(3,-2,-1)             7d XXX/XX./X.X g_B=0 k=4 b=5 field=Q(sqrt(-2))
+  genus 5  xline(5,-3,-1)             7e .XX/.XX/XXX g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7g .XX/X.X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7c .XX/XXX/.XX g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7b .XX/XXX/X.X g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7h XXX/..X/XXX g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7e XXX/.XX/.XX g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7d XXX/.XX/X.X g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7g XXX/X.X/.XX g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7h XXX/X.X/X.X g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  genus 5  xline(5,-3,-1)             7e XXX/XXX/..X g_B=0 k=4 b=5 field=Q(sqrt(-6), sqrt(-1))
+  counts (genus, over Q, plane degree): [((3, False, 2), 46), ((5, False, 1), 107), ((5, False, 2), 78), ((5, False, 4), 8)]
+
+== least genus of a lift defined over Q, non-degenerate curves ==
+  9 cells: [(65, 'omit0-quartic-22', '9a XXX/XXX/XXX'), (65, 'omit4-quartic-10', '9a XXX/XXX/XXX'), (89, 'profile-012', '9a XXX/XXX/XXX'), (89, 'profile-021', '9a XXX/XXX/XXX'), (89, 'profile-102', '9a XXX/XXX/XXX'), (97, 'omit0-quartic-6', '9a XXX/XXX/XXX')]
+  8 cells: [(25, 'omit0-quartic-22', '8b XXX/XXX/X.X'), (25, 'omit4-quartic-10', '8c XXX/X.X/XXX'), (29, 'profile-012', '8a XXX/XXX/XX.'), (29, 'profile-012', '8b X.X/XXX/XXX'), (29, 'profile-012', '8b XXX/.XX/XXX'), (29, 'profile-021', '8a XXX/XXX/XX.')]
+  7 cells: [(7, 'profile-012', '7b X.X/XXX/XX.'), (7, 'profile-012', '7b XXX/.XX/XX.'), (7, 'profile-012', '7d X.X/.XX/XXX'), (7, 'profile-021', '7b X.X/XXX/XX.'), (7, 'profile-021', '7b XXX/.XX/XX.'), (7, 'profile-021', '7d X.X/.XX/XXX')]
+  6 cells: [(0, 'profile-012', '6d X.X/.XX/XX.'), (0, 'profile-021', '6d X.X/.XX/XX.'), (0, 'profile-102', '6k XX./X.X/.XX'), (5, 'lowdeg-conic-0', '6o .../XXX/XXX'), (5, 'lowdeg-conic-0', '6o XXX/XXX/...'), (5, 'lowdeg-conic-3', '6h ..X/XXX/X.X')]
