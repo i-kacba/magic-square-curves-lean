@@ -1,0 +1,35 @@
+7d kept [(-1, 0), (0, -1), (0, 0), (0, 1), (1, -1), (1, 0), (1, 1)] | complete lines ['row0', 'row1', 'col0'] | intersecting pairs up to stabiliser [('row0', 'col0'), ('row1', 'col0')]
+
+== pair row0 & col0: remaining cells [(1, -1), (1, 1)]; forms ['-X1*X2 - X1 + X2', '-X1*X2 - X1 - X2']
+   all even: dir (-1, 0) A=(0, 0) B=(0, 0)
+   all even: dir (-1, 0) A=None B=(-1, 0)
+   all even: dir (-1, 0) A=None B=(-1, 0)
+   all even: dir (-1, 0) A=(0, 0) B=(0, 0)
+   all even: dir (-1, 0) A=(-1, 0) B=(-1/2, -1/20*a^3 + 1/20*a^2 + 1/10*a + 1/2)
+   all even: dir (0, -1) A=(0, 0) B=(0, 0)
+   all even: dir (0, -1) A=(0, 0) B=(0, 0)
+   RESULT row0 & col0: 7 translates with all remaining cells even
+     dir (-1, 0) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=None B=(-1, 0) [classes constant]: m + S = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=None B=(-1, 0) [classes constant]: m + S = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=(-1, 0) B=(-1/2, -1/20*a^3 + 1/20*a^2 + 1/10*a + 1/2) [classes constant]: 2*m + S = 0; F(1,0,0) = 2 (fails the 2-adic filter)
+     dir (0, -1) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (0, -1) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+
+== pair row1 & col0: remaining cells [(0, -1), (0, 1)]; forms ['-X1*X2 + X2 + 1', '-X1*X2 - X2 - 1']
+   all even: dir (-1, 0) A=(0, 0) B=(-1, 0)
+   all even: dir (-1, 0) A=None B=(0, 0)
+   all even: dir (-1, 0) A=None B=(0, 0)
+   all even: dir (-1, 0) A=(0, 0) B=(-1, 0)
+   all even: dir (-1, 0) A=(-1, 0) B=(-1/2, -1/20*a^3 + 1/20*a^2 + 1/10*a + 1/2)
+   all even: dir (0, -1) A=(0, 0) B=(-1, 0)
+   all even: dir (0, -1) A=(0, 0) B=(-1, 0)
+   RESULT row1 & col0: 7 translates with all remaining cells even
+     dir (-1, 0) A=(0, 0) B=(-1, 0) [classes constant]: m + S = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=None B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=None B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=(0, 0) B=(-1, 0) [classes constant]: m + S = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=(-1, 0) B=(-1/2, -1/20*a^3 + 1/20*a^2 + 1/10*a + 1/2) [classes constant]: 2*m + S = 0; F(1,0,0) = 2 (fails the 2-adic filter)
+     dir (0, -1) A=(0, 0) B=(-1, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (0, -1) A=(0, 0) B=(-1, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)

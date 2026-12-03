@@ -2,27 +2,29 @@
 
 **Outcome.**
 
-1. **Constant-class curves are classified (Theorem 1.4).** On the four seven-square surfaces with two
-   complete parallel lines (`7a`, `7b`, `7d`, `7g`) I classified, over `Q̄` and with no base point, the
-   non-degenerate curves of genus ≤ 1 lying over elliptic translates of `E × E`:
-   - all curves along which the class of the common step is constant;
-   - the relation curves of the two marks.
-
-   Their plane images are 11 lines, 3 conics, 2 quartics and 1 quintic, all defined over `Q`.
-   - The quintic on `7d` and the quartic on `7g` are new.
-   - The `7d` quartic is the quotients track's quartic, here as the Gaussian relation `P₁ = ±2i·P₀`.
-   - Every one of them fails the 2-adic filter, so none carries a rational board.
+1. **Fixed-class covers classified (Theorem 1.4, restated after the referee).** On the four seven-square
+   surfaces with two complete parallel lines (`7a`, `7b`, `7d`, `7g`) I classified, over `Q̄` and with no
+   base point, the curves of genus ≤ 1 on the fixed-class covers `W_c`. Their non-degenerate plane images
+   are 17 curves over `Q` (reproduced independently by the referee). On `X_A`, 15 of them have constant
+   two-row class; the `7d` line `2m + S = 0` and the quartic `Γ` have varying class.
+   - None is new.
+   - Every one fails the 2-adic filter, so none carries a rational board.
+   - This is **not** a classification of varying-class curves on `X_A`: the referee found the omitted
+     `7b` line `2m + S = 0` and the conjugate conics `2m(m+S) ± i((m+S)² − D²) = 0` (§1.4).
    - **Corollary 1.6.** On these four surfaces **every curve carries only finitely many boards of any
      single class of that step**. Infinitely many boards on a curve must spread over infinitely many
      D-classes.
    - This proves the referee's open statement for the known board (`REPORT.md`, Corollary 4.5).
    - With one constant class only: a rational lift is a line through the triple point of that line
-     (45 of 45 census cases agree), and a genus-1 lift has `j ∈ {1728, 66³}` and the rank of the twist
-     `E_c`.
+     (45 of 45 census cases agree). A genus-1 lift with a **non-constant** half-mark has
+     `j ∈ {1728, 66³}` and the rank of the twist `E_c`. With a constant half-mark it lies over a line, and
+     non-CM `j` occur (corrected after the referee).
 2. **Local filter (Theorem L).** At `p = 2` and `p = 3` a point `(m:S:D)` lifts to any seven-square (or
    eight-square) surface iff `S/m, D/m ∈ 8Z₂` (resp. `∈ 3Z₃`), and then it lifts to the nine-square
-   surface too. Locally at 2 and 3, seven squares are nine squares.
-   - **Filter.** A primitive integral curve `F(m,S,D) = 0` carries a non-degenerate seven-square board
+   surface too. Locally at 2 and 3, seven squares are nine squares. The filters are **necessary**
+   conditions. Proved direction: a board gives a point in the ball, and a smooth point of the curve in
+   the ball gives trivial classes (Proposition L3). Trivial classes alone do not give a ball point.
+   - **Filter** (singular points included). A primitive integral curve `F(m,S,D) = 0` carries a non-degenerate seven-square board
      only if `F(1, 8s, 8d) = 0` is solvable in `Z₂` and `F(1, 3s, 3d) = 0` in `Z₃`. In particular
      `24 | [m^deg F]F`, i.e. the curve passes through `(1:0:0)` modulo 24.
    - **On the census.** All 74 non-degenerate curves over `Q` of the low-degree census for `k ≥ 7` fail
@@ -76,16 +78,21 @@ identically zero, no two cells identically equal), of geometric genus ≤ 1, wit
 line `L` constant.
 
 - (a) If `C` is rational, its plane image is a line through the triple point of `L`.
-- (b) If `C` has genus 1, then `C` is isogenous over `Q̄` to `E`. If moreover `C` is defined over `Q`
-  with a rational point, it is `Q`-isogenous to `E_c`, so `j(C) ∈ {1728, 287496 = 66³}` and
-  `rank C(Q) = rank E_c(Q)`.
+- (b) If `C` has genus 1 **and the half-mark `ψ_L: C̃ → E_c` is non-constant**, then `C` is isogenous over
+  `Q̄` to `E`. If moreover `C` is defined over `Q` with a rational point, it is `Q`-isogenous to `E_c`, so
+  `j(C) ∈ {1728, 287496 = 66³}` and `rank C(Q) = rank E_c(Q)`.
+- (c) If `C` has genus 1 and `ψ_L` is constant, its plane image is a line through the triple point of `L`
+  (as in (a)), and `C` need not be CM. **Corrected after the referee**, whose counterexample is the `7a`
+  line `3m − S − D = 0` with constant diagonal class `(S+D)/m = 3`: branch points
+  `m = −1, 0, 1/2, 1` in the chart `D = 1`, so `j = 21952/9`. Over the seven-cell configurations the
+  constant-mark genus-1 lines give `j = 1728, 438976/225, 21952/9, 35152/9, 148176/25`.
 
 *Proof.* (a) A rational curve maps constantly to `E_c`, so `X_L` is constant on `C`, and the plane
-image lies in `M_L = X_L δ_L`, a line through the triple point `M_L = δ_L = 0`.
+image lies in `M_L = X_L δ_L`, a line through the triple point `M_L = δ_L = 0`. The same holds in (c).
 
-(b) If `ψ_L` is non-constant it is an isogeny after a choice of origin. The `Q`-isogeny class of the
-congruent-number curve `E_c` consists of curves with `j = 1728` or `66³`. If `ψ_L` is constant we are in
-case (a), whose lift is a line. ∎
+(b) A non-constant `ψ_L` is an isogeny after a choice of origin. The `Q`-isogeny class of the
+congruent-number curve `E_c` consists of curves with `j = 1728` or `66³`. The first version stated (b)
+without the hypothesis on `ψ_L`; that is false. ∎
 
 *Check (computed, [`census_classes.py`](census_classes.py)).* For the 45 pairs (census curve over `Q`
 with a rational lift, complete line) the constant-class test agrees with (a) in all 45 cases.
@@ -144,44 +151,67 @@ the lift has genus `1 + 2r` (`REPORT.md` §4, refereed). The tangency points sol
 `c₁α y(A) + c₂β y(B) = 0` (`dx/dz = 2y`). This is a cubic in `x(A)`, and it vanishes identically only for
 `7a` with `α = ±iβ`, where the components of `Z` are parallel to `T`.
 
-**Theorem 1.4 (proved here; finite part computed).** Let `A ∈ {7a, 7b, 7d, 7g}`. Every non-degenerate
-curve of geometric genus ≤ 1 on `X_A` that lies over an elliptic translate of `E × E` lies over one of
-the plane curves below. These are:
+**Theorem 1.4 (proved here; finite part computed; restated after the referee's report).** Let
+`A ∈ {7a, 7b, 7d, 7g}` and `c ∈ Q̄*`. Let `W_c` be the cover of `X_A` obtained by adjoining `√(δ/(c·c₀))`
+(`δ` the two-row step, `c₀` a kept cell), i.e. the fixed-class cover. Every curve of geometric genus ≤ 1
+on `W_c` dominating a non-degenerate plane curve lies over one of the **17 plane images** in the table.
+(The referee reproduced the 17 independently.) Each is the image of a translate of `E × E` meeting `Z`
+with even intersection numbers everywhere.
 
-- (i) all curves along which the class of the two-row step is constant;
-- (ii) the images of the relation translates through `(O,O)`. Those have varying class: the image is
-  the quotient of the translate's lift by the deck involution.
+**Consequence on `X_A`.** A non-degenerate curve of genus ≤ 1 on `X_A` along which the two-row class is
+constant lifts to some `W_c` with the same genus, so it lies over one of the 17 images. Exactly **15** of
+them really have constant two-row class on `X_A`. The `7d` line `2m + S = 0` and the `7d` quartic
+`Γ` have rational lifts on `X_7d` with varying class: their base curves have relative rank 2 and three
+branch places, so their lifts are rational and the class varies.
 
-The table is in the canonical coordinates of `surfaces/invariants/NAMES.md` (for `7a`, `7g` the
-computation ran in the swapped frame and the equations were transformed back).
+**Scope.** This is **not** a classification of curves of genus ≤ 1 with varying class on `X_A`. A
+translate whose lift to `W_c` is ramified can still give a curve of genus ≤ 1 on `X_A`, and such curves
+are missed. Examples on `7b`, found by the referee:
 
-| Name | Plane curve over `Q` | Type | `F(1,0,0)` |
+- the line `2m + S = 0`, from the subgroup `(P, [i]P)`, genus-1 lifts, only the column-1 class constant
+  ([`xa_status.py`](xa_status.py), computed);
+- the conjugate conics `2X_A X_B ± i(X_B² − 1) = 0`, i.e. `A = [1 ± i]B` (using
+  `x([1+i]P) = −i(x² − 1)/(2x)`). In the plane:
+
+      2m(m + S) ± i((m + S)² − D²) = 0,
+
+  over `Q(i)`, with genus-1 lifts on `X_7b` and genus-3 lifts for the companion relations `B = [1 ± i]A`
+  ([`gaussian_conics.sage`](gaussian_conics.sage)). Rational points lie on both conjugates, where
+  `m(m+S) = 0` and `(m+S)² = D²`, i.e. on degenerate lines, so they carry no rational board.
+
+**Coordinates.** The table is in the canonical coordinates of `surfaces/invariants/NAMES.md`. For `7a`
+and `7g` the computation ran in the swapped frame, and for `7b` in Bremner's orientation (seventh cell
+`(−1,−1)`); all equations were transformed back. The 7b entries of the first version of this table
+were in Bremner's orientation and have been corrected by `D ↦ −D`.
+
+| Name | Plane image over `Q` | Class of the two-row step on `X_A` | `F(1,0,0)` |
 |---|---|---|---:|
-| `7b` | `2m − D = 0` | line, (i) | −2 |
-| `7b` | `m + S + 3D = 0` | line, (i) | 1 |
-| `7b` | `m² + mS + SD + D² = 0` | conic, (i), from the Gaussian directions `(1, ±i)` | 1 |
-| `7d` | `2m − D = 0`, `2m + D = 0` | lines, (i) | ∓2 |
-| `7d` | `m + S − 2D = 0`, `m + S + 2D = 0` | lines, (i) | 1 |
-| `7d` | `2m + S = 0` | line, (i) and (ii) (`P₁ = ±i·P₀`) | 2 |
-| `7d` | `5m⁴ + 4m³S − 2m²D² − 4mSD² + D⁴ = 0` | quartic, (i) and (ii) (`P₁ = ±2i·P₀`) | 5 |
-| `7d` | `m(m+S)⁴ − 2D²(m³ + 4m²S + 5mS² + 2S³) + D⁴(5m + 4S) = 0` | quintic, (i), directions `(2, ±i)` | 1 |
-| `7a` | `m² + S² − D² = 0` | conic, (i) | 1 |
-| `7g` | `m + 2S ± D = 0`, `m + 3S ± D = 0` | lines, (i) | 1 |
-| `7g` | `m² − S² − D² = 0` | conic, (i), directions `(1, ±i)` | 1 |
-| `7g` | `m⁴ − 2m²D² + D⁴ − 8m³S + 8mD²S + 2m²S² + 14D²S² + 8mS³ + S⁴ = 0` | quartic, (i), directions `(1, ±1)` | 1 |
+| `7b` | `2m + D = 0` | constant, genus-1 lifts | 2 |
+| `7b` | `m + S − 3D = 0` | constant, genus-1 lifts | 1 |
+| `7b` | `m² + mS − SD + D² = 0` (Gaussian directions `(1, ±i)`) | constant, genus-1 lifts | 1 |
+| `7d` | `2m − D = 0`, `2m + D = 0` | constant, genus-1 lifts | ∓2 |
+| `7d` | `m + S − 2D = 0`, `m + S + 2D = 0` | constant, genus-1 lifts | 1 |
+| `7d` | `2m + S = 0` | **varying**: rational lifts on `X_7d` | 2 |
+| `7d` | `5m⁴ + 4m³S − 2m²D² − 4mSD² + D⁴ = 0` (`Γ`) | **varying**: rational lifts | 5 |
+| `7d` | `m(m+S)⁴ − 2D²(m³ + 4m²S + 5mS² + 2S³) + D⁴(5m + 4S) = 0` (directions `(2, ±i)`) | constant | 1 |
+| `7a` | `m² + S² − D² = 0` | constant, genus-1 lifts | 1 |
+| `7g` | `m + 2S ± D = 0`, `m + 3S ± D = 0` | constant, genus-1 lifts | 1 |
+| `7g` | `m² − S² − D² = 0` (directions `(1, ±i)`) | constant, genus-1 lifts | 1 |
+| `7g` | `Φ`: `m⁴ − 2m²D² + D⁴ − 8m³S + 8mD²S + 2m²S² + 14D²S² + 8mS³ + S⁴ = 0` (directions `(1, ±1)`) | constant | 1 |
 
-The degenerate translates (a coordinate fixed at 2-torsion, `A = ±B`, a cell line, `S = 0`, `m = 0`)
-are listed in the logs [`out/`](out/).
+Degenerate translates (a coordinate fixed at 2-torsion, `A = ±B`, a cell line, `S = 0`, `m = 0`) are in
+the logs [`out/`](out/).
 
-**None of these curves carries a rational board.** For every non-degenerate curve in the table,
-`F(1,0,0) ≢ 0 mod 8` (Corollary L1).
+**None of these curves carries a rational board.** For every image `F(1,0,0) ≢ 0 mod 8` (Corollary L1).
 
-- Several entries are curves already known:
-  - the `7d` quartic is the quotients track's quartic with rational lifts over `Q(i)` (after `S ↦ −S`;
-    here it appears as the relation curve `P₁ = ±2i·P₀`);
-  - the `7b` conic and the `7a`, `7g` conics are census conics;
-  - the lines are in the refereed line theorem.
-- New here are the quintic on `7d` and the quartic on `7g`, both of genus-1 lifts with constant class.
+**Known curves.**
+
+- `Γ` is the quotients track's quartic with rational lifts over `Q(i)` (after `S ↦ −S`).
+- The `7d` quintic is its `(φ₀, φ₁) = (2, i)` curve (`surfaces/quotients/`).
+- The `7g` quartic is `Φ` of `search/low-degree/REPORT.md` (identical after `S ↦ −S`).
+- The conics are census conics, and the lines are in the refereed line theorem.
+
+None of the 17 is new.
 
 *Proof.* By Proposition 1.3 such a curve lies over a translate `T` with even intersections. Lemma 1.5
 bounds the direction by `|α|² + |β|² ≤ 6` and forces `T` through a node or a tangency point.
@@ -195,11 +225,14 @@ numbers are even:
 - **even** is decided exactly, from the divisor of `g` in the function field of `E` over the field of the
   point.
 
-**What the computation leaves.** A translate in mark coordinates is invariant under the deck
-involution (its halves-translates `T'` satisfy `−T' = T'`) exactly when it passes through `(O,O)`. That
-is, it is a relation curve of the two marks, and its image on `X_A` has varying class. The translates
-with a coordinate fixed at 2-torsion, or with `A = ±B`, are degenerate (a zero cell, `D = 0` or `S = 0`).
-The rest is the table. The computation took 4 to 8 minutes per configuration on the remote machine. ∎
+**What the computation leaves.** The translates with a coordinate fixed at 2-torsion, or with
+`A = ±B`, are degenerate (a zero cell, `D = 0` or `S = 0`). The rest is the table.
+
+The logs' tags "relation curve" / "class constant" record only which candidate point generated a
+translate, not the class on `X_A`. As the referee notes, `T = p + H` is stable under negation iff
+`2p ∈ H`. The class on `X_A` was therefore determined separately (table above;
+[`xa_status.py`](xa_status.py)). The computation took 4 to 8 minutes per configuration on the remote
+machine. ∎
 
 **Fields of definition.** Every plane image is defined over `Q`. The translates are defined over `Q(i)`
 together with the field of their base point; the logs give the defining polynomials, of degree up to
@@ -260,7 +293,7 @@ For a row and a column, or two diagonals, the remaining cells are ratios of bili
 `(X₁, X₂)`. Lemma 1.5 applies to each zero curve separately, so the same enumeration decides those
 cases: `7c`, `7e`, `7f`, `7h`, and mixed pairs in `7a`, `7b`. This was not run; it is the next
 computation. A theorem saying that *every* class must vary along a curve carrying infinitely many boards
-is out of reach by this method. A single constant class gives only Proposition 1.2(b), and genus-1
+is out of reach by this method. A single constant class gives only Proposition 1.2(b) (with a non-constant half-mark), and genus-1
 curves of rank > 0 with one constant class are not excluded.
 
 ## 2. Local facts as a filter
@@ -284,8 +317,10 @@ works in `Z_p`):
 - Hence the entries are units, the steps are `≡ 0 mod 8` (`mod 3`), and `m` is a unit. ∎
 
 So every primitive rational board satisfies `24 | S`, `24 | D` and `m ≡ 1 mod 24`, and its two released
-cells are 2-adic and 3-adic squares as well. No local condition at 2, 3 or ∞ (the kept cells are
-positive) distinguishes seven squares from nine. At primes `p ≥ 5` there is no such statement.
+cells are 2-adic and 3-adic squares as well. No local condition at 2 or 3 distinguishes seven squares
+from nine. At the real place the statement needs all nine entries positive: the referee's example
+`(8:6:5)` is a real board for `7b` with distinct entries and positive kept cells, but the released entry
+`m − S − D = −3` (corrected after the referee). At primes `p ≥ 5` there is no such statement.
 
 **Corollary L1 (filter for curves).** If a plane curve `B` over `Q` carries a non-degenerate rational
 board of any seven- or eight-square configuration, then:
@@ -297,7 +332,14 @@ board of any seven- or eight-square configuration, then:
   `κ > 0` if both cells are kept.
 
 For a rational parametrisation the sets of good parameters in `P¹(Q₂)`, `P¹(Q₃)` are open and closed and
-computable. [`local_filter.py`](local_filter.py) decides them exactly by ball refinement, since `U_p` is
+computable. Caveats (from the referee):
+
+- the parametrisation test sees only points with a rational parameter, so it can miss a singular plane
+  point with no rational point above it on the normalisation (the referee's cubic
+  `m(U² − 2V²) − V³ = 0` through the known board is an example); for arbitrary curves use the equation
+  test above;
+- the script raises an error at its fixed refinement depth, which signals a base point of the
+  parametrisation. [`local_filter.py`](local_filter.py) decides them exactly by ball refinement, since `U_p` is
 defined by congruences on a primitive representative.
 
 **On the census (computed).** Of the 103 curves over `Q` of `search/low-degree/census.json` with
@@ -334,19 +376,24 @@ Theorem F they are defined over `Q(√κ_n)` with all `κ_n ∈ ⟨−1, 2, 3⟩
   *Proof.* At such a point every cell is a non-zero 2-adic square (Theorem L), so all `2⁶` points of the
   lift above it are `Q₂`-rational. The lift is étale there, so each point lies on exactly one component,
   which Galois over `Q₂` must fix.
-- (c) Conversely, if κ is trivial and a component has a `Q₂`-point off the branch locus, that point lies
-  over `B(Q₂) ∩ U₂` (Theorem L).
+- (c) A `Q₂`-point of a component off the branch locus lies over `B(Q₂) ∩ U₂` (Theorem L). This
+  presupposes such a point; trivial κ alone does not provide one.
 
-So for negative curves of genus ≤ 1, **"κ trivial" is a purely 2-adic condition**: the plane curve
-passes, through a smooth 2-adic point, within 2-adic distance `1/8` of `(1:0:0)`.
+**Proved direction only (corrected after the referee):**
+
+- a rational board on `B` gives a point of `B(Q₂) ∩ U₂` (Theorem L);
+- a smooth point of `B(Q₂) ∩ U₂` gives trivial classes ((b) with Theorem F).
+
+The converse, trivial classes ⇒ a ball point, is **not** proved, and the earlier sentence calling "κ
+trivial" a purely 2-adic condition is withdrawn.
 
 - The real place cannot see the classes `2, 3, 6`, and the place 3 cannot see `−2`. Only 2 sees the
   whole group.
 - `(1:0:0)` is the point where all cells are equal: the common point of the eight coincidence lines
   `S = 0, D = 0, S = ±D, S = ±2D, 2S = ±D`, and on none of the cell lines.
 
-The question "why is κ never trivial" is therefore equivalent to: **why do the non-degenerate curves of
-genus ≤ 1 stay 2-adically away from the all-equal point `(1:0:0)`?** Every curve found so far does:
+In particular a curve that carries boards must come 2-adically close to the all-equal point `(1:0:0)`.
+Every non-degenerate curve of genus ≤ 1 found so far stays away from it:
 
 - the 74 non-degenerate census curves;
 - the quotients track's quartic `D⁴ + 4D²Sm − 2D²m² − 4Sm³ + 5m⁴ = 0` (`F(1,0,0) = 5`, odd);
@@ -391,8 +438,9 @@ Not started (the local sieve on the large-content region of `REPORT.md`, (D)).
   `Γ·Z ≤ 2(2g(Z̃) − 2 + …)` with the canonical-class term of the K3 instead of 0.
 - **Fixed-class translates are finished.** Any curve of genus ≤ 1 found through the board must have
   varying class (Corollary 1.6). Its points then lie in infinitely many D-classes.
-- **Local filter.** Theorem L gives a constant-time test for every candidate curve: it must pass
-  2-adically within `1/8` and 3-adically within `1/3` of `(1:0:0)`.
+- **Local filter.** Theorem L gives a necessary test for every candidate curve: solubility of
+  `F(1, 8s, 8d) = 0` in `Z₂` and of `F(1, 3s, 3d) = 0` in `Z₃`. Singular points count; no smoothness is
+  required. The coefficient congruence `24 | F(1,0,0)` is the constant-time part.
 
 ## Statements for Lean
 

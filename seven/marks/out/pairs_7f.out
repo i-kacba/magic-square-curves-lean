@@ -1,0 +1,31 @@
+7f kept [(-1, 0), (-1, 1), (0, -1), (0, 0), (0, 1), (1, -1), (1, 0)] | complete lines ['row0', 'col0', 'diag-'] | intersecting pairs up to stabiliser [('row0', 'col0'), ('row0', 'diag-')]
+
+== pair row0 & col0: remaining cells [(-1, 1), (1, -1)]; forms ['-X1*X2 + X1 - X2', '-X1*X2 - X1 + X2']
+   all even: dir (-1, -1) A=(0, 0) B=(0, 0)
+   all even: dir (-1, 0) A=(0, 0) B=(0, 0)
+   all even: dir (-1, 0) A=(0, 0) B=(0, 0)
+   all even: dir (-1, 1) A=(0, 0) B=(0, 0)
+   all even: dir (0, -1) A=(0, 0) B=(0, 0)
+   all even: dir (0, -1) A=(0, 0) B=(0, 0)
+   RESULT row0 & col0: 6 translates with all remaining cells even
+     dir (-1, -1) A=(0, 0) B=(0, 0) [classes constant]: S - D = 0  DEGENERATE; F(1,0,0) = 0 (needs the full ball test)
+     dir (-1, 0) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 1) A=(0, 0) B=(0, 0) [classes constant]: S - D = 0  DEGENERATE; F(1,0,0) = 0 (needs the full ball test)
+     dir (0, -1) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (0, -1) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+
+== pair row0 & diag-: remaining cells [(-1, 0), (1, 0)]; forms ['-X1*X2 + X1 + X2', '-X1*X2 - X1 - X2']
+   all even: dir (-1, -I) A=(0, 0) B=(0, 0)
+   all even: dir (-1, 0) A=(0, 0) B=(0, 0)
+   all even: dir (-1, 0) A=(0, 0) B=(0, 0)
+   all even: dir (-1, I) A=(0, 0) B=(0, 0)
+   all even: dir (0, -1) A=(0, 0) B=(0, 0)
+   all even: dir (0, -1) A=(0, 0) B=(0, 0)
+   RESULT row0 & diag-: 6 translates with all remaining cells even
+     dir (-1, -I) A=(0, 0) B=(0, 0) [classes constant]: S = 0  DEGENERATE; F(1,0,0) = 0 (needs the full ball test)
+     dir (-1, 0) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, I) A=(0, 0) B=(0, 0) [classes constant]: S = 0  DEGENERATE; F(1,0,0) = 0 (needs the full ball test)
+     dir (0, -1) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (0, -1) A=(0, 0) B=(0, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)

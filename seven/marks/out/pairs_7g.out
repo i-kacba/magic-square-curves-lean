@@ -1,0 +1,36 @@
+7g kept [(-1, -1), (-1, 1), (0, -1), (0, 1), (1, -1), (1, 0), (1, 1)] | complete lines ['row1', 'col-1', 'col1'] | intersecting pairs up to stabiliser [('row1', 'col-1')]
+
+== pair row1 & col-1: remaining cells [(-1, 1), (0, 1)]; forms ['-X1*X2 + X1 - X2 - 3', '-X1*X2 - X2 - 2']
+   all even: dir (-1, -1) A=(1, 0) B=(-1, 0)
+   all even: dir (-1, -I) A=(-1, 0) B=None
+   all even: dir (-1, -I) A=None B=(1, 0)
+   all even: dir (-1, -I) A=(-1, 0) B=None
+   all even: dir (-1, -I) A=None B=(1, 0)
+   all even: dir (-1, 0) A=(1, 0) B=(-1, 0)
+   all even: dir (-1, 0) A=(1, 0) B=(-1, 0)
+   all even: dir (-1, I) A=(-1, 0) B=None
+   all even: dir (-1, I) A=None B=(1, 0)
+   all even: dir (-1, I) A=(-1, 0) B=None
+   all even: dir (-1, I) A=None B=(1, 0)
+   all even: dir (-1, 1) A=(1, 0) B=(-1, 0)
+   all even: dir (0, -1) A=(1, 0) B=(-1, 0)
+   all even: dir (0, -1) A=(-1, 0) B=None
+   all even: dir (0, -1) A=(-1, 0) B=None
+   all even: dir (0, -1) A=(1, 0) B=(-1, 0)
+   RESULT row1 & col-1: 16 translates with all remaining cells even
+     dir (-1, -1) A=(1, 0) B=(-1, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, -I) A=(-1, 0) B=None [classes constant]: m^2 - S^2 - D^2 = 0; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, -I) A=None B=(1, 0) [classes constant]: m^2 - S^2 - D^2 = 0; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, -I) A=(-1, 0) B=None [classes constant]: m^2 - S^2 - D^2 = 0; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, -I) A=None B=(1, 0) [classes constant]: m^2 - S^2 - D^2 = 0; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=(1, 0) B=(-1, 0) [classes constant]: m + S = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 0) A=(1, 0) B=(-1, 0) [classes constant]: m + S = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, I) A=(-1, 0) B=None [classes constant]: m^2 - S^2 - D^2 = 0; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, I) A=None B=(1, 0) [classes constant]: m^2 - S^2 - D^2 = 0; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, I) A=(-1, 0) B=None [classes constant]: m^2 - S^2 - D^2 = 0; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, I) A=None B=(1, 0) [classes constant]: m^2 - S^2 - D^2 = 0; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (-1, 1) A=(1, 0) B=(-1, 0) [classes constant]: m = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (0, -1) A=(1, 0) B=(-1, 0) [classes constant]: m - D = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (0, -1) A=(-1, 0) B=None [classes constant]: m + S + D = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (0, -1) A=(-1, 0) B=None [classes constant]: m + S + D = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
+     dir (0, -1) A=(1, 0) B=(-1, 0) [classes constant]: m - D = 0  DEGENERATE; F(1,0,0) = 1 (fails the 2-adic filter)
