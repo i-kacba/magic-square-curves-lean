@@ -72,11 +72,14 @@ Levels: **Lean** (Lean-verified, axioms audited) · **Lean mod H** (Lean-verifie
 | Item | Status | Where |
 |---|---|---|
 | A new magic square with seven distinct square entries | open | — |
-| Curves of genus ≤ 1 on the eight seven-square surfaces | open (in progress); no finiteness theorem in the literature applies to these surfaces | `search/`, `surfaces/` |
+| Curves of genus ≤ 1 on the eight seven-square surfaces | open (in progress); no finiteness theorem in the literature applies to these surfaces, and no node-count criterion can ([`surfaces/invariants/REPORT.md`](surfaces/invariants/REPORT.md) §8, unrefereed) | `search/`, `surfaces/` |
+| Lines: complete list of the plane lines whose lifts have genus ≤ 1 (69 special lines); every seven-square surface carries non-degenerate genus-1 curves over lines, but each has finitely many rational points (two square cells keep a fixed non-square ratio), so no line carries infinitely many seven-square boards | unrefereed (cross-check by a second track pending) | [`surfaces/invariants/REPORT.md`](surfaces/invariants/REPORT.md) §7 |
+| Rational curves through the non-degenerate locus of a seven-square surface exist over Q(√3): 32 conics on the "magic hourglass" surface (Michaud-Rodgers 2019) | literature (unrefereed dissertation), one family re-verified exactly here | [`literature/REPORT.md`](literature/REPORT.md) §E |
 | Curves of genus ≤ 1 on the three eight-square surfaces | open (in progress) | `search/`, `surfaces/` |
 | Finitely many curves of genus ≤ 1 on the nine-square surface | known: Bruin–Thomas–Várilly-Alvarado, Algebra Number Theory 16 (2022), Thm 1.5 (non-explicit) | [`literature/REPORT.md`](literature/REPORT.md) §A.3 |
 | Rational curves on the nine-square surface (Carlson's theorem: 256 exceptional curves and 128 conics) | under independent verification | `carlson/` |
-| Curves of genus 1 on the nine-square surface (16 known, above the centre line; Auel–Singer) | open (in progress) | `nine/genus-one/` |
+| Every curve of geometric genus 1 on the nine-square surface lies over a plane curve of degree ≤ 152 (≤ 4 if it misses the nodes). Argument from the public repository [drew2apps/magic-square-of-squares-lean](https://github.com/drew2apps/magic-square-of-squares-lean) (node-branched double cover + Miyaoka 2008), checked here at the primary text | **refereed** (independent referee, different model family: confirmed with stated caveats) | [`reviews/genus-one-degree-bound/`](reviews/genus-one-degree-bound/REPORT.md), [`literature/MIYAOKA.md`](literature/MIYAOKA.md) |
+| The list of curves of genus 1 on the nine-square surface (16 known, above the centre line; Auel–Singer): now a finite problem | open (in progress) | `nine/genus-one/` |
 | Conditional finiteness of squares of nine distinct squares (weak Bombieri–Lang + Faltings + "all curves of genus ≤ 1 are degenerate") | conditional; statement drafted; **not new** (prior art recorded) | [`literature/REPORT.md`](literature/REPORT.md) §C.2 |
 
 ### Side results
@@ -85,7 +88,9 @@ Levels: **Lean** (Lean-verified, axioms audited) · **Lean mod H** (Lean-verifie
 |---|---|---|
 | Lean project, CI, the magic layout, the known example, configuration counts | in progress | `MagicSquareCurves/` |
 | Literature review with exact statements; what others have exhausted | done (first pass); primary texts still missing are listed there | [`literature/`](literature/) |
-| Node counts and Chern numbers of all 28 surfaces by Hirzebruch's formula (7 squares: 16/24/32/40 nodes; 8 squares: 64/80/96; 9 squares: 256) | computed | [`literature/hirzebruch_check.py`](literature/hirzebruch_check.py) |
+| The 28 surfaces: named configurations (`6a`…`9a`), the projective symmetries of the arrangement are exactly the 8 board symmetries, nodes (7 squares: 16/24/32/40; 8 squares: 64/80/96; 9 squares: 256) and invariants by three methods (k = 7: K² = 16, c₂ = 80, p_g = 7; k = 8: 128, 256, 31; k = 9: 576, 768, 111; q = 0) | unrefereed | [`surfaces/invariants/`](surfaces/invariants/REPORT.md) |
+| Picard numbers: ρ ≤ 60 for five of the seven-square surfaces (Bremner's among them); for the nine-square surface our decomposition gives ρ ≤ 496, **in conflict with the published bound ρ ≥ 518** (Auel–Singer, Thm 3) | unrefereed; referee assigned; rely on neither number | [`surfaces/invariants/REPORT.md`](surfaces/invariants/REPORT.md) §6 |
+| Results imported from the owner's earlier squares and cube attacks (previously unpublished) | unrefereed imports | [`prior/squares/`](prior/squares/REPORT.md), [`prior/cubes/`](prior/cubes/REPORT.md) |
 | Digest of the low-genus census of [effective-heights-lean](https://github.com/i-kacba/effective-heights-lean): inventory, 115 plane curves, what needs a referee | done; the imported census is refereed there only up to plane degree 2 | [`prior/heights/`](prior/heights/) |
 | On a seven-square board no axis keeps three elliptic marks; the three rational relation quartics carry six-square families and cost genus 7 for a seventh square | computed, unrefereed | [`prior/heights/REPORT.md`](prior/heights/REPORT.md) §4 |
 | Reproducible computer algebra environment (Sage, Singular, PARI/GP) | done | [`tools/`](tools/) |
