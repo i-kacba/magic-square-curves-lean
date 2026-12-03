@@ -20,6 +20,10 @@
 // triples) are enumerated over all forms.
 //
 // Usage: census P D CELLS [--all] [--quiet] [--selftest] [--cache DIR] [--skip-planar]
+//                         [--anchors bfs|pattern] [--batch K/N]
+//   --anchors pattern: anchor representatives from factorisation patterns (DEG <= 7, P > DEG; no
+//   bitset over all forms, so large P works); --batch K/N: only anchors with index = K mod N
+//   (classes of all N batches together form the census).
 //   --skip-planar: for D > 2, count but do not classify non-degenerate tuples whose root forms span
 //   at most a plane (these are multiple covers of a conic or a line on X_A).
 //   CELLS is a 9-character 0/1 string for the cells in the order
@@ -37,6 +41,7 @@
 #include <cstring>
 #include <functional>
 #include <map>
+#include <numeric>
 #include <set>
 #include <string>
 #include <vector>
@@ -661,6 +666,37 @@ static vector<vector<XY>> cacheSol;
 static vector<Form> cacheKey;
 static vector<bool> cacheValid;
 
+// Prefilter for the last conic step when every later step is a check step: the square class of each
+// checked cell is tested at NPTS rational points of P^1 before any form is built.
+static size_t fastStep = (size_t)-1;
+static int NPTS = 0;
+static vector<int> PTA;                      // points (a : 1), and (1 : 0) encoded as -1
+static vector<vector<uint8_t>> cacheVals;    // per cached solution: X(P)^2, Y(P)^2 at the points
+struct CheckLin { int cx = 0, cy = 0; vector<pair<int, int>> other; };
+static vector<CheckLin> checkLin;            // y_c = cx y_X + cy y_Y + sum other, for the checks after fastStep
+static long long prefilterPass = 0, prefilterTried = 0;
+
+static int evalForm(const Form& f, int n, int a) {  // value at (a : 1), or at (1 : 0) for a < 0
+  if (a < 0) return f[n];
+  int v = 0;
+  for (int k = n; k >= 0; k--) v = (v * a + f[k]) % P;
+  return v;
+}
+// per cached solution i, point q and check c: W = cx X(P_q)^2 + cy Y(P_q)^2 mod P, laid out [i][q][c]
+static void fillVals(const vector<XY>& sol, vector<uint8_t>& vals) {
+  size_t nc = checkLin.size();
+  vals.assign(sol.size() * NPTS * nc, 0);
+  for (size_t i = 0; i < sol.size(); i++)
+    for (int q = 0; q < NPTS; q++) {
+      int x = evalForm(sol[i].first, DEG, PTA[q]), y = evalForm(sol[i].second, DEG, PTA[q]);
+      int x2 = x * x % P, y2 = y * y % P;
+      for (size_t c = 0; c < nc; c++)
+        vals[(i * NPTS + q) * nc + c] = (uint8_t)((checkLin[c].cx * x2 + checkLin[c].cy * y2) % P);
+    }
+}
+// x and y proportional (or one of them zero)
+static bool propForm(const Form& a, const Form& b) { return proportional(a, b, DEG); }
+
 static void rec(size_t si) {
   if (si == plan.size()) { finish(); return; }
   const Step& s = plan[si];
@@ -710,8 +746,54 @@ static void rec(size_t si) {
       if (cacheValid[si] && cacheKey[si] == G) sol = &cacheSol[si];
       else {
         solveConic(s.alpha, s.beta, G, cacheSol[si]);
+        if (!ALL) {
+          // drop solutions that force a degenerate tuple: a zero form, X ~ Y, or X or Y proportional
+          // to a cell of the right side G (for the first step: the balanced divisor U ~ x_w). Only
+          // the cells of G are used, since the cached list is reused for every tuple with this G.
+          vector<XY> kept;
+          for (auto& [X, Y] : cacheSol[si]) {
+            if (isZero(X, DEG) || isZero(Y, DEG) || propForm(X, Y)) continue;
+            bool bad = false;
+            for (auto& [c, co] : s.G)
+              if (propForm(X, XF[c]) || propForm(Y, XF[c])) bad = true;
+            if (!bad) kept.push_back({X, Y});
+          }
+          cacheSol[si].swap(kept);
+        }
         cacheKey[si] = G; cacheValid[si] = true; sol = &cacheSol[si];
+        if (si == fastStep) fillVals(cacheSol[si], cacheVals[si]);
       }
+    }
+    if (si == fastStep && sol == &cacheSol[si]) {
+      // pointwise prefilter: every checked cell must take square values (or 0) at the points
+      size_t nc = checkLin.size();
+      vector<int> S1(NPTS * nc);  // laid out [q][c]
+      for (size_t c = 0; c < nc; c++)
+        for (int q = 0; q < NPTS; q++) {
+          long long v = 0;
+          for (auto& [cell, co] : checkLin[c].other) v += (long long)co * evalForm(YF[cell], n, PTA[q]);
+          S1[q * nc + c] = md(v);
+        }
+      const vector<uint8_t>& vals = cacheVals[si];
+      const int L = NPTS * (int)nc;
+      for (size_t i = 0; i < sol->size(); i++) {
+        prefilterTried++;
+        const uint8_t* w = &vals[i * L];
+        bool ok = true;
+        for (int k = 0; k < L; k++) {  // points outer, checked cells inner: early rejection
+          int v = S1[k] + w[k];
+          if (v >= P) v -= P;
+          if (v && !ISQ[v]) { ok = false; break; }
+        }
+        if (!ok) continue;
+        prefilterPass++;
+        const auto& [X, Y] = (*sol)[i];
+        XF[s.X] = X; YF[s.X] = fsq(X); XF[s.Y] = Y; YF[s.Y] = fsq(Y);
+        KNOWN[s.X] = KNOWN[s.Y] = true;
+        rec(si + 1);  // only check steps follow: the caches are not touched
+        KNOWN[s.X] = KNOWN[s.Y] = false;
+      }
+      return;
     }
     vector<XY> copy = *sol;  // recursion may overwrite caches of later steps only; copy for safety
     for (auto& [X, Y] : copy) {
@@ -837,6 +919,122 @@ static vector<Form> cachedReps(const string& dir) {
   return reps;
 }
 
+// Anchor representatives from factorisation patterns, for DEG <= 7, P > DEG, and a first conic step
+// that splits over F_P (checked in main; for P = 1 mod 8 both relation types split).
+// The first conic step solves X^2 + r^2 Y^2 = c x_w^2 by divisors U of x_w^2; the balanced divisor
+// U ~ x_w gives X, Y proportional to x_w (a degenerate tuple). A non-balanced divisor exists only if
+// x_w has two distinct irreducible factors with a relation sum e_i deg_i = 0, |e_i| <= multiplicity.
+// For DEG <= 7 this forces a rational root, a cubic factor, or two distinct quadratic factors, and
+// the three strata below cover these up to PGL_2(F_P) (see PART2.md, Lemma A):
+//   R1: a rational root moved to (1 : 0); the cofactor normalised under s -> l s + m t;
+//   C3: no rational root, a cubic point moved to a fixed cubic (PGL_2 is transitive on cubic points);
+//   QQ: no rational root, one quadratic point moved to s^2 - NR t^2 and a second one to a
+//       representative of its orbit under the stabiliser of that quadratic.
+static vector<int> fmulv(const vector<int>& a, const vector<int>& b) {
+  vector<int> c(a.size() + b.size() - 1, 0);
+  for (size_t i = 0; i < a.size(); i++) for (size_t j = 0; j < b.size(); j++) c[i + j] = (c[i + j] + a[i] * b[j]) % P;
+  return c;
+}
+static bool hasRationalRoot(const vector<int>& h) {  // binary form, coefficient k of s^k t^(n-k)
+  int n = (int)h.size() - 1;
+  if (n == 0) return false;
+  if (h[n] == 0) return true;
+  for (int a = 0; a < P; a++) {
+    int v = 0;
+    for (int k = n; k >= 0; k--) v = (v * a + h[k]) % P;
+    if (!v) return true;
+  }
+  return false;
+}
+static long long stratumCount[3];
+static vector<Form> patternReps() {
+  int d = DEG;
+  assert(d <= 7 && P > d);
+  vector<Form> out;
+  auto push = [&](const vector<int>& x) { Form f{}; for (int k = 0; k <= d; k++) f[k] = (uint8_t)x[k]; out.push_back(f); };
+  int gen = 2; while (true) { int o = 1, x = gen; while (x != 1) { x = x * gen % P; o++; } if (o == P - 1) break; gen++; }
+  // R1: x = t * h, h(x, 1) = f of degree e <= d - 1, monic, f_{e-1} = 0, first lower non-zero
+  // coefficient in a set of coset representatives of the j-th powers
+  int n = d - 1;
+  for (int e = 0; e <= n; e++) {
+    auto emitF = [&](const vector<int>& f) { vector<int> x(d + 1, 0); for (int k = 0; k <= e; k++) x[k] = f[k]; push(x); stratumCount[0]++; };
+    vector<int> f(e + 1, 0); f[e] = 1;
+    emitF(f);
+    for (int j0 = 2; j0 <= e; j0++) {
+      int g = std::gcd(j0, P - 1);
+      int rep = 1;
+      for (int r = 0; r < g; r++, rep = rep * gen % P) {
+        int nfree = e - j0;
+        long long tot = 1; for (int k = 0; k < nfree; k++) tot *= P;
+        for (long long idx = 0; idx < tot; idx++) {
+          vector<int> ff(e + 1, 0); ff[e] = 1; ff[e - j0] = rep;
+          long long v = idx;
+          for (int k = 0; k < nfree; k++) { ff[k] = (int)(v % P); v /= P; }
+          emitF(ff);
+        }
+      }
+    }
+  }
+  // monic forms of degree m without rational roots
+  auto noRootForms = [&](int m) {
+    vector<vector<int>> res;
+    long long tot = 1; for (int k = 0; k < m; k++) tot *= P;
+    for (long long idx = 0; idx < tot; idx++) {
+      vector<int> h(m + 1, 0); h[m] = 1;
+      long long v = idx;
+      for (int k = 0; k < m; k++) { h[k] = (int)(v % P); v /= P; }
+      if (!hasRationalRoot(h)) res.push_back(h);
+    }
+    return res;
+  };
+  // C3: x = Q3 * h
+  if (d >= 3) {
+    vector<int> Q3;
+    for (int a = 0; a < P && Q3.empty(); a++) for (int b = 1; b < P && Q3.empty(); b++) {
+      vector<int> q = {b, a, 0, 1};
+      if (!hasRationalRoot(q)) Q3 = q;
+    }
+    for (auto& h : noRootForms(d - 3)) { push(fmulv(Q3, h)); stratumCount[1]++; }
+  }
+  // QQ: x = Q0 * Qj * h
+  if (d >= 4) {
+    vector<int> Q0 = {md(-NR), 0, 1};
+    vector<array<int, 4>> stab;
+    for (auto& g : PGL) {
+      int a = g[0], b = g[1], c = g[2], e = g[3];
+      if (md((long long)a * b - (long long)NR * c * e) == 0 &&
+          md((long long)b * b - (long long)NR * e * e + (long long)NR * md((long long)a * a - (long long)NR * c * c)) == 0)
+        stab.push_back(g);
+    }
+    // orbit representatives of monic irreducible quadratics s^2 + B s t + C t^2 other than Q0
+    set<pair<int, int>> reps;
+    for (int B = 0; B < P; B++) for (int C = 0; C < P; C++) {
+      if (!ISQ[md((long long)B * B - 4LL * C)] && md((long long)B * B - 4LL * C) != 0) {
+        if (B == 0 && C == md(-NR)) continue;
+        pair<int, int> best = {P, P};
+        for (auto& g : stab) {
+          int a = g[0], b = g[1], c = g[2], e = g[3];
+          int s2 = md((long long)a * a + (long long)B * a * c + (long long)C * c * c);
+          int st = md(2LL * a * b + (long long)B * (md((long long)a * e + (long long)b * c)) + 2LL * C * c * e);
+          int t2 = md((long long)b * b + (long long)B * b * e + (long long)C * e * e);
+          int iv = INV[s2];
+          pair<int, int> key = {(int)((long long)st * iv % P), (int)((long long)t2 * iv % P)};
+          best = min(best, key);
+        }
+        reps.insert(best);
+      }
+    }
+    auto hs = noRootForms(d - 4);
+    for (auto& [B, C] : reps) {
+      vector<int> Qj = {C, B, 1};
+      vector<int> base = fmulv(Q0, Qj);
+      for (auto& h : hs) { push(fmulv(base, h)); stratumCount[2]++; }
+    }
+    if (!QUIET) fprintf(stderr, "pattern: stab(Q0) %zu, quadratic orbit reps %zu\n", stab.size(), reps.size());
+  }
+  return out;
+}
+
 static void selftest() {
   // factorisation round trip over F_P and F_P^2, and solver against brute force for DEG = 1
   for (int trial = 0; trial < 2000; trial++) {
@@ -895,10 +1093,13 @@ int main(int argc, char** argv) {
   if (argc < 4) { fprintf(stderr, "usage: census P D CELLS [--all] [--quiet] [--selftest]\n"); return 2; }
   P = atoi(argv[1]); DEG = atoi(argv[2]);
   string cells = argv[3];
-  bool st = false;
+  bool st = false, pattern = false;
+  int batchK = 0, batchN = 1;
   string cacheDir;
   for (int i = 4; i < argc; i++) {
     if (!strcmp(argv[i], "--all")) ALL = true;
+    else if (!strcmp(argv[i], "--anchors") && i + 1 < argc) { string m = argv[++i]; pattern = m == "pattern"; assert(m == "pattern" || m == "bfs"); }
+    else if (!strcmp(argv[i], "--batch") && i + 1 < argc) { assert(sscanf(argv[++i], "%d/%d", &batchK, &batchN) == 2 && batchN > 0 && batchK >= 0 && batchK < batchN); }
     else if (!strcmp(argv[i], "--cache") && i + 1 < argc) cacheDir = argv[++i];
     else if (!strcmp(argv[i], "--quiet")) QUIET = true;
     else if (!strcmp(argv[i], "--skip-planar")) SKIP_PLANAR = true;
@@ -942,13 +1143,51 @@ int main(int argc, char** argv) {
     for (auto& s : plan) fprintf(stderr, " [%d:%d,%d]", s.type, s.X, s.Y);
     fprintf(stderr, "  stab %zu\n", stabA.size());
   }
-  vector<Form> reps = cachedReps(cacheDir);
+  // prefilter set-up: the last conic step followed only by check steps
+  cacheVals.assign(plan.size(), {});
+  if (!ALL) {
+    for (size_t i = plan.size(); i-- > 1;) {
+      if (plan[i].type == 3) continue;
+      if (plan[i].type == 1 && i + 1 < plan.size()) {
+        fastStep = i;
+        NPTS = min(P + 1, 12);
+        PTA.push_back(-1);
+        for (int a = 0; (int)PTA.size() < NPTS; a++) PTA.push_back(a);
+        for (size_t j = i + 1; j < plan.size(); j++) {
+          CheckLin cl;
+          for (auto& [c, co] : plan[j].G) {
+            if (c == plan[i].X) cl.cx = co;
+            else if (c == plan[i].Y) cl.cy = co;
+            else cl.other.push_back({c, co});
+          }
+          checkLin.push_back(cl);
+        }
+      }
+      break;
+    }
+  }
   int w = plan[0].X;
+  vector<Form> reps;
+  if (pattern) {
+    // the first conic step must involve the anchor only (true for all seven-, eight- and nine-cell sets)
+    assert(plan.size() > 1 && plan[1].type == 1 && plan[1].G.size() == 1 && plan[1].G[0].first == w);
+    // Lemma A needs the first conic step split over F_P (divisors over F_P, not F_{P^2})
+    if (!ISQ[md((long long)(P - plan[1].beta) * INV[plan[1].alpha])]) {
+      fprintf(stderr, "pattern anchors need -beta/alpha to be a square mod P (true for P = 1 mod 8)\n");
+      return 2;
+    }
+    reps = patternReps();
+  } else reps = cachedReps(cacheDir);
+  long long done = 0;
   for (size_t r = 0; r < reps.size(); r++) {
+    if ((long long)(r % batchN) != batchK) continue;
+    done++;
     XF[w] = reps[r]; YF[w] = fsq(reps[r]); KNOWN[w] = true;
     for (size_t i = 0; i < plan.size(); i++) cacheValid[i] = false;
     rec(1);
   }
+  if (!QUIET) fprintf(stderr, "anchors processed %lld (strata %lld %lld %lld); prefilter %lld of %lld passed\n", done,
+                      stratumCount[0], stratumCount[1], stratumCount[2], prefilterPass, prefilterTried);
   long long nd = 0;
   for (auto& [k, ci] : classes) {
     if (ci.nondeg) nd++;
@@ -957,7 +1196,7 @@ int main(int argc, char** argv) {
     for (int f = 0; f < 3; f++) { printf(" %s=", nm[f]); for (int k = 0; k <= 2 * DEG; k++) printf("%s%d", k ? "," : "", ci.rep[f][k]); }
     printf("\n");
   }
-  printf("SUMMARY p=%d d=%d A=%s anchors=%zu conicCalls=%lld free=%lld raw=%lld based=%lld degenerate=%lld nondegRaw=%lld planarRaw=%lld classes=%zu nondegClasses=%lld\n",
-         P, DEG, cells.c_str(), reps.size(), conicCalls, freeCount, rawSolutions, based, degenerate, nondegRaw, planarRaw, classes.size(), nd);
+  printf("SUMMARY p=%d d=%d A=%s anchormode=%s batch=%d/%d anchors=%zu conicCalls=%lld free=%lld raw=%lld based=%lld degenerate=%lld nondegRaw=%lld planarRaw=%lld classes=%zu nondegClasses=%lld\n",
+         P, DEG, cells.c_str(), pattern ? "pattern" : "bfs", batchK, batchN, reps.size(), conicCalls, freeCount, rawSolutions, based, degenerate, nondegRaw, planarRaw, classes.size(), nd);
   return 0;
 }

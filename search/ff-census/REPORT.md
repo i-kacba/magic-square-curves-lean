@@ -1,5 +1,8 @@
 # Finite-field census of rational curves on the seven-, eight- and nine-square surfaces
 
+Refereed: `reviews/ff-census/REPORT.md` (confirmed with stated caveats, applied below). Follow-up work:
+`PART2.md`.
+
 Track `ff-census` (Stage III). Status labels as in the repository README. Method credit: the census
 with Hensel lifting follows the owner's earlier cube attack (paused, Dec 2026), previously
 unpublished; see `prior/cubes/` for its public summary. The code and text here are new.
@@ -10,8 +13,7 @@ unpublished; see `prior/cubes/` for its public summary. The code and text here a
    with a degree-one prime above `p >= 5` that has a *good chart* at `p` reduces, after removing base
    points, to a member of the finite-field census of root degree at most its own. If it has *good
    reduction* at `p` (integral, non-degenerate special fibre), it reduces to a base-point-free,
-   birational census member of the same root degree, of which it is a `p`-adic lift. Status: written
-   proof, unrefereed.
+   birational census member of the same root degree, of which it is a `p`-adic lift. Status: written proof, independently refereed (`reviews/ff-census/REPORT.md`).
 2. **Census.** All base-point-free non-degenerate parametrisations of root degree `d <= 7` over `F_p`,
    `p = 5, 7, 11, 13`, on the twelve seven-, eight- and nine-square surfaces, up to reparametrisation,
    scaling, signs and board symmetries (Table 2); further `d <= 10` at `p = 5`, `d <= 9` at `p = 7`,
@@ -26,8 +28,9 @@ unpublished; see `prior/cubes/` for its public summary. The code and text here a
    board** (Theorem S, two lines, proposed for Lean). The other 15 birational classes (root degrees 4
    to 6) are rigid and obstructed at the first or second `p`-adic step: they lift to no finite extension
    of `Q_p` (Table 3).
-4. **Near misses over number fields, all with an explicit obstruction over `Q`** (the census sees a curve
-   exactly at the primes where its field has a degree-one prime):
+4. **Near misses over number fields, all with an explicit obstruction over `Q`** (each was found at the
+   primes listed, where its field has a degree-one prime and the exact model has a good chart; at other
+   primes a curve can be missed or can specialise differently, see the review):
 
    | configuration | root degree | field | primes seeing it | source / obstruction over `Q` |
    |---|---|---|---|---|
@@ -42,7 +45,7 @@ unpublished; see `prior/cubes/` for its public summary. The code and text here a
    its degree is at most 10, 9, 8, 8, 7, 7, 6, 5 respectively. Over a number field, good reduction at a
    degree-one prime above one of these primes (in those degrees) forces the curve to be one of the
    near misses of item 4. Status: computer algebra (census, lifts) plus written proof (Theorem R'),
-   unrefereed.
+   independently refereed (`reviews/ff-census/REPORT.md`).
 6. **Theorem N (conditional on Theorem F of `exotic/second/`, refereed in `reviews/ns-field/`).** Every curve `Y` with
    `Y^2 < 0` and geometric genus 0 (for example every smooth rational curve) of degree at most 5 on a
    seven-square surface that has good reduction at some prime above 73 is one of the `Q(sqrt 3)` conics
@@ -109,8 +112,7 @@ coefficients in `O`, not all in `pi O`. Its *reduction* is `x-bar` in `Par_{A,d}
 *Proof.* The relations have coefficients in `Z[1/6]`, a subring of `O`, so `x-bar` is in `Par_{A,d}(F_p)`,
 and `x-bar != 0`. Dividing by `h` keeps the relations (they are homogeneous quadratic) and replaces every
 `L_c` by `L_c / h^2`, which keeps non-vanishing and pairwise independence. A tuple of degree 0 has
-constant `L_c`, which are pairwise proportional; so `d - e >= 1`. QED. *Status: written proof,
-unrefereed.*
+constant `L_c`, which are pairwise proportional; so `d - e >= 1`. QED. *Status: written proof, independently refereed (`reviews/ff-census/REPORT.md`).*
 
 **Definition (good reduction).** An integral curve `C` in `X_{A,K}` has *good reduction* if the special
 fibre of its closure `C-cal` in `P^(k-1)_O` is geometrically integral and non-degenerate.
@@ -120,7 +122,8 @@ is `P^1_K`, of degree `d`, with good reduction. Then there is a chart of its nor
 is base-point free, birational onto `C-cal_s` and non-degenerate. So `C` is an `O`-lift of a class of
 `Census_{A,d}(F_p)` with the same root degree.
 
-*Proof.* Let `N -> C-cal` be the normalisation. It is finite and an isomorphism on generic fibres, so the
+*Proof.* Let `N -> C-cal` be the normalisation. It is finite and of generic degree one (it need not be
+an isomorphism on generic fibres when `C` is singular; degree one is all the argument uses), so the
 special fibre cycles satisfy `push-forward [N_s] = [C-cal_s]` (specialisation commutes with proper
 push-forward, Fulton, *Intersection theory*, 20.3). As `C-cal_s` is integral, `N_s` has exactly one
 component, of multiplicity one, mapping birationally onto `C-cal_s`. `N` is normal of dimension two, so its
@@ -130,7 +133,7 @@ smooth conic, hence `P^1_{F_p}`. Then `N` is smooth and proper over `O` with a s
 `N = P^1_O` in some coordinates `g`. The composite `P^1_O -> C-cal` in `P^(k-1)_O` is a morphism, so it is
 given by forms of degree `d` (the pull-back of `O(1)` is `O(d)` on `P^1_O`) with no common zero on the
 special fibre, and on `P^1_{F_p}` it is the birational map `N_s -> C-cal_s`. Non-degeneracy is a property
-of the image `C-cal_s`. QED. *Status: written proof, unrefereed.* (The hypothesis that the normalisation
+of the image `C-cal_s`. QED. *Status: written proof, independently refereed (`reviews/ff-census/REPORT.md`).* (The hypothesis that the normalisation
 is `P^1_K` is automatic under good reduction: `N_s` has `F_p`-points, which lift by Hensel.)
 
 **Proposition G (almost all primes are good).** Let `C` be a non-degenerate curve of geometric genus 0
@@ -147,7 +150,8 @@ the definition of a good chart. QED. *Status: written proof, unrefereed.*
 | phenomenon at `p` | effect | covered by |
 |---|---|---|
 | common factor `h` of the reduced forms (base points) | root degree drops to `d - deg h` | censuses of lower degree (Theorem R) |
-| special fibre reducible or non-reduced; reduced map a multiple cover | image of lower degree | censuses of lower degree (via the normalisation of a good component) |
+| reduced map of a good chart a multiple cover | image of lower degree | censuses of lower degree (Theorem R: the census counts multiple covers) |
+| embedded special fibre reducible or non-reduced | component degrees sum to `d` | **no general passage to a census class**: a component need not come with a usable `F_p`-chart |
 | inseparable reduction (only if `p <= d`) | Frobenius composite | counted in the census; the normalisation of the image is separable |
 | reduced plane image in a line through a crossing point | degenerate reduction | **not detected** |
 | component defined only over `F_(p^f)`, `f > 1` | no `F_p`-chart | **not detected** (needs a census over `F_(p^f)`) |
@@ -192,7 +196,7 @@ rank of the span of its root forms.
 is a line or a conic. *Proof.* `X_A` is cut out by `k - 3 >= 3` quadrics and is an irreducible surface
 spanning `P^(k-1)`. If the span `Pi` of the curve is a plane and the curve has degree at least 3, every
 quadric restricted to `Pi` vanishes on a plane curve of degree at least 3, hence vanishes on `Pi`, so
-`Pi` lies in `X_A`, which is impossible. QED. *Status: written proof, unrefereed.* So for `d > 2` a tuple
+`Pi` lies in `X_A`, which is impossible. QED. *Status: written proof, independently refereed (`reviews/ff-census/REPORT.md`).* So for `d > 2` a tuple
 whose root forms span at most a plane is a multiple cover of a conic or line; with `--skip-planar`
 these are counted (`planarRaw`) but not classified. They occur only above the conics of section 5.
 
@@ -218,9 +222,10 @@ the equations at `v`) in `coker(J mod p)`; both are independent of the integral 
 changes of `v` (gauge orbits are solution curves, so `Q(gauge)` and the mixed terms lie in the image of
 `J`). Eliminating a unit minor leaves equations `p e_w + u^2 g_w + (terms of order >= 2 involving p) +
 O(3)` in the kernel coordinate `u`, one for each cokernel functional `w`. Comparing valuations: if
-`v(u) >= v(p)` the term `p e` dominates; if `2v(u) < v(p)` the term `u^2 g` dominates; if `2v(u) = v(p)`
-the leading terms cancel only if `e` and `g` are proportional. So if `e` and `g` are linearly independent,
-no lift exists over any finite extension of `Q_p`. *Status: written proof, unrefereed.*
+`2v(u) > v(p)` (this includes `v(u) >= v(p)` and `v(p)/2 < v(u) < v(p)`) the term `p e` dominates; if
+`2v(u) < v(p)` the term `u^2 g` dominates; if `2v(u) = v(p)` the leading terms cancel only if `e` and `g`
+are proportional. So if `e` and `g` are linearly independent,
+no lift exists over any finite extension of `Q_p`. *Status: written proof, independently refereed (`reviews/ff-census/REPORT.md`).*
 
 ## 4. Validation
 
@@ -249,15 +254,15 @@ three transversal cells free (our `7f`, `7h`; field `Q(sqrt 3)`; root degree 2) 
 `8m^2 - 8Sm - 16S^2 = 9D^2` with free cells `(-1,0), (0,0)` (our `7g`; `r = 2`, `B = 3`, so root degree 4;
 field `Q(sqrt 2, sqrt 3)`). Root degree `d <= 4` covers every genus-0 lift of a line or conic
 (`d = 2^(r-1) deg C` with `r <= 2`). The census agrees: the first pair appears exactly at the primes with
-`(3/p) = 1`; the second needs `(2/p) = (3/p) = 1`, i.e. `p = +-1 mod 24`, none of `5, 7, 11, 13`, and
+`(3/p) = 1` among the primes run; the second needs `(2/p) = (3/p) = 1`, i.e. `p = +-1 mod 24`, none of `5, 7, 11, 13`, and
 indeed `7g` has no class at `d = 4` there. The run at `p = 23` (section 4.2) is the positive control.
 Lines (Theorem L there) have degenerate lifts in our sense or genus at least 5, and the census at
 `d = 1, 2` has no line-type class: agreement.
 
 ### 4.1 Six squares (the K3 surfaces)
 
-Rational curves on the sixteen six-square K3 surfaces must appear in the census, and the census
-over `F_p` sees exactly those whose field of definition has a degree-one prime above `p`.
+Rational curves on the sixteen six-square K3 surfaces must appear in the census where they have a good
+chart over a prime of residue field `F_p`; the table lists what was found.
 
 | root degree | classes found (lifting, birational) | field of the lift (recognised from the linear span, `algdep`) |
 |---|---|---|
@@ -297,8 +302,9 @@ implementation independent of `census.cpp` and looks it up in the census of `6k`
   `(-1,-1), (-1,1)`). Root degree 8 = `2^(r-1) * 4` with `r = 2`, `B = 3`, as stated there.
 
 So the census reproduces, without being told where to look, every rational curve on a seven-square
-surface known to the project so far whose plane image is not a line, exactly at the primes predicted
-by its field. (The genus-0 curves over lines on `7c`, `7d` from `surfaces/invariants` have two
+surface known to the project so far whose plane image is not a line, at each prime run where its field
+has a degree-one prime and its exact model has a good chart (checked on the exact models in the
+review, `reviews/ff-census/check_controls.py`). (The genus-0 curves over lines on `7c`, `7d` from `surfaces/invariants` have two
 proportional cells, so they are degenerate in our sense; lines are settled there.)
 
 ## 5. Census results and survivors
@@ -412,16 +418,18 @@ over `Gamma` has all its `A`-entries non-zero. In the rational parametrisation
 `3s^2, 3(s - t)^2, 3t^2` and `(2s - t)^2, (s + t)^2, (s - 2t)^2`. *Status: computer algebra (exact) and a
 two-line written proof; proposed for Lean (`FFCensus.lean.draft`).*
 
-Fields of definition and visibility: a census over `F_p` sees these conics iff `3` is a square mod `p`
-(`p = 11, 13, 23, ...`). They are the only lifting survivors of the seven-, eight- and nine-square
+Fields of definition and visibility: among the primes run, the census finds these conics exactly
+where `3` is a square mod `p` (`p = 11, 13, 23, 73`); the exact model has a good chart there. They are the only lifting survivors of the seven-, eight- and nine-square
 census at `p <= 13`, `d <= 7`. The only further lifting survivor up to the degrees run is the
 `Q(i)`-curve on `7d` at `p = 5`, `d = 8`.
 
 ## 6. Theorems
 
 Status: the census and the lifting tests are computer algebra (exact finite-field and `p`-adic integer
-arithmetic) only; the deductions from them (Theorems R, R', Lemma P and the second-order test of
-section 3) are written proofs, unrefereed. Every statement is per (configuration, prime, degree range)
+arithmetic), independently reproduced in `reviews/ff-census/`; Theorems G, N and E, with the
+deductions they use (Theorems R, R', Lemma P and the second-order test of section 3), are written
+proofs, independently refereed (`reviews/ff-census/REPORT.md`, "confirmed with stated caveats": the
+hypotheses below). Every statement is per (configuration, prime, degree range)
 as listed; nothing is claimed outside the degree ranges of Table 2, and no statement is converse to
 the census (an `F_p`-class need not come from any curve).
 
@@ -436,15 +444,20 @@ near misses of the outcome (up to board symmetry and signs): a `Q(sqrt 3)`-conic
 (`d = 2`, `p in {11, 13, 23, 73}`), the `Q(sqrt 2, sqrt 3)`-curve on `7g` (`d = 4`, `p in {23, 73}`) or the
 `Q(i)`-curve on `7d` (`d = 8`, `p in {5, 13}`). In particular **every non-degenerate curve of geometric
 genus 0 and degree at most `D_G(p)` on a seven-, eight- or nine-square surface that is defined over `Q`
-has bad reduction at `p`, for each `p in {5, 7, 11, 13, 17, 19, 23, 73}`.**
+has bad reduction at `p`, for each `p in {5, 7, 11, 13, 17, 19, 23, 73}`.** For curves over `Q` this is
+only a statement about bad reduction at these eight places; it excludes nothing with bad reduction
+at all of them.
 
 *Proof.* By Theorem R', `C` has a chart over `O = O_(F,P)` whose reduction is a base-point-free,
 birational class of `Census_{A,d}(F_p)`, and `C` is an `O`-lift of it. By Table 3 every such class
 except the listed near-miss classes has no lift over any finite extension of `Q_p` in its residue ball
 (residual valuation, or the second-order test for the one non-rigid class); the classes marked "cover"
-or counted as planar are not birational. The near-miss classes are rigid, so their lift in the residue
-ball is unique up to the gauge group, and `C` coincides over `F_P` with a symmetry or sign image of the
-recognised curve. If `F = Q`, the linear span of `C` would be defined over `Q`, but the reduced row echelon
+or counted as planar are not birational (map degrees from the exact gcd of the generic fibre, as
+recomputed in `reviews/ff-census/check_lifting.py`; `analyze.py` now uses the same exact gcd). The
+near-miss classes are rigid and lift: existence comes from the exact characteristic-zero models
+(`verify_sqrt3_conics.py` and the review's `check_controls.py`), not from the finite-precision Newton
+lift, and rigidity makes the lift in the residue ball unique up to the gauge group, so `C` coincides
+over `F_P` with a symmetry or sign image of the exact model. If `F = Q`, the linear span of `C` would be defined over `Q`, but the reduced row echelon
 form of the span of each recognised curve (and of its sign and symmetry images) has an entry `+-sqrt 3`,
 `1/(2 sqrt 2)` or `+-i`. QED.
 
@@ -454,8 +467,9 @@ form of the span of each recognised curve (and of its sign and symmetry images) 
 good reduction at some prime above 73, then `Y` is a `Q(sqrt 3)`-conic on `7f`, `7h` or the
 `Q(sqrt 2, sqrt 3)`-curve on `7g`. *Proof.* By Theorem F, `Y` is defined over a subfield `F` of `Q(zeta_24)`,
 where 73 splits completely, so every prime of `F` above 73 has residue field `F_73`; apply Theorem G at
-`p = 73`. QED. This is the referee's caution made explicit: Theorem F gives the splitting, the census
-gives completeness only for curves with good reduction at the prime used and degree in the range run.
+`p = 73`. QED. Good reduction at a prime above 73 and degree at most 5 remain hypotheses: Theorem F
+gives the splitting, the census gives completeness only for curves with good reduction at the prime
+used and degree in the range run.
 
 **Theorem E (good charts, base points allowed).** For every configuration `A` and the primes listed,
 no morphism `P^1_K -> X_A` of root degree at most `D` has a good chart at `p`, for any totally ramified

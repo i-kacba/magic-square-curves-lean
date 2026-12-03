@@ -1,0 +1,12 @@
+# p73_d6_7a_b0of4
+SUMMARY p=73 d=6 A=101111101 anchormode=pattern batch=0/4 anchors=1029608 conicCalls=474114 free=0 raw=63966744 based=47509344 degenerate=16457400 nondegRaw=0 planarRaw=0 classes=0 nondegClasses=0
+# p73_d6_7a_b1of4
+SUMMARY p=73 d=6 A=101111101 anchormode=pattern batch=1/4 anchors=1029608 conicCalls=474001 free=0 raw=65051640 based=48420360 degenerate=16631280 nondegRaw=0 planarRaw=0 classes=0 nondegClasses=0
+# p73_d6_7a_b2of4
+SUMMARY p=73 d=6 A=101111101 anchormode=pattern batch=2/4 anchors=1029608 conicCalls=475065 free=0 raw=65920392 based=49129560 degenerate=16790832 nondegRaw=0 planarRaw=0 classes=0 nondegClasses=0
+# p73_d6_7a_b3of4
+SUMMARY p=73 d=6 A=101111101 anchormode=pattern batch=3/4 anchors=1029608 conicCalls=474463 free=0 raw=65167920 based=48521952 degenerate=16645968 nondegRaw=0 planarRaw=0 classes=0 nondegClasses=0
+# p73_d6_7b_b0of4
+SUMMARY p=73 d=6 A=001111111 anchormode=pattern batch=0/4 anchors=1029608 conicCalls=474114 free=0 raw=31983372 based=23754672 degenerate=8228700 nondegRaw=0 planarRaw=0 classes=0 nondegClasses=0
+# p73_d6_7b_b1of4
+SUMMARY p=73 d=6 A=001111111 anchormode=pattern batch=1/4 anchors=1029608 conicCalls=474001 free=0 raw=32525820 based=24210180 degenerate=8315640 nondegRaw=0 planarRaw=0 classes=0 nondegClasses=0
