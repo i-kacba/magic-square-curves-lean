@@ -1,0 +1,11 @@
+gcd of the two binary quartics (as polynomials in a, b, p, q): a + 1
+degrees in p after removing the common factor: 4 4
+resultant: constant 1
+  (b - 1)^8   [degree 1]
+  (b + 1)^8   [degree 1]
+  (a + 1)^4   [degree 1]
+  (a - b - 1)^8   [degree 1]
+  (a - b + 1)^8   [degree 1]
+  (a + b - 1)^8   [degree 1]
+  (a + b + 1)^8   [degree 1]
+  (256*a**8*b**4 + 288*a**8*b**2 + 81*a**8 + 768*a**7*b**4 + 624*a**7*b**2 + 108*a**7 - 256*a**6*b**6 + 592*a**6*b**4 + 122*a**6*b**2 - 108*a**6 - 192*a**5*b**6 + 204*a**5*b**4 - 468*a**5*b**2 - 204*a**5 + 96*a**4*b**8 + 642*a**4*b**6 + 379*a**4*b**4 - 242*a**4*b**2 + 46*a**4 - 48*a**3*b**8 + 792*a**3*b**6 + 108*a**3*b**4 - 24*a**3*b**2 + 132*a**3 - 16*a**2*b**10 - 162*a**2*b**8 + 226*a**2*b**6 - 338*a**2*b**4 - 50*a**2*b**2 - 12*a**2 + 12*a*b**10 + 108*a*b**8 + 120*a*b**6 - 264*a*b**4 + 60*a*b**2 - 36*a + b**12 + 26*b**10 + 119*b**8 + 124*b**6 - 65*b**4 + 42*b**2 + 9)^1   [degree 12]

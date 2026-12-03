@@ -1,0 +1,22 @@
+chi(X, S^[m]) (sections over X minus the nodes), m = 1..30: first m with chi > 0
+  7a (40 nodes): chi at m = 4, 6, 10: -200, -504, -1672; first positive m < 200: None
+  7b (32 nodes): chi at m = 4, 6, 10: -440, -1176, -4312; first positive m < 200: None
+  7c (32 nodes): chi at m = 4, 6, 10: -440, -1176, -4312; first positive m < 200: None
+  7d (24 nodes): chi at m = 4, 6, 10: -680, -1848, -6952; first positive m < 200: None
+  7e (24 nodes): chi at m = 4, 6, 10: -680, -1848, -6952; first positive m < 200: None
+  7f (24 nodes): chi at m = 4, 6, 10: -680, -1848, -6952; first positive m < 200: None
+  7g (24 nodes): chi at m = 4, 6, 10: -680, -1848, -6952; first positive m < 200: None
+  7h (16 nodes): chi at m = 4, 6, 10: -920, -2520, -9592; first positive m < 200: None
+  8a (96 nodes): chi at m = 4, 6, 10: -800, -1568, -3168; first positive m < 200: 22
+  8b (80 nodes): chi at m = 4, 6, 10: -1280, -2912, -8448; first positive m < 200: None
+  8c (64 nodes): chi at m = 4, 6, 10: -1760, -4256, -13728; first positive m < 200: None
+
+Z = node-branched double cover of 8a: K^2 = 256, c2 = 224
+  m = 3: chi(Z, S^m Omega) = -1056, invariant part -576, anti-invariant part -480
+  m = 4: chi(Z, S^m Omega) = -1720, invariant part -800, anti-invariant part -920
+  m = 20: chi(Z, S^m Omega) = -3640, invariant part -1568, anti-invariant part -2072
+  m = 21: chi(Z, S^m Omega) = -1584, invariant part -1056, anti-invariant part -528
+  m = 22: chi(Z, S^m Omega) = 920, invariant part 736, anti-invariant part 184
+  m = 23: chi(Z, S^m Omega) = 3904, invariant part 1664, anti-invariant part 2240
+  m = 30: chi(Z, S^m Omega) = 40920, invariant part 20832, anti-invariant part 20088
+  least m with all three positive: 22

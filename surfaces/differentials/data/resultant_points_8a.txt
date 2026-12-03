@@ -1,0 +1,5 @@
+degree of the non-linear factor: 12
+a = 2: f(a, b) factors in degrees [12]; web 0: T_i vanishes at the roots: [False]
+a = 2: f(a, b) factors in degrees [12]; web 1: T_i vanishes at the roots: [False]
+a = 3: f(a, b) factors in degrees [12]; web 0: T_i vanishes at the roots: [False]
+a = 3: f(a, b) factors in degrees [12]; web 1: T_i vanishes at the roots: [False]

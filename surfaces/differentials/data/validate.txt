@@ -1,0 +1,4 @@
+9a, trivial character, m = 4: unknowns 440, dim after line conditions <= 6, regular <= 1
+Carlson's N~ = m * Ntilde' modulo x.w: True
+omega_4 satisfies all line and node conditions: True
+validate: all assertions passed

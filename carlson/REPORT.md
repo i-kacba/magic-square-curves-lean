@@ -226,16 +226,21 @@ research notes claim the first as M3-14 and something like the second as M3-15, 
    Γ_λ has genus 1 + b·2^(r−2) > 1 (generically b = 36, r = 8: genus 2305, the figure in the repository).
 2. *Consequence:* writing ψ: C̃ → Γ̃ for the (Z/2)^r-cover, ord_P(ν*ω₄) = e_P·ord(η₄|_Γ̃) + 4(e_P − 1) = 0 at
    every place, so **η₄ restricted to the normalisation Γ̃ has order 0 at every unbranched place and order
-   exactly −2 at every branch place.** Since η₄ has only a simple pole along the eight non-central lines,
-   the plane image of a genus-1 curve cannot cross a non-central cell line transversally at a point on no
+   exactly −2 at every branch place.** Since η₄ has only a simple pole along every one of the nine cell
+   lines, the plane image of a genus-1 curve cannot cross any cell line transversally at a point on no
    other cell line, and off the cell lines it is nowhere tangent to the web and has no cusps. This is a
    finite, checkable local condition, a natural first filter for Stage IV (**written argument,
-   unrefereed**).
+   unrefereed**). It concerns curves whose plane image crosses a cell line; the 16 genus-1 curves over
+   m = 0 map into the centre line and are not affected. *Correction (after the second referee):* an earlier
+   version restricted this to the eight non-central lines, taking the factor m² in the denominator of
+   formula (2) for a double pole. In fact Ñ(x; x × dx) is divisible by m (on the incidence x·c = 0,
+   Ñ(x; c) = (m/3)·x·(∇A(c) × ∇B(c)) with A = c₁(c₁² − c₀²), B = c₂(c₂² − c₀²); rechecked exactly), so the
+   pole along m = 0 is simple as well, with residual coefficient 2γ(1 − γ²) dE³ dγ in the chart S = 1.
 
 ### 10.2 The seven- and eight-square surfaces
 
 - **ω₄ itself does not descend.** On X_A (A the square cells) π is unramified over a released line, so the
-  simple pole of η₄ there (double pole on m = 0) survives: ω₄ is not regular on any seven- or eight-square
+  simple pole of η₄ there (simple on m = 0 too; see the correction in 10.1) survives: ω₄ is not regular on any seven- or eight-square
   surface (by Lemma 3.2 with no ramification). The vanishing argument therefore gives nothing directly.
 - **No trivial-character symmetric differentials in low degree** (**computer algebra only**, ranks modulo
   a prime, so the zero dimensions are exact): for every one of the 8 seven-square and 3 eight-square

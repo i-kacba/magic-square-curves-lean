@@ -1,0 +1,2 @@
+8c T=() m=4: a=8, unknowns 315, solutions off the nodes: 1
+  solution 0: 76 terms; lines ok: True; orders along E per triple point: [('((-1, -1), (-1, 0), (-1, 1))', -2), ('((-1, -1), (0, -1), (1, -1))', -2), ('((-1, 1), (0, 1), (1, 1))', -2), ('((1, -1), (1, 0), (1, 1))', -2)]

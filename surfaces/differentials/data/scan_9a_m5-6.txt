@@ -1,0 +1,2 @@
+9a m=5: characters 256 in 51 orbits; sum d_lines = 12, sum d_regular = 0  [66 s]
+9a m=6: characters 256 in 51 orbits; sum d_lines = 226, sum d_regular = 0  [178 s]
