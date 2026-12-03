@@ -206,19 +206,42 @@ def _limit(memory_kb):
 
 def run_singular(text, timeout=120, memory_kb=1500000):
     """Run a Singular script under nice with a time limit and (where the system supports it) a
-    memory cap; returns (status, stdout, seconds)."""
+    memory cap; returns (status, stdout, seconds).
+
+    Singular is started with --cpus=1 in its own session, and the whole process group is killed when the
+    run ends or times out: modStd (modstd.lib) otherwise forks one worker per core, and workers of a
+    killed Singular survive as orphans."""
+    import signal
     t0 = time.monotonic()
-    cmd = ['nice', '-n', '19', SINGULAR, '-q', '--no-rc']
+    cmd = ['nice', '-n', '19', SINGULAR, '--cpus=1', '-q', '--no-rc']
     env = dict(os.environ, OMP_NUM_THREADS='1', OPENBLAS_NUM_THREADS='1')
+    proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+                            env=env, start_new_session=True,
+                            preexec_fn=_limit(memory_kb) if sys.platform.startswith('linux') else None)
+    status = 'ok'
     try:
-        r = subprocess.run(cmd, input=text, text=True, capture_output=True, timeout=timeout, env=env,
-                           preexec_fn=_limit(memory_kb) if sys.platform.startswith('linux') else None)
+        out, err = proc.communicate(text, timeout=timeout)
     except subprocess.TimeoutExpired:
-        return 'timeout', '', time.monotonic() - t0
+        status = 'timeout'
+        out, err = '', ''
+    finally:
+        try:
+            os.killpg(proc.pid, signal.SIGKILL)       # the group: Singular and any worker it forked
+        except (ProcessLookupError, PermissionError):
+            pass
+        if status == 'timeout':
+            try:
+                proc.communicate(timeout=5)
+            except Exception:
+                pass
     secs = time.monotonic() - t0
-    if r.returncode != 0 or '? ' in r.stdout or r.stderr.strip():
-        return 'error', r.stdout + r.stderr, secs
-    return 'ok', r.stdout, secs
+    if status == 'timeout':
+        return 'timeout', '', secs
+    # Singular reports its own errors on stdout with "   ? "; a wrapper around the executable may write
+    # unrelated notices to stderr, which are ignored when Singular exited normally
+    if proc.returncode != 0 or '   ? ' in out:
+        return 'error', out + err, secs
+    return 'ok', out, secs
 
 
 def solve(A, d, masks, chart=None, char=0, timeout=120, extract=True):

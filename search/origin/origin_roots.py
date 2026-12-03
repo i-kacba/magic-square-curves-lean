@@ -109,6 +109,82 @@ def script(A, d, masks, char=0):
     return '\n'.join(L) + '\n'
 
 
+def script_rab(A, d, masks, char=0):
+    """Variant for patterns whose pinned crossings all lie on one line a*S + b*D = 0 through P0 (or are
+    not collinear with P0): no saturation.  For every coefficient lambda_k of V = a*S + b*D the ideal
+    J + (1 - T * (differences of the places) * lambda_k) is computed (modStd over Q); the image lies in
+    that line iff V = 0, so the pattern has no curve iff every part is the unit ideal."""
+    import sympy as sp
+    from arrangement import crossing_points
+    from origin_census import line_mode
+    A = sorted(A)
+    om = order_masks(masks)
+    pts = crossing_points(A)
+    pins = []
+    for mk in om:
+        if len(mk) >= 2:
+            (p,) = [q for q, s_ in pts.items() if mk <= s_]
+            pins.append(p)
+    mode, line = line_mode(pins)
+    if mode == 'nopin':
+        return None
+    base = script(A, d, masks, char=char)
+    head = base[:base.index('ring R=')]
+    allv = re.search(r'ring R=%d,\((.*?)\),wp' % char, base).group(1)
+    dist = re.findall(r'J=sat\(J,ideal\((.*?)\)\); J=std\(J\);\}', base)
+    prod = '*'.join(dist) if dist else '1'
+    std = 'modStd(J)' if char == 0 else 'std(J)'
+    L = [head.rstrip('\n'), 'LIB "modstd.lib";']
+    if mode == 'line':
+        tri = None
+        for x in range(len(A)):
+            for y in range(x + 1, len(A)):
+                for z in range(y + 1, len(A)):
+                    if tri is None and det3(form(A[x]), form(A[y]), form(A[z])) != 0:
+                        tri = (A[x], A[y], A[z])
+        Minv = sp.Matrix([form(c) for c in tri]).inv()
+        co = [line[1] * Minv[1, k] + line[2] * Minv[2, k] for k in range(3)]
+        den = sp.ilcm(*[sp.Rational(c).q for c in co])
+        L.append('poly VV=%s; matrix CV=coeffs(VV+t^%d,t);'
+                 % ('+'.join('(%d)*F%d' % (int(c * den), INDEX[cc]) for c, cc in zip(co, tri)), d))
+        L.append('ring R=%d,(T,%s),dp; ideal J0=imap(R0,E); matrix CVV=imap(R0,CV); ideal J; int k;' % (char, allv))
+        L.append('print("MODE line");')
+        L.append('for(k=1;k<=%d;k++){ J=J0+ideal(1-T*%s*CVV[k,1]); J=%s;' % (d, prod, std))
+        L.append(' if(size(J)==1 && deg(J[1])==0){print("PART "+string(k)+" unit");}'
+                 'else{print("PART "+string(k)+" dim="+string(dim(J)));} }')
+    else:
+        L.append('ring R=%d,(T,%s),dp; ideal J=imap(R0,E); J=J+ideal(1-T*%s); J=%s;' % (char, allv, prod, std))
+        L.append('print("MODE free");')
+        L.append('if(size(J)==1 && deg(J[1])==0){print("PART 1 unit");}else{print("PART 1 dim="+string(dim(J)));}')
+    L.append('quit;')
+    return '\n'.join(L) + '\n'
+
+
+def solve_rab(A, d, masks, char=0, timeout=120):
+    text = script_rab(A, d, masks, char=char)
+    if text is None:
+        return solve(A, d, masks, char=char, timeout=timeout)
+    status, out, secs = run_singular(text, timeout=timeout)
+    res = {'status': status, 'seconds': round(secs, 2), 'char': char, 'formulation': 'roots-rab'}
+    if status != 'ok':
+        if status == 'error':
+            res['error'] = out[-1500:]
+        return res
+    parts = re.findall(r'PART (\d+) (\S+)', out)
+    if not parts:
+        res['status'] = 'error'
+        res['error'] = out[-1500:]
+        return res
+    res['mode'] = re.search(r'MODE (\S+)', out).group(1)
+    if all(w == 'unit' for _, w in parts):
+        res['result'] = 'unit'
+        res['parts'] = len(parts)
+    else:
+        res['result'] = 'nonempty'
+        res['dims'] = [[int(k), w] for k, w in parts]
+    return res
+
+
 def solve(A, d, masks, char=0, timeout=120):
     status, out, secs = run_singular(script(A, d, masks, char=char), timeout=timeout)
     res = {'status': status, 'seconds': round(secs, 2), 'char': char, 'formulation': 'roots'}
@@ -162,6 +238,9 @@ def main():
     ap.add_argument('--deadline', type=float, default=None)
     ap.add_argument('--char', type=int, default=0)
     ap.add_argument('--retry', action='store_true')
+    ap.add_argument('--rab', action='store_true',
+                    help='Rabinowitsch variant without saturations (script_rab); records in *_rab.jsonl')
+    ap.add_argument('--b', type=int, default=None, help='only patterns with this number of masks')
     ap.add_argument('--only-excluded', default=None,
                     help='control run: solve the patterns excluded by this lemma (O1, O2 or O4) instead of the kept ones')
     args = ap.parse_args()
@@ -172,7 +251,8 @@ def main():
     for name in args.configs.split(','):
         A = cells[name]
         recs = survivors(A, d)
-        path = os.path.join(args.out, '%s_d%d_roots%s.jsonl' % (name, d, '' if args.char == 0 else '_p%d' % args.char))
+        path = os.path.join(args.out, '%s_d%d_%s%s.jsonl' % (name, d, 'rab' if args.rab else 'roots',
+                                                           '' if args.char == 0 else '_p%d' % args.char))
         done = {}
         if os.path.exists(path):
             for line in open(path):
@@ -191,6 +271,8 @@ def main():
                 continue
             if (rec['excluded'] != args.only_excluded) if args.only_excluded else bool(rec['excluded']):
                 continue
+            if args.b is not None and rec['b'] != args.b:
+                continue
             prev = done.get(idx)
             if prev is not None and (prev['status'] == 'ok' or not args.retry):
                 k = prev.get('result', prev['status'])
@@ -201,7 +283,7 @@ def main():
                 fh.close()
                 return
             masks = [frozenset(tuple(c) for c in m) for m in rec['masks']]
-            res = solve(A, d, masks, char=args.char, timeout=args.timeout)
+            res = (solve_rab if args.rab else solve)(A, d, masks, char=args.char, timeout=args.timeout)
             out = dict({'config': name, 'cells': cells_key(A), 'degree': d, 'pattern': idx, 'masks': rec['masks'],
                         'b': rec['b'], 'excess': rec['excess'], 'chart': None}, **res)
             fh.write(json.dumps(out) + '\n')

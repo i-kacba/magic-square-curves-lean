@@ -3,7 +3,8 @@ into census_origin.json and print the table of REPORT.md.
 
     python search/origin/summarize.py RAWDIR [RAWDIR ...]
 
-RAWDIR holds <config>_d<degree>.jsonl (plane) and <config>_d<degree>_roots.jsonl (roots).  The pattern
+RAWDIR holds <config>_d<degree>.jsonl (plane), <config>_d<degree>_roots.jsonl (roots) and
+<config>_d<degree>_rab.jsonl (roots, saturation-free variant of origin_roots.py --rab).  The pattern
 list and the exclusions O1, O2, O4 are recomputed from origin_patterns.survivors (deterministic), so
 pattern indices are those of that enumeration.  A pattern is
 
@@ -54,10 +55,11 @@ def main():
     from origin_patterns import config_cells, survivors
     plane = load(sys.argv[1:], '')
     roots = load(sys.argv[1:], '_roots')
+    rab = load(sys.argv[1:], '_rab')
     cells = config_cells()
     out = {}
     rows = []
-    for (d, name) in sorted(set(plane) | set(roots)):
+    for (d, name) in sorted(set(plane) | set(roots) | set(rab)):
         A = cells[name]
         c = Counter()
         settled, open_, excluded = [], [], defaultdict(list)
@@ -69,8 +71,11 @@ def main():
                 continue
             vp = verdict(plane[(d, name)].get(idx, []), 3 if rec['b'] == 0 else 1)
             vr = verdict(roots[(d, name)].get(idx, []), 1)
-            assert {vp, vr} != {'empty', 'nonempty'}, (name, d, idx)
-            how = '+'.join(k for k, v in (('plane', vp), ('roots', vr)) if v)
+            vb = verdict(rab[(d, name)].get(idx, []), 1)
+            assert not ({'empty', 'nonempty'} <= {vp, vr, vb}), (name, d, idx)
+            how = '+'.join(k for k, v in (('plane', vp), ('roots', vr), ('roots-rab', vb)) if v)
+            if vr is None:
+                vr = vb
             if 'nonempty' in (vp, vr):
                 c['nonempty'] += 1
                 open_.append({'pattern': idx, 'masks': rec['masks'], 'state': 'nonempty', 'found_by': how})
@@ -78,11 +83,11 @@ def main():
                 c['empty'] += 1
                 c['both'] += vp == vr == 'empty'
                 secs = sum(r['seconds'] for r in plane[(d, name)].get(idx, []) + roots[(d, name)].get(idx, [])
-                           if r['status'] == 'ok')
+                           + rab[(d, name)].get(idx, []) if r['status'] == 'ok')
                 settled.append([idx, rec['b'], rec['excess'], how, round(secs, 2)])
             else:
                 c['open'] += 1
-                rs = plane[(d, name)].get(idx, []) + roots[(d, name)].get(idx, [])
+                rs = plane[(d, name)].get(idx, []) + roots[(d, name)].get(idx, []) + rab[(d, name)].get(idx, [])
                 state = '/'.join(sorted({r['status'] for r in rs if r['status'] != 'ok'})) or 'not run'
                 open_.append({'pattern': idx, 'masks': rec['masks'], 'b': rec['b'], 'excess': rec['excess'],
                               'state': state})

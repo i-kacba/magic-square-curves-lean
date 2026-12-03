@@ -454,6 +454,10 @@ tangency to `l_c` is passage through `c`.
 
 ## State for resumption
 
+**Superseded by the "State for resumption" of [`PART2.md`](PART2.md)**, which reports on items 1 and 2 below
+(degree 5 through `P0`; quartics at other seeds) and gives the current ranked plan. The text below is kept
+as the state at the end of the degree-4 round.
+
 **Complete.**
 - Theorem O0 with its sharpness example; Lemmas O1–O4; the count of conditions.
 - Degrees 2, 3 and 4 for all eight configurations, rational and elliptic normalisation: Theorem O5. Every
