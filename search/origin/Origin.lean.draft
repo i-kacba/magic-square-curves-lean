@@ -1,0 +1,83 @@
+/-
+Draft statements for `search/origin/REPORT.md` (not built; proofs are `ring` identities).
+Cells: `l (i, j) = m + i * S + j * D`.
+-/
+import Mathlib
+
+namespace MagicSquareCurves.Origin
+
+/-- The quartic `Ω` (REPORT.md §5): parametrisation. -/
+def omegaM (x : ℚ) : ℚ := (x ^ 2 + 1) * (x ^ 2 + 9)
+def omegaS (x : ℚ) : ℚ := 2 * x * (x ^ 2 - 3)
+def omegaD (x : ℚ) : ℚ := 4 * x * (x ^ 2 + 3)
+
+/-- The seven kept cells of configuration `7a` along `Ω`. -/
+theorem omega_cells (x : ℚ) :
+    omegaM x + omegaD x = (x ^ 2 + 2 * x + 3) ^ 2 ∧
+    omegaM x - omegaD x = (x ^ 2 - 2 * x + 3) ^ 2 ∧
+    omegaM x + omegaS x + omegaD x = (x ^ 2 + 1) * (x + 3) ^ 2 ∧
+    omegaM x - omegaS x - omegaD x = (x ^ 2 + 1) * (x - 3) ^ 2 ∧
+    omegaM x - omegaS x + omegaD x = (x ^ 2 + 9) * (x + 1) ^ 2 ∧
+    omegaM x + omegaS x - omegaD x = (x ^ 2 + 9) * (x - 1) ^ 2 := by
+  unfold omegaM omegaS omegaD
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> ring
+
+/-- `Ω` lies on `3 m² (D² − 4 S²) = 4 (S² − D²)²`. -/
+theorem omega_equation (x : ℚ) :
+    3 * omegaM x ^ 2 * (omegaD x ^ 2 - 4 * omegaS x ^ 2) = 4 * (omegaS x ^ 2 - omegaD x ^ 2) ^ 2 := by
+  unfold omegaM omegaS omegaD; ring
+
+/-- The quartic `Ω₂` on configuration `7e`. -/
+def omega2M (x : ℚ) : ℚ := (x - 2) ^ 2 * (x ^ 2 + 1)
+def omega2S (x : ℚ) : ℚ := 4 * (x - 3) * (x ^ 2 + 1)
+def omega2D (x : ℚ) : ℚ := 2 * x * (x ^ 2 - 8)
+
+theorem omega2_cells (x : ℚ) :
+    omega2M x - omega2S x = (x ^ 2 + 1) * (x - 4) ^ 2 ∧
+    omega2M x + omega2S x = (x ^ 2 + 1) * (x ^ 2 - 8) ∧
+    omega2M x + omega2S x - omega2D x = (x ^ 2 - 8) * (x - 1) ^ 2 ∧
+    omega2M x + omega2S x + omega2D x = (x ^ 2 - 8) * (x + 1) ^ 2 ∧
+    omega2M x - omega2S x + omega2D x = (x ^ 2 - 3 * x + 4) ^ 2 ∧
+    omega2M x - omega2D x = (x ^ 2 - 3 * x - 2) ^ 2 := by
+  unfold omega2M omega2S omega2D
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> ring
+
+/-- The quartic `Ω₃` on configuration `7c`. -/
+def omega3M (x : ℚ) : ℚ := (x ^ 2 + 2) * (x ^ 2 + 4)
+def omega3S (x : ℚ) : ℚ := -(x ^ 2 + 4) - 2 * x * (x ^ 2 + 2)
+def omega3D (x : ℚ) : ℚ := -(x ^ 2 + 4) + 2 * x * (x ^ 2 + 2)
+
+theorem omega3_cells (x : ℚ) :
+    omega3M x + omega3S x + omega3D x = (x ^ 2 + 4) * x ^ 2 ∧
+    omega3M x - omega3S x - omega3D x = (x ^ 2 + 4) ^ 2 ∧
+    omega3M x - omega3S x + omega3D x = (x ^ 2 + 2) * (x + 2) ^ 2 ∧
+    omega3M x + omega3S x - omega3D x = (x ^ 2 + 2) * (x - 2) ^ 2 ∧
+    omega3M x + omega3D x = (x ^ 2 + x + 2) ^ 2 ∧
+    omega3M x + omega3S x = (x ^ 2 - x + 2) ^ 2 := by
+  unfold omega3M omega3S omega3D
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_⟩ <;> ring
+
+/-- The symmetric two-line family for the two diagonals (REPORT.md §6). -/
+theorem two_line_family (g h x : ℚ) :
+    let m := (x ^ 2 + g ^ 2) * (x ^ 2 + h ^ 2)
+    let S := (g - h) * x * (x ^ 2 - g * h)
+    let D := (g + h) * x * (x ^ 2 + g * h)
+    m + S + D = (x ^ 2 + h ^ 2) * (x + g) ^ 2 ∧ m - S - D = (x ^ 2 + h ^ 2) * (x - g) ^ 2 ∧
+    m - S + D = (x ^ 2 + g ^ 2) * (x + h) ^ 2 ∧ m + S - D = (x ^ 2 + g ^ 2) * (x - h) ^ 2 := by
+  refine ⟨?_, ?_, ?_, ?_⟩ <;> ring
+
+/-- `m + D` is self-reciprocal; it is a square exactly when `(3g − h)(g − 3h) = 0`. -/
+theorem two_line_family_square (g h x : ℚ) (hx : x ≠ 0) :
+    (x ^ 2 + g ^ 2) * (x ^ 2 + h ^ 2) + (g + h) * x * (x ^ 2 + g * h)
+      = x ^ 2 * ((x + g * h / x) ^ 2 + (g + h) * (x + g * h / x) + (g - h) ^ 2) := by
+  field_simp; ring
+
+theorem two_line_family_disc (g h : ℚ) :
+    (g + h) ^ 2 - 4 * (g - h) ^ 2 = -((3 * g - h) * (g - 3 * h)) := by ring
+
+/-- Incidence with `P0` is not enough (REPORT.md §1): on `(t(t−2)² : t(t²−2) : t²−2)` the product of the
+cells `(0,0)` and `(1,0)` is twice a square. -/
+theorem node_class_two (t : ℚ) :
+    (t * (t - 2) ^ 2) * (t * (t - 2) ^ 2 + t * (t ^ 2 - 2)) = 2 * (t * (t - 1) * (t - 2)) ^ 2 := by ring
+
+end MagicSquareCurves.Origin

@@ -1,0 +1,534 @@
+[
+ {
+  "model": "y^2 = -1 x (x + 1)(x + 9)",
+  "minimal": [
+   0,
+   -1,
+   0,
+   -24,
+   -36
+  ],
+  "conductor": 24,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 1 x (x + 1)(x + 4)",
+  "minimal": [
+   0,
+   -1,
+   0,
+   -4,
+   4
+  ],
+  "conductor": 24,
+  "torsion": [
+   4,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 1 x (x + 1)(x + -1)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -1,
+   0
+  ],
+  "conductor": 32,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 1 x (x + 1)(x + 9)",
+  "minimal": [
+   0,
+   1,
+   0,
+   -24,
+   36
+  ],
+  "conductor": 48,
+  "torsion": [
+   4,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -1 x (x + 1)(x + 4)",
+  "minimal": [
+   0,
+   1,
+   0,
+   -4,
+   -4
+  ],
+  "conductor": 48,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 2 x (x + 1)(x + -1)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -4,
+   0
+  ],
+  "conductor": 64,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 3 x (x + 1)(x + 9)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -219,
+   1190
+  ],
+  "conductor": 72,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -3 x (x + 1)(x + 4)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -39,
+   -70
+  ],
+  "conductor": 72,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -1 x (x + 1)(x + 3)",
+  "minimal": [
+   0,
+   -1,
+   0,
+   -2,
+   0
+  ],
+  "conductor": 96,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 1 x (x + 1)(x + 3)",
+  "minimal": [
+   0,
+   1,
+   0,
+   -2,
+   0
+  ],
+  "conductor": 96,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -3 x (x + 1)(x + 9)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -219,
+   -1190
+  ],
+  "conductor": 144,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 3 x (x + 1)(x + 4)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -39,
+   70
+  ],
+  "conductor": 144,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 2 x (x + 1)(x + 9)",
+  "minimal": [
+   0,
+   -1,
+   0,
+   -97,
+   385
+  ],
+  "conductor": 192,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -2 x (x + 1)(x + 4)",
+  "minimal": [
+   0,
+   -1,
+   0,
+   -17,
+   -15
+  ],
+  "conductor": 192,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 2 x (x + 1)(x + 3)",
+  "minimal": [
+   0,
+   -1,
+   0,
+   -9,
+   9
+  ],
+  "conductor": 192,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   1,
+   1
+  ]
+ },
+ {
+  "model": "y^2 = -2 x (x + 1)(x + 9)",
+  "minimal": [
+   0,
+   1,
+   0,
+   -97,
+   -385
+  ],
+  "conductor": 192,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 2 x (x + 1)(x + 4)",
+  "minimal": [
+   0,
+   1,
+   0,
+   -17,
+   15
+  ],
+  "conductor": 192,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -2 x (x + 1)(x + 3)",
+  "minimal": [
+   0,
+   1,
+   0,
+   -9,
+   -9
+  ],
+  "conductor": 192,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -3 x (x + 1)(x + 3)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -21,
+   -20
+  ],
+  "conductor": 288,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   1,
+   1
+  ]
+ },
+ {
+  "model": "y^2 = 3 x (x + 1)(x + 3)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -21,
+   20
+  ],
+  "conductor": 288,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 3 x (x + 1)(x + -1)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -9,
+   0
+  ],
+  "conductor": 288,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -6 x (x + 1)(x + 9)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -876,
+   -9520
+  ],
+  "conductor": 576,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   1,
+   1
+  ]
+ },
+ {
+  "model": "y^2 = 6 x (x + 1)(x + 9)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -876,
+   9520
+  ],
+  "conductor": 576,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = -6 x (x + 1)(x + 4)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -156,
+   -560
+  ],
+  "conductor": 576,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 6 x (x + 1)(x + 4)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -156,
+   560
+  ],
+  "conductor": 576,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   1,
+   1
+  ]
+ },
+ {
+  "model": "y^2 = -6 x (x + 1)(x + 3)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -84,
+   -160
+  ],
+  "conductor": 576,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 6 x (x + 1)(x + 3)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -84,
+   160
+  ],
+  "conductor": 576,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   0,
+   0
+  ]
+ },
+ {
+  "model": "y^2 = 6 x (x + 1)(x + -1)",
+  "minimal": [
+   0,
+   0,
+   0,
+   -36,
+   0
+  ],
+  "conductor": 576,
+  "torsion": [
+   2,
+   2
+  ],
+  "rank_bounds": [
+   1,
+   1
+  ]
+ }
+]
