@@ -33,7 +33,7 @@ P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
 | Hir83 | F. Hirzebruch, Arrangements of lines and algebraic surfaces, Arithmetic and Geometry II, Progr. Math. 36, Birkhäuser 1983, 113–140 | — | Not obtained; formula via Suc00 | R |
 | Suc00 | A. Suciu, Fundamental groups of line arrangements: enumerative aspects, arXiv:math/0010105v2 (Contemp. Math.) | arXiv | Read Thm 6.3 | R |
 | Pok18 | P. Pokora, Hirzebruch-Kummer covers of algebraic surfaces, arXiv:1805.01215v2 (Turkish J. Math. 43) | arXiv | Skimmed | R |
-| Par91 | R. Pardini, Abelian covers of algebraic varieties, J. reine angew. Math. 417 (1991), 191–213 | doi:10.1515/crll.1991.417.191 | Not obtained | R |
+| Par91 | R. Pardini, Abelian covers of algebraic varieties, J. reine angew. Math. 417 (1991), 191–214 | doi:10.1515/crll.1991.417.191 (scan: GDZ Göttingen) | Read Thm 2.1, Prop. 4.1 | R |
 | Des79 | M. Deschamps, Courbes de genre géométrique borné sur une surface de type général [d'après F. A. Bogomolov], Sém. Bourbaki 1977/78 exp. 519, LNM 710 (1979), 233–247 | https://www.numdam.org/item/SB_1977-1978__20__233_0.pdf | Read (OCR partly garbled) | R |
 | BDO06 | F. Bogomolov, B. De Oliveira, Hyperbolicity of nodal hypersurfaces, J. reine angew. Math. 596 (2006) | — | Not obtained (flaw noted in BTVA Rem. 4.3) | R |
 | RR14 | X. Roulleau, E. Rousseau, Canonical surfaces with big cotangent bundle, Duke Math. J. 163 (2014), 1337–1351 | arXiv:1303.3377 | Read v1 | R |
@@ -97,27 +97,37 @@ P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
 
 ## Added for the Picard prior art (`PICARD-PRIOR-ART.md`)
 
-Journal data are given only where checked against the source; otherwise the arXiv identifier.
+Journal data checked against Crossref (and, where Crossref is incomplete, against the publisher or a citing bibliography) on 2026-12-03.
 
 | Ref | Citation | URL / id | Read? | Status |
 |---|---|---|---|---|
 | Par98 | R. Pardini, On the period map for abelian covers of projective varieties, Ann. Sc. Norm. Super. Pisa Cl. Sci. (4) 26 (1998), 719–735 | numdam.org | Read §1 (Prop. 1.2) | R |
-| vL07 | R. van Luijk, K3 surfaces with Picard number one and infinitely many rational points | arXiv:math/0506416 | Read §2 | R |
-| EJ11 | A.-S. Elsenhans, J. Jahnel, The Picard group of a K3 surface and its reduction modulo p | arXiv:1006.1972 | Read §1 | R |
-| MP12 | D. Maulik, B. Poonen, Néron-Severi groups under specialization | arXiv:0907.4781 | Read intro | R |
-| Cha14 | F. Charles, On the Picard number of K3 surfaces over number fields | arXiv:1111.4117 | Read Thm 1, Remark 2 | R |
-| Cha13 | F. Charles, The Tate conjecture for K3 surfaces over finite fields | arXiv:1206.4002 | Read intro (Cor. 2) | R |
-| MP15 | K. Madapusi Pera, The Tate conjecture for K3 surfaces in odd characteristic | arXiv:1301.6326 | Read Thm 1 | R |
-| KMP16 | W. Kim, K. Madapusi Pera, 2-adic integral canonical models and the Tate conjecture in characteristic 2 | arXiv:1512.02540 | Read Thm 2 | R |
-| Mil75 | J. S. Milne, On a conjecture of Artin and Tate, Ann. of Math. 102 (1975) | — | Not obtained (cited via EJ11) | R |
-| ST10 | M. Schütt, T. Shioda, Elliptic surfaces (survey) | arXiv:0907.0298 | Read §6 (Cor. 6.13) | R |
-| Hun95 | B. Hunt, A gem of the modular universe | arXiv:alg-geom/9503018 | Read §5.2 | publication status not checked |
-| vGT03 | B. van Geemen, J. Top, An isogeny of K3 surfaces | arXiv:math/0309272 | Read §1–2 | publication status not checked |
-| HLTY19 | S. Hosono, B. H. Lian, H. Takagi, S.-T. Yau, K3 surfaces from configurations of six lines in P2 and mirror symmetry I | arXiv:1810.00606 | Read §1–2 | publication status not checked |
-| HLY19 | S. Hosono, B. H. Lian, S.-T. Yau, … six lines in P2 and mirror symmetry II | arXiv:1903.09373 | Skimmed | publication status not checked |
-| CMS | A. Clingher, A. Malmendier, T. Shaska, Six line configurations and string dualities | arXiv:1806.07460 | Skimmed | publication status not checked |
-| PZ | G. Pearlstein, Z. Zhang, A generic global Torelli theorem for certain Horikawa surfaces | arXiv:1702.06204 | Abstract, §1 | publication status not checked |
-| GPSZ | P. Gallardo, G. Pearlstein, L. Schaffler, Z. Zhang, Unimodal singularities and boundary divisors in the KSBA moduli of a class of Horikawa surfaces | arXiv:2209.08877 | Abstract, §1 | publication status not checked |
-| FNWZ26 | H. Fang, B. Nguyen, X. Wu, Z. Zhang, Moduli of Persson surfaces | arXiv:2605.17223 (May 2026) | Read §2 (Remark 2.4) | P |
-| ILP | C. Ingalls, A. Logan, O. Patashnick, Explicit coverings of families of elliptic surfaces by squares of curves | arXiv:2009.07807 | Skimmed | publication status not checked |
-| Shi82 | T. Shioda, on the Picard number of Fermat surfaces (1982) | — | Not obtained | R |
+| vL07 | R. van Luijk, K3 surfaces with Picard number one and infinitely many rational points, Algebra Number Theory 1 (2007), no. 1, 1–15, doi:10.2140/ant.2007.1.1 | arXiv:math/0506416 | Read §2 | R |
+| EJ11 | A.-S. Elsenhans, J. Jahnel, The Picard group of a K3 surface and its reduction modulo p, Algebra Number Theory 5 (2011), no. 8, 1027–1040, doi:10.2140/ant.2011.5.1027 | arXiv:1006.1972 | Read §1 | R |
+| MP12 | D. Maulik, B. Poonen, Néron-Severi groups under specialization, Duke Math. J. 161 (2012), no. 11, 2167–2206, doi:10.1215/00127094-1699490 | arXiv:0907.4781 | Read intro | R |
+| Cha14 | F. Charles, On the Picard number of K3 surfaces over number fields, Algebra Number Theory 8 (2014), no. 1, 1–17, doi:10.2140/ant.2014.8.1 | arXiv:1111.4117 | Read Thm 1, Remark 2 | R |
+| Cha13 | F. Charles, The Tate conjecture for K3 surfaces over finite fields, Invent. Math. 194 (2013), no. 1, 119–145, doi:10.1007/s00222-012-0443-y | arXiv:1206.4002 | Read intro (Cor. 2) | R |
+| MP15 | K. Madapusi Pera, The Tate conjecture for K3 surfaces in odd characteristic, Invent. Math. 201 (2015), no. 2, 625–668, doi:10.1007/s00222-014-0557-5 | arXiv:1301.6326 | Read Thm 1 | R |
+| KMP16 | W. Kim, K. Madapusi Pera, 2-adic integral canonical models, Forum Math. Sigma 4 (2016), e28, doi:10.1017/fms.2016.23 | arXiv:1512.02540 | Read Thm 2 | R |
+| Mil75 | J. S. Milne, On a conjecture of Artin and Tate, Ann. of Math. (2) 102 (1975), no. 3, 517–533, doi:10.2307/1971042 | jmilne.org/math/articles/1975a.pdf | Read Introduction, Thm 6.1 (OCR of scan) | R |
+| ST10 | M. Schütt, T. Shioda, Elliptic surfaces, in: Algebraic Geometry in East Asia — Seoul 2008, Adv. Stud. Pure Math. 60 (2010), 51–160, doi:10.2969/aspm/06010051 | arXiv:0907.0298 | Read §6 (Cor. 6.13) | R |
+| Hun96 | B. Hunt, A gem of the modular universe, Chapter 7 of: The Geometry of some special Arithmetic Quotients, Lecture Notes in Math. 1637, Springer, 1996, 222–254, doi:10.1007/BFb0094406 | arXiv:alg-geom/9503018 (section numbers cited from the arXiv version) | Read §5.2 | R |
+| vGT06 | B. van Geemen, J. Top, An isogeny of K3 surfaces, Bull. London Math. Soc. 38 (2006), no. 2, 209–223, doi:10.1112/S0024609306018170 | arXiv:math/0309272 | Read §1–2 | R |
+| HLTY20 | S. Hosono, B. H. Lian, H. Takagi, S.-T. Yau, K3 surfaces from configurations of six lines in P2 and mirror symmetry I, Commun. Number Theory Phys. 14 (2020), no. 4, 739–783, doi:10.4310/CNTP.2020.v14.n4.a2 | arXiv:1810.00606 | Read §1–2 | R |
+| HLY21 | S. Hosono, B. H. Lian, S.-T. Yau, K3 surfaces from configurations of six lines in P2 and mirror symmetry II — λ_K3-functions, Int. Math. Res. Not. IMRN 2021, no. 17, 13231–13281, doi:10.1093/imrn/rnz259 | arXiv:1903.09373 | Skimmed | R |
+| CMS19 | A. Clingher, A. Malmendier, T. Shaska, Six line configurations and string dualities, Comm. Math. Phys. 371 (2019), no. 1, 159–196, doi:10.1007/s00220-019-03372-0 | arXiv:1806.07460 | Skimmed | R |
+| PZ19 | G. Pearlstein, Z. Zhang, A generic global Torelli theorem for certain Horikawa surfaces, Algebr. Geom. 6 (2019), no. 2, 132–147, doi:10.14231/AG-2019-007 | arXiv:1702.06204 | Abstract, §1 | R |
+| GPSZ24 | P. Gallardo, G. Pearlstein, L. Schaffler, Z. Zhang, Unimodal singularities and boundary divisors in the KSBA moduli of a class of Horikawa surfaces, Math. Nachr. 297 (2024), no. 2, 595–628, doi:10.1002/mana.202300019 | arXiv:2209.08877 | Abstract, §1 | R |
+| FNWZ26 | H. Fang, B. Nguyen, X. Wu, Z. Zhang, Moduli of Persson surfaces: the compactification via KSBA stable pairs and a generic global Torelli type theorem, preprint only, arXiv:2605.17223v1 (17 May 2026) | arXiv | Read §2 (Remark 2.4) | P |
+| ILP22 | C. Ingalls, A. Logan, O. Patashnick, Explicit coverings of families of elliptic surfaces by squares of curves, Math. Z. 302 (2022), no. 2, 1191–1238, doi:10.1007/s00209-022-03090-9 | arXiv:2009.07807 | Skimmed | R |
+| Shi82 | T. Shioda, On the Picard number of a Fermat surface, J. Fac. Sci. Univ. Tokyo Sect. IA Math. 28 (1982) | — | Not obtained; not used by any proof (prior art only) | R |
+| LLR05 | Q. Liu, D. Lorenzini, M. Raynaud, On the Brauer group of a surface, Invent. Math. 159 (2005), no. 3, 673–676, doi:10.1007/s00222-004-0403-2 | author copy (Q. Liu's web page) | Read Thm 1, Cor. 3 | R |
+| LLR18 | Q. Liu, D. Lorenzini, M. Raynaud, Corrigendum to Néron models, Lie algebras, and reduction of curves of genus one and The Brauer group of a surface, Invent. Math. 214 (2018), no. 1, 593–604, doi:10.1007/s00222-018-0809-x | arXiv:1804.11158 | Read §1–2 (squareness of Br unaffected) | R |
+| GT15 | I. Gusić, P. Tadić, Injectivity of the specialization homomorphism of elliptic curves, J. Number Theory 148 (2015), 137–152, doi:10.1016/j.jnt.2014.09.023 | arXiv:1409.7189 | Read Thm 1.1 | R |
+| NO85 | N. Nygaard, A. Ogus, Tate's conjecture for K3 surfaces of finite height, Ann. of Math. (2) 122 (1985), no. 3, 461–507, doi:10.2307/1971327 | — | Not read (cited for history only) | R |
+| Nyg83 | N. Nygaard, The Tate conjecture for ordinary K3 surfaces over finite fields, Invent. Math. 74 (1983), no. 2, 213–237, doi:10.1007/BF01394314 | — | Not read (history only) | R |
+| Mau14 | D. Maulik, Supersingular K3 surfaces for large primes, Duke Math. J. 163 (2014), no. 13, 2357–2425, doi:10.1215/00127094-2804783 | — | Not read (history only) | R |
+| Har77 | R. Hartshorne, Algebraic Geometry, Grad. Texts in Math. 52, Springer, 1977, doi:10.1007/978-1-4757-3849-0 | — | Thm V.1.9 (Hodge index) | R |
+| Pech06 | L. Pech, Carrés magiques 3 × 3 de carrés, note, 1 Dec 2006 | http://www.multimagie.com/Pech.pdf | Read pp. 1–3 | W |
+| BHT11 | F. Bogomolov, B. Hassett, Y. Tschinkel, Constructing rational curves on K3 surfaces, Duke Math. J. 157 (2011), no. 3, 535–550, doi:10.1215/00127094-1272930 | — | Abstract (via search) | R |
+| vB07 | H.-C. Graf v. Bothmer, Finite field experiments (with an appendix by S. Wiedmann), arXiv:0710.4268 (23 Oct 2007) | arXiv | Abstract (via search) | P |

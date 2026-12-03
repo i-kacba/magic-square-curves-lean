@@ -1,0 +1,438 @@
+% Bibliography for the Picard-number paper (sources it can cite).
+% Journal data checked against Crossref on 2026-12-03; where Crossref lacked volume or issue,
+% against the publisher page or a citing bibliography (noted per entry).
+% Each entry carries a "% used:" line: the exact statement used and where in the repository it is used.
+% Sources not needed by any proof are grouped at the end under "Prior art".
+
+% ---------------------------------------------------------------------------------------------
+% The problem and the nine-square surface
+% ---------------------------------------------------------------------------------------------
+
+% used: Theorem 3 (rho >= 518, refuted by surfaces/picard/NINE.md); Proposition 4.8 (rho = 19 for
+%   orbit 1); Remark 4.9 and Table 2 (geometric Picard ranks of the sixteen magic octic K3 surfaces);
+%   Proposition 4.11; Proposition 5.1; Remark 5.2 (expected rho = 544); §4.3 (van Luijk's method).
+%   Table 2's "branch sextic" refers to the degree-2 K3 surfaces obtained by Mukai's isogeny, not to
+%   the six-line double planes (see PICARD-PRIOR-ART.md §5.3).
+@misc{AuelSinger2026,
+  author        = {Auel, Asher and Singer, Benjamin},
+  title         = {The algebraic geometry of 3-by-3 magic squares of squares},
+  year          = {2026},
+  eprint        = {2609.09351},
+  archiveprefix = {arXiv},
+  note          = {arXiv:2609.09351v1, 8 September 2026; preprint}
+}
+
+% used: the public report of the counterexample to Theorem 3 of AuelSinger2026 (text quoted in
+%   PICARD-PRIOR-ART.md §5.5).
+@misc{SingerIssue1,
+  title        = {Issue \#1, repository A-Geometric-Approach-to-3-x-3-Magic-Squares-of-Squares},
+  howpublished = {\url{https://github.com/BenSinger2005/A-Geometric-Approach-to-3-x-3-Magic-Squares-of-Squares/issues/1}},
+  note         = {Accessed 2026-12-03}
+}
+
+% used: Section 3 (Bremner's octic K3 surface, orbit 3 of AuelSinger2026, has rho = 20), as
+%   credited by AuelSinger2026, Remark 4.9 ("Bremner [11, Section 3] showed ...").
+@article{Bremner2001,
+  author  = {Bremner, Andrew},
+  title   = {On squares of squares {II}},
+  journal = {Acta Arith.},
+  volume  = {99},
+  number  = {3},
+  year    = {2001},
+  pages   = {289--308},
+  doi     = {10.4064/aa99-3-6}
+}
+
+@article{Bremner1999,
+  author  = {Bremner, Andrew},
+  title   = {On squares of squares},
+  journal = {Acta Arith.},
+  volume  = {88},
+  number  = {3},
+  year    = {1999},
+  pages   = {289--297},
+  doi     = {10.4064/aa-88-3-289-297}
+}
+
+% used: the nine-square surface is algebraically quasi-hyperbolic (context only).
+@article{BruinThomasVarillyAlvarado2022,
+  author  = {Bruin, Nils and Thomas, Jordan and V{\'a}rilly-Alvarado, Anthony},
+  title   = {Explicit computation of symmetric differentials and its application to quasihyperbolicity},
+  journal = {Algebra Number Theory},
+  volume  = {16},
+  number  = {6},
+  year    = {2022},
+  pages   = {1377--1405},
+  doi     = {10.2140/ant.2022.16.1377}
+}
+
+% used: context only (rational curves on the nine-square surface). Status: preprint, AI-derived.
+@misc{Carlson2026,
+  author       = {Carlson, D.},
+  title        = {Rational curves on the surface of 3x3 magic squares of squares},
+  year         = {2026},
+  howpublished = {aiXiv:2612.00004v1, \url{https://aixiv.online/abs/2612.00004}},
+  note         = {Preprint}
+}
+
+% Note: Testa and Varilly-Alvarado's 2014 computation of the ranks in Table 2 is known only through
+%   AuelSinger2026, Remark 4.9 ("Through personal communication, the authors were made aware that
+%   Damiano Testa and Tony Várilly-Alvarado had independently computed the geometric Picard ranks of
+%   all the magic octic K3 surfaces in 2014 using the same method of van Luijk."). No publication
+%   found; cite it only through AuelSinger2026.
+
+% ---------------------------------------------------------------------------------------------
+% The cuboid surface (the closest computed analogue)
+% ---------------------------------------------------------------------------------------------
+
+% used: Theorem 1.2 (rho = h^{1,1} = 64 for the cuboid surface); Theorem 3.4 (Picard group free of
+%   rank 64, saturation); Proposition 5.1 (the 28 genus-5 fibrations; the model for
+%   surfaces/picard/REPORT.md section G).
+% Journal: Math. Comp., published online 2026-08-10; volume, issue and pages not yet assigned in Crossref.
+@article{StollTesta2026,
+  author        = {Stoll, Michael and Testa, Damiano},
+  title         = {Curves on the surface of cuboids},
+  journal       = {Math. Comp.},
+  year          = {2026},
+  doi           = {10.1090/mcom/4238},
+  eprint        = {1009.0388},
+  archiveprefix = {arXiv},
+  note          = {arXiv v1 (2010) titled ``The surface parametrizing cuboids''; v3 24 September 2026}
+}
+
+% used: Corollary 2 (the cuboid surface is rho-maximal, via a product-quotient).
+@article{Beauville2014,
+  author  = {Beauville, Arnaud},
+  title   = {Some surfaces with maximal {P}icard number},
+  journal = {J. \'Ec. polytech. Math.},
+  volume  = {1},
+  year    = {2014},
+  pages   = {101--116},
+  doi     = {10.5802/jep.5}
+}
+
+% ---------------------------------------------------------------------------------------------
+% Abelian covers
+% ---------------------------------------------------------------------------------------------
+
+% used: Theorem 2.1 (building data, relation (2.3)); Proposition 4.1(c):
+%   (pi_* omega_X)^(chi) = omega_Y (x) L_{chi^{-1}} for a smooth abelian cover of smooth varieties,
+%   which gives the h^{2,0} of each character piece (surfaces/picard/REPORT.md: "Pardini's L_T";
+%   surfaces/picard/NINE.md: p_g = h^0(O(1)) = 3 for the eight-line pieces). Applied on the
+%   resolution, where the cover is smooth.
+@article{Pardini1991,
+  author  = {Pardini, Rita},
+  title   = {Abelian covers of algebraic varieties},
+  journal = {J. Reine Angew. Math.},
+  volume  = {417},
+  year    = {1991},
+  pages   = {191--214},
+  doi     = {10.1515/crll.1991.417.191}
+}
+
+% used (optional): Proposition 1.2, the same formula for all Omega^k ("a slight generalization of
+%   Proposition 4.1 of [Pardini1991]").
+@article{Pardini1998,
+  author  = {Pardini, Rita},
+  title   = {On the period map for abelian covers of projective varieties},
+  journal = {Ann. Sc. Norm. Super. Pisa Cl. Sci. (4)},
+  volume  = {26},
+  number  = {4},
+  year    = {1998},
+  pages   = {719--735}
+}
+
+% ---------------------------------------------------------------------------------------------
+% Upper bounds: specialization, Frobenius, Tate, Artin-Tate
+% ---------------------------------------------------------------------------------------------
+
+% used: Proposition 2.2 and Corollary 2.3 (rank of NS bounded by the number of Frobenius eigenvalues
+%   q*zeta, for any smooth projective surface with good reduction: the only Frobenius input of the
+%   eight-line pieces, surfaces/picard/NINE.md); the two-prime discriminant comparison (§3).
+@article{vanLuijk2007,
+  author  = {van Luijk, Ronald},
+  title   = {K3 surfaces with {P}icard number one and infinitely many rational points},
+  journal = {Algebra Number Theory},
+  volume  = {1},
+  number  = {1},
+  year    = {2007},
+  pages   = {1--15},
+  doi     = {10.2140/ant.2007.1.1}
+}
+
+% used: §1.2 (the two-prime square-class argument as a method); Theorem 1.4 (for p != 2 and
+%   H^1(X_p, O) = 0 the specialization map on Pic has torsion-free cokernel).
+@article{ElsenhansJahnel2011,
+  author  = {Elsenhans, Andreas-Stephan and Jahnel, J{\"o}rg},
+  title   = {The {P}icard group of a {K}3 surface and its reduction modulo $p$},
+  journal = {Algebra Number Theory},
+  volume  = {5},
+  number  = {8},
+  year    = {2011},
+  pages   = {1027--1040},
+  doi     = {10.2140/ant.2011.5.1027}
+}
+
+% used (optional): Theorem 1 and Remark 2 (odd rho forces rho_p >= rho + 1 at every good prime:
+%   why the rho = 19 cases need two primes).
+@article{Charles2014,
+  author  = {Charles, Fran{\c{c}}ois},
+  title   = {On the {P}icard number of {K}3 surfaces over number fields},
+  journal = {Algebra Number Theory},
+  volume  = {8},
+  number  = {1},
+  year    = {2014},
+  pages   = {1--17},
+  doi     = {10.2140/ant.2014.8.1}
+}
+
+% used: Theorem 1 (Tate conjecture for K3 surfaces over finitely generated fields of characteristic
+%   != 2). This alone covers every prime used (5, 7, 11, 13, 19, 31, 37) in surfaces/picard/REPORT.md
+%   (Lemma K4) and surfaces/picard/NINE.md.
+@article{MadapusiPera2015,
+  author  = {Madapusi Pera, Keerthi},
+  title   = {The {T}ate conjecture for {K}3 surfaces in odd characteristic},
+  journal = {Invent. Math.},
+  volume  = {201},
+  number  = {2},
+  year    = {2015},
+  pages   = {625--668},
+  doi     = {10.1007/s00222-014-0557-5}
+}
+
+% used (optional): Corollary 2 (Tate for K3 surfaces over finite fields, p >= 5).
+@article{Charles2013,
+  author  = {Charles, Fran{\c{c}}ois},
+  title   = {The {T}ate conjecture for {K}3 surfaces over finite fields},
+  journal = {Invent. Math.},
+  volume  = {194},
+  number  = {1},
+  year    = {2013},
+  pages   = {119--145},
+  doi     = {10.1007/s00222-012-0443-y}
+}
+
+% used (optional): Theorem 2 (Tate for K3 surfaces in all characteristics). Not needed: no prime 2.
+@article{KimMadapusiPera2016,
+  author  = {Kim, Wansu and Madapusi Pera, Keerthi},
+  title   = {2-adic integral canonical models},
+  journal = {Forum Math. Sigma},
+  volume  = {4},
+  year    = {2016},
+  pages   = {e28},
+  doi     = {10.1017/fms.2016.23}
+}
+
+% used (history only; cited in surfaces/picard/REPORT.md next to Charles and Madapusi Pera).
+@article{NygaardOgus1985,
+  author  = {Nygaard, Niels and Ogus, Arthur},
+  title   = {Tate's conjecture for {K}3 surfaces of finite height},
+  journal = {Ann. of Math. (2)},
+  volume  = {122},
+  number  = {3},
+  year    = {1985},
+  pages   = {461--507},
+  doi     = {10.2307/1971327}
+}
+
+% used (history only; cited in surfaces/picard/REPORT.md).
+@article{Maulik2014,
+  author  = {Maulik, Davesh},
+  title   = {Supersingular {K}3 surfaces for large primes},
+  journal = {Duke Math. J.},
+  volume  = {163},
+  number  = {13},
+  year    = {2014},
+  pages   = {2357--2425},
+  doi     = {10.1215/00127094-2804783}
+}
+
+% used: Theorem 6.1: "Let X be a smooth projective surface over a finite field k of characteristic
+%   != 2. If (T) holds for X/k then so also does (A-T)." (A-T) = finiteness of Br(X) and the
+%   Artin-Tate formula for P_2(X, q^{-s}) at s = 1 (Introduction). Used in surfaces/picard/REPORT.md
+%   Lemma K4 (K3 surfaces, (T) from MadapusiPera2015) and nine/picard/REPORT.md §3 (the chi = 3
+%   elliptic surface and a K3 surface, where (T) holds by the rank assumption that is then
+%   contradicted). All primes used there are odd, as Theorem 6.1 requires.
+@article{Milne1975,
+  author  = {Milne, J. S.},
+  title   = {On a conjecture of {A}rtin and {T}ate},
+  journal = {Ann. of Math. (2)},
+  volume  = {102},
+  number  = {3},
+  year    = {1975},
+  pages   = {517--533},
+  doi     = {10.2307/1971042}
+}
+
+% used: Theorem 1: "Let k be a finite field, of characteristic p. Let X/k be a smooth proper
+%   geometrically connected surface. Assume that for some prime l, the l-part of the group Br(X) is
+%   finite. Then |Br(X)| is a square." (Lemma K4 of surfaces/picard/REPORT.md and nine/picard/REPORT.md
+%   §3.) Year is 2005, not 2004 as written in surfaces/picard/REPORT.md.
+@article{LiuLorenziniRaynaud2005,
+  author  = {Liu, Qing and Lorenzini, Dino and Raynaud, Michel},
+  title   = {On the {B}rauer group of a surface},
+  journal = {Invent. Math.},
+  volume  = {159},
+  number  = {3},
+  year    = {2005},
+  pages   = {673--676},
+  doi     = {10.1007/s00222-004-0403-2}
+}
+
+% used: cite together with LiuLorenziniRaynaud2005. The corrigendum corrects the formula of their
+%   Corollary 3 by a square factor and restates it ("Corrected Corollary 3 ... and |Br(X)| is a
+%   square"); the squareness used in Lemma K4 is unaffected.
+@article{LiuLorenziniRaynaud2018,
+  author  = {Liu, Qing and Lorenzini, Dino and Raynaud, Michel},
+  title   = {Corrigendum to {N}\'eron models, {L}ie algebras, and reduction of curves of genus one and
+             {T}he {B}rauer group of a surface},
+  journal = {Invent. Math.},
+  volume  = {214},
+  number  = {1},
+  year    = {2018},
+  pages   = {593--604},
+  doi     = {10.1007/s00222-018-0809-x}
+}
+
+% ---------------------------------------------------------------------------------------------
+% Elliptic surfaces and lattices
+% ---------------------------------------------------------------------------------------------
+
+% used: Corollary 6.13 (Shioda-Tate: rho(S) = 2 + sum_v (m_v - 1) + rank E(K)),
+%   surfaces/picard/NINE.md step 4 ("Shioda-Tate gives rho = 29 + rank").
+@incollection{SchuttShioda2010,
+  author    = {Sch{\"u}tt, Matthias and Shioda, Tetsuji},
+  title     = {Elliptic surfaces},
+  booktitle = {Algebraic Geometry in East Asia---Seoul 2008},
+  series    = {Adv. Stud. Pure Math.},
+  volume    = {60},
+  publisher = {Math. Soc. Japan},
+  year      = {2010},
+  pages     = {51--160},
+  doi       = {10.2969/aspm/06010051}
+}
+
+% used: Theorem 1.1 (condition (A) at t_0 implies injectivity of specialization for
+%   y^2 = (x - e1)(x - e2)(x - e3) over Q(t)), surfaces/picard/NINE.md (piece of 8a, lambda_0 = 21).
+@article{GusicTadic2015,
+  author  = {Gusi{\'c}, Ivica and Tadi{\'c}, Petra},
+  title   = {Injectivity of the specialization homomorphism of elliptic curves},
+  journal = {J. Number Theory},
+  volume  = {148},
+  year    = {2015},
+  pages   = {137--152},
+  doi     = {10.1016/j.jnt.2014.09.023}
+}
+
+% used: Theorem V.1.9 (Hodge index theorem: the orthogonal complement of an ample class is negative
+%   definite; surfaces/picard/REPORT.md, check of the explicit Gram matrices).
+@book{Hartshorne1977,
+  author    = {Hartshorne, Robin},
+  title     = {Algebraic Geometry},
+  series    = {Grad. Texts in Math.},
+  volume    = {52},
+  publisher = {Springer},
+  year      = {1977},
+  doi       = {10.1007/978-1-4757-3849-0}
+}
+
+% ---------------------------------------------------------------------------------------------
+% Prior art (not needed by any proof; for the introduction and related-work section)
+% ---------------------------------------------------------------------------------------------
+
+% Six-line double planes: generic rho = 16, transcendental lattice U(2)^2 + A1^2 (§1-2).
+@article{HosonoLianTakagiYau2020,
+  author  = {Hosono, Shinobu and Lian, Bong H. and Takagi, Hiromichi and Yau, Shing-Tung},
+  title   = {K3 surfaces from configurations of six lines in $\mathbb{P}^2$ and mirror symmetry {I}},
+  journal = {Commun. Number Theory Phys.},
+  volume  = {14},
+  number  = {4},
+  year    = {2020},
+  pages   = {739--783},
+  doi     = {10.4310/CNTP.2020.v14.n4.a2}
+}
+
+@article{HosonoLianYau2021,
+  author  = {Hosono, Shinobu and Lian, Bong H. and Yau, Shing-Tung},
+  title   = {K3 surfaces from configurations of six lines in $\mathbb{P}^2$ and mirror symmetry {II}---$\lambda_{K3}$-functions},
+  journal = {Int. Math. Res. Not. IMRN},
+  volume  = {2021},
+  number  = {17},
+  pages   = {13231--13281},
+  doi     = {10.1093/imrn/rnz259}
+}
+
+% Section numbers in PICARD-PRIOR-ART.md (§5.2, §5.2.1) are those of the arXiv version
+%   alg-geom/9503018; the book chapter's numbering was not checked.
+@incollection{Hunt1996,
+  author    = {Hunt, Bruce},
+  title     = {A gem of the modular universe},
+  booktitle = {The Geometry of some special Arithmetic Quotients},
+  series    = {Lecture Notes in Math.},
+  volume    = {1637},
+  publisher = {Springer},
+  year      = {1996},
+  pages     = {222--254},
+  doi       = {10.1007/BFb0094406}
+}
+
+% A six-line K3 surface with rho = 19 and T = <2> + <2> + <-2>.
+@article{vanGeemenTop2006,
+  author  = {van Geemen, Bert and Top, Jaap},
+  title   = {An isogeny of {K}3 surfaces},
+  journal = {Bull. London Math. Soc.},
+  volume  = {38},
+  number  = {2},
+  year    = {2006},
+  pages   = {209--223},
+  doi     = {10.1112/S0024609306018170}
+}
+
+@article{ClingherMalmendierShaska2019,
+  author  = {Clingher, Adrian and Malmendier, Andreas and Shaska, Tony},
+  title   = {Six line configurations and string dualities},
+  journal = {Comm. Math. Phys.},
+  volume  = {371},
+  number  = {1},
+  year    = {2019},
+  pages   = {159--196},
+  doi     = {10.1007/s00220-019-03372-0}
+}
+
+% Eight-line double planes (Persson surfaces): Remark 2.4(4).
+@misc{FangNguyenWuZhang2026,
+  author        = {Fang, Hanlong and Nguyen, Bin and Wu, Xian and Zhang, Zheng},
+  title         = {Moduli of {P}ersson surfaces: the compactification via {KSBA} stable pairs and a generic
+                   global {T}orelli type theorem},
+  year          = {2026},
+  eprint        = {2605.17223},
+  archiveprefix = {arXiv},
+  note          = {arXiv:2605.17223v1, 17 May 2026; preprint}
+}
+
+% Bidouble covers of P^2 (a different class from our covers; related work only).
+@article{PearlsteinZhang2019,
+  author  = {Pearlstein, Gregory and Zhang, Zheng},
+  title   = {A generic global {T}orelli theorem for certain {H}orikawa surfaces},
+  journal = {Algebr. Geom.},
+  volume  = {6},
+  number  = {2},
+  year    = {2019},
+  pages   = {132--147},
+  doi     = {10.14231/AG-2019-007},
+  note    = {Volume and issue from the bibliography of arXiv:2605.17223; pages and DOI from Crossref}
+}
+
+@article{GallardoPearlsteinSchafflerZhang2024,
+  author  = {Gallardo, Patricio and Pearlstein, Gregory and Schaffler, Luca and Zhang, Zheng},
+  title   = {Unimodal singularities and boundary divisors in the {KSBA} moduli of a class of {H}orikawa surfaces},
+  journal = {Math. Nachr.},
+  volume  = {297},
+  number  = {2},
+  year    = {2024},
+  pages   = {595--628},
+  doi     = {10.1002/mana.202300019}
+}
+
+% Not needed: T. Shioda, On the Picard number of a Fermat surface (1982), is used by no proof in
+%   surfaces/picard/, nine/picard/ or the draft; dropped from the "needed" list.
