@@ -19,10 +19,13 @@ a seven- or eight-square surface that carries a non-degenerate rational board.**
    all 38 rational-conic records of their censuses (branch number, rank, genus, field), and with their
    orbit counts (lines: 56 / 8 / 1 orbits for seven / eight / nine cells; conics: 35 / 3). *Computer
    algebra, exact.*
-2. **The full table** `lifts.json`: 107 board orbits of plane curves × all 130 cell sets with 9, 8, 7 or
-   6 cells, 13,910 records. Not computed: the seven relation curves of degree 8 to 25 (plane genus 3 to
-   16) and one member that splits over `Q(ω)`; exact bounds in §3 show that none of them can give a hit
-   or a near miss. The curves are the 115 entries of
+2. **The full table** `lifts.json`: 107 board orbits of geometrically integral plane curves over `Q`
+   (one representative each) × all 130 cell sets with 9, 8, 7 or 6 cells, 13,910 records. All counts in
+   items 4 and 6 refer to these 107 representatives. The geometric catalogue has two more kinds of
+   curve, not in the table. One is the member `p = 1` of both even families, which splits over `Q(ω)`
+   into two conjugate conics (§6; included, it changes the counts 127 → 131 and 239 → 242). The others
+   are the seven relation curves of degree 8 to 25 (plane genus 3 to 16); exact bounds in §3 show that
+   none of them can give a hit or a near miss. The curves are the 115 entries of
    `prior/heights/curves.json`, the 60 non-cell lines through two crossings, the special members of the
    two even families, and the conics and the bicuspidal quartic of `search/low-degree`. Images under the
    board group follow by relabelling. *Computer algebra, exact; conditional only on the genus rule C1
@@ -57,14 +60,17 @@ a seven- or eight-square surface that carries a non-degenerate rational board.**
    with the eight non-centre cell lines as bitangents; its lift is unramified with `k = 5`: four components
    of genus **65**, two in each fibre; the fibration factors through the conic `w² = p(p − 2)` resp.
    `w² = p(5p − 2)`. Singular members lift to genus 9 (`J0`, `J1`, `2m⁴ − m²(S²+D²) + S²D²`), 17, 25, 65,
-   and genus 1 only for the conic `m² = S² + D²` (over `Q(sqrt 2, i)`). Elementary consequences, proved:
+   and to genus 1 only for the conic `m² = S² + D²` (over `Q(sqrt 2, i)`) and for the two conjugate conics
+   of the split member `p = 1` (over `Q(ζ₁₂)`; its rational points satisfy `m² = S² = D²`, so they are
+   degenerate). Elementary consequences, proved:
    no rational point of a member with rational parameter of the first family (`J0` included) has its eight
    non-centre cells non-zero squares (3 would be a square), and on every real member of the second family
    (`J1` and `2m⁴ − m²(S²+D²) + S²D²` included) the product of the eight non-centre cells is `≤ 0`.
    *Identities: computer algebra, exact (Lean statements drafted); genera: computer algebra, conditional
    on C1; consequences: written proof, unrefereed.*
-6. **Near misses** (§7): on seven cells, over the computed curves over Q, 46 orbits of (curve, cell set) have lift genus 3 and 193 have
-   genus 5 (no genus 2 or 4); every one is on a line or conic of `search/low-degree` or on one of the two
+6. **Near misses** (§7): on seven cells, over the 107 representatives over `Q`, 46 orbits of (curve, cell
+   set) have lift genus 3 and 193 have genus 5, 239 in all (no genus 2 or 4); the conjugate conics of
+   the split member `p = 1` add one of genus 3 and two of genus 5 over `Q(ζ₁₂)` (242 in all); every one is on a line or conic of `search/low-degree` or on one of the two
    rational C9 quartics, and every one has components defined only over a quadratic or biquadratic field.
    So none is a Chabauty problem over `Q`: they carry no rational board with non-zero `A`-entries over
    smooth points. The least genus of a lift **defined over `Q`** of a non-degenerate catalogued curve to a

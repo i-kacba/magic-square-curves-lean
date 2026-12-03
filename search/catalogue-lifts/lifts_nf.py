@@ -1,9 +1,15 @@
 """lifts_core for plane curves over a number field K (members of the even families with an
-irrational parameter).  Same genus rule and algorithm; the constants kappa_E live in
-K^*/K^*2 and are reported as elements of K together with an F2-rank computed by square tests
-in K.  Centres of places and singular points are not described (only degrees and contact
-orders), and absolute irreducibility is not certified here (the earlier attack's
-Singular computation gave the plane genus; we check that Sage's genus agrees).
+irrational parameter, and the conic components of the split member p = 1).  Same genus rule and
+algorithm; the constants kappa_E live in K^*/K^*2.
+
+Assumptions, not checked here:
+  * the input curve is geometrically integral (no absolute-irreducibility certificate);
+  * it has a valid projection in the chart m = 1 (the dehomogenised equation involves y = D/m), so a
+    cell line or another degenerate input is not accepted;
+  * no cell form vanishes identically on it.
+The reported constant rank over K is exact under these hypotheses; the list of non-square constants is a
+sample of at most six and need not determine the field of definition.  Centres of places and singular
+points are not described (only degrees and contact orders).
 """
 import itertools
 
