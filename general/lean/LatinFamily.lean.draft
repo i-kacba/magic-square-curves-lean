@@ -1,0 +1,66 @@
+/-
+Lean proposals for the general-method track (Stage V). NOT BUILT: a draft for the Lean track.
+Statements are elementary ring identities and one consequence of Mathlib's Fermat theorem for n = 3.
+Source: general/CUBES.md, Theorem L3 and Lemma Z.
+-/
+import Mathlib
+
+namespace MagicSquareCurves.General
+
+/-- The grid of the Latin family of lines on the semi-magic cube fourfold (`CUBES.md` §3), as nine
+linear forms in `(X, Y)` with parameters `(a, b)`; rows are the grid rows, `M_rs = P_r + Q_s`. -/
+def latinLine {R : Type*} [CommRing R] (a b X Y : R) : Fin 3 → Fin 3 → R :=
+  ![![a * X, -(a + b) * Y, -b * (X + Y)],
+    ![b * Y, -a * (X + Y), -(a + b) * X],
+    ![(a + b) * (X + Y), b * X, a * Y]]
+
+/-- The Latin grid is additive: all four rectangle equations hold identically. -/
+theorem latinLine_additive {R : Type*} [CommRing R] (a b X Y : R) (r s : Fin 3) :
+    latinLine a b X Y r s + latinLine a b X Y 0 0
+      = latinLine a b X Y r 0 + latinLine a b X Y 0 s := by
+  fin_cases r <;> fin_cases s <;> simp [latinLine] <;> ring
+
+/-- Its common transversal (semi-magic) sum is zero: the main diagonal sums to zero, and in an
+additive grid every transversal has the same sum. -/
+theorem latinLine_diag_sum {R : Type*} [CommRing R] (a b X Y : R) :
+    latinLine a b X Y 0 0 + latinLine a b X Y 1 1 + latinLine a b X Y 2 2 = 0 := by
+  simp [latinLine]; ring
+
+/-- The root grid built from two points `(α, β, 1)` and `(x, y, z)` of the Fermat cubic
+`u³ + v³ + w³ = 0` (`CUBES.md`, Theorem L3(f)). -/
+def latinRoots {R : Type*} [CommRing R] (α β x y z : R) : Fin 3 → Fin 3 → R :=
+  ![![α * x, β * y, z], ![y, α * z, β * x], ![β * z, x, α * y]]
+
+/-- Its cubes form an additive grid, hence (after the reindexing of the cube attack) a semi-magic
+square of cubes. Certificates computed by `general/scripts` (sympy `reduced`). -/
+theorem latinRoots_additive {R : Type*} [CommRing R] (α β x y z : R)
+    (h₁ : α ^ 3 + β ^ 3 + 1 = 0) (h₂ : x ^ 3 + y ^ 3 + z ^ 3 = 0) (r s : Fin 3) :
+    latinRoots α β x y z r s ^ 3 + latinRoots α β x y z 0 0 ^ 3
+      = latinRoots α β x y z r 0 ^ 3 + latinRoots α β x y z 0 s ^ 3 := by
+  fin_cases r <;> fin_cases s <;> simp [latinRoots]
+  -- (0, s) and (r, 0): `ring`; the four interior cells:
+  all_goals first
+    | ring
+    | linear_combination (x ^ 3 + z ^ 3) * h₁ - (β ^ 3 + 1) * h₂   -- (1,1)
+    | linear_combination x ^ 3 * h₁ - h₂                            -- (1,2)
+    | linear_combination x ^ 3 * h₁ - β ^ 3 * h₂                    -- (2,1)
+    | linear_combination (x ^ 3 + y ^ 3) * h₁ - (β ^ 3 + 1) * h₂   -- (2,2)
+
+/-- Lemma Z of `CUBES.md`: three rational cubes summing to zero include a zero. Proof route:
+Mathlib's `fermatLastTheoremThree : FermatLastTheoremFor 3`, transported to `ℚ`
+(`FermatLastTheoremWith` over `ℤ` and clearing denominators), applied to `a³ + b³ = (-c)³`. -/
+theorem rat_cube_sum_eq_zero {a b c : ℚ} (h : a ^ 3 + b ^ 3 + c ^ 3 = 0) :
+    a = 0 ∨ b = 0 ∨ c = 0 := by
+  sorry -- draft: see the docstring for the intended proof
+
+/-- Consequence used in Theorem L3: on the zero-sum hyperplane every rational grid of cubes has a zero
+entry; one transversal already suffices (in an additive grid all transversal sums agree). -/
+theorem zero_sum_grid_has_zero (g : Fin 3 → Fin 3 → ℚ)
+    (hsum : g 0 0 ^ 3 + g 1 1 ^ 3 + g 2 2 ^ 3 = 0) :
+    ∃ r s, g r s = 0 := by
+  rcases rat_cube_sum_eq_zero hsum with h | h | h
+  · exact ⟨0, 0, h⟩
+  · exact ⟨1, 1, h⟩
+  · exact ⟨2, 2, h⟩
+
+end MagicSquareCurves.General
