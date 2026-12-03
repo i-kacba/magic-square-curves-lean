@@ -1,0 +1,193 @@
+% Curves of degree at most 31 on V, real genus-zero conics and quartics, and the counting theorem
+%
+% UNREFEREED IMPORT. Extract of the working manuscript (2 December 2026) of the owner's
+% earlier squares attack (paused December 2026; previously unpublished; work done by AI
+% agents under the direction of @i-kacba). Text unchanged apart from this header and the
+% appended bibliography entries. Macros: \Q = \mathbb Q, \Z = \mathbb Z,
+% \code{...} = typewriter. References to equation/section labels and to Lean modules
+% (\code{*.lean}) point to the earlier project; those Lean checks were made there
+% (Lean 4.33.1) and are not yet ported to this repository.
+% The board (m+a, m-a-b, m+b / m-a+b, m, m+a-b / m-b, m+a+b, m-a) is our layout with
+% a = S, b = D. Status labels: prior/squares/REPORT.md.
+
+% --- manuscript lines 3131-3294 ---
+\begin{theorem}[Number of primitive magic squares]\label{thm:actual-count}
+Let \(N(E)=\sum_{e\le E}X_e\) count actual primitive boards of nine
+distinct positive squares, up to symmetry. For \(E\ge2\),
+\[
+                    N(E)\ll E^{3/8}(\log(2E))^{12}.
+\]
+In particular the set of primitive center roots admitting such a board
+has natural density zero. The same estimate holds with a bound on the largest root.
+In particular \(N(E)\ll_\epsilon E^{3/8+\epsilon}\) for each \(\epsilon>0\).
+\end{theorem}
+
+\begin{proof}
+Let \(V\subset\mathbb P^8\) be the surface in the nine root coordinates.
+The coordinate squares lie in the plane parametrized by
+\([m:a:b]\) in~\eqref{eq:grid}. The inverse image is an integral complete
+intersection of six quadrics. It has degree \(64\) and spans \(\mathbb P^8\).
+Its minimal resolution has canonical class \(3H\), with \(H\) the
+pullback of a hyperplane, since its 256 singularities are ordinary double
+points \cite[\S1.1]{auel-singer}. For a primitive integral vector its
+projective height \(B\) is the largest absolute root. Choosing the positive roots and a representative of each symmetry orbit
+embeds these boards into the rational points of \(V\). It suffices to
+bound rational points in the distinct locus up to height \(B\), since a
+board with \(e\le E\) has largest root below \(\sqrt2 E\).
+
+\emph{One auxiliary divisor.}
+Fix a linear projection from a rational \(4\)-plane disjoint from \(V\)
+such that \(\pi:V\to W\subset\mathbb P^3\) is birational \cite[Lemma~5.1 and proof of Proposition~4.3.2]{ccdn}.
+The projection is defined everywhere on \(V\), and \(W\) is an integral
+hypersurface of degree \(64\). The four linear forms can be fixed with
+integer coefficients, so \(H(\pi(P))\le c_V H(P)\) for projective
+multiplicative height \(H\).
+Apply the global determinant theorem \cite[Theorem~3.1.1]{ccdn} to
+a fixed primitive defining equation of \(W\), with dimension two,
+degree 64 and height bound \(c_V B\). It provides a homogeneous form
+\(G\) vanishing on all these rational points of \(W\), with
+\[
+ \deg G\ll_V B^{3/(2\sqrt{64})}+\log(2B)+1\ll_V B^{3/16}.
+\]
+The defining equation of \(W\) does not divide \(G\). Hence pulling
+\(G\) back by the four linear forms cuts \(V\) properly and contains every
+rational point of height at most \(B\) on \(V\). If its distinct
+geometric curve components have degrees \(d_i\), B\'ezout gives
+\[
+                         D=\sum_i d_i\le64\deg G\ll_V B^{3/16}.
+\]
+
+\emph{Curves of degree below 32.}
+Work over \(\mathbb C\). A general hyperplane section \(Y\) avoids the nodes
+and is a smooth complete intersection of six quadrics in \(\mathbb P^7\).
+Its gonality is at least \(32\). Indeed, for a smooth complete intersection
+of multidegree \(2\le a_1\le\cdots\le a_{r-1}\) in \(\mathbb P^r\),
+a base-point-free pencil has degree at least
+\((a_1-1)a_2\cdots a_{r-1}\) \cite[Exercise~4.12]{lazarsfeld}.
+
+On the resolution \(\widetilde V\), write \(H\) also for the class of \(Y\).
+For an integral curve of degree \(d\) with strict transform \(C\),
+adjunction gives \(C^2=2p_a(C)-2-3d\ge-3d-2\). Since \(H^2=64\),
+the Hodge index theorem makes \(H^\perp\) negative definite.
+The vectors \(C-dH/64\) lie in a bounded part of a translated lattice
+in \(H^\perp\), so there are finitely many numerical classes for fixed \(d\).
+The Koszul resolution of the complete intersection gives
+\(H^1(V,\mathcal O_V)=0\), and the nodes are rational singularities.
+Thus \(\operatorname{Pic}^0(\widetilde V)=0\). The N\'eron--Severi
+group has finite torsion, so only finitely many line bundles occur.
+
+If two distinct integral curves belonged to the same linear system
+\(|L|\), it would have two independent sections. For \(d<64\) these
+remain independent on \(Y\), since \(H\) is nef and
+\(H\cdot(L-H)=d-64<0\), whence \(H^0(\widetilde V,L-H)=0\).
+Removing their common zeros on \(Y\) gives a pencil of degree at most
+\(d\). Gonality rules this out for \(d\le31\). There are therefore
+only finitely many geometric integral curves of degree at most 31.
+
+\emph{Real curves of small degree.}
+The hyperplane where the center root is zero misses \(V(\mathbb R)\):
+every opposite pair would be a pair of real squares summing to zero.
+A real curve with a real point cannot lie in this hyperplane.
+Its degree is even because its hyperplane section consists of
+conjugate pairs with equal multiplicities.
+
+Suppose a real curve of degree two or four with genus-zero
+normalization meets the distinct locus at a smooth real point.
+Its normalization is \(\mathbb P^1_{\mathbb R}\).
+Let \(h\) denote the center section, of degree \(d\) on this line.
+Its zeros are one or two conjugate pairs, counted with multiplicity.
+For each signed normalized displacement \(f_j\), \(j=1,\ldots,4\),
+in the order \(a,b,a+b,a-b\) divided by \(h^2\), write \(Y_+,Y_-\)
+for the corresponding root sections. Put
+\[
+ w=(Y_++Y_-)/2+i(Y_+-Y_-)/2,\quad w\bar w=h^2,\qquad
+ \phi=(w/h)^2,\quad f_j=(\phi-\phi^{-1})/(2i).
+\]
+Here the bar is conjugation on the complexified function field.
+At a conjugate pair \(P,\bar P\) choose a M\"obius function \(u\)
+with divisor \(P-\bar P\) and \(u\bar u=1\).
+When there is just one such pair, every phase has the form
+\(\gamma u^{2a}\), \(|\gamma|=1\). Take the largest occurring pole
+order of the \(f_j\) at \(P\). It is positive, since constant offsets
+give a constant projective board. A phase may be replaced by
+\(-\phi^{-1}\) without changing \(f_j\). Hence all nonzero leading
+coefficients at this order have modulus \(1/2\). The parallelogram
+identity for \(f_3=f_1+f_2,\ f_4=f_1-f_2\) shows that the number of
+edges active at this order is twice the number of active corners.
+There is just one active corner and both edges are active. The leading
+coefficient of \(f_3\) equals that of the active corner. The pole order
+and that coefficient determine the entire oriented monomial, so \(f_3\)
+equals the corner as a function. The other corner displacement
+vanishes identically.
+
+For two distinct simple pairs choose \(u,v\) in the same way, one
+for each pair. The identity \(w\bar w=h^2\) now gives
+\(\phi=\gamma u^{2a}v^{2b}\), where \(|\gamma|=1\) and
+\(a,b\in\{-1,0,1\}\). At the zero \(P\) of \(u\), orient each active
+phase as \(\eta u^{-2}v^{2l}\). Here \(v(P)\) and its derivative in
+the coordinate \(u\) are nonzero. After rescaling the second Laurent
+coefficient by the common factor \(v(P)/(2v'(P))\), the coefficients
+of \(u^{-2},u^{-1}\) in \(f_j\) give the vector
+\[
+ H_j=(c_j,l_jc_j),\qquad |c_j|^2=|v(P)|^{4l_j}/4 .
+\]
+An inactive phase gives the zero vector. At least one is active:
+otherwise all normalized displacements are regular at \(P\), all
+\(Y_\pm\) vanish there with \(h\), and the projective map has a base point.
+The two linear identities give the Hermitian matrix identity
+\[
+ H_3 H_3^*+H_4 H_4^*=2H_1 H_1^*+2H_2 H_2^*
+\]
+for column vectors. This compares the moments of orders zero, one and
+two of the weights \(|c_j|^2\) at \(l=-1,0,1\). The Vandermonde matrix
+is invertible, and these weights agree within each class. Therefore,
+in each class, the number of active edges is twice the number of active
+corners. There is one active corner and both edges have its \(l\).
+Again \(f_3\) has the corner's leading coefficient; together with \(l\)
+this determines \(\eta\) and hence the entire phase. The other corner
+displacement vanishes. Both cases contradict distinctness.
+
+\emph{Counting the components.}
+A geometric component of degree \(d_i\) that is not defined over \(\Q\)
+has rational points only in its intersection with a distinct Galois
+conjugate. The conjugate has the same degree, so these components
+together contribute at most \(\sum_i d_i^2\le D^2\), by B\'ezout.
+
+Among the finitely many remaining curves with \(d_i\le31\), an
+odd-degree curve has no real points. The genus-zero conics and quartics
+have at most their singular points on the distinct real locus.
+On each fixed curve of positive genus, apart from singular points,
+the rational points lift to the normalization. In genus one their
+count is at most a power of \(\log(2B)\) by the Mordell--Weil lattice
+and the height of a positive-degree divisor. In higher genus it is
+finite by Faltings. The remaining even degrees start at six, and
+\cite[Theorem~2]{ccdn} bounds the contribution of the finitely many
+curves of these degrees by \(O(B^{1/3})\).
+
+For variable degree, Binyamini, Cluckers and Kato
+\cite[Theorem~1]{bck} bound the number of rational points of height
+at most \(B>2\) on an integral curve of degree \(d\) in
+\(\mathbb P^8\) by \(c(8)d^2B^{2/d}(\log B)^{12}\).
+For \(32\le d_i\le\log B\), use \(B^{2/d_i}\le B^{1/16}\) and
+\(\sum d_i^2\le D\log B\). The resulting bound is
+\(O(B^{1/4}(\log B)^{13})\). For \(d_i\ge32\) with \(d_i>\log B\),
+one has \(B^{2/d_i}<\exp(2)\) and \(\sum d_i^2\le D^2\).
+Their contribution is \(O(B^{3/8}(\log B)^{12})\), which absorbs
+all preceding terms. Substituting \(B=\sqrt2 E\) proves the theorem.
+\end{proof}
+
+% --- cited bibliography entries ---
+\bibitem{auel-singer} A.~Auel and B.~Singer,
+\emph{The algebraic geometry of 3-by-3 magic squares of squares},
+\href{https://arxiv.org/abs/2609.09351}{arXiv:2609.09351}.
+\bibitem{ccdn} W.~Castryck, R.~Cluckers, P.~Dittmann and K.~H.~Nguyen,
+\emph{The dimension growth conjecture, polynomial in the degree and
+without logarithmic factors}, Theorems~2 and 3.1.1 and Lemma~5.1,
+\href{https://arxiv.org/abs/1904.13109}{arXiv:1904.13109}.
+\bibitem{lazarsfeld} R.~Lazarsfeld, \emph{Lectures on linear series},
+Exercise~4.12, \href{https://arxiv.org/abs/alg-geom/9408011}{alg-geom/9408011}.
+\bibitem{bck} G.~Binyamini, R.~Cluckers and F.~Kato,
+\emph{Sharp bounds for the number of rational points on algebraic curves
+and dimension growth, over all global fields}, Theorem~1,
+\href{https://doi.org/10.1112/plms.70016}{Proc. London Math. Soc.},
+\href{https://arxiv.org/abs/2401.03982}{arXiv:2401.03982}.

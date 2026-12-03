@@ -1,0 +1,100 @@
+% Fixed progression: genus-two quotient and genus-49 cover (proof of the two-root theorem)
+%
+% UNREFEREED IMPORT. Extract of the working manuscript (2 December 2026) of the owner's
+% earlier squares attack (paused December 2026; previously unpublished; work done by AI
+% agents under the direction of @i-kacba). Text unchanged apart from this header and the
+% appended bibliography entries. Macros: \Q = \mathbb Q, \Z = \mathbb Z,
+% \code{...} = typewriter. References to equation/section labels and to Lean modules
+% (\code{*.lean}) point to the earlier project; those Lean checks were made there
+% (Lean 4.33.1) and are not yet ported to this repository.
+% The board (m+a, m-a-b, m+b / m-a+b, m, m+a-b / m-b, m+a+b, m-a) is our layout with
+% a = S, b = D. Status labels: prior/squares/REPORT.md.
+
+% --- manuscript lines 1148-1228 ---
+\begin{theorem}\label{thm:two-root-support}
+Fix a finite set \(S\) of rational primes containing \(2\). Choose any
+two distinct positions on one of the eight three-term progressions of
+the additive array. Among primitive boards, only finitely many have
+the reduced root ratio at those positions supported on \(S\).
+If both roots have all their prime factors in \(S\), then
+\[
+ 2\log e\le V+\mathcal B(3,3V),
+\]
+where \(Q=\prod_{p\in S}p,\ s=|S|+1\), and
+\[
+ \mathcal B(k,H)=(4ks)^{212k^4s}Q^{20k^3}\exp(50k^4H),\qquad
+ B_0=\log Q+2\mathcal B(4,\log(2Q^2)),\quad V=\log8+2B_0 .
+\]
+\end{theorem}
+\begin{proof}
+Write \(h(P/B)=\log\max(|P|,B)\) for a reduced rational number with
+\(B>0\). For a separable degree-\(k\) polynomial \(f\) over
+\(\Z[S^{-1}]\), \(k\ge3\), the theorem of B\'erczes, Evertse and
+Gy\H{o}ry \cite[Theorem~2.2]{beg} bounds \(h(z)\) by
+\(\mathcal B(k,H)\) for every \(S\)-integral solution \(y^2=f(z)\).
+Here \(H\) is the projective logarithmic height of \(1\) and all the
+coefficients of \(f\) together.
+
+At least one chosen root \(u\) is an endpoint. Divide the other by
+\(u\) and denote the resulting positive ratio by \(r\). An \(S\)-unit
+\(r\) can be written \(r=d z^2\), with \(d>0\) a squarefree divisor
+of \(Q\) and \(z\) an \(S\)-unit. If the two endpoints were chosen,
+the middle root \(w\) satisfies \((2w/u)^2=2+2d^2z^4\).
+If \(ru\) is the middle root, the third root \(v\) satisfies
+\((v/u)^2=2d^2z^4-1\). In either case the rational ordinate is
+\(S\)-integral because its square is. Both quartics are separable
+and their coefficient heights are at most \(\log(2Q^2)\).
+Thus \(h(r)\le B_0\), leaving finitely many choices of \(r\).
+
+Fix one such ratio compatible with three distinct positive squares.
+After dividing the entries by \(u^2\), the fixed progression consists
+of the three constants \(C_{-1},C_0,C_1\) in order. Their values are
+\(1,r^2,(1+r^2)/2\) for two endpoints and \(1,r^2,2r^2-1\) for
+an endpoint and middle. Their positions specify the order.
+Write the additive indices as \(i,j\in\{-1,0,1\}\). For a fixed row
+\(j=j_0\) the normalized entries are \(C_i+(j-j_0)t\), where \(t\)
+is the transverse step divided by \(u^2\). Transposition treats
+columns. For a fixed diagonal \(i=j\) the entries are
+\(C_j+(i-j)t\), where \(t\) is one of the two steps divided by
+\(u^2\). A reflection treats the other diagonal.
+
+The six nonconstant forms have distinct zeros. To see this, orient
+the fixed progression in increasing order and use its positive step
+as unit, so its values are \(b-1,b,b+1\), with \(b>1\).
+For a central row the zeros are \(\pm(b+i)\).
+For an outer row they are, up to a common sign, \(b+i,(b+i)/2\).
+An overlap would require \(b=2\) or \(3\); in each case two of the
+fixed squares would have ratio \(2\). On the diagonal the zeros are
+\[
+ b,\ 1-b,\ 1+b,\ -b,\ (1+b)/2,\ (1-b)/2,
+\]
+which are distinct for \(b>1\). Consequently the product of the
+six forms defines a smooth genus-two double cover after projective
+normalization. A board gives a rational point on it, so Faltings'
+theorem gives finitely many \(t\). Each \(t\) fixes all nine positive
+root ratios and their unique primitive scale. The full cover adjoining
+the six individual roots has genus 49. The six distinct simple zeros
+give independent square classes over \(\overline{\Q}(t)\), and each
+of the six zeros and infinity has ramification index two in the
+degree-64 cover, so \(2g-2=64(-2+7/2)=96\).
+
+For the explicit bound, both selected roots are supported on \(S\).
+Thus \(t\) and all normalized roots are \(S\)-integral. Take any three
+of the nonconstant forms; their product \(f(t)\) is a square.
+Write \(r=P/B\) in lowest terms, \(D=2B^2\), \(M=\max(P,B)\).
+After multiplication by \(D\) each form \(C+\lambda t\) has integer
+coefficients of absolute sum at most \(8M^2\), since
+\(|\lambda|\le2\). Clearing \(D^3\) therefore bounds the joint
+height of \(1\) and the cubic coefficients by \(3V\).
+The same common denominator \(D\), applied to all nine linear forms
+and then cleared of the denominator of \(t\), bounds the projective
+height of the array by \(V+h(t)\). Its primitive integer coordinates
+are the original squares, so that height is at least \(2\log e\).
+The cubic case of \cite[Theorem~2.2]{beg} proves the assertion.
+\end{proof}
+
+% --- cited bibliography entries ---
+\bibitem{beg} A.~B\'erczes, J.-H.~Evertse and K.~Gy\H{o}ry,
+\emph{Effective results for hyper- and superelliptic equations over
+number fields}, Theorem~2.2, equation~(2.6).
+\href{https://arxiv.org/abs/1301.7168}{Paper}.

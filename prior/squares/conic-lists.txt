@@ -1,0 +1,43 @@
+tangent list: 18
+  T -4*D**2 - 4*D*S - 4*S**2 + 3*m**2  tangencies 6
+  T -4*D**2 + 4*D*S - 4*S**2 + 3*m**2  tangencies 6
+  T -9*D**2 - 16*S**2 - 8*S*m + 8*m**2  tangencies 5
+  T -16*D**2 - 8*D*m - 9*S**2 + 8*m**2  tangencies 5
+  T -16*D**2 + 8*D*m - 9*S**2 + 8*m**2  tangencies 5
+  T -9*D**2 - 16*S**2 + 8*S*m + 8*m**2  tangencies 5
+  T 4*D**2 - 4*D*S + S**2 - 12*S*m + 12*m**2  tangencies 5
+  T 4*D**2 + 4*D*S + S**2 - 12*S*m + 12*m**2  tangencies 5
+  T D**2 - 4*D*S - 12*D*m + 4*S**2 + 12*m**2  tangencies 5
+  T D**2 + 4*D*S - 12*D*m + 4*S**2 + 12*m**2  tangencies 5
+  T D**2 - 4*D*S + 12*D*m + 4*S**2 + 12*m**2  tangencies 5
+  T D**2 + 4*D*S + 12*D*m + 4*S**2 + 12*m**2  tangencies 5
+  T 4*D**2 - 4*D*S + S**2 + 12*S*m + 12*m**2  tangencies 5
+  T 4*D**2 + 4*D*S + S**2 + 12*S*m + 12*m**2  tangencies 5
+  T -25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2  tangencies 5
+  T -25*D**2 - 14*D*S + 6*D*m - 25*S**2 - 6*S*m + 15*m**2  tangencies 5
+  T -25*D**2 - 14*D*S - 6*D*m - 25*S**2 + 6*S*m + 15*m**2  tangencies 5
+  T -25*D**2 + 14*D*S + 6*D*m - 25*S**2 + 6*S*m + 15*m**2  tangencies 5
+pair-relation list: 18
+  P F-1,0 -2*D**2 + 2*D*S - 4*D*m - 2*S*m + 2*m**2  tangencies 2 [(-1, -1), (0, -1)]
+  P F-1,1 -D**2 - 2*D*m - S**2 + m**2  tangencies 2 [(-1, -1), (1, -1)]
+  P F0,1 -2*D**2 - 2*D*S - 4*D*m + 2*S*m + 2*m**2  tangencies 2 [(0, -1), (1, -1)]
+  P G-1,0 2*D*S - 2*D*m - 2*S**2 - 4*S*m + 2*m**2  tangencies 2 [(-1, -1), (-1, 0)]
+  P G-1,1 -D**2 - S**2 - 2*S*m + m**2  tangencies 2 [(-1, -1), (-1, 1)]
+  P G0,1 -2*D*S + 2*D*m - 2*S**2 - 4*S*m + 2*m**2  tangencies 2 [(-1, 0), (-1, 1)]
+  P J-1,0 -2*D*m - 2*S**2 + 2*S*m  tangencies 2 [(-1, -1), (0, 0)]
+  P J-1,1 -2*D**2 - 2*D*m - 2*S**2 + 2*S*m  tangencies 2 [(-1, -1), (1, 1)]
+  P J0,-1 2*D**2 - 2*D*m + 2*S*m  tangencies 2 [(-1, -1), (0, 0)]
+  P J0,1 -2*D**2 - 2*D*m + 2*S*m  tangencies 2 [(0, 0), (1, 1)]
+  P J1,-1 2*D**2 - 2*D*m + 2*S**2 + 2*S*m  tangencies 2 [(-1, -1), (1, 1)]
+  P J1,0 -2*D*m + 2*S**2 + 2*S*m  tangencies 2 [(0, 0), (1, 1)]
+  P M-1,-1 D**2 - 2*D*m + S**2 - 2*S*m + m**2  tangencies 0 []
+  P M-1,0 -2*D*S - 2*D*m + 2*S**2 - 4*S*m + 2*m**2  tangencies 1 [(1, 0)]
+  P M-1,1 -D**2 - 2*D*S + S**2 - 2*S*m + m**2  tangencies 1 [(0, 1)]
+  P M0,-1 2*D**2 - 2*D*S - 4*D*m - 2*S*m + 2*m**2  tangencies 1 [(0, 1)]
+  P M0,0 -2*D*S - 2*D*m - 2*S*m + 2*m**2  tangencies 2 [(0, 1), (1, 0)]
+  P M1,-1 D**2 - 2*D*S - 2*D*m - S**2 + m**2  tangencies 1 [(1, 0)]
+common conics: 0
+orbit sizes: T-closure 18  P-closure 48
+T closed under the group: True
+common after symmetry closure: 0
+max tangencies on P-closure: 2

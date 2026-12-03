@@ -1,0 +1,219 @@
+% Six-line double plane (K3) attached to a board, and restricted finiteness
+%
+% UNREFEREED IMPORT. Extract of the working manuscript (2 December 2026) of the owner's
+% earlier squares attack (paused December 2026; previously unpublished; work done by AI
+% agents under the direction of @i-kacba). Text unchanged apart from this header and the
+% appended bibliography entries. Macros: \Q = \mathbb Q, \Z = \mathbb Z,
+% \code{...} = typewriter. References to equation/section labels and to Lean modules
+% (\code{*.lean}) point to the earlier project; those Lean checks were made there
+% (Lean 4.33.1) and are not yet ported to this repository.
+% The board (m+a, m-a-b, m+b / m-a+b, m, m+a-b / m-b, m+a+b, m-a) is our layout with
+% a = S, b = D. Status labels: prior/squares/REPORT.md.
+
+% --- manuscript lines 270-457 ---
+\subsection{The six-line double plane and restricted finiteness}
+The six-line construction suggested in the independent Gaussian K3
+note \cite{gauss-k3} associates a surface to the board. Its field of
+definition involves the quartic
+\[
+ J=3m^4-6(a^2+b^2)m^2-(a^2-b^2)^2.
+\]
+On a primitive board \(\gcd(e,6)=1\). Each pair of opposite squares
+has sum \(2e^2\), so their roots are odd modulo two and nonzero
+modulo three (reduce the sum modulo four and three, respectively).
+All entries are therefore one modulo 24, giving \(24\mid a,b\).
+Substitution gives \(J\equiv3\bmod144\), so
+\(k=\Q(\sqrt{-J})\) is quadratic, with \(v_3(J)=1\).
+
+For every cell \(x_c^2\) of the grid, \(-J\) is a square modulo
+\(x_c^2\). Indeed, up to changing signs or interchanging \(a,b\),
+setting \(m=0,a,a+b\) gives the respective squares
+\[
+ (a^2-b^2)^2,\qquad (2a^2+b^2)^2,\qquad 4(a^2-b^2)^2.
+\]
+Subtracting these evaluations gives divisibility by the corresponding
+cell form. In particular every odd \(p\mid x_c\) with \(p\nmid J\)
+splits in \(k\). If \(p\mid x_c\) and \(v_p(J)\) is odd, then
+\(v_p(J)>2v_p(x_c)\), since a smaller valuation must equal the
+valuation of the displayed square. The cell congruences are
+kernel-checked in \code{JarlskogCells.lean}.
+
+\begin{theorem}\label{thm:six-line-finiteness}
+Fix a finite set \(T\) of rational primes. There are finitely many
+primitive magic squares of nine distinct positive squares for which
+every \(p\ge5\) outside \(T\) dividing \(J\) satisfies both
+\[
+ v_p(J)\ \text{is even},\qquad p\nmid\prod_c x_c .
+\]
+\end{theorem}
+
+\begin{proof}
+\emph{The six labeled lines.}
+Write \(A_{ij}=x_{ij}^2\), \(S=3m\), and let \(u_j=x_{1j}\),
+\(v_j=x_{2j}\), \(t_j=u_jv_j\). Expansion in~\eqref{eq:grid} gives
+\[
+ (t_3^2-t_1^2-t_2^2)^2-4t_1^2t_2^2=-J.
+\]
+Each \(t_j\ne0\). In \(k\) put \(z_1=1\),
+\(z_2=(t_3^2-t_1^2-t_2^2+\sqrt{-J})/(2t_1t_2)\) and
+\(z_3=-(t_1+t_2z_2)/t_3\). The discriminant identity gives
+\(z_2\bar z_2=1\) and \((t_1+t_2z_2)(t_1+t_2\bar z_2)=t_3^2\),
+so \(z_3\bar z_3=1\) as well.
+With \(v'=(v_jz_j)_j\), take the rows of \(V\) to be
+\(u,v',\overline{u\times v'}\). Their Hermitian Gram matrix is
+\(\operatorname{diag}(S,S,S^2)\). It follows for the first two
+rows that \(S V_{ij}(V^{-1})_{ji}=A_{ij}\), and then for the
+third row by the column sums. The columns of \([I_3\mid V]\) are
+six labeled points in the dual plane. Write \([I]\) for a
+three-column determinant. The ten products \([I][I^c]\), with
+fixed signs, are proportional to \(S\) and the nine \(A_{ij}\):
+the first is \(\det V\) and the others are the entries
+\(M_{ij}=V_{ij}\operatorname{cof}_{ij}(V)\). All brackets are
+nonzero. The minimal resolution of the double plane branched over
+the six dual lines is a K3 surface \cite[Section~2.1]{matsumoto-terasoma}.
+
+\emph{Integral coordinates.}
+At a finite place of \(k\) use primitive integral columns. There
+is a choice of plane coordinates and column scalings for which some
+complementary bracket product is a unit. Indeed, if the six residue
+columns cannot be partitioned into two bases, the matroid partition
+theorem \cite{edmonds} gives \(t>2r\) of them in an \(r\)-dimensional
+subspace, \(r=1\) or \(2\). Choose coordinates lifting that subspace
+to the first \(r\) axes, multiply those \(r\) coordinates by a
+uniformizer, and divide each of the \(t\) affected columns by it
+(take all columns in the subspace). All columns remain primitive.
+Every bracket product changes by the same factor of valuation
+\(2r-t<0\). Rank zero is excluded by primitivity of the columns,
+and rank three would require more than six columns.
+Their minimum valuation is a nonnegative integer, so
+the process terminates. The vector \((S,A_{ij})\) is primitive at
+every place because the board is primitive. Thus the scalar
+relating the two integral vectors in these coordinates is a unit.
+
+Let \(G\) be the determinant of the six quadratic Veronese columns,
+using the three square and three mixed monomials. If \(D_j=M_{1j}M_{2j}\)
+in the signed product coordinates, then
+\[
+ G^2=(D_3-D_1-D_2)^2-4D_1D_2.
+\]
+For \([I_3\mid V]\), set \(h_j=V_{1j}\operatorname{cof}_{2j}(V)\)
+and \(h'_j=V_{2j}\operatorname{cof}_{1j}(V)\). Their sums vanish
+and \(D_j=h_jh'_j\). The right side is
+\((h_1h'_2-h_2h'_1)^2\); expanding the last three mixed-monomial
+rows gives \(G=\pm(h_1h'_2-h_2h'_1)\).
+Both sides have degree four in each column and transform by
+\((\det g)^8\) under \(g\in\mathrm{GL}_3\). The identity on
+the dense basis chart is thus a polynomial identity for arbitrary
+columns. In particular \(G^2\) is a unit times \(-J\).
+
+Fix \(p\ge5\) outside \(T\) and a place above \(p\).
+If \(p\mid J\), every signed product is a unit by hypothesis,
+including \(S=3e^2\). All six lines remain in general position.
+If \(p\nmid J\), the nonzero determinant \(G\) excludes a conic
+through the six residue points. Two coincident points would allow
+a conic through the remaining five distinct points or fewer.
+Four collinear points, or two complementary collinear triples,
+would give a union of two lines through all six. Consequently
+the six branch lines are distinct, at most three meet at a point,
+and at most one bracket in each complementary pair vanishes.
+The valuation of every vanishing bracket therefore equals that
+of its product, which is even since the products are unit multiples
+of the cell squares or of \(3e^2\).
+
+\emph{Resolution at a triple point.}
+First use a double cover whose scalar in the product of the
+primitive line equations is a unit. Blow up the base at the
+intersection sections of pairs of lines, choosing one pair first
+at each triple collision. These first sections are disjoint.
+At an ordinary pair the even exceptional factor is removed in the
+normalized double cover and the two branch transforms are disjoint.
+At a triple collision use the first two line equations as coordinates.
+The third has two unit linear coefficients, since its reduction differs
+from both. Rescaling the coordinates puts the cover in the form
+\(w^2=u xy(x+y-t)\), with \(u\) a unit. The valuation of \(t\)
+is that of the three-line bracket, by solving for the intersection
+of the first two lines. In the first blowup chart \(y=xz,\ w=xW\)
+the equation is
+\[
+ W^2=uz\bigl(x(1+z)-t\bigr).
+\]
+The other three line equations are units here. The remaining pair
+sections specialize to \(z=0,\infty\); those for different collision
+points are disjoint since no four lines concur. Resolve them as
+ordinary pairs. Near \(z=-1\), pass to an
+\'etale neighborhood taking a square root of the unit \(uz\).
+With \(Z=1+z\) the residual equation is \(xZ=W'^2+t\).
+After an unramified extension, \(s=\sqrt{-t}\) exists because
+\(v(t)\) is even and the residue characteristic is odd.
+Writing \(H=W'-s\), blow up \((x,H)\) in \(xZ=H(H+2s)\).
+The chart \(H=xv\) has \(Z=v(xv+2s)\); the chart \(x=Hv\)
+has \(H=vZ-2s\). Both are smooth over the valuation ring.
+The ideal is invertible away from this special point. Over the
+strict henselization, take an \'etale neighborhood with a single
+lift of each such point. Glue each modification to the complement
+by its identity there. On the self-overlap the diagonal gives the
+same modification and the off-diagonal part lies over the complement.
+\'Etale descent gives a proper smooth algebraic space resolving the
+model; properness is local on the target of the modification.
+Its generic fiber is the resolution of the original fifteen nodes.
+Smooth proper base change gives unramified \(H^2_{\mathrm{\acute et}}\)
+at the chosen place.
+
+\emph{Global twist and finiteness.}
+The parity assumption on \(J\) leaves only finitely many fields \(k\),
+since the square class of \(-J\) is supported on \(T\cup\{2,3\}\)
+and its sign. For each such \(k\), enlarge the set of places above
+\(T\cup\{2,3\}\) by a fixed finite set generating the ideal class group.
+In the localized ring the ideal class group is then trivial.
+Relative to the local integral coordinates, a fixed global product
+of the six line equations has a cover scalar of odd valuation at
+only finitely many of the remaining places. Their product ideal
+has a generator in the localized ring. Twisting the global cover
+by this generator makes all these local scalar valuations even,
+and a square rescaling then makes each scalar a unit. Thus for
+this twist \(H^2_{\mathrm{\acute et}}(-,\Q_2)\) is unramified
+at every place outside a fixed finite set.
+
+Takamatsu's cohomological Shafarevich theorem
+\cite[Theorem~1.0.1]{takamatsu} now gives finitely many \(k\)-isomorphism
+classes of these K3 surfaces. On each geometric surface there are
+finitely many automorphism orbits of classes of irreducible curves
+of a prescribed self-intersection \cite{sterk}. Apply this to
+the pullback of a general line, of square two. Its complete linear
+system recovers the double-plane map: the double cover has direct
+image \(\mathcal O\oplus\mathcal O(-3)\), and resolving its nodes
+does not change the global sections. The branch sextic thus gives
+finitely many six-line configurations up to projectivity and
+ordering. Their signed bracket products recover the projective board.
+Positive primitive roots determine a unique integral scale.
+\end{proof}
+
+In particular there are finitely many such boards with \(J/3\) a
+square coprime to every cell root (take \(T=\varnothing\)).
+The theorem gives no height cutoff. A prime may divide both \(J\)
+and a cell root; then both complementary brackets can vanish with odd
+valuations even when their sum is even. The independent computation
+in \cite{gauss-k3} tests the bracket valuations at split primes on
+420 rational semi-magic boards. It exhibits the failure of the parity
+implication from the ten square trope coordinates in that larger
+family. The theorem uses its stated arithmetic hypothesis on the
+magic board.
+
+
+% --- cited bibliography entries ---
+\bibitem{gauss-k3} Independent magic-square workshop,
+\emph{Gaussian (six-line K3) reading of a \(3\times3\) magic square
+of squares}, 2 December 2026, Sections 1--4 and computational
+controls. Source location in the workshop's \code{Literature.md}.
+\bibitem{matsumoto-terasoma} K.~Matsumoto and T.~Terasoma,
+\emph{Thomae type formula for K3 surfaces given by double covers of
+the projective plane branching along six lines},
+\href{https://arxiv.org/abs/1001.4865}{arXiv:1001.4865}.
+\bibitem{edmonds} J.~Edmonds, \emph{Minimum partition of a matroid
+into independent subsets}, J. Res. Nat. Bur. Standards Sect. B
+69B (1965), 67--72.
+\bibitem{takamatsu} T.~Takamatsu, \emph{On a cohomological
+generalization of the Shafarevich conjecture for K3 surfaces},
+Theorem~1.0.1, \href{https://arxiv.org/abs/1810.12279}{arXiv:1810.12279}.
+\bibitem{sterk} H.~Sterk, \emph{Finiteness results for algebraic K3
+surfaces}, Math. Z. 189 (1985), 507--513.
