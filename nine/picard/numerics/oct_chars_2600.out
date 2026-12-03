@@ -1,0 +1,5 @@
+8a n=376 | chi_1: -0.00  chi_-4: -0.06  chi_8: -0.06  chi_-8: +0.00  chi_-3: -0.07  chi_12: +0.06  chi_-24: -0.02  chi_24: +0.04 | 2nd moment 1.81 | mean over p=1 mod 24: -0.12 (n=40) | sd of each projection ~ 0.07
+8b n=376 | chi_1: -0.04  chi_-4: -0.03  chi_8: -0.03  chi_-8: -0.03  chi_-3: -0.03  chi_12: +0.01  chi_-24: +0.01  chi_24: -0.05 | 2nd moment 1.78 | mean over p=1 mod 24: -0.22 (n=40) | sd of each projection ~ 0.07
+8c n=376 | chi_1: +0.88  chi_-4: +0.86  chi_8: -0.11  chi_-8: -0.14  chi_-3: -0.12  chi_12: +0.93  chi_-24: -0.11  chi_24: -0.05 | 2nd moment 7.08 | mean over p=1 mod 24: 2.52 (n=40) | sd of each projection ~ 0.14
+
+[exited with code 0]
