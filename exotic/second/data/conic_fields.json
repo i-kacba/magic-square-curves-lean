@@ -1,0 +1,106 @@
+[
+ {
+  "configuration": "7b",
+  "curve_field": "Q(sqrt -2)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7e",
+  "curve_field": "Q(sqrt 6)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7c",
+  "curve_field": "Q(sqrt -3)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7g",
+  "curve_field": "Q(sqrt 3)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7g",
+  "curve_field": "Q(sqrt -2)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7h",
+  "curve_field": "Q(sqrt -3)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7g",
+  "curve_field": "Q(sqrt -3)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7e",
+  "curve_field": "Q(sqrt 2)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7e",
+  "curve_field": "Q(sqrt 2)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7b",
+  "curve_field": "Q(sqrt -1)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7h",
+  "curve_field": "Q(sqrt 3)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7f",
+  "curve_field": "Q(sqrt 3)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ },
+ {
+  "configuration": "7f",
+  "curve_field": "Q(sqrt 3)",
+  "genus": 1,
+  "r": 3,
+  "dim_N": 3,
+  "kappas_not_squares_in_K_A": []
+ }
+]

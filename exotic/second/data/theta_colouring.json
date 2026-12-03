@@ -1,0 +1,42 @@
+{
+ "7a": {
+  "kept_triple_points": 5,
+  "all_kept_lines_colourable": true,
+  "minimal_non_colourable_sets_of_avoided_lines": []
+ },
+ "7b": {
+  "kept_triple_points": 4,
+  "all_kept_lines_colourable": true,
+  "minimal_non_colourable_sets_of_avoided_lines": []
+ },
+ "7c": {
+  "kept_triple_points": 4,
+  "all_kept_lines_colourable": true,
+  "minimal_non_colourable_sets_of_avoided_lines": []
+ },
+ "7d": {
+  "kept_triple_points": 3,
+  "all_kept_lines_colourable": true,
+  "minimal_non_colourable_sets_of_avoided_lines": []
+ },
+ "7e": {
+  "kept_triple_points": 3,
+  "all_kept_lines_colourable": true,
+  "minimal_non_colourable_sets_of_avoided_lines": []
+ },
+ "7f": {
+  "kept_triple_points": 3,
+  "all_kept_lines_colourable": true,
+  "minimal_non_colourable_sets_of_avoided_lines": []
+ },
+ "7g": {
+  "kept_triple_points": 3,
+  "all_kept_lines_colourable": true,
+  "minimal_non_colourable_sets_of_avoided_lines": []
+ },
+ "7h": {
+  "kept_triple_points": 2,
+  "all_kept_lines_colourable": true,
+  "minimal_non_colourable_sets_of_avoided_lines": []
+ }
+}

@@ -1,0 +1,111 @@
+{
+ "degenerate_members": [
+  "0",
+  "4/5",
+  "1"
+ ],
+ "infinity_member": {
+  "tangent to (-1, -1)": false,
+  "tangent to (0, 1)": false,
+  "tangent to (1, 0)": false
+ },
+ "T": [
+  [
+   -1,
+   0
+  ],
+  [
+   -1,
+   1
+  ],
+  [
+   0,
+   -1
+  ],
+  [
+   1,
+   -1
+  ]
+ ],
+ "E": [
+  [
+   -1,
+   -1
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   0
+  ]
+ ],
+ "quadric_lambda": [
+  2,
+  -1,
+  -2,
+  1
+ ],
+ "ruling_field_square_class": 1,
+ "c_T": 1,
+ "span_dim": 5,
+ "h0_K_minus_Y": 2,
+ "h0_Y_lower_bound": 2,
+ "census_conic_lambda": [
+  "32/41"
+ ],
+ "special_members": [
+  {
+   "condition": "tangent to cell (-1, -1)",
+   "lam": [],
+   "rational": true
+  },
+  {
+   "condition": "tangent to cell (0, 1)",
+   "lam": [
+    "2"
+   ],
+   "rational": true
+  },
+  {
+   "condition": "tangent to cell (1, 0)",
+   "lam": [
+    "2"
+   ],
+   "rational": true
+  },
+  {
+   "condition": "through crossing point of (-1, -1), (0, 1)",
+   "lam": [
+    "32/41"
+   ],
+   "rational": true
+  },
+  {
+   "condition": "through crossing point of (-1, -1), (1, 0)",
+   "lam": [
+    "32/41"
+   ],
+   "rational": true
+  },
+  {
+   "condition": "through crossing point of (0, 1), (1, 0)",
+   "lam": [
+    "9/5"
+   ],
+   "rational": true
+  }
+ ],
+ "through_two_crossing_points": [
+  {
+   "crossing points": [
+    "((-1, -1), (0, 1))",
+    "((-1, -1), (1, 0))"
+   ],
+   "lam": [
+    "32/41"
+   ]
+  }
+ ]
+}

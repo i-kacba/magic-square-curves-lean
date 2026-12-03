@@ -1,0 +1,19 @@
+{
+ "five_sets_processed": 126,
+ "five_sets_with_complete_line_count": 126,
+ "five_sets_skipped": 0,
+ "line_orbits": 624,
+ "lines": 1144,
+ "genus_degree_square_distribution": {
+  "g=0, deg=2, Y2_if_smooth=-8": 288,
+  "g=1, deg=4, Y2_if_smooth=-12": 24,
+  "g=5, deg=8, Y2_if_smooth=-16": 400,
+  "g=13, deg=16, Y2_if_smooth=-24": 64,
+  "g=17, deg=16, Y2_if_smooth=-16": 368
+ },
+ "primes_involved": [
+  2,
+  3
+ ],
+ "records_with_a_prime_at_least_5": []
+}

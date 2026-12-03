@@ -2,217 +2,217 @@
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "-8/1089",
+  "j_intermediate_double_cover": "-8/1089",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "136835858/1875",
+  "j_intermediate_double_cover": "136835858/1875",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "14172488/1875",
+  "j_intermediate_double_cover": "14172488/1875",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "148176/25",
+  "j_intermediate_double_cover": "148176/25",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "1556068/81",
+  "j_intermediate_double_cover": "1556068/81",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "1714750/1089",
+  "j_intermediate_double_cover": "1714750/1089",
   "integral": false,
   "count": 2
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "1728",
+  "j_intermediate_double_cover": "1728",
   "integral": true,
   "count": 5
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "1906624/225",
+  "j_intermediate_double_cover": "1906624/225",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "20346417/289",
+  "j_intermediate_double_cover": "20346417/289",
   "integral": false,
   "count": 2
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "2048/3",
+  "j_intermediate_double_cover": "2048/3",
   "integral": false,
   "count": 2
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "21952/9",
+  "j_intermediate_double_cover": "21952/9",
   "integral": false,
   "count": 4
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "237276/625",
+  "j_intermediate_double_cover": "237276/625",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "293840138403364/2211350625",
+  "j_intermediate_double_cover": "293840138403364/2211350625",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "35152/9",
+  "j_intermediate_double_cover": "35152/9",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "3650692/1089",
+  "j_intermediate_double_cover": "3650692/1089",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "4000/9",
+  "j_intermediate_double_cover": "4000/9",
   "integral": false,
   "count": 3
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "432/169",
+  "j_intermediate_double_cover": "432/169",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "438976/225",
+  "j_intermediate_double_cover": "438976/225",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "686000/507",
+  "j_intermediate_double_cover": "686000/507",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "conic",
-  "j": "740772/49",
+  "j_intermediate_double_cover": "740772/49",
   "integral": false,
   "count": 1
  },
  {
   "k": 7,
   "curve_type": "line",
-  "j": "148176/25",
+  "j_intermediate_double_cover": "148176/25",
   "integral": false,
   "count": 3
  },
  {
   "k": 7,
   "curve_type": "line",
-  "j": "1728",
+  "j_intermediate_double_cover": "1728",
   "integral": true,
   "count": 18
  },
  {
   "k": 7,
   "curve_type": "line",
-  "j": "21952/9",
+  "j_intermediate_double_cover": "21952/9",
   "integral": false,
   "count": 12
  },
  {
   "k": 7,
   "curve_type": "line",
-  "j": "35152/9",
+  "j_intermediate_double_cover": "35152/9",
   "integral": false,
   "count": 6
  },
  {
   "k": 7,
   "curve_type": "line",
-  "j": "438976/225",
+  "j_intermediate_double_cover": "438976/225",
   "integral": false,
   "count": 1
  },
  {
   "k": 8,
   "curve_type": "conic",
-  "j": "1728",
+  "j_intermediate_double_cover": "1728",
   "integral": true,
   "count": 1
  },
  {
   "k": 8,
   "curve_type": "conic",
-  "j": "21952/9",
+  "j_intermediate_double_cover": "21952/9",
   "integral": false,
   "count": 1
  },
  {
   "k": 8,
   "curve_type": "conic",
-  "j": "4000/9",
+  "j_intermediate_double_cover": "4000/9",
   "integral": false,
   "count": 1
  },
  {
   "k": 8,
   "curve_type": "line",
-  "j": "1728",
+  "j_intermediate_double_cover": "1728",
   "integral": true,
   "count": 2
  },
  {
   "k": 8,
   "curve_type": "line",
-  "j": "21952/9",
+  "j_intermediate_double_cover": "21952/9",
   "integral": false,
   "count": 1
  },
  {
   "k": 8,
   "curve_type": "line",
-  "j": "35152/9",
+  "j_intermediate_double_cover": "35152/9",
   "integral": false,
   "count": 1
  }
