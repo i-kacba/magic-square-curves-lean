@@ -337,7 +337,8 @@ On each, two cells are in the fixed ratio 2: `M_00 = 2M_01` on K1 and `M_01 = 2M
 `κ(N) = ⟨2⟩ ⊂ Q*/Q*³`, and neither carries a rational point of `X` with non-zero entries
 (Proposition 3.2(c)). Neither lies in the zero-sum hyperplane. Both have a pair of cells of opposite
 sign (`t²` and `−t²`), so neither meets the positive chamber in any real embedding. Over `Q(∛2)` the
-obstruction vanishes, and the lift is the Fermat cubic itself.
+obstruction vanishes and the lift is the Fermat cubic itself. That curve has rank 0 over `Q(∛2)`, with
+6 torsion points ([`PART2.md`](PART2.md) §4), so K1 and K2 carry only finitely many points there.
 
 *Proof.* §2 and `cube_conics.py`.
 - The enumeration first ran with pruning modulo the prime `2^31 − 1` (80,404 nodes, 9,816 exact
@@ -441,9 +442,10 @@ points?**
   - degeneracy (Klein: rank 1, but two equal rows).
 - **Over number fields and on twists: yes.** Examples:
   - the Latin lines over `Q(√−2)` and the other fields listed in Theorem L3(f);
-  - the quartic on quadratic twists of `X` (earlier attack §22), giving the Gaussian squares;
-  - the conics K1, K2 over `Q(∛2)`, where the obstruction vanishes; whether the lift has positive rank
-    there was not computed.
+  - the quartic on quadratic twists of `X` (earlier attack §22), giving the Gaussian squares.
+
+  The conics K1, K2 are not an example: their obstruction vanishes over `Q(∛2)`, but the lift has rank 0
+  there (`PART2.md` §4), so they carry only finitely many points.
 
 The structural features that allow trivial classes:
 - (i) a unimodular arrangement with odd exponent: no local constants and no sign class;

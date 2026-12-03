@@ -23,9 +23,9 @@ Status labels are those of the repository README. Scripts are in `general/script
 | Kummer cover `X_{A,d}` of `P^n` along `k` hyperplanes: complete intersection, singular locus, `K_X` | Lemma 1.1 | written proof, unrefereed (elementary) |
 | Genus of every lifted component; components; branch points | Theorem 2.1 | written proof, unrefereed (generalises the refereed Theorem C1) |
 | Which lifts have genus 0 or 1: the signature list for every `d` | Corollary 2.2 | written proof, unrefereed |
-| Obstruction map `κ : N → k*/k*^d` and fields of definition of components (with `μ_d ⊄ k` allowed: for `d = 3` over `Q`) | Lemma 3.1, Proposition 3.2 | written proof, unrefereed (generalises the refereed Proposition C2) |
-| In a family of curves, the members with trivial `κ` are the rational points of a Kummer cover of the parameter space | Proposition 3.4 | written proof, unrefereed |
-| At a rational place over a point of the arrangement, `κ` is a product of maximal minors; this gives no obstruction for unimodular arrangements with odd `d` | Lemma 3.5 | written proof, unrefereed (generalises Lemma F of `search/low-degree/PART2.md`) |
+| Obstruction map `κ : N → k*/k*^d` and fields of definition of components, for **prime** `d` (with `μ_d ⊄ k` allowed: for `d = 3` over `Q`); for composite `d` the class of a relation of order `e` lives in `k*/k*^e` (Remark 3.2′) | Lemma 3.1, Proposition 3.2 | written proof, unrefereed (generalises the refereed Proposition C2); restricted to prime `d` after a referee's counterexample for `d = 4` |
+| In a family of curves, the members with trivial `κ` are the rational points of a Kummer cover of the parameter space (`d` prime) | Proposition 3.4 | written proof, unrefereed |
+| At a rational place over a point of the arrangement, `κ` is a product of maximal minors; this gives no obstruction for unimodular arrangements with odd prime `d` | Lemma 3.5 | written proof, unrefereed (generalises Lemma F of `search/low-degree/PART2.md`) |
 | Decomposition of `H*` into pieces indexed by exponent vectors `a`, each depending only on the sub-arrangement `supp(a)`, the exponents and the resonant flats | Proposition 4.2 | written proof, unrefereed |
 | Non-resonant pieces live in the middle degree, with dimension `\|e(M_T)\|` | Theorem 4.3 | proof by citation (Cohen–Dimca–Orlik), unrefereed |
 | `h^{n,0}` of each piece through adjoint polynomials at the dense flats | Proposition 4.4 | written proof sketch, unrefereed; **checked exactly**: `p_g` = 7, 31, 111 for 7, 8, 9 squares, and 114 for the cube fourfold, confirmed independently |
@@ -191,6 +191,10 @@ Let `k₀ ⊂ F = Q̄` be the field of definition of the arrangement and of `C`,
 integral. The group `G` is defined over `k₀` as a group scheme. When `μ_d ⊄ k₀` (for example `d = 3`,
 `k₀ = Q`), Galois acts on `G(F)` through the cyclotomic character.
 
+**From Proposition 3.2 on, `d` is prime.** The project uses only `d = 2` and `d = 3`. For composite `d`
+the statements below are false as written; Remark 3.2′ gives the counterexample and the corrected
+class. Lemma 3.1 holds for every `d`.
+
 **Lemma 3.1 (obstruction map).** For `a ∈ N` with integral lift `ã`, `Σ ã_c = 0`:
 `Π l_c^{ã_c} = κ_a h_a^d` with `κ_a ∈ k₀*` and `h_a ∈ k₀(C)*`. The class `κ(a) ∈ k₀*/k₀*^d` depends only
 on `a`, and `κ : N → k₀*/k₀*^d` is a homomorphism, the **obstruction map** of `C`.
@@ -203,7 +207,7 @@ on `a`, and `κ : N → k₀*/k₀*^d` is a homomorphism, the **obstruction map*
 - Independence of the choices: if `κ h^d = κ' h'^d`, then `(h'/h)^d ∈ k₀*`. So `h'/h` is algebraic over
   `k₀` inside `k₀(C)`, hence lies in `k₀`. ∎
 
-**Proposition 3.2 (components and rational points).**
+**Proposition 3.2 (components and rational points; `d` prime).**
 (a) If `μ_d ⊂ k₀`, every component of `π^{−1}(C)` has field of definition exactly
 `k₀(κ(a)^{1/d} : a ∈ N)`, and Galois permutes the components by the Kummer characters. If `κ = 1`,
 all components are defined over `k₀` and are `k₀`-isomorphic through `G`.
@@ -234,7 +238,24 @@ embedding, and no obstruction class has a sign part. If `d` is even, the real pl
 - (d) is clear. ∎
 
 *Status: written proof, unrefereed. For `d = 2`, `n = 2`, `k₀ = Q` it is Proposition C2 of
-`search/low-degree` (refereed).*
+`search/low-degree` (refereed).* The proof uses primality in one place: `N` is then an
+`F_d`-vector space, every non-zero relation has order `d`, and the `θ_a` can be fixed multiplicatively on
+a basis.
+
+**Remark 3.2′ (composite `d`; correction found by a referee).** For composite `d`, part (b) is false.
+- *Counterexample:* `d = 4`, the coordinate arrangement `x, y, z` of `P²`, `C = (1 : −t² : 1 + t)`.
+  - The only non-zero relation is `a = (2, 2, 0)`, of order 2, with `Π l^{ã} = y²/x² = t⁴` and
+    `κ(a) = 1` in `Q*/Q*⁴`.
+  - Yet `x_1⁴ = −t² x_0⁴` forces `(x_1/x_0)² = ±i·t`, so no component is defined over `Q`.
+- *Corrected class:* a relation `a` of order `e` can be written `a = (d/e)·b` with `b ∈ (Z/d)^A`,
+  `Σ b_c ≡ 0 (mod e)`. Take an integral lift `b̃` with `Σ b̃_c = 0`. Then `Π l^{b̃}` is an `e`-th power over
+  `Q̄`, and its class in `k₀*/k₀*^e` (Lemma 3.1 with `e` in place of `d`) is the obstruction carried by
+  `a`. In the example `Π l^{b̃} = −t²`, of class `−1` in `Q*/Q*²`.
+- With these classes the arguments of this section go through. They are not needed in the project, and
+  no statement below is made for composite `d`.
+- For `d = 3` every non-zero relation has order 3, so `e = d` and nothing changes. All `d = 3`
+  statements of `CUBES.md` and `PART2.md` were checked against the corrected version: they only use
+  Proposition 3.2 with `d = 3`, Remark 3.3 and Lemma 3.5 with `d = 3`.
 
 **Remark 3.3 (computing `κ`).**
 - If `C` is rational with a parametrisation over `k₀`, factor `l_c(s,t) = λ_c Π_P φ_P^{v_P(c)}` over
@@ -242,7 +263,7 @@ embedding, and no obstruction class has a sign part. If `d` is even, the real pl
 - If `C` has one smooth `k₀`-point `t` off the arrangement, then `κ(a)` is the class of
   `Π l_c(t)^{ã_c}`, by the argument of (c).
 
-**Proposition 3.4 (families: the trivial-obstruction locus is a Kummer cover).** Let `C_s`, `s ∈ S`, be
+**Proposition 3.4 (families: the trivial-obstruction locus is a Kummer cover; `d` prime).** Let `C_s`, `s ∈ S`, be
 a family of curves over `k₀` on a variety `S`. Suppose that over a dense open `S°` the branch pattern and
 `N` are constant, and that the leading constants of Remark 3.3 are regular functions `λ_c(s)`. Put
 `Λ_a(s) = Π λ_c(s)^{ã_c}`. Then `{s ∈ S°(k₀) : κ(C_s) = 1}` is the image of `S'(k₀)`, where
@@ -265,7 +286,7 @@ type, families exist: they sweep surfaces that are not of general type, which La
 allows. There `κ` varies, and Proposition 3.4 converts the obstruction into a global question about
 rational points.
 
-**Lemma 3.5 (constants at a flat).** Let `P` be a `k₀`-rational place of `C̃` lying over a point `p`,
+**Lemma 3.5 (constants at a flat; `d` prime).** Let `P` be a `k₀`-rational place of `C̃` lying over a point `p`,
 and let `a ∈ N` be supported on cells that do not vanish at `p` (`a_c = 0` for `c ∈ A_p`). Then `κ(a)`
 is the class of `Π_c l_c(p)^{ã_c}` (scale-invariant because `Σ ã_c = 0`). If `p` is a point of the
 arrangement (a flat of dimension 0), the values `l_c(p)` are maximal minors `det(v_{c₁}, …, v_{c_n}, v_c)`
@@ -395,11 +416,12 @@ conjugation.
 let `K_A ⊂ Q̄` be a field such that `Gal(Q̄/K_A)` acts trivially on `NS(X̃_{Q̄}) ⊗ Q`. Then:
 - every irreducible curve `Y ⊂ X̃_{Q̄}` with `Y² < 0` is defined over `K_A`, and so is its plane image;
 - if `C` is a plane curve over `k₀` whose lift components are negative, then every component is
-  defined over `k₀K_A`, and `κ(N)` lies in the kernel of `k₀*/k₀*^d → (k₀K_A)*/(k₀K_A)*^d`.
+  defined over `k₀K_A`. For prime `d`, `κ(N)` lies in the kernel of
+  `k₀*/k₀*^d → (k₀K_A)*/(k₀K_A)*^d`.
 
 *Proof.* For `σ ∈ Gal(Q̄/K_A)`, `[σY] = [Y]` in `NS ⊗ Q`, which is enough for intersection numbers. If
-`σY ≠ Y`, then `0 ≤ Y·σY = Y² < 0`, a contradiction. A Galois-stable subvariety descends. The second
-statement follows from Proposition 3.2. ∎
+`σY ≠ Y`, then `0 ≤ Y·σY = Y² < 0`, a contradiction. A Galois-stable subvariety descends. The
+statement on `κ` follows from Proposition 3.2 (`d` prime). ∎
 
 *Status: written proof, unrefereed. This is the proof of Theorem F of `exotic/second/`, with no use of
 `d = 2` and no need for `NS` to be torsion-free.*

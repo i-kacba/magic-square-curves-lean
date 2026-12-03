@@ -148,18 +148,18 @@ Finite statements that could follow:
    - prune with Lemma 3.5 and Theorem P.
 
    If no non-degenerate class survives, the negative half of "κ is never trivial" is proved.
-3. **Squares, families on the K3 and Enriques quotients.** These carry moving families of genus ≤ 1
-   curves (fibrations). Apply Proposition 3.4: for each fibration pulled back to a seven-square surface,
-   compute the Kummer cover of the base that parametrises trivial obstruction, and its genus and rank.
-   This is the one place on the squares side where the obstruction is not a constant.
-4. **Cubes, degree 3 and 4 in the base.** Extend the six-point reduction to rational cubics and quartics
-   with `B ≤ 3`. The restricted forms are no longer linear in the points, so this is a polynomial
-   system. It is the natural continuation of L3 and K3 and overlaps the earlier finite-field censuses.
-5. **Cubes over `Q(∛2)`.** Compute the rank of `x³ + y³ = z³` over `Q(∛2)`. If it is positive, the
-   conics K1 and K2 give infinitely many semi-magic squares of nine distinct non-zero cubes over a cubic
-   field with non-zero magic sum. This was not run: I stopped my own job to respect the one-job rule.
-6. **Lean:** port `LatinFamily.lean.draft`.
+3. **Squares, families on six-cell K3 surfaces.** Enumerate the elliptic pencils whose fibres are plane
+   curves of low degree, with their trivial-class covers, and find the special members on which the
+   seventh cell becomes even. By Proposition K3 of [`PART2.md`](PART2.md) this covers every genus-one
+   curve on a seven-square surface. (Pulled-back fibrations of the quotients: done in `PART2.md` §3; their
+   trivial-class loci are rational.)
+4. **Cubes, degree 3 and 4 in the base.** `general/scripts/cube_rational_curves.py` is written but not
+   run (dropped at the wind-down; it does not yet treat cells osculating at a fourth point).
+5. **Lean:** port `LatinFamily.lean.draft`.
+
+The rank of `x³ + y³ = z³` over `Q(∛2)` (formerly an item here) is 0 (`PART2.md` §4). The full state
+for resumption is the last section of `PART2.md`.
 
 ## Blockers
 
-None. One computation was not run: the rank over `Q(∛2)` (Next 5).
+None.
