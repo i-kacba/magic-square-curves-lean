@@ -6,17 +6,21 @@ explicit cell list of the representative.
 
 ## Outcome
 
-1. **Michaud-Rodgers' curves reproduced exactly (task 1).** On the hourglass surface (`7f`) his conic
+1. **Michaud-Rodgers' curves reproduced exactly (task 1).** On the hourglass surface (his orientation releases the
+   cells `(-1,1), (1,-1)`; the canonical representative `7f` releases `(-1,-1), (1,1)` and is its image under the
+   sign change `D -> -D`, i.e. `(i, j) -> (i, -j)`) his conic
    lies in the plane `x_c = x_a + x_b, x_e = (x_a - x_b)/sqrt3, x_f = (2x_a + x_b)/sqrt3, x_g = (x_a + 2x_b)/sqrt3`
    with `(2/3)(x_a^2 + x_a x_b + x_b^2) = x_d^2`; its plane image is Carlson's conic `4(S^2 + SD + D^2) = 3m^2`
    (mapped 2:1). The 32 conics are one orbit of the covering group, all defined over `Q(sqrt 3)` and not
    over `Q`; they are exactly the preimages of the 32 lines of the six-cell K3 surface obtained by
    dropping the centre. His degree-4 curves are the 8 components of the lift of the line `2m + S = 0`
-   (`N = 4` branch points, `r = 3`): genus one, defined over `Q(i, sqrt 3)`, each isomorphic over that field to
+   (`N = 4` branch points, `r = 3`; `D -> -D` fixes this line, and in `pencils.json` its orbit under the stabiliser
+   of `7f` is represented by `2m - S = 0`): genus one, defined over `Q(i, sqrt 3)`,
+   each isomorphic over that field to
    `E0 : x_b^2 - x_e^2 = 2x_d^2, x_c^2 + x_e^2 = 2x_d^2`, whose Jacobian is `y^2 = x^3 - 4x` (conductor 64);
    the quadratic twists by `1, -1, 3, -3` have ranks `0, 0, 1, 1`, so **rank 2 over `Q(i, sqrt 3)`**.
    Status: computer algebra (exact).
-2. **Theorem P (plane case), complete over `Q`-bar.** A curve on `X_A` (`|A| >= 7`) whose span is a plane is a
+2. **Theorem LS-plane (plane case), complete over `Q`-bar.** A curve on `X_A` (`|A| >= 7`) whose span is a plane is a
    smooth conic of one of two kinds: (I) one of the 32 conics over Carlson's conic, which exist only on the
    six cell sets `T u {d}`, `T` = the complement of a diagonal grid line and `d` one of its cells (up to
    symmetry `7f`, the hourglass, and `7h`); (II) a component of the lift of a plane line meeting the cell lines
@@ -25,7 +29,7 @@ explicit cell list of the representative.
    `sqrt(-1), sqrt(-3)`. The nine-square case reproduces Carlson's 128 conics. Status: written proof,
    unrefereed; independently checked by exact Groebner bases on all 253 coordinate charts of the eight
    seven-cell configurations (computer algebra, exact).
-3. **Theorem P3 (curves of degree four spanning a `P^3`), complete over `Q`-bar.** Their plane image is a
+3. **Theorem LS-P3 (curves of degree four spanning a `P^3`), complete over `Q`-bar.** Their plane image is a
    line (lifts of lines with four branch points: genus one) or a smooth conic tangent to five cell lines of
    `A`, and then the span contains the coordinate points of the two other cells. Rational quartics in `P^3`
    occur only as nodal intersections of two quadrics, once (`7g`). The list: 40 + 18 + 1 orbits for seven
@@ -33,7 +37,7 @@ explicit cell list of the representative.
    `m = 0`. **None is defined over `Q` except degenerate ones** (equal-entries lines). Many have positive
    rank over their field of definition (up to rank 4 over `Q(sqrt -2, sqrt -3)`). Status: written proof,
    unrefereed, plus exact enumeration.
-4. **Theorem T: there is no twisted cubic on any seven-, eight- or nine-square surface.** Every twisted cubic
+4. **Theorem LS-cubic: there is no twisted cubic on any seven-, eight- or nine-square surface.** Every twisted cubic
    would pass through a node over each triple point of `A` (Lemma T2: Pythagorean triples of binary cubics);
    with two grid lines through a common cell this leaves finitely many polynomial systems over `Q(zeta_8)`, all
    inconsistent (exact Groebner bases). Status: written proof, unrefereed, plus exact computer algebra.
@@ -42,7 +46,7 @@ explicit cell list of the representative.
    infinitely many non-degenerate rational boards. The remaining degree-4 case is the rational normal quartic
    (span `P^4`).
 5. **Span `P^4`.** When the restricted quadrics span a net (`s = 3`), the plane image is a line or a conic
-   tangent to four cell lines (Proposition P4), so these curves are covered by the conic census of
+   tangent to four cell lines (Proposition LS-P4), so these curves are covered by the conic census of
    `search/low-degree/`. The case `s = 4` (rational normal quartics, elliptic normal quintics) is open here.
 
 No new magic square with seven square entries was found.
@@ -82,7 +86,7 @@ Otherwise `G` has exactly one non-zero entry `i` and every `ell` with non-zero c
 other case the left side is `sigma ell^2` (rank 1), and a diagonal rank-one form is `g y_i^2`. QED.
 *Status: written proof, unrefereed.*
 
-## 2. Conics: Theorem P
+## 2. Conics: Theorem LS-plane
 
 **Lemma 1 (lines).** For `|A| >= 7`, `X_A` contains no line. For `|A| = 6`, `X_A` contains a line exactly when
 `A` is the complement `T_+` or `T_-` of a diagonal grid line `i = j` or `i = -j` (32 lines over Carlson's conic
@@ -99,7 +103,7 @@ three cell lines pass through a point, and at most two besides `c0` when `ell` i
 `|A| <= 6`, with equality only for two disjoint grid lines through `q1, q2`. QED. *Status: written proof,
 unrefereed.*
 
-**Theorem P.** Let `|A| >= 7` and `C` an integral curve on `X_A` whose span `L` is a plane. Then `C = X_A cap L`
+**Theorem LS-plane.** Let `|A| >= 7` and `C` an integral curve on `X_A` whose span `L` is a plane. Then `C = X_A cap L`
 is a smooth conic and exactly one of the following holds.
 
 - **(I)** `|A| = 7`, `A = T_+- u {d}`, `e_d` lies in `L`, and `C` is a component of the preimage of one of the 32
@@ -133,11 +137,11 @@ The fields follow from Proposition C2 of the low-degree report. QED. *Status: wr
 *Independent check (computer algebra, exact).* `planes_groebner.py` solves, without using the proof, the chart
 equations `nu_c (ell_c^2 - Q_c) = ell_c0^2 - Q_c0` with `prod nu_c != 0` over `Q` for every seven-cell configuration
 and every non-collinear triple `B` (253 systems), and compares the number of solutions over `Q`-bar (vdim of
-the radical) with the number of planes predicted by Theorem P (32 per kind-(I) conic with `d` in `B`;
+the radical) with the number of planes predicted by Theorem LS-plane (32 per kind-(I) conic with `d` in `B`;
 `2^(k'-3)` per kind-(II) line whose three zero classes `B` meets once each). **All 253 agree** (171
 zero-dimensional systems with the predicted count, 82 empty with prediction 0; `planes_groebner_seven.json`).
 
-**Table P (one row per orbit; `conics.json`).**
+**Table LS-plane (one row per orbit; `conics.json`).**
 
 | config | board | kind | plane image | conics | field | boards |
 |---|---|---|---|---|---|---|
@@ -160,19 +164,19 @@ zero-dimensional systems with the predicted count, 82 empty with prediction 0; `
 | 8b, 8c | | II | `D = 0` | 32 | Q | equal entries |
 | 9a | `XXX/XXX/XXX` | II | `D = 0` (and `S = 0`) | 64 each | Q | equal entries: Carlson's 128 conics |
 
-(`7f` here is the column version of the hourglass; the middle-row version of Michaud-Rodgers is its image under
-`S <-> D`, with plane image `4(S^2 + SD + D^2) = 3m^2`.) **Corollary P.** No conic on a seven-, eight- or
+(`7f` here is the column version of the hourglass; Michaud-Rodgers' middle-row version is its image under the
+sign change `D -> -D`, `(i, j) -> (i, -j)`, which turns the plane image into `4(S^2 + SD + D^2) = 3m^2`.) **Corollary LS-plane.** No conic on a seven-, eight- or
 nine-square surface carries infinitely many rational non-degenerate boards; the non-degenerate conics are
 obstructed by the square classes `3` (kind I), `-2` (`7c`) and `-1, -3` (`7d`).
 
-## 3. Curves of degree four spanning a P^3: Theorem P3
+## 3. Curves of degree four spanning a P^3: Theorem LS-P3
 
 A curve of degree 4 spanning `P^3` lies on at most two independent quadrics, and `s <= 1` would put a quadric
 surface into `X_A`; so `s = 2` and `X_A cap L` is the base curve of a pencil. Smooth rational quartics in `P^3`
 lie on one quadric only and cannot occur; the curves are elliptic quartics and nodal or cuspidal rational
 quartics. (For `s = 3`, a curve spanning `P^3` in the base locus of a net is a twisted cubic: section 4.)
 
-**Theorem P3.** Let `|A| >= 7` and `C` an integral curve of degree 4 on `X_A` spanning a `P^3 = L`. Then either
+**Theorem LS-P3.** Let `|A| >= 7` and `C` an integral curve of degree 4 on `X_A` spanning a `P^3 = L`. Then either
 - **(L)** `pi(C)` is a line meeting the cell lines of `A` in `N = 4` points; `C` has genus one and is one of the
   `2^(k'-4)` components of its lift; or
 - **(K)** `|A| in {7, 8}`, `L` contains the coordinate points of two cells `b, b'`, and `C` is a component of the
@@ -263,7 +267,7 @@ machine). Status: computer algebra (exact). As a control, the same pipeline with
 `h_g != h_g'`, `h_g != phi` returns the finite non-empty solution sets of the degenerate solutions (for `7a`,
 `vdim = 64` over `Q(zeta_8)`, matching the modular count), so it does detect solutions when there are any.
 
-**Theorem T.** There is no twisted cubic on any seven-cell surface;
+**Theorem LS-cubic.** There is no twisted cubic on any seven-cell surface;
 hence none on the eight- and nine-cell surfaces either (projection from a coordinate point maps a twisted cubic
 on `X_A` isomorphically onto one on `X_(A minus d)`, by T1). This agrees with the finite-field census of
 `search/ff-census/` at root degree 3 and closes its blind spot (fields without primes of degree one above
@@ -272,13 +276,13 @@ unrefereed, plus exact Groebner computation.*
 
 ## 5. Span P^4
 
-**Proposition P4.** Let `|A| = 7` and `C` a curve on `X_A` spanning `L = P^4` with `s = 3`. Then `pi(C)` is a line,
+**Proposition LS-P4.** Let `|A| = 7` and `C` a curve on `X_A` spanning `L = P^4` with `s = 3`. Then `pi(C)` is a line,
 or `L` contains three coordinate points `e_b` and `C` lies over a line of the quadric surface `X_A4`
 (`A4` = the other four cells), so `pi(C)` is a conic tangent to the four cell lines of `A4` (or a line).
 
 *Proof.* Chart `B'` of five cells; two diagonal quadrics `Q_0, Q_0'` from the relations inside `B'`, and
 `ell_ci^2 - D_ci` for the two other cells. `s = 3` gives `alpha ell_c1^2 + beta ell_c2^2 = G` diagonal and non-zero
-as before, of rank at most 2 in five variables; Lemma 3 finishes as in Theorem P3. QED. *Status: written proof,
+as before, of rank at most 2 in five variables; Lemma 3 finishes as in Theorem LS-P3. QED. *Status: written proof,
 unrefereed.* Such curves are components of preimages of conics tangent to four cell lines, i.e. of the
 `|T| = 4` patterns of the low-degree conic census, which lists all of them with genus at most one.
 
@@ -298,17 +302,17 @@ twist with classes `(1, 1, 1, 3, 3, 3)` on the six tangent cells (`x_a, x_b, x_c
 
 ## 7. Consistency checks with other tracks
 
-- **Lines and conics** (`search/low-degree/`, refereed in `reviews/low-degree/`): Theorem P's kind (II) conics are
+- **Lines and conics** (`search/low-degree/`, refereed in `reviews/low-degree/`): Theorem LS-plane's kind (II) conics are
   exactly the genus-0 line lifts of the line census (16 / 4 / 1 orbits of (line, cell set) for 7 / 8 / 9 cells,
   plus 3 / 0 / 0 on cell lines of `A`); the kind (I) conics are its genus-0 lifts of Carlson's conics on `7f` and
-  `7h`. Theorem P3's records reproduce the 40 / 4 / 0 genus-one line orbits and exactly the conic-census records
-  with `r = 2` (18 + 1 for seven cells, 2 for eight). Theorem P3 also *predicts* that every conic lift of degree 4
+  `7h`. Theorem LS-P3's records reproduce the 40 / 4 / 0 genus-one line orbits and exactly the conic-census records
+  with `r = 2` (18 + 1 for seven cells, 2 for eight). Theorem LS-P3 also *predicts* that every conic lift of degree 4
   has at least five tangent cells; all 21 such census records do, and all genus-one census records with four or
   fewer tangencies have `r = 3` (degree 8).
 - **Finite-field census** (`search/ff-census/`): its only lifting survivors are the `Q(sqrt 3)` conics on `7f` and
-  `7h` (32 each), i.e. Theorem P kind (I). Twisted cubics: none, as here.
+  `7h` (32 each), i.e. Theorem LS-plane kind (I). Twisted cubics: none, as here.
 - **Carlson** (refereed): the conics on the nine-square surface are his 128 conics (lifts of `D = 0` and `S = 0`).
-- **Auel-Singer**: their 16 genus-one curves over `m = 0` are, by Theorem P3, all curves of degree 4 spanning a `P^3`
+- **Auel-Singer**: their 16 genus-one curves over `m = 0` are, by Theorem LS-P3, all curves of degree 4 spanning a `P^3`
   on the nine-square surface.
 - **Theorem F** (`exotic/second/REPORT.md`): every field found here lies in `K_A` (`Q(zeta_8)` for `7a`: fields
   `Q(i)`, `Q(sqrt 2)`, `Q(sqrt -2)`, `Q(i, sqrt 2)`; `Q(zeta_12)` for `7f`: `Q(sqrt 3)`, `Q(i)`, `Q(i, sqrt 3)`;
@@ -317,7 +321,7 @@ twist with classes `(1, 1, 1, 3, 3, 3)` on the six tangent cells (`x_a, x_b, x_c
   so on the minimal resolution all 32 are smooth rational curves with `K.C = 2`, i.e. `(-4)`-curves; in the
   product-quotient model 16 of them are the exceptional curves of the `1/4(1,1)` points. Consistent.
 
-**Side result: points over the field of definition.** A genus-one component `C` of Theorem P3 is defined over
+**Side result: points over the field of definition.** A genus-one component `C` of Theorem LS-P3 is defined over
 `K = Q(sqrt kappa)`; a `K`-point of `C` needs the two transversal values and the tangency constants in one class of
 `K*/K*^2`. A search over rational parameters of the conic (height 60; condition: both transversal values in
 `kappa_c0 * <kappa>`) finds `K`-points on the lifts of the five-tangent conics `-9D^2 - 16S^2 + 8Sm + 8m^2 = 0` (`7d`),
@@ -327,19 +331,21 @@ rational parameter are rational boards whose seven entries are squares in `K`; t
 boards are those of `search/low-degree/PART2.md`, item 4. For the lifts over `Q(sqrt 3)` (Carlson's conic; rank 2 on
 `7b`, `7d`, `7e`, `8b`) and over `Q(sqrt 6)` no `K`-point with rational parameter was found, and real points do
 exist, so the question stays open (Next, item 2). Status: computer algebra (ranks from PARI `ellrank` with equal
-bounds; points verified by exact square-class computation).
+bounds, confirmed independently by eclib's `mwrank` for every twist, with generators of positive height:
+`check_ranks.py`, `check_ranks.json`; the `K`-points re-checked on the corrected component models
+`z_i^2 = kappa_0 f_i`).
 
 **Tags in the sense of `search/low-degree/PART2.md`.** Every obstruction of a line record here is a value of cell
 forms at a crossing point (its Lemma F) and every conic record's is a tangency constant (its Lemma T), as computed
 there; the only records with trivial classes lie over `S = 0`, `D = 0` or `S = D` (degenerate), in agreement with its
-Theorem P. No curve here has all classes trivial off those lines.
+pattern theorem (Theorem P of that report). No curve here has all classes trivial off those lines.
 
 ## Statements for Lean
 
 Drafts in `LinearSections.lean.draft` (not built; the Lean track decides):
 
 1. **No three collinear.** The six-cell subsets of the grid with no three collinear are exactly `T_+`, `T_-`; no
-   seven-cell subset has no three collinear (finite, `decide`). Core of Lemma 1 and of Theorem P(I).
+   seven-cell subset has no three collinear (finite, `decide`). Core of Lemma 1 and of Theorem LS-plane (I).
 2. **Dual conics.** The dual points of `T_-` (`T_+`) satisfy `i^2 - ij + j^2 = 1` (`i^2 + ij + j^2 = 1`) (`decide`).
 3. **Carlson's conic is tangent to six cell lines**, with constants 1 and 3 (explicit parametrisation; `ring`).
 4. **Michaud-Rodgers' conic** satisfies the hourglass equations (`linear_combination`, coefficients given).
@@ -351,7 +357,9 @@ Drafts in `LinearSections.lean.draft` (not built; the Lean track decides):
 
 ## Next
 
-Ordered by expected value.
+`PART2.md` continues this report: corrections after review (component models of kind K), the plane check for
+eight and nine cells, a `Q(sqrt 3)` family on `7b`, the state of the span-`P^4` case with a web of quadrics, and the
+state for resumption. The list below is the list as of part 1, ordered by expected value.
 
 1. **Span `P^4`, case `s = 4`: rational normal quartics and elliptic normal quintics.** Lemma T2 generalises:
    for even root degree `(q_g1, q_g2, q_g3) = h p(a, b)` with `deg h` in `{0, 2}`, so every grid line either is
@@ -361,7 +369,7 @@ Ordered by expected value.
 2. **`Q(sqrt 3)`-points on the genus-one lifts of Carlson's conic** (rank 2 on Bremner's configuration `7b`):
    decide whether they have `Q(sqrt 3)`-points (real points exist; next local solubility at 2 and 3, then a
    search over `Q(sqrt 3)`), which would give seven-square families over `Q(sqrt 3)` on `7b`.
-3. **Independent check of Theorem P for eight cells** by the same chart Groebner bases (19 unknowns per chart;
+3. **Independent check of Theorem LS-plane for eight cells** by the same chart Groebner bases (19 unknowns per chart;
    Mac jobs).
 4. **Lean:** items 1-5 above.
 
@@ -372,9 +380,9 @@ All scripts are exact (integers, rationals, number fields); times on a loaded ma
 | command | what | time |
 |---|---|---|
 | `.venv/bin/python search/linear-sections/mr_hourglass.py` | task 1: Michaud-Rodgers' conic and quartics, Jacobian, twist ranks; writes `mr_hourglass.json` | 1 min |
-| `.venv/bin/python search/linear-sections/planes.py` | Theorem P: six-tangent conics, lines with `N = 3`, all conics; writes `conics.json` | 1 min |
-| `SINGULAR=Singular .venv/bin/python search/linear-sections/planes_groebner.py` | independent chart check of Theorem P, 253 systems; writes `planes_groebner_*.json` (kept as `planes_groebner_seven.json`) | 20 min |
-| `.venv/bin/python search/linear-sections/pencils.py` | Theorem P3: lines with `N = 4`, five-tangent conics, Jacobians and twist ranks; writes `pencils.json` | 5 min |
+| `.venv/bin/python search/linear-sections/planes.py` | Theorem LS-plane: six-tangent conics, lines with `N = 3`, all conics; writes `conics.json` | 1 min |
+| `SINGULAR=Singular .venv/bin/python search/linear-sections/planes_groebner.py` | independent chart check of Theorem LS-plane, 253 systems; writes `planes_groebner_*.json` (kept as `planes_groebner_seven.json`) | 20 min |
+| `.venv/bin/python search/linear-sections/pencils.py` | Theorem LS-P3: lines with `N = 4`, five-tangent conics, Jacobians and twist ranks; writes `pencils.json` | 5 min |
 | `SINGULAR=Singular .venv/bin/python search/linear-sections/twisted_cubics_modp.py 40961` | modular census of the twisted-cubic systems | 5 min |
 | `SINGULAR=Singular python search/linear-sections/twisted_cubics.py 7a` | exact twisted-cubic systems over `Q(zeta_8)` (`7a`) | 25 min |
 | `SINGULAR=Singular python search/linear-sections/twisted_cubics.py --galois 7b 7c 7d 7e 7f 7g 7h` | one exact system per Galois orbit; writes `twisted_cubics_galois_*.json` | 10 min |

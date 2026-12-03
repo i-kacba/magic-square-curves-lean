@@ -1,4 +1,4 @@
-"""Merge conics.json (Theorem P), pencils.json (Theorem P3) and the twisted-cubic result into curves.json:
+"""Merge conics.json (Theorem LS-plane), pencils.json (Theorem LS-P3) and the twisted-cubic result into curves.json:
 one record per (orbit of curves under the covering group and the stabiliser of A, cell set A).
 Run after planes.py, pencils.py and twisted_cubics.py:
   .venv/bin/python search/linear-sections/make_curves.py
@@ -49,19 +49,19 @@ def main():
         r['id'] = 'LS-%s-%03d' % (r['config'], i)
     out = {
         'description': 'Curves on X_A (seven, eight and nine cells) characterised by their linear span: all conics '
-                       '(span P^2, Theorem P), all curves of degree 4 spanning a P^3 (Theorem P3), and twisted '
+                       '(span P^2, Theorem LS-plane), all curves of degree 4 spanning a P^3 (Theorem LS-P3), and twisted '
                        'cubics (none; section 4). One record per orbit under the covering group and the '
                        'stabiliser of the cell set; components_in_orbit counts the covering-group orbit. '
                        'Cell sets are the representatives of surfaces/invariants/configurations.json.',
         'completeness': {
-            'conics': 'complete over Q-bar for every configuration (Theorem P; written proof, unrefereed; '
+            'conics': 'complete over Q-bar for every configuration (Theorem LS-plane; written proof, unrefereed; '
                       'independent Groebner check for all 253 charts of the seven-cell configurations)',
-            'degree_4_in_P3': 'complete over Q-bar (Theorem P3; written proof, unrefereed)',
+            'degree_4_in_P3': 'complete over Q-bar (Theorem LS-P3; written proof, unrefereed)',
             'twisted_cubics': ('none on any seven-, eight- or nine-cell surface (Lemmas T1-T3, written proof, '
                                'unrefereed, plus exact Groebner computation over Q for all Galois orbits of '
                                'systems)' if len(tc_configs) == 8 and all(x['dim'] == -1 for x in tc)
                                else 'see REPORT.md section 4'),
-            'P4': 'net case (s = 3) reduced to plane conics tangent to four cell lines (Proposition P4); '
+            'P4': 'net case (s = 3) reduced to plane conics tangent to four cell lines (Proposition LS-P4); '
                   'the case s = 4 (rational normal quartics, elliptic quintics) is open here',
         },
         'records': recs,

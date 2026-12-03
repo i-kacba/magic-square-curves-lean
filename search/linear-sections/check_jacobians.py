@@ -1,6 +1,6 @@
 """Independent check of the Jacobians in pencils.json by point counts.
 
-For each genus-one record of Theorem P3, the curve Y over Q is the (Z/2)^r-cover of P^1 obtained by adjoining
+For each genus-one record of Theorem LS-P3, the curve Y over Q is the (Z/2)^r-cover of P^1 obtained by adjoining
 square roots of ratios of the restricted cell forms (kind L: four linear forms on the line, r = 3; kind K: the two
 transversal quadratic forms on the conic, r = 2). Its number of points over F_p on the smooth model is counted
 fibre by fibre (unramified fibres: prod (1 + chi(g_i)); ramified fibres: the same over a basis of the ratios
@@ -119,7 +119,7 @@ def main():
             reps = [tuple(cl[0]) for cl in r['zero_classes']]
             forms = [sp.expand(lform(c, P) * t + lform(c, Q) * u) for c in reps]
         else:
-            forms = [u**2] + [sp.sympify(x) for x in r['transversal_forms_on_conic']]
+            forms = [u**2] + [sp.sympify(x) for x in r['component_model_forms']]
         E = pari.ellinit([int(sp.Rational(x)) for x in r['jacobian']['weierstrass']])
         res = []
         for p in PRIMES:

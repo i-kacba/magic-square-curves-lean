@@ -2606,11 +2606,16 @@
     "-12*t**2 - 12*t*u + u**2",
     "-12*t**2 - 36*t*u - 23*u**2"
    ],
-   "model_over_Q": "z1^2 = -12*t**2 - 12*t*u + u**2, z2^2 = -12*t**2 - 36*t*u - 23*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 3,
+   "component_model_forms": [
+    "-3*(12*t**2 + 12*t*u - u**2)",
+    "-3*(12*t**2 + 36*t*u + 23*u**2)"
+   ],
+   "model_over_Q": "z1^2 = -3*(12*t**2 + 12*t*u - u**2), z2^2 = -3*(12*t**2 + 36*t*u + 23*u**2) over the conic (kappa_0 = 3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = -48*lam*mu*(lam**2 - lam*mu + mu**2)",
+    "quartic": "y^2 = -432*lam*mu*(lam**2 - lam*mu + mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -2786,9 +2791,14 @@
     "-2*(3*t**2 - 6*t*u + 4*u**2)",
     "3*t**2 - 8*u**2"
    ],
-   "model_over_Q": "z1^2 = -2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = 3*t**2 - 8*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -1,
+   "component_model_forms": [
+    "2*(3*t**2 - 6*t*u + 4*u**2)",
+    "-3*t**2 + 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = 2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = -3*t**2 + 8*u**2 over the conic (kappa_0 = -1 times the restrictions)",
    "jacobian": {
     "quartic": "y^2 = 12*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
     "weierstrass": [
@@ -3865,11 +3875,16 @@
     "-9*t**2 + 6*t*u - 5*u**2",
     "3*t**2 + 6*t*u - u**2"
    ],
-   "model_over_Q": "z1^2 = -9*t**2 + 6*t*u - 5*u**2, z2^2 = 3*t**2 + 6*t*u - u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -3,
+   "component_model_forms": [
+    "3*(9*t**2 - 6*t*u + 5*u**2)",
+    "-3*(3*t**2 + 6*t*u - u**2)"
+   ],
+   "model_over_Q": "z1^2 = 3*(9*t**2 - 6*t*u + 5*u**2), z2^2 = -3*(3*t**2 + 6*t*u - u**2) over the conic (kappa_0 = -3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 12*lam*mu*(lam - mu)*(3*lam + mu)",
+    "quartic": "y^2 = 108*lam*mu*(lam - mu)*(3*lam + mu)",
     "weierstrass": [
      "0",
      "0",
@@ -4045,11 +4060,16 @@
     "-2*(9*t**2 - 18*t*u + 25*u**2)",
     "4*(3*t**2 - 6*t*u - 13*u**2)"
    ],
-   "model_over_Q": "z1^2 = -2*(9*t**2 - 18*t*u + 25*u**2), z2^2 = 4*(3*t**2 - 6*t*u - 13*u**2) over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -3,
+   "component_model_forms": [
+    "6*(9*t**2 - 18*t*u + 25*u**2)",
+    "-12*(3*t**2 - 6*t*u - 13*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 6*(9*t**2 - 18*t*u + 25*u**2), z2^2 = -12*(3*t**2 - 6*t*u - 13*u**2) over the conic (kappa_0 = -3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 192*lam*mu*(lam + 2*mu)*(3*lam - 2*mu)",
+    "quartic": "y^2 = 1728*lam*mu*(lam + 2*mu)*(3*lam - 2*mu)",
     "weierstrass": [
      "0",
      "0",
@@ -5009,11 +5029,16 @@
     "-2*(3*t**2 + 2*u**2)",
     "3*t**2 + 6*t*u - u**2"
    ],
-   "model_over_Q": "z1^2 = -2*(3*t**2 + 2*u**2), z2^2 = 3*t**2 + 6*t*u - u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -3,
+   "component_model_forms": [
+    "6*(3*t**2 + 2*u**2)",
+    "-3*(3*t**2 + 6*t*u - u**2)"
+   ],
+   "model_over_Q": "z1^2 = 6*(3*t**2 + 2*u**2), z2^2 = -3*(3*t**2 + 6*t*u - u**2) over the conic (kappa_0 = -3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 6*lam*mu*(4*lam**2 - lam*mu - 2*mu**2)",
+    "quartic": "y^2 = 54*lam*mu*(4*lam**2 - lam*mu - 2*mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -5189,11 +5214,16 @@
     "-2*(3*t**2 - 6*t*u + 4*u**2)",
     "3*t**2 - 8*u**2"
    ],
-   "model_over_Q": "z1^2 = -2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = 3*t**2 - 8*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -3,
+   "component_model_forms": [
+    "6*(3*t**2 - 6*t*u + 4*u**2)",
+    "-3*(3*t**2 - 8*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 6*(3*t**2 - 6*t*u + 4*u**2), z2^2 = -3*(3*t**2 - 8*u**2) over the conic (kappa_0 = -3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 12*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
+    "quartic": "y^2 = 108*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -5343,11 +5373,16 @@
     "16*t**2 + 9*u**2",
     "2*(4*t**2 + 9*u**2)"
    ],
-   "model_over_Q": "z1^2 = 16*t**2 + 9*u**2, z2^2 = 2*(4*t**2 + 9*u**2) over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 6,
+   "component_model_forms": [
+    "6*(16*t**2 + 9*u**2)",
+    "12*(4*t**2 + 9*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 6*(16*t**2 + 9*u**2), z2^2 = 12*(4*t**2 + 9*u**2) over the conic (kappa_0 = 6 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 72*lam*mu*(lam + 2*mu)*(2*lam + mu)",
+    "quartic": "y^2 = 2592*lam*mu*(lam + 2*mu)*(2*lam + mu)",
     "weierstrass": [
      "0",
      "1",
@@ -7764,11 +7799,16 @@
     "-36*t**2 + 60*t*u - 29*u**2",
     "-4*(6*t**2 - 12*t*u + 7*u**2)"
    ],
-   "model_over_Q": "z1^2 = -36*t**2 + 60*t*u - 29*u**2, z2^2 = -4*(6*t**2 - 12*t*u + 7*u**2) over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 6,
+   "component_model_forms": [
+    "-6*(36*t**2 - 60*t*u + 29*u**2)",
+    "-24*(6*t**2 - 12*t*u + 7*u**2)"
+   ],
+   "model_over_Q": "z1^2 = -6*(36*t**2 - 60*t*u + 29*u**2), z2^2 = -24*(6*t**2 - 12*t*u + 7*u**2) over the conic (kappa_0 = 6 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 24*lam*mu*(2*lam + mu)*(3*lam + 4*mu)",
+    "quartic": "y^2 = 864*lam*mu*(2*lam + mu)*(3*lam + 4*mu)",
     "weierstrass": [
      "0",
      "0",
@@ -7944,11 +7984,16 @@
     "-2*(3*t**2 - 6*t*u + 4*u**2)",
     "3*t**2 - 8*u**2"
    ],
-   "model_over_Q": "z1^2 = -2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = 3*t**2 - 8*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -3,
+   "component_model_forms": [
+    "6*(3*t**2 - 6*t*u + 4*u**2)",
+    "-3*(3*t**2 - 8*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 6*(3*t**2 - 6*t*u + 4*u**2), z2^2 = -3*(3*t**2 - 8*u**2) over the conic (kappa_0 = -3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 12*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
+    "quartic": "y^2 = 108*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -8096,9 +8141,14 @@
     "-30*(5*t**2 - 6*t*u + 5*u**2)",
     "-75*t**2 - 30*t*u - 131*u**2"
    ],
-   "model_over_Q": "z1^2 = -30*(5*t**2 - 6*t*u + 5*u**2), z2^2 = -75*t**2 - 30*t*u - 131*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -1,
+   "component_model_forms": [
+    "30*(5*t**2 - 6*t*u + 5*u**2)",
+    "75*t**2 + 30*t*u + 131*u**2"
+   ],
+   "model_over_Q": "z1^2 = 30*(5*t**2 - 6*t*u + 5*u**2), z2^2 = 75*t**2 + 30*t*u + 131*u**2 over the conic (kappa_0 = -1 times the restrictions)",
    "jacobian": {
     "quartic": "y^2 = 4800*lam*mu*(lam + 2*mu)*(3*lam + mu)",
     "weierstrass": [
@@ -8250,9 +8300,14 @@
     "16*t**2 + 9*u**2",
     "24*t*(t + u)"
    ],
-   "model_over_Q": "z1^2 = 16*t**2 + 9*u**2, z2^2 = 24*t*(t + u) over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 1,
+   "component_model_forms": [
+    "16*t**2 + 9*u**2",
+    "24*t*(t + u)"
+   ],
+   "model_over_Q": "z1^2 = 16*t**2 + 9*u**2, z2^2 = 24*t*(t + u) over the conic (kappa_0 = 1 times the restrictions)",
    "jacobian": {
     "quartic": "y^2 = 72*lam*mu*(lam + 2*mu)*(2*lam - mu)",
     "weierstrass": [
@@ -8432,11 +8487,16 @@
     "-9*t**2 - 6*t*u - 5*u**2",
     "3*t**2 + 6*t*u - u**2"
    ],
-   "model_over_Q": "z1^2 = -9*t**2 - 6*t*u - 5*u**2, z2^2 = 3*t**2 + 6*t*u - u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -3,
+   "component_model_forms": [
+    "3*(9*t**2 + 6*t*u + 5*u**2)",
+    "-3*(3*t**2 + 6*t*u - u**2)"
+   ],
+   "model_over_Q": "z1^2 = 3*(9*t**2 + 6*t*u + 5*u**2), z2^2 = -3*(3*t**2 + 6*t*u - u**2) over the conic (kappa_0 = -3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 12*lam*mu*(3*lam**2 + lam*mu - mu**2)",
+    "quartic": "y^2 = 108*lam*mu*(3*lam**2 + lam*mu - mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -8614,11 +8674,16 @@
     "4*(6*t**2 + 12*t*u + 7*u**2)",
     "-12*t**2 - 36*t*u - 23*u**2"
    ],
-   "model_over_Q": "z1^2 = 4*(6*t**2 + 12*t*u + 7*u**2), z2^2 = -12*t**2 - 36*t*u - 23*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 3,
+   "component_model_forms": [
+    "12*(6*t**2 + 12*t*u + 7*u**2)",
+    "-3*(12*t**2 + 36*t*u + 23*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 12*(6*t**2 + 12*t*u + 7*u**2), z2^2 = -3*(12*t**2 + 36*t*u + 23*u**2) over the conic (kappa_0 = 3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 24*lam*mu*(4*lam**2 - lam*mu - 2*mu**2)",
+    "quartic": "y^2 = 216*lam*mu*(4*lam**2 - lam*mu - 2*mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -10110,9 +10175,14 @@
     "3*u*(8*t - 9*u)",
     "-3*u*(8*t + 9*u)"
    ],
-   "model_over_Q": "z1^2 = 3*u*(8*t - 9*u), z2^2 = -3*u*(8*t + 9*u) over the conic",
    "degenerate": false,
-   "degeneracy": []
+   "degeneracy": [],
+   "kappa_0": -1,
+   "component_model_forms": [
+    "-3*u*(8*t - 9*u)",
+    "3*u*(8*t + 9*u)"
+   ],
+   "model_over_Q": "z1^2 = -3*u*(8*t - 9*u), z2^2 = 3*u*(8*t + 9*u) over the conic (kappa_0 = -1 times the restrictions)"
   },
   {
    "cells": [
@@ -10212,11 +10282,16 @@
     "33*t**2 - 42*t*u + 25*u**2",
     "-4*(3*t**2 - 6*t*u - 13*u**2)"
    ],
-   "model_over_Q": "z1^2 = 33*t**2 - 42*t*u + 25*u**2, z2^2 = -4*(3*t**2 - 6*t*u - 13*u**2) over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 2,
+   "component_model_forms": [
+    "2*(33*t**2 - 42*t*u + 25*u**2)",
+    "-8*(3*t**2 - 6*t*u - 13*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 2*(33*t**2 - 42*t*u + 25*u**2), z2^2 = -8*(3*t**2 - 6*t*u - 13*u**2) over the conic (kappa_0 = 2 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 384*lam*mu*(lam**2 + 5*lam*mu - 2*mu**2)",
+    "quartic": "y^2 = 1536*lam*mu*(lam**2 + 5*lam*mu - 2*mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -10364,9 +10439,14 @@
     "15*t**2 - 24*t*u + 8*u**2",
     "-3*t**2 + 8*u**2"
    ],
-   "model_over_Q": "z1^2 = 15*t**2 - 24*t*u + 8*u**2, z2^2 = -3*t**2 + 8*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 1,
+   "component_model_forms": [
+    "15*t**2 - 24*t*u + 8*u**2",
+    "-3*t**2 + 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = 15*t**2 - 24*t*u + 8*u**2, z2^2 = -3*t**2 + 8*u**2 over the conic (kappa_0 = 1 times the restrictions)",
    "jacobian": {
     "quartic": "y^2 = -24*lam*mu*(lam**2 - 4*lam*mu + mu**2)",
     "weierstrass": [
@@ -11646,9 +11726,14 @@
     "-5*(15*t**2 - 42*t*u + 55*u**2)",
     "-75*t**2 - 30*t*u - 131*u**2"
    ],
-   "model_over_Q": "z1^2 = -5*(15*t**2 - 42*t*u + 55*u**2), z2^2 = -75*t**2 - 30*t*u - 131*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -1,
+   "component_model_forms": [
+    "5*(15*t**2 - 42*t*u + 55*u**2)",
+    "75*t**2 + 30*t*u + 131*u**2"
+   ],
+   "model_over_Q": "z1^2 = 5*(15*t**2 - 42*t*u + 55*u**2), z2^2 = 75*t**2 + 30*t*u + 131*u**2 over the conic (kappa_0 = -1 times the restrictions)",
    "jacobian": {
     "quartic": "y^2 = 4800*lam*mu*(2*lam**2 + 7*lam*mu + 2*mu**2)",
     "weierstrass": [
@@ -11800,9 +11885,14 @@
     "2*(4*t**2 + 9*u**2)",
     "24*t*(t + u)"
    ],
-   "model_over_Q": "z1^2 = 2*(4*t**2 + 9*u**2), z2^2 = 24*t*(t + u) over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 1,
+   "component_model_forms": [
+    "2*(4*t**2 + 9*u**2)",
+    "24*t*(t + u)"
+   ],
+   "model_over_Q": "z1^2 = 2*(4*t**2 + 9*u**2), z2^2 = 24*t*(t + u) over the conic (kappa_0 = 1 times the restrictions)",
    "jacobian": {
     "quartic": "y^2 = 144*lam*mu*(lam**2 + 3*lam*mu - mu**2)",
     "weierstrass": [
@@ -11980,11 +12070,16 @@
     "15*t**2 - 24*t*u + 8*u**2",
     "-3*t**2 + 8*u**2"
    ],
-   "model_over_Q": "z1^2 = 15*t**2 - 24*t*u + 8*u**2, z2^2 = -3*t**2 + 8*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 3,
+   "component_model_forms": [
+    "3*(15*t**2 - 24*t*u + 8*u**2)",
+    "-3*(3*t**2 - 8*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 3*(15*t**2 - 24*t*u + 8*u**2), z2^2 = -3*(3*t**2 - 8*u**2) over the conic (kappa_0 = 3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = -24*lam*mu*(lam**2 - 4*lam*mu + mu**2)",
+    "quartic": "y^2 = -216*lam*mu*(lam**2 - 4*lam*mu + mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -13092,11 +13187,16 @@
     "-2*(3*t**2 - 6*t*u + 4*u**2)",
     "3*t**2 - 8*u**2"
    ],
-   "model_over_Q": "z1^2 = -2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = 3*t**2 - 8*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": -3,
+   "component_model_forms": [
+    "6*(3*t**2 - 6*t*u + 4*u**2)",
+    "-3*(3*t**2 - 8*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 6*(3*t**2 - 6*t*u + 4*u**2), z2^2 = -3*(3*t**2 - 8*u**2) over the conic (kappa_0 = -3 times the restrictions)",
    "jacobian": {
-    "quartic": "y^2 = 12*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
+    "quartic": "y^2 = 108*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
     "weierstrass": [
      "0",
      "0",
@@ -13409,9 +13509,14 @@
     "15*t**2 - 24*t*u + 8*u**2",
     "-3*t**2 + 8*u**2"
    ],
-   "model_over_Q": "z1^2 = 15*t**2 - 24*t*u + 8*u**2, z2^2 = -3*t**2 + 8*u**2 over the conic",
    "degenerate": false,
    "degeneracy": [],
+   "kappa_0": 1,
+   "component_model_forms": [
+    "15*t**2 - 24*t*u + 8*u**2",
+    "-3*t**2 + 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = 15*t**2 - 24*t*u + 8*u**2, z2^2 = -3*t**2 + 8*u**2 over the conic (kappa_0 = 1 times the restrictions)",
    "jacobian": {
     "quartic": "y^2 = -24*lam*mu*(lam**2 - 4*lam*mu + mu**2)",
     "weierstrass": [

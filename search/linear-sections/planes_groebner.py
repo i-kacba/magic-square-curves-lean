@@ -1,4 +1,4 @@
-"""Independent check of Theorem P (the plane case) by Groebner bases, without using its proof.
+"""Independent check of Theorem LS-plane (the plane case) by Groebner bases, without using its proof.
 
 For a cell set A and a non-collinear triple B of A, every plane L in P^6 on which x_B are coordinates is
 the graph x_c = ell_c(y) (c not in B) of four linear forms in y = x_B. X_A meets L in a conic iff the four
@@ -7,7 +7,7 @@ restricted quadrics span a line, i.e. iff there are nu_c != 0 with
 where l_c = sum_k a_ck l_{b_k} and Q_c = sum_k a_ck y_k^2 (the relation lam = e_c - sum a_ck e_bk).
 (nu_c = 0 is impossible: ell_c^2 would equal Q_c, a diagonal form of rank >= 2.)
 Singular computes the number of solutions over Q-bar (vdim of the radical, Rabinowitsch variable for
-prod nu_c != 0). The theory predicts that number from the explicit list of Theorem P:
+prod nu_c != 0). The theory predicts that number from the explicit list of Theorem LS-plane:
   32 for each six-tangent conic with free cell d in B, plus, for each plane line with N = 3 whose zero
   classes B meets once each (and no cell of B vanishing), 2^(#non-vanishing cells - 3) components.
 Run:  .venv/bin/python search/linear-sections/planes_groebner.py [config ...]
@@ -81,7 +81,7 @@ def singular_count(A, B):
         fh.write(script)
         fn = fh.name
     try:
-        r = subprocess.run([SINGULAR, '-q', fn], capture_output=True, text=True, timeout=1200)
+        r = subprocess.run([SINGULAR, '-q', fn], capture_output=True, text=True, timeout=1500)
     finally:
         os.unlink(fn)
     vals = [int(x) for x in r.stdout.split()[:3]]
@@ -89,23 +89,29 @@ def singular_count(A, B):
 
 
 def main():
+    """Resumable: results are appended one per line to planes_groebner_<configs>.jsonl; finished systems are
+    skipped on a rerun (batches of at most 30 minutes on the remote machine)."""
     names = sys.argv[1:] or [n for n in sorted(CONFIGS) if len(CONFIGS[n]) == 7]
-    res = []
+    fn = os.path.join(HERE, 'planes_groebner_%s.jsonl' % '_'.join(names))
+    done = set()
+    if os.path.exists(fn):
+        for line in open(fn):
+            r = json.loads(line)
+            done.add((r['config'], tuple(tuple(b) for b in r['B'])))
     for name in names:
         A = CONFIGS[name]
         for B in itertools.combinations(A, 3):
-            if collinear(B):
+            if collinear(B) or (name, B) in done:
                 continue
             pred = predicted(A, B)
             dim, vd, vdrad = singular_count(A, B)
             ok = (dim == 0 and vdrad == pred) or (dim == -1 and pred == 0)
-            res.append({'config': name, 'B': [list(b) for b in B], 'dim': dim, 'vdim': vd, 'solutions': vdrad,
-                        'predicted': pred, 'agree': ok})
+            r = {'config': name, 'B': [list(b) for b in B], 'dim': dim, 'vdim': vd, 'solutions': vdrad,
+                 'predicted': pred, 'agree': ok}
+            with open(fn, 'a') as fh:
+                fh.write(json.dumps(r) + '\n')
             print(name, B, 'dim', dim, 'vdim', vd, 'solutions', vdrad, 'predicted', pred, 'OK' if ok else 'MISMATCH',
                   flush=True)
-    fn = os.path.join(HERE, 'planes_groebner_%s.json' % '_'.join(names))
-    with open(fn, 'w') as fh:
-        json.dump(res, fh, indent=1)
 
 
 if __name__ == '__main__':

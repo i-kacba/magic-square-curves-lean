@@ -1,0 +1,345 @@
+[
+ {
+  "config": "7b",
+  "plane_image": "4*D**2 - 4*D*S + 4*S**2 - 3*m**2 = 0",
+  "K_point_with_rational_parameter": null,
+  "twists": {
+   "1": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -30,
+     52
+    ],
+    "mwrank_rank": 1,
+    "pari_rank_bounds": [
+     1,
+     1
+    ],
+    "generators": [
+     [
+      "-1",
+      "-9"
+     ]
+    ],
+    "heights": [
+     "0.46612244895468983480372424820486166325"
+    ]
+   },
+   "3": {
+    "weierstrass": [
+     0,
+     -1,
+     0,
+     -3,
+     3
+    ],
+    "mwrank_rank": 1,
+    "pari_rank_bounds": [
+     1,
+     1
+    ],
+    "generators": [
+     [
+      "-1",
+      "2"
+     ]
+    ],
+    "heights": [
+     "0.63946564121768912894360483033780858327"
+    ]
+   }
+  },
+  "rank_over_K_mwrank": 2,
+  "rank_over_K_pari": [
+   2,
+   2
+  ]
+ },
+ {
+  "config": "7d",
+  "plane_image": "-9*D**2 - 16*S**2 + 8*S*m + 8*m**2 = 0",
+  "K_point_with_rational_parameter": [
+   0,
+   1,
+   6,
+   3
+  ],
+  "twists": {
+   "1": {
+    "weierstrass": [
+     0,
+     1,
+     0,
+     -17,
+     15
+    ],
+    "mwrank_rank": 0,
+    "pari_rank_bounds": [
+     0,
+     0
+    ],
+    "generators": [],
+    "heights": []
+   },
+   "2": {
+    "weierstrass": [
+     0,
+     -1,
+     0,
+     -4,
+     4
+    ],
+    "mwrank_rank": 0,
+    "pari_rank_bounds": [
+     0,
+     0
+    ],
+    "generators": [],
+    "heights": []
+   },
+   "3": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -156,
+     560
+    ],
+    "mwrank_rank": 1,
+    "pari_rank_bounds": [
+     1,
+     1
+    ],
+    "generators": [
+     [
+      "-8",
+      "36"
+     ]
+    ],
+    "heights": [
+     "1.0792738646771791144369033665742971178"
+    ]
+   },
+   "6": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -39,
+     70
+    ],
+    "mwrank_rank": 0,
+    "pari_rank_bounds": [
+     0,
+     0
+    ],
+    "generators": [],
+    "heights": []
+   }
+  },
+  "rank_over_K_mwrank": 1,
+  "rank_over_K_pari": [
+   1,
+   1
+  ]
+ },
+ {
+  "config": "7e",
+  "plane_image": "-16*D**2 + 8*D*m - 9*S**2 + 8*m**2 = 0",
+  "K_point_with_rational_parameter": [
+   -9,
+   5,
+   1,
+   6
+  ],
+  "twists": {
+   "1": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -28,
+     48
+    ],
+    "mwrank_rank": 0,
+    "pari_rank_bounds": [
+     0,
+     0
+    ],
+    "generators": [],
+    "heights": []
+   },
+   "2": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -7,
+     6
+    ],
+    "mwrank_rank": 0,
+    "pari_rank_bounds": [
+     0,
+     0
+    ],
+    "generators": [],
+    "heights": []
+   },
+   "3": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -252,
+     1296
+    ],
+    "mwrank_rank": 1,
+    "pari_rank_bounds": [
+     1,
+     1
+    ],
+    "generators": [
+     [
+      "-3",
+      "45"
+     ]
+    ],
+    "heights": [
+     "1.0010571884543510056944569169066810317"
+    ]
+   },
+   "6": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -63,
+     162
+    ],
+    "mwrank_rank": 1,
+    "pari_rank_bounds": [
+     1,
+     1
+    ],
+    "generators": [
+     [
+      "-3",
+      "-18"
+     ]
+    ],
+    "heights": [
+     "0.34188064633151731800163297729653074868"
+    ]
+   }
+  },
+  "rank_over_K_mwrank": 2,
+  "rank_over_K_pari": [
+   2,
+   2
+  ]
+ },
+ {
+  "config": "7h",
+  "plane_image": "-16*D**2 + 8*D*m - 9*S**2 + 8*m**2 = 0",
+  "K_point_with_rational_parameter": [
+   -9,
+   8,
+   2,
+   6
+  ],
+  "twists": {
+   "1": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -4,
+     3
+    ],
+    "mwrank_rank": 0,
+    "pari_rank_bounds": [
+     0,
+     0
+    ],
+    "generators": [],
+    "heights": []
+   },
+   "2": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -16,
+     24
+    ],
+    "mwrank_rank": 1,
+    "pari_rank_bounds": [
+     1,
+     1
+    ],
+    "generators": [
+     [
+      "1",
+      "3"
+     ]
+    ],
+    "heights": [
+     "1.0945126012182317804372657946756009811"
+    ]
+   },
+   "3": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -36,
+     81
+    ],
+    "mwrank_rank": 1,
+    "pari_rank_bounds": [
+     1,
+     1
+    ],
+    "generators": [
+     [
+      "0",
+      "-9"
+     ]
+    ],
+    "heights": [
+     "0.18011766337908531829784713764829295263"
+    ]
+   },
+   "6": {
+    "weierstrass": [
+     0,
+     0,
+     0,
+     -144,
+     648
+    ],
+    "mwrank_rank": 1,
+    "pari_rank_bounds": [
+     1,
+     1
+    ],
+    "generators": [
+     [
+      "-6",
+      "36"
+     ]
+    ],
+    "heights": [
+     "0.96118411702798510238765047588560754738"
+    ]
+   }
+  },
+  "rank_over_K_mwrank": 3,
+  "rank_over_K_pari": [
+   3,
+   3
+  ]
+ }
+]

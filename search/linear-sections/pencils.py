@@ -2,7 +2,7 @@
 restricted quadrics span a pencil (this holds for every curve of degree 4 spanning a P^3: elliptic quartics
 and nodal or cuspidal rational quartics).
 
-Theorem P3 (REPORT.md section 3): the plane image of C is a line, or L contains two coordinate points
+Theorem LS-P3 (REPORT.md section 3): the plane image of C is a line, or L contains two coordinate points
 e_b, e_b' and C lies over a line of the quartic del Pezzo surface X_{A minus {b, b'}} whose plane image
 is the conic tangent to the five cell lines of A minus {b, b'}.
 
@@ -181,7 +181,7 @@ def conic_records(A, name, fconics):
         tang_extra = [c for c in extra if (sp.Matrix(form(c)).T * N * sp.Matrix(form(c)))[0] == 0]
         trans = [c for c in extra if c not in tang_extra]
         if len(A) == 7 and tang_extra:
-            continue  # six tangencies: the preimage splits into the type I conics of Theorem P
+            continue  # six tangencies: the preimage splits into the type I conics of Theorem LS-plane
         if len(A) == 8 and len(tang_extra) != 1:
             continue  # r = 3: degree 8, not a P^3 curve
         if len(A) == 9:
@@ -221,11 +221,19 @@ def conic_records(A, name, fconics):
                     'tangency_constants': {str(c): str(kap[c]) for c in T},
                     'square_class_group': grp, 'field_of_definition': field_name(grp),
                     'transversal_forms_on_conic': [str(sp.factor(f1)), str(sp.factor(f2))],
-                    'model_over_Q': 'z1^2 = %s, z2^2 = %s over the conic' % (sp.factor(f1), sp.factor(f2)),
                     'degenerate': False, 'degeneracy': []})
+        # The component: x_c^2 = rho l_c for all c, and rho kappa_c must be a square in K for the tangent cells, so
+        # rho is in kappa_0 K*^2 (kappa_0 = constant of the first tangent cell, up to squares) and the transversal
+        # roots satisfy z_i^2 = kappa_0 f_i. (A model z_i^2 = f_i is a twist by kappa_0: same Jacobian, other points.)
+        k0 = sqfree_class(kap[T[0]])
+        g1, g2 = sp.expand(k0 * f1), sp.expand(k0 * f2)
+        rec['kappa_0'] = k0
+        rec['component_model_forms'] = [str(sp.factor(g1)), str(sp.factor(g2))]
+        rec['model_over_Q'] = 'z1^2 = %s, z2^2 = %s over the conic (kappa_0 = %d times the restrictions)' % (
+            sp.factor(g1), sp.factor(g2), k0)
         if genus == 1:
-            F1 = sp.hessian(f1, (t, u)) / 2
-            F2 = sp.hessian(f2, (t, u)) / 2
+            F1 = sp.hessian(g1, (t, u)) / 2
+            F2 = sp.hessian(g2, (t, u)) / 2
             g4 = sp.expand(lam * mu * (lam * F1 + mu * F2).det())
             rec['jacobian'] = jacobian_data(g4, grp)
         recs.append(rec)

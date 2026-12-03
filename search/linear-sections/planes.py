@@ -1,6 +1,6 @@
 """The plane case (P^2): all conics on X_A for every seven-, eight- and nine-cell configuration A.
 
-Theorem P (REPORT.md section 2): a conic on X_A (|A| >= 7) is either
+Theorem LS-plane (REPORT.md section 2): a conic on X_A (|A| >= 7) is either
   (I)  a component of the preimage of a line on a six-cell K3 surface X_{A \\ {d}} whose span contains the
        coordinate point e_d; such lines lie over a smooth conic tangent to six cell lines (only Carlson's
        two conics) or over a line through two triple points of A \\ {d}; or
