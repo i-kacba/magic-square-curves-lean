@@ -73,7 +73,7 @@ properties.
 - It is a smooth G-cover of Ŷ.
 - Its branch divisor is the simple normal crossing divisor D = Σ_{c∈A} L̃_c + Σ_p E_p, with
   inertia ⟨e_c⟩ on L̃_c and ⟨e_{T_p}⟩ on E_p.
-- Over each E_p lie eight disjoint (−2)-curves, and X̃ → X_A contracts them to the eight nodes over p.
+- Over each E_p lie 2^{k−4} disjoint (−2)-curves (eight for k = 7), and X̃ → X_A contracts them to the 2^{k−4} nodes over p.
 
 Hence X̃ is the minimal resolution of X_A.
 
@@ -86,9 +86,9 @@ Hence X̃ is the minimal resolution of X_A.
    - So locally the cover is x² = u, y² = v.
 2. The curves over E_p.
    - The decomposition group of a component over E_p is ⟨e_a, e_b, e_c⟩ (T_p = {a, b, c}).
-   - So there are 8 components, each a (Z/2)²-cover of E_p ≅ P¹ branched in the three points
+   - So there are |G|/8 = 2^{k−4} components, each a (Z/2)²-cover of E_p ≅ P¹ branched in the three points
      E_p ∩ L̃_c, hence rational (Riemann–Hurwitz).
-   - The pull-back of E_p is twice their sum, so 4·8·C² = 64·E_p² = −64 and C² = −2.
+   - The pull-back of E_p is twice their sum, so 4·2^{k−4}·C² = |G|·E_p² = −2^{k−1} and C² = −2.
 3. Contracting these curves gives the normal surface over P² with the same function field, that is
    X_A, so the contraction is the minimal resolution (crepant, by the (−2)-curves). ∎
 
