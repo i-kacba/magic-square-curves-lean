@@ -1,42 +1,54 @@
 # Invariants, part 2: big cotangent criteria on quotients, maps to curves, conics, Picard comparison
 
-Follow-up to `REPORT.md`, which is under review; nothing here modifies it. Names are as in `NAMES.md`.
+Follow-up to `REPORT.md`; nothing here modifies it. Names are as in `NAMES.md`.
+
+> **Revised after the referee's report** (`reviews/surfaces-invariants-part2/REPORT.md`). Changed:
+> the scope of the QS exclusions (Outcome 1, Corollary 3.2(b), Proposition 3.3 now stated for k = 7,
+> and the smooth 96-node cover of `8a` passes the test); §3.3 now records the decision on the
+> non-canonical contractions (`PART3.md` §1); the general ratio statement of §5 is replaced by the
+> divisor-class version; the genus-1 lifts on `7h` (sign Q+) are listed; the double-cover count reads
+> 42 seven-square cases plus the three `6a` controls. The referee's own extension of the sign-quotient
+> argument to eight squares and its scalar-contraction computation were checked in `PART3.md` §1.5.
 
 ## Outcome
 
 1. **De Oliveira–Weiss / Asega–De Oliveira–Weiss (QS) bigness.** The QS criterion has an exact
    reformulation (§3.1): it holds for a surface Y with quotient singularities iff the orbifold Segre
    number s₂^orb(Y) = K_Y² − c₂^orb(Y) exceeds 6 Σ_y ℏ⁰_Ω(y). The local invariants ℏ⁰_Ω are ≥ 0, so the
-   criterion needs s₂^orb(Y) > 0.
+   criterion needs s₂^orb(Y) > 0 (also for smooth Y, where the test is strict).
 
-   Consequences, all negative *(written proof, unrefereed; uses the published local identity of
-   Asega–De Oliveira–Weiss and Blache's formula)*. The criterion fails for:
-   - every X_7, `8a`, `8b`, `8c` with their nodes;
-   - every quotient of X_A by a subgroup of the sign group G that is of general type (all of them are
-     quasi-étale, §3.2);
-   - every quotient or cover of X_A that is étale in codimension 1.
+   Consequences *(written proof, refereed; uses the published local identity of Asega–De Oliveira–Weiss
+   and Blache's formula)*. The criterion fails for:
+   - every X_7, `8a`, `8b`, `8c` with their nodes (among the twelve nodal models only `9a` passes);
+   - every quotient of X̃_A (k = 7) by a subgroup of the sign group G that is of general type (all of
+     them are quasi-étale, §3.2); for eight squares the referee extends the failure to the normal
+     sign quotients and to the sign quotients of the resolution by a local bound (checked in
+     `PART3.md` §1.5);
+   - every quotient or cover étale in codimension 1 of a surface with s₂^orb < 0: all X_7, `8b`, `8c`.
 
-   **Open route:** QS on singular models that are *not* canonical, obtained by contracting the smooth
-   rational (−4)-curves to non-canonical cyclic quotient singularities, and on quotients by the
-   reflection-type lifts of arrangement involutions (§3.3). This needs local invariants h¹_Ω of
-   non-A_n singularities, which no one has computed. The necessary inequality can hold, so the route
-   is not excluded.
+   **Not universal.** The smooth double cover of `8a` branched at its 96 nodes has K² = 256, c₂ = 224
+   and passes with empty local sum (Corollary 3.2(c)); a nodal sign quotient of `9a` passes as well.
+
+   **Non-canonical models** (§3.3, decided in `PART3.md` §1): contractions of node curves and
+   (−4)-curves fail the test, including the `7f` product-quotient model. Quotients by the
+   reflection-type lifts of arrangement involutions, after further contractions, remain undecided.
 2. **Maps to curves.** For all 28 surfaces and all their quotients there is no dominant rational map
    to a curve of genus ≥ 1, since q = 0. Every node-branched double cover computed also has q = 0
    (§4): all even unions of full node fibres for k = 7, and the full covers of `8a`, `8c` and of the
    nine-square surface. So no Albanese map is available. *[written proof + computer algebra mod 10009,
-   unrefereed]*
+   refereed]*
 3. **Conics.**
-   - **The test.** Along a curve C, a cell whose line meets C with even multiplicity everywhere has
-     l_c|_C = α_c·(square). Two such cells in A with α_c/α_d ∉ Q*² leave only finitely many rational
-     points on the lift.
+   - **The test.** If the ratio l_c/l_d of two cells has divisor 2D on the normalisation of a curve C
+     and D is principal (automatic on a rational normalisation), then l_c/l_d = α·(square) along C.
+     When α ∉ Q*², only finitely many rational points of the lift survive.
    - **The two six-tangent conics 3m² = 4(S² ± SD + D²).** On every 7-, 8- and 9-square configuration
      the tangent cells fall into two square classes with ratio 3, so all lifts are obstructed over Q and
      unobstructed over Q(√3).
-   - **Over Q(√3).** The lifts have genus 0 exactly on `7f` (hourglass) and `7h`, 32 conics each. On
-     `7f` these are Michaud-Rodgers' conics. Genus 1 occurs on `7b`, `7d`, `7e`, `7g`, `8b`, `8c`
-     (Bremner's Q(√3) family lives on `8c` = 8.III). Genus 5 elsewhere, including Carlson's 9-square
-     lifts. *[written proof, unrefereed + exact computation]*
+   - **Over Q(√3).** The lifts have genus 0 exactly on `7f` (hourglass) and `7h`, 32 conics each, for
+     one sign. On `7f` these are Michaud-Rodgers' conics. Genus 1 occurs for at least one sign on `7b`,
+     `7d`, `7e`, `7g`, `7h` (its other sign), `8b`, `8c` (Bremner's Q(√3) family lives on `8c` = 8.III).
+     Genus 5 for the remaining pairs, including Carlson's 9-square lifts. *[written proof + exact
+     computation, refereed]*
 4. **Picard ranks.** With Bremner's labels read off his figure (`NAMES.md`), the 16 six-square Picard
    ranks of Auel–Singer's Table 2 match our per-type values one by one, including node counts and
    isomorphic pairs (§6). They are now proven independently by the Picard track (`surfaces/picard/`).
@@ -91,9 +103,12 @@ since c₂^orb = c₂(Ỹ) − 3ℓ/2.
 - (b) Any quasi-étale finite map. Let Y′ → Y be a finite map that is étale in codimension 1, of degree
   d, between surfaces with quotient singularities. Then s₂^orb(Y′) = d·s₂^orb(Y), because orbifold Chern
   numbers are multiplicative. Hence every quasi-étale quotient X_A/H, and every quasi-étale cover of X_A
-  (Galois or not, any degree), has s₂^orb < 0 for k = 7 and fails the QS criterion.
+  (Galois or not, any degree), has s₂^orb < 0 for k = 7, `8b` and `8c` and fails the QS criterion. This
+  says nothing for `8a` (s₂^orb = 16 > 0) or `9a`.
 - (c) For `8a` the node-branched double cover Z (`REPORT.md` §8) has s₂^orb(Z) = s₂(Z̃) = 32 > 0 and no
-  singularities. Bogomolov applies to Z̃; the QS criterion adds nothing there.
+  singularities, so it **passes** the QS criterion with empty local sum: Ω_Z̃ is big (Bogomolov's case
+  c₁² > c₂). Its quasi-étale quotients, `8a` among them, still fail (referee's local bound; `PART3.md`
+  §1.5).
 
 ### 3.2 Quotients by subgroups of the sign group
 
@@ -102,8 +117,12 @@ Let H ⊂ G = (Z/2)^{k−1} and Y = X̃_A/H.
   exceptional lines E_p over triple points, with inertia ⟨e_p⟩, e_p = e_a e_b e_c.
 - The only elements fixing a curve pointwise are e_c (c ∈ A) and e_p (p a triple point).
 
-**Proposition 3.3** *(written proof, unrefereed)*. If Y is of general type, H contains no e_c and no
-e_p. Hence H acts freely in codimension 1, and Corollary 3.2(b) applies.
+**Proposition 3.3** *(written proof, refereed)*. Let k = 7. If Y is of general type, H contains no e_c
+and no e_p. Hence H acts freely in codimension 1, and Corollary 3.2(b) applies.
+
+For k = 8 the statement is false: killing one exceptional inertia e_p leaves canonical divisor pulled
+back from H − E_p/2, which is big. The referee's separate argument for eight squares is checked in
+`PART3.md` §1.5.
 
 *Proof.*
 - If e_c ∈ H, then Y is a quotient of X̃_A/⟨e_c⟩. The latter has the function field of the six-square K3
@@ -113,7 +132,6 @@ e_p. Hence H acts freely in codimension 1, and Corollary 3.2(b) applies.
   K_P̂ + ½(branch) = ½H + Σ_q (1 − 3/2)E_q + ½ Σ_{q≠p} E_q = ½(H − E_p).
 - That divisor is nef (H − E_p is the pencil of lines through p) with square 0. So κ(Y′) ≤ 1, and
   κ(Y) ≤ 1.
-- The claim is used only for k = 7.
 ∎
 
 All singularities of a quasi-étale X̃_A/H are A₁ points, over crossings of branch curves whose inertia
@@ -158,17 +176,20 @@ meets exceptional (−2)-curves. The available contractions are therefore chains
 both kinds of curve, not isolated 1/4(1,1) points.
 
 The QS inequality itself needs Σ_y h¹_Ω(y) > 64/6 ≈ 10.7 for every seven-square surface. The nodes give
-at most 40·4/27 ≈ 5.9. Whether 1/4(1,1) points and chains can supply the rest depends on h¹_Ω of those
-singularities, which has not been computed (Asega–De Oliveira–Weiss treat A_n). Upper bound
-h¹_Ω ≤ (c₂ − c₁²)(y)/6 = 0.46 for 1/4(1,1). This is the one bigness route for seven squares that
-neither `REPORT.md` §8 nor Corollary 3.2 excludes.
+at most 40·4/27 ≈ 5.9.
+
+**Decided since** (`PART3.md` §1; the referee computed the scalar value independently):
+h¹_Ω(1/4(1,1)) = 4/75. Isolated A₁ and 1/4(1,1) points fail the test, including the `7f`
+product-quotient model (Σh¹ = 992/225 ≈ 4.41). `PART3.md` §1.3 extends this to chains of node curves
+and (−4)-curves, and to the dihedral stars, within a scanned range, by the orbifold BMY inequality.
 
 **Decision.**
-- The De Oliveira–Weiss / CMS criterion does not apply to any X_7, to `8a`–`8c`, or to any quotient of
-  general type by sign changes or by any group acting freely in codimension 1.
-- It does not apply to quasi-étale covers either.
-- **Undecided** are the QS criterion with non-canonical contractions (needs h¹_Ω of 1/4(1,1) and short
-  cyclic chains) and quotients by the reflection-type involutions of the table.
+- The De Oliveira–Weiss / CMS criterion does not apply to any X_7, to `8a`–`8c`, to any sign quotient
+  of general type (k = 7 here; k = 8 by the referee's argument), or to any quasi-étale quotient or
+  cover of a surface with s₂^orb < 0.
+- It does apply to the smooth 96-node double cover of `8a`.
+- **Undecided** are quotients by the reflection-type involutions of the table after further
+  contractions, and contraction models outside the range of `PART3.md` §1.3.
 
 ## 4. Fibrations and maps to curves
 
@@ -195,7 +216,8 @@ curve over one cell of p; distinct cells are chosen for distinct p. *(written pr
 Roch for the 2-torsion Weil divisor D = (|S|/2)H − ΣW_p, non-Cartier at exactly the n_b branch nodes,
 with correction −1/4 each, plus Serre duality.)*
 
-Computed by `node_covers.py` (Singular over F₁₀₀₀₉; by semicontinuity a value 0 there gives q = 0 in
+Computed by `node_covers.py` (Singular over F₁₀₀₀₉; the modular kernel bounds h⁰(I_W(d)) in
+characteristic 0 from above, and q ≥ 0, so a modular value χ(O_X) − n_b/4 gives q = 0 in
 characteristic 0):
 
 | config | size of S | branch nodes | d | h⁰(I_W(d)) | q(Z_S) | p_g(Z_S) | χ(O_Z) | K², c₂ of Z̃ | number of S |
@@ -224,12 +246,14 @@ characteristic 0):
 | 9a | 6 | 192 | 6 | 64 | 0 | 175 | 176 | 1152, 960 | 1 |
 | 9a | 8 | 256 | 7 | 48 | 0 | 159 | 160 | 1152, 768 | 1 |
 
-The 7-square rows cover every even union of full fibres. The 8- and 9-square rows take one S of each
-size, including the full node set of `8a` (96 nodes) and `8c` (64), and Carlson's 256-node cover of
-the nine-square surface. `6a` is a control case. There the double cover of a K3 surface branched at
+The 7-square rows cover every non-empty even union of full fibres: 42 sets in all. The 8- and
+9-square rows take one S of each size, including the full node set of `8a` (96 nodes) and `8c` (64),
+and Carlson's 256-node cover of the nine-square surface; the vanishing claims there are for these
+representatives only. `6a` (three sets) is a control case. There the double cover of a K3 surface branched at
 an even set of 8 nodes must again be a K3 surface, and the computation gives q = 0, p_g = 1, χ = 2.
 
-**Result** *(computer algebra mod 10009 + written proof of the formula; unrefereed)*. Every node-branched
+**Result** *(computer algebra mod 10009 + written proof of the formula; refereed, with an independent
+rank computation)*. Every node-branched
 double cover computed has q = 0. Equivalently h¹(X, O_X(D)) = 0, and h⁰(X, I_W(d)) equals χ(O_X) − n_b/4
 exactly. The Albanese route therefore gives nothing for these covers. For k = 7 every double cover of this
 kind was computed, so the abelian quasi-étale 2-cover branched over full fibres also has q = 0: its q
@@ -242,25 +266,32 @@ Non-abelian quasi-étale covers, and even sets that are not unions of full fibre
 
 With a fibration over a curve of genus ≥ 2, every curve of genus ≤ 1 on Z lies in the finitely many
 singular fibres. Through Z → X_A this controls only the curves of genus ≤ 1 on X̃_A whose lift stays of
-genus ≤ 1, i.e. those meeting the branch nodes in ≤ 4 (genus 0) or 0 (genus 1) points.
+genus ≤ 1, i.e. those whose normalisation has at most 4 (genus 0) or no (genus 1) ramification places
+for the restricted double cover. A branch through a node does not always ramify: an even local
+multiplicity cancels it.
 
 For rational points no Chevalley–Weil lift is available, because the branching is in codimension 2 and
 rational points may reduce to the nodes modulo arbitrary primes.
 
 ## 5. The even-cell (fixed-ratio) test for conics
 
-**Statement** *(written proof, unrefereed)*. Let C ⊂ P² be a geometrically irreducible curve over Q
-with infinitely many rational points, and A a configuration. Call c ∈ A *even on C* if l_c|_C has even
-order at every point of the normalisation C^ν. Then l_c|_C = α_c·g_c² with g_c ∈ Q(C) and α_c ∈ Q*/Q*²,
-and α_c is the class of l_c(P) at any rational point P of C off l_c.
+**Statement** *(written proof, refereed in this corrected form)*. Let C ⊂ P² be a geometrically
+irreducible curve over Q with normalisation C^ν, and c, d ∈ A two cells. Suppose the divisor of the
+ratio f = (l_c/l_d)|_C on C^ν is 2D and the class of D in Pic(C^ν) is zero. Then f = α·g² with
+g ∈ Q(C) and α ∈ Q*, and the class of α in Q*/Q*² is the class of f(P) at any rational point P of C^ν
+off the zeros and poles of f.
 
-If two even cells c, d ∈ A have α_c ≠ α_d, every rational point of X_A over C lies over the finitely
-many points where l_c l_d = 0. Indeed x_c²/x_d² = l_c/l_d = (α_c/α_d)(g_c/g_d)², and the common scaling
-cancels.
+If α ∉ Q*², every rational point of X_A over C lies over the finitely many points where l_c l_d = 0 or
+C is singular. Indeed x_c²/x_d² = l_c/l_d = α(g)², and the common scaling cancels.
 
+- Even contact alone is not enough when C^ν has genus ≥ 1: D can be a non-trivial 2-torsion class.
+  The referee gives an example on y² = x³ − 25x.
+- When C^ν ≅ P¹ (a smooth conic with a rational point, or a line), every degree-0 divisor is
+  principal, so the condition is that both lines meet C with even multiplicity everywhere.
 - For lines through a point where c and d meet, l_c/l_d is constant: the test of `REPORT.md` §7.
 - For a smooth conic, a cell line is even iff it is tangent. Two distinct lines are never proportional
   along a conic.
+- A single linear form has no square class on its own; only ratios do.
 
 **The two six-tangent conics** Q± : 3m² = 4(S² ± SD + D²) (`conic_test.py`, `conic_test.json`). Rational
 points (2 : 1 : ±1).
@@ -370,9 +401,8 @@ F₁₀₀₀₉.
 
 ## 9. Next
 
-1. **h¹_Ω of 1/4(1,1) and of the chains [4,2], [4,4], [2,4,2], following Asega–De Oliveira–Weiss Part
-   II.** Then the largest contractible configurations of rational (−4)-curves and nodes on `7a` (40
-   nodes, many n = 3 conics). This is the one open bigness route for seven squares.
+1. *(Done in `PART3.md` §1: the local invariants, and the failure of the test for contraction
+   models.)*
 2. Explicit canonical models of the involution quotients of §3.3, mainly `7f`'s three n = 5 involutions
    and `7c`'s, to settle them.
 3. Search tracks: run the even-cell test on every candidate curve before rank computations. Over

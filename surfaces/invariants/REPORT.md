@@ -369,6 +369,18 @@ Eigenspaces:
 
 ## 6. The eigen-decomposition of H² and Picard numbers
 
+> **Superseded where this section gives bounds.** The exact values are now known:
+> - the sixteen six-line K3 types have ρ = 20, 19, 18 as in §6.2's "evidence" column;
+> - the seven-square surfaces `7a`–`7h` have ρ = 60, 57, 61, 56, 56, 58, 54, 54;
+>
+> both refereed in `reviews/picard-k3/REPORT.md`.
+> - the nine-square surface has ρ = 426 (two independent proofs: `nine/picard/REPORT.md` and
+>   `surfaces/picard/NINE.md`);
+> - the eight-square surfaces `8a`–`8c` have ρ = 164, 157, 150.
+>
+> The decomposition of §6.1 and the bound ρ ≤ 496 of §6.4 are refereed
+> (`reviews/picard-conflict/REPORT.md`). The rest of this section is kept as the original derivation.
+
 ### 6.1 Pieces
 
 H²(X̃_A, Q) = ⊕_χ H²_χ over the characters χ_I of G (I ⊆ A even).

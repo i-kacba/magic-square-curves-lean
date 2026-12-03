@@ -47,7 +47,7 @@ P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
 | GF18 | N. García-Fritz, Quadratic sequences of powers and Mohanty's conjecture, Int. J. Number Theory 14 (2018), 479–507 | arXiv:1610.05340 | Read v1 | R |
 | GFU20 | N. García-Fritz, G. Urzúa, Families of explicit quasi-hyperbolic and hyperbolic surfaces, Math. Z. 296 (2020), 573–593, doi:10.1007/s00209-019-02439-x | arXiv:1804.07671 | Read v1 | R |
 | ALT14 | M. Artebani, A. Laface, D. Testa, On Büchi's K3 surface, arXiv:1212.1426v2 | arXiv | Abstract/intro | R |
-| ST | M. Stoll, D. Testa, Curves on the surface of cuboids (v1/v2 title: The surface parametrizing cuboids), arXiv:1009.0388v3 (24 Sep 2026, accepted version); Magma code [Sto25] https://www.mathe2.uni-bayreuth.de/stoll/magma/index.html#Cuboids | arXiv | Read v3 in full; digest STOLL-TESTA.md | P (accepted) |
+| ST | M. Stoll, D. Testa, Curves on the surface of cuboids (v1 title: The surface parametrizing cuboids), Math. Comp. (2026), doi:10.1090/mcom/4238; arXiv:1009.0388 (v1 2 Sep 2010, v2 24 Feb 2025, v3 24 Sep 2026); Magma code [Sto25] https://www.mathe2.uni-bayreuth.de/stoll/magma/index.html#Cuboids | arXiv | Read v3 in full; digest STOLL-TESTA.md | R |
 | vL00 | R. van Luijk, On perfect cuboids, Doctoraalscriptie, Universiteit Utrecht, June 2000 | https://pub.math.leidenuniv.nl/~luijkrmvan/ps/cuboids.pdf | Read §3.4 | thesis |
 | EJSS26 | B. Enriquez, D. Jarossay, F. M. Saettone, Y. Svoray, The fundamental group of surfaces parametrizing cuboids, arXiv:2310.12710v3 (6 Jul 2026) | arXiv | Read Thm 2.1 | P |
 | FSM16 | E. Freitag, R. Salvati Manni, Parameterization of the box variety by theta functions, Michigan Math. J. 65 (2016), 675–691 | — | Not obtained | R |
@@ -77,4 +77,20 @@ P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
 | Mor11 | L. Morgenstern, notes on multimagie.com (Dec 2011–Jan 2012): Magic 7-Square and 2-Negative; Semi-Magic Hourglass; Magic Squares of Gaussian Integers; Magic Squares of Squares Modulo 2^N | http://www.multimagie.com/English/Morgenstern12.htm (…13, 16, 17) | Read 12, 13, 16 |
 | Gut | E. Gutierrez, seven-square magic squares with Gaussian-integer roots (received Apr 2016, Apr 2018), reported on multimagie.com; http://www.oddwheel.com/ | multimagie Latest-research page | Read (as reported) |
 | K71 | Kepler71, magic-square-of-squares (working record, Sep 2026) | https://github.com/Kepler71/magic-square-of-squares | Read README, two notes |
-| UWS | uwe-schwarz, magic-squares-of-squares (AI-generated archive) | https://github.com/uwe-schwarz/magic-squares-of-squares | Not read |
+| UWS | uwe-schwarz, magic-squares-of-squares (AI-generated archive) | https://github.com/uwe-schwarz/magic-squares-of-squares | Grepped (novelty audit) |
+| Sing-i1 | JorisT78, "IntersectionMatrix.m has 63 positive eigenvalues", issue #1 on BenSinger2005/A-Geometric-Approach-to-3-x-3-Magic-Squares-of-Squares, 2026-10-01, open, no author reply | https://github.com/BenSinger2005/A-Geometric-Approach-to-3-x-3-Magic-Squares-of-Squares/issues/1 | Read (issue and comment) |
+| Bab26 | O. Babanskyy, Near-miss constructions, interaction surfaces, and prime-support obstructions for the 3x3 magic square of squares, aiXiv:2610.00154v1 (3 Oct 2026; AI-assisted) | https://aixiv.online/abs/2610.00154 | Read: abstract, theorem statements, references |
+
+## Added in the novelty audit (surfaces)
+
+| Ref | Citation | URL / id | Read? | Status |
+|---|---|---|---|---|
+| Bea17 | A. Beauville, A tale of two surfaces, in Higher dimensional algebraic geometry (Kawamata 60), Adv. Stud. Pure Math. 74 (2017), 1–10, doi:10.2969/aspm/07410001 | arXiv:1303.1910v2 | Read §1–2 (Prop. 1) | R |
+| Bea14 | A. Beauville, Some surfaces with maximal Picard number, J. Éc. polytech. Math. 1 (2014) | https://www.numdam.org/item/10.5802/jep.5.pdf | Downloaded, not read | R |
+| BCGP12 | I. Bauer, F. Catanese, F. Grunewald, R. Pignatelli, Quotients of products of curves, new surfaces with p_g = 0 and their fundamental groups, Amer. J. Math. 134 (2012), 993–1049 | arXiv:0809.3420 | Read Tables 1–2, §6.7 | R |
+| BP12 | I. Bauer, R. Pignatelli, The classification of minimal product-quotient surfaces with p_g = 0, Math. Comp. 81 (2012), 2389–2418 | arXiv:1006.3209 | Downloaded, not read | R |
+| BCP11 | I. Bauer, F. Catanese, R. Pignatelli, Surfaces of general type with geometric genus zero: a survey | arXiv:1004.2583 | Read Table 1 | R |
+| MPR09 | M. Mendes Lopes, R. Pardini, M. Reid, Campedelli surfaces with fundamental group of order 8, Geom. Dedicata 139 (2009), 49–55 | arXiv:0805.0006 | Read §1 | R |
+| CMP | A. Calabri, M. Mendes Lopes, R. Pardini, Involutions on numerical Campedelli surfaces (Tohoku Math. J., 2008; journal data not checked) | arXiv:math/0511391 | Read Example 1 and §5 | R |
+| Kul04 | Vik. S. Kulikov, Old examples and a new example of surfaces of general type with p_g = 0, Izv. Math. 68 (2004), 965–1008 | — | Not obtained (cited via CMP, MPR) | R |
+| Miy77 | Y. Miyaoka, On numerical Campedelli surfaces, in Complex Analysis and Algebraic Geometry, Iwanami Shoten, Tokyo 1977, 113–118 | — | Not obtained (Theorem B cited via MPR) | R |

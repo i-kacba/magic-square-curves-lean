@@ -1,0 +1,837 @@
+{
+ "7a": [
+  {
+   "over": "(0, 0, 1)",
+   "line": [
+    0,
+    0,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, 0)",
+   "line": [
+    0,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 4,
+   "partners": [],
+   "degenerate": true
+  },
+  {
+   "over": "(1, 0, 0)",
+   "line": [
+    1,
+    0,
+    0
+   ],
+   "branch": true,
+   "N": 8,
+   "nodes_met": 6,
+   "partners": [],
+   "degenerate": true
+  }
+ ],
+ "7b": [
+  {
+   "over": "(0, 0, 1)",
+   "line": [
+    0,
+    0,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 4,
+   "partners": [],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, 0)",
+   "line": [
+    0,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  }
+ ],
+ "7c": [
+  {
+   "over": "(0, 0, 1)",
+   "line": [
+    0,
+    0,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, 0)",
+   "line": [
+    0,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       -1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(1, 1, 1)",
+   "line": [
+    1,
+    1,
+    1
+   ],
+   "branch": true,
+   "N": 8,
+   "nodes_met": 6,
+   "partners": [],
+   "degenerate": true
+  },
+  {
+   "over": "(3, 1, 1)",
+   "line": [
+    3,
+    1,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": false
+  }
+ ],
+ "7d": [
+  {
+   "over": "(0, 0, 1)",
+   "line": [
+    0,
+    0,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 4,
+   "partners": [],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, 0)",
+   "line": [
+    0,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(2, 1, 0)",
+   "line": [
+    2,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": false
+  }
+ ],
+ "7e": [
+  {
+   "over": "(0, 0, 1)",
+   "line": [
+    0,
+    0,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       0
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, 0)",
+   "line": [
+    0,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       1
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  }
+ ],
+ "7f": [
+  {
+   "over": "(0, 0, 1)",
+   "line": [
+    0,
+    0,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       1,
+       -1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, -1)",
+   "line": [
+    0,
+    1,
+    -1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       0
+      ],
+      [
+       0,
+       -1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, 0)",
+   "line": [
+    0,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(1, 0, 0)",
+   "line": [
+    1,
+    0,
+    0
+   ],
+   "branch": true,
+   "N": 8,
+   "nodes_met": 6,
+   "partners": [],
+   "degenerate": true
+  },
+  {
+   "over": "Q-",
+   "branch": false,
+   "N": 32,
+   "nodes_met": 0,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       0
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       -1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       -1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       1,
+       0
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": false,
+   "note": "conic avoids the triple points of A; intersection graph = Cayley graph of G/<e_c0> on the images of the tangent cells (bipartite)"
+  }
+ ],
+ "7g": [
+  {
+   "over": "(0, 0, 1)",
+   "line": [
+    0,
+    0,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       -1
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, 0)",
+   "line": [
+    0,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 4,
+   "partners": [],
+   "degenerate": true
+  }
+ ],
+ "7h": [
+  {
+   "over": "(0, 0, 1)",
+   "line": [
+    0,
+    0,
+    1
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       0
+      ],
+      [
+       -1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       0,
+       1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "(0, 1, 0)",
+   "line": [
+    0,
+    1,
+    0
+   ],
+   "branch": false,
+   "N": 16,
+   "nodes_met": 2,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       0
+      ],
+      [
+       1,
+       0
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       -1
+      ],
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": true
+  },
+  {
+   "over": "Q-",
+   "branch": false,
+   "N": 32,
+   "nodes_met": 0,
+   "partners": [
+    [
+     [
+      [
+       -1,
+       0
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       -1,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       -1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       0,
+       1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       1,
+       -1
+      ]
+     ],
+     2
+    ],
+    [
+     [
+      [
+       1,
+       0
+      ]
+     ],
+     2
+    ]
+   ],
+   "degenerate": false,
+   "note": "conic avoids the triple points of A; intersection graph = Cayley graph of G/<e_c0> on the images of the tangent cells (bipartite)"
+  }
+ ]
+}
