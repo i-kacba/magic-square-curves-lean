@@ -1,0 +1,43 @@
+case 5: M = m+S+D, a = ['m-S-D', 'm'], b = ['m+S-D', 'm+S'], c = ['m-D', 'm+D']
+   kappa_a u = w^2 with kappa_a = -1;  kappa_b v = T = q^2 with kappa_b = -1
+   r^2 = -1 * (w^2*T - w^2 - T),  s^2 = 1 * (w^2*T - w^2 - 3*T + 4)
+   E: (0, 2*w^4 - 8*w^2 + 4, 0, w^8 - 8*w^6 + 19*w^4 - 12*w^2, 0)
+   rho(Y) = rho(6g) = 18 (transcendental part of Y = that of the six-square K3 on A minus M)
+   g1 = l_M/l_a1 = (-1) * w^-2 * (w^2 - 2);   g2 = l_M/l_b1 = (-1) * T^-1 * (T - 2)
+   69 lines through two crossing points (9 of them cell lines)
+   point from line (0, 0, 1): x = (-1) * (w - 1) * (w + 1) * (w^2 - 3), y over Q(sqrt(1)), T square (section of D): True
+   point from line (1, 2, -1): x = (w - 1) * (w + 1) * w^2, y over Q(sqrt(1)), T square (section of D): False
+   point from line (3, 2, -1): x = (w - 2) * (w + 2) * (w^2 - 3), y over Q(sqrt(1)), T square (section of D): False
+   Bremner: u0 = -289/625, v0 = -529/139129, w0^2 = 289/625 (square: True), T0 = 529/139129 (square: True)
+   fibre at Bremner: rank bounds [4, 4]  torsion 4
+   rational points from lines specialised at Bremner's fibre: 3; numerical rank of their height matrix: 1
+   with Bremner's point added: numerical rank 2
+   C1: z^2 = (-1) * (ww^2 - 2);  g1 / delta = w^-2 (a square: True)
+   points of E^delta found: ['(-1) * (w - 1) * (w + 1) * w^2 * (w^2 - 3)', '(-1) * (w - 1) * (w + 1) * (w^2 - 2)']
+   P' from x = (-1) * (w - 1) * (w + 1) * (w^2 - 2)
+   D-bisections R = (2a+1) R_D + 2b P' (a, b small): T square, b(total odd points on P^1_t), g1 square on C1
+     (-3) R_D + -6 P': T square True, g1 square True, b = 160
+     (-3) R_D + -4 P': T square True, g1 square True, b = 80
+     (-3) R_D + -2 P': T square True, g1 square True, b = 32
+     (-3) R_D + 2 P': T square True, g1 square True, b = 32
+     (-3) R_D + 4 P': T square True, g1 square True, b = 80
+     (-3) R_D + 6 P': T square True, g1 square True, b = 160
+     (-1) R_D + -6 P': T square True, g1 square True, b = 144
+     (-1) R_D + -4 P': T square True, g1 square True, b = 64
+     (-1) R_D + -2 P': T square True, g1 square True, b = 16
+     (-1) R_D + 2 P': T square True, g1 square True, b = 16
+     (-1) R_D + 4 P': T square True, g1 square True, b = 64
+     (-1) R_D + 6 P': T square True, g1 square True, b = 144
+     (1) R_D + -6 P': T square True, g1 square True, b = 144
+     (1) R_D + -4 P': T square True, g1 square True, b = 64
+     (1) R_D + -2 P': T square True, g1 square True, b = 16
+     (1) R_D + 2 P': T square True, g1 square True, b = 16
+     (1) R_D + 4 P': T square True, g1 square True, b = 64
+     (1) R_D + 6 P': T square True, g1 square True, b = 144
+     (3) R_D + -6 P': T square True, g1 square True, b = 160
+     (3) R_D + -4 P': T square True, g1 square True, b = 80
+     (3) R_D + -2 P': T square True, g1 square True, b = 32
+     (3) R_D + 2 P': T square True, g1 square True, b = 32
+     (3) R_D + 4 P': T square True, g1 square True, b = 80
+     (3) R_D + 6 P': T square True, g1 square True, b = 160
+   minimum b: (16, -1, -1)

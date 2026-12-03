@@ -1,0 +1,94 @@
+case 5: M = m+S+D, a = ['m-S-D', 'm'], b = ['m+S-D', 'm+S'], c = ['m-D', 'm+D']
+   kappa_a u = w^2 with kappa_a = -1;  kappa_b v = T = q^2 with kappa_b = -1
+   r^2 = -1 * (w^2*T - w^2 - T),  s^2 = 1 * (w^2*T - w^2 - 3*T + 4)
+   E: (0, 2*w^4 - 8*w^2 + 4, 0, w^8 - 8*w^6 + 19*w^4 - 12*w^2, 0)
+   rho(Y) = rho(6g) = 18 (transcendental part of Y = that of the six-square K3 on A minus M)
+   g1 = l_M/l_a1 = (-1) * w^-2 * (w^2 - 2);   g2 = l_M/l_b1 = (-1) * T^-1 * (T - 2)
+   69 lines through two crossing points (9 of them cell lines)
+   point from line (0, 0, 1): x = (-1) * (w - 1) * (w + 1) * (w^2 - 3), y over Q(sqrt(1)), T square (section of D): True
+   point from line (1, 2, -1): x = (w - 1) * (w + 1) * w^2, y over Q(sqrt(1)), T square (section of D): False
+   point from line (3, 2, -1): x = (w - 2) * (w + 2) * (w^2 - 3), y over Q(sqrt(1)), T square (section of D): False
+   Bremner: u0 = -289/625, v0 = -529/139129, w0^2 = 289/625 (square: True), T0 = 529/139129 (square: True)
+   fibre at Bremner: rank bounds [4, 4]  torsion 4
+   rational points from lines specialised at Bremner's fibre: 3; numerical rank of their height matrix: 1
+   with Bremner's point added: numerical rank 2
+   root-difference factors: [ww, ww + 1, ww + 2, ww - 1, ww - 2, ww^2 - 2, ww^2 - 3]  constant primes: [2, 3]
+   certified specialisation points: [-15/2, -15/4, 15/4, 15/2, -17/2, -17/3, 17/3, 17/2, -19/2, -19/7]
+   E^1: specialisation rank bounds [('-15/2', 2, 2), ('-15/4', 2, 2), ('15/4', 2, 2), ('15/2', 2, 2), ('-17/2', 3, 3), ('-17/3', 1, 1)] => rank over Q(w) <= 1
+   E^-1: specialisation rank bounds [('-15/2', 2, 2), ('-15/4', 0, 0)] => rank over Q(w) <= 0
+   E^2: specialisation rank bounds [('-15/2', 2, 2), ('-15/4', 3, 3), ('15/4', 3, 3), ('15/2', 2, 2), ('-17/2', 1, 1), ('-17/3', 0, 0)] => rank over Q(w) <= 0
+   E^-2: specialisation rank bounds [('-15/2', 3, 3), ('-15/4', 2, 2), ('15/4', 2, 2), ('15/2', 3, 3), ('-17/2', 1, 1), ('-17/3', 2, 2), ('17/3', 2, 2), ('17/2', 1, 1), ('-19/2', 3, 3), ('-19/7', 3, 3)] => rank over Q(w) <= 1
+   E^3: specialisation rank bounds [('-15/2', 2, 2), ('-15/4', 2, 2), ('15/4', 2, 2), ('15/2', 2, 2), ('-17/2', 1, 1), ('-17/3', 1, 1), ('17/3', 1, 1), ('17/2', 1, 1), ('-19/2', 1, 1), ('-19/7', 0, 0)] => rank over Q(w) <= 0
+   E^-3: specialisation rank bounds [('-15/2', 0, 0)] => rank over Q(w) <= 0
+   E^6: specialisation rank bounds [('-15/2', 1, 1), ('-15/4', 0, 0)] => rank over Q(w) <= 0
+   E^-6: specialisation rank bounds [('-15/2', 3, 3), ('-15/4', 2, 2), ('15/4', 2, 2), ('15/2', 3, 3), ('-17/2', 1, 1), ('-17/3', 1, 1), ('17/3', 1, 1), ('17/2', 1, 1), ('-19/2', 1, 1), ('-19/7', 0, 0)] => rank over Q(w) <= 0
+   R_D (line D = 0): x = (-1) * (w - 1) * (w + 1) * (w^2 - 3)
+   R_D at w1 = -15/2: index of <R_D(w1)> in its saturation: 1, torsion of E(w1): 4
+   R_D at w1 = -15/4: index of <R_D(w1)> in its saturation: 1, torsion of E(w1): 4
+   R_D at w1 = 15/4: index of <R_D(w1)> in its saturation: 1, torsion of E(w1): 4
+   halving (e0, 0): differences square in Q(w)? [False, False]
+   halving (e1, 0): differences square in Q(w)? [False, False]
+   halving (e2, 0): differences square in Q(w)? [False, False]
+   lift tests (b = branch number on P^1_w; genus <= 1 iff b <= 4 for a rational base):
+        g1: odd part w^2 - 2, odd at infinity False, leading coefficient -1
+        g2: odd part 1, odd at infinity False, leading coefficient 1
+        T(R) = 1 / 1
+        plane image is one of the 69 special lines: [(0, 0, 1)]
+     (1) R_D over Q: T square True, b = 2
+     (3) R_D over Q: T square True, b = 10
+     (5) R_D over Q: T square True, b = 26
+     (7) R_D over Q: T square True, b = 50
+   E^-2: points found by the search: 3
+     x = (-1) * (w - 2) * (w + 2) * (w^2 - 3) / 1
+     x = (-1) * (w - 1) * (w + 1) * w^2 / 1
+     x = (-2) * (w - 1) * (w + 1) * (w^2 - 3) / 1
+     H at w1 = -15/2 on E^-2: canonical height 2.579616, index in saturation 1
+     H at w1 = -15/4 on E^-2: canonical height 2.605549, index in saturation 1
+     H at w1 = 15/4 on E^-2: canonical height 2.605549, index in saturation 1
+     (-1) R_D + -4 H over Q(sqrt -2): T square True, b = 18
+     (-1) R_D + -2 H over Q(sqrt -2): T square True, b = 6
+     (-1) R_D + 2 H over Q(sqrt -2): T square True, b = 6
+     (-1) R_D + 4 H over Q(sqrt -2): T square True, b = 18
+     (1) R_D + -4 H over Q(sqrt -2): T square True, b = 18
+     (1) R_D + -2 H over Q(sqrt -2): T square True, b = 6
+     (1) R_D + 2 H over Q(sqrt -2): T square True, b = 6
+     (1) R_D + 4 H over Q(sqrt -2): T square True, b = 18
+     (3) R_D + -4 H over Q(sqrt -2): T square True, b = 26
+     (3) R_D + -2 H over Q(sqrt -2): T square True, b = 14
+     (3) R_D + 2 H over Q(sqrt -2): T square True, b = 14
+     (3) R_D + 4 H over Q(sqrt -2): T square True, b = 26
+   Bremner: height matrix of (R_D(w0), R0) = [3.5667798615915344351096008021831775243, -1.4594720413866831356718682087486162672; -1.4594720413866831356718682087486162672, 12.406117278508438407287296385833557079]; determinant 42.119830629937259674289064902595569383
+   bisections through Bremner's fibre: twists E^delta, delta = c * g, g a product of at most two bad-fibre factors, c = g(w0) mod squares
+     delta = 17 * ww: rank of E^delta over Q(w) <= 0 (w1 = 15/4)
+     delta = 42 * ww + 1: rank of E^delta over Q(w) <= 0 (w1 = 15/2)
+     delta = 67 * ww + 2: rank of E^delta over Q(w) <= 0 (w1 = -15/4)
+     delta = -2 * ww - 1: rank of E^delta over Q(w) <= 1 (w1 = -15/2)
+       search on E^delta: 0 points
+     delta = -33 * ww - 2: rank of E^delta over Q(w) <= 0 (w1 = -17/2)
+     delta = -1 * ww^2 - 2: rank of E^delta over Q(w) <= 1 (w1 = -15/2)
+       search on E^delta: 3 points
+         x = (-1) * (w - 2) * (w + 2): det of heights (R_D(w0), P(w0), R0) = 281.16897929442732737692338062516695055
+         x = (-1) * (w - 1) * (w + 1) * w^2 * (w^2 - 3): det of heights (R_D(w0), P(w0), R0) = 281.16897929442732737692338062516695055
+         x = (-1) * (w - 1) * (w + 1) * (w^2 - 2): det of heights (R_D(w0), P(w0), R0) = 281.16897929442732737692338062516695055
+     delta = -1586 * ww^2 - 3: rank of E^delta over Q(w) <= 0 (w1 = -15/4)
+     delta = 714 * ww * (ww + 1): rank of E^delta over Q(w) <= 0 (w1 = -33/7)
+     delta = 1139 * ww * (ww + 2): rank of E^delta over Q(w) <= 0 (w1 = -21)
+     delta = -34 * (ww - 1) * ww: rank of E^delta over Q(w) <= 0 (w1 = -15/4)
+     delta = -561 * (ww - 2) * ww: rank of E^delta over Q(w) <= 0 (w1 = 36/5)
+     delta = -17 * ww * (ww^2 - 2): rank of E^delta over Q(w) <= 0 (w1 = 15/4)
+     delta = -26962 * ww * (ww^2 - 3): rank of E^delta over Q(w) <= 0 (w1 = -21)
+     delta = 2814 * (ww + 1) * (ww + 2): rank of E^delta over Q(w) <= 0 (w1 = 29/5)
+     delta = -21 * (ww - 1) * (ww + 1): rank of E^delta over Q(w) <= 0 (w1 = -29/5)
+     delta = -154 * (ww - 2) * (ww + 1): rank of E^delta over Q(w) <= 0 (w1 = -23/3)
+     delta = -42 * (ww + 1) * (ww^2 - 2): rank of E^delta over Q(w) <= 0 (w1 = 23/3)
+     delta = -16653 * (ww + 1) * (ww^2 - 3): rank of E^delta over Q(w) <= 0 (w1 = -33/2)
+     delta = -134 * (ww - 1) * (ww + 2): rank of E^delta over Q(w) <= 0 (w1 = -15/4)
+     delta = -2211 * (ww - 2) * (ww + 2): rank of E^delta over Q(w) <= 0 (w1 = -17/2)
+     delta = -67 * (ww + 2) * (ww^2 - 2): rank of E^delta over Q(w) <= 0 (w1 = -15/2)
+     delta = -106262 * (ww + 2) * (ww^2 - 3): rank of E^delta over Q(w) <= 0 (w1 = 15/4)
+     delta = 66 * (ww - 2) * (ww - 1): rank of E^delta over Q(w) <= 0 (w1 = -17/2)
+     delta = 2 * (ww - 1) * (ww^2 - 2): rank of E^delta over Q(w) <= 0 (w1 = -15/2)
+     delta = 793 * (ww - 1) * (ww^2 - 3): rank of E^delta over Q(w) <= 0 (w1 = -15/4)
+     delta = 33 * (ww - 2) * (ww^2 - 2): rank of E^delta over Q(w) <= 0 (w1 = 17/2)
+     delta = 52338 * (ww - 2) * (ww^2 - 3): rank of E^delta over Q(w) <= 0 (w1 = -24/5)
+     delta = 1586 * (ww^2 - 3) * (ww^2 - 2): rank of E^delta over Q(w) <= 0 (w1 = -17/3)

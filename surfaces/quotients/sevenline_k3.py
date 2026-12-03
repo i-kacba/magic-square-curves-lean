@@ -8,7 +8,7 @@ For every such W (up to Stab(A)) print: r, singularities, the Q4 points P1, P2
 the remaining lines, and the crossing points over which X_A -> Y_W can ramify
 (those p with dim W_p < number of lines of A through p).
 
-Run:  python sevenline_k3.py [7b|A-mask]
+Run:  python sevenline_k3.py [7b|7a..7h|A-mask]
 """
 import sys
 from collections import Counter
@@ -43,7 +43,8 @@ def basis(W):
     return b
 
 
-def main(A):
+def quotient_rows(A):
+    """the seven-line K3/Enriques quotients with r >= 3 of X_A, one per Stab(A)-class."""
     Abits = bits(A)
     E_A = [(1 << Abits[0]) | (1 << c) for c in Abits[1:]]
     stab = [g for g in D4 if act(g, A) == A]
@@ -66,6 +67,11 @@ def main(A):
         rest = [c for c in Abits if all(c not in thru[p] for p in q)]
         rows.append((inv['r'], inv, q, Mcell, thru, rest, W))
     rows.sort(key=lambda r: -r[0])
+    return rows
+
+
+def main(A):
+    rows = quotient_rows(A)
     for r, inv, q, Mcell, thru, rest, W in rows:
         print(f"r={r} (deg X_A->Y = {2 ** (6 - r)}) {inv['kind']}, chi={inv['chi']}, sing {inv['sings']}")
         print(f"   Q4 points {q}; M = {cellname(Mcell)}")
@@ -77,5 +83,19 @@ def main(A):
     print(f"# {len(rows)} classes with r >= 3")
 
 
+def named_A(arg):
+    """'7b' -> Bremner's coordinates; another canonical name -> the representative cells of
+    surfaces/invariants/configurations.json; an integer -> that cell mask."""
+    if arg == '7b':
+        return bremner_A()
+    if arg.isdigit():
+        return int(arg)
+    import json, os
+    conf = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'invariants',
+                                       'configurations.json')))
+    c = next(c for c in conf['configurations'] if c['name'] == arg)
+    return sum(1 << IDX[tuple(x)] for x in c['cells'])
+
+
 if __name__ == '__main__':
-    main(bremner_A())
+    main(named_A(sys.argv[1] if len(sys.argv) > 1 else '7b'))

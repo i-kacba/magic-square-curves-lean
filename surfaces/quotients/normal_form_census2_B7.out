@@ -1,0 +1,13 @@
+# normal_form_census2.py MODE 7 PART NPARTS: all slices (bidegree (2,1): b_of_a; (1,2): a_of_b)
+# b_of_a bound 7 part 0/2: 2727944 curves; histogram [('>4 (mod-l filter)', 2727944)]
+# hits: 0, non-degenerate: 0
+# b_of_a bound 7 part 1/4: 1406512 curves; histogram [('>4 (mod-l filter)', 1406512)]
+# hits: 0, non-degenerate: 0
+# b_of_a bound 7 part 3/4: 1406504 curves; histogram [('>4 (mod-l filter)', 1406504)]
+# hits: 0, non-degenerate: 0
+# a_of_b bound 7 part 0/2: 2727944 curves; histogram [('>4 (mod-l filter)', 2727944)]
+# hits: 0, non-degenerate: 0
+# a_of_b bound 7 part 1/4: 1406512 curves; histogram [('>4 (mod-l filter)', 1406512)]
+# hits: 0, non-degenerate: 0
+# a_of_b bound 7 part 3/4: 1406504 curves; histogram [('>4 (mod-l filter)', 1406504)]
+# hits: 0, non-degenerate: 0
