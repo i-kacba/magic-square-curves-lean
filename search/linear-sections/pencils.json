@@ -1,0 +1,13632 @@
+{
+ "five_tangent_conics": 28,
+ "records": [
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7a",
+   "board": ".XX/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D - S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     -1,
+     -1
+    ]
+   ],
+   "proportionality_constants": [
+    "2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (-2)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (-1, -1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = 2*lam*mu*(lam + mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7a",
+   "board": ".XX/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     -1
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "2"
+   ],
+   "square_class_group": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, -1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7a",
+   "board": ".XX/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D - S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1/2",
+    "-2",
+    "-1/2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (2)X1^2 + (-1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam - mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (-3)X1^2 + (2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, 0) and (0, -1) equal",
+    "entries (-1, 1) and (0, 0) equal",
+    "entries (-1, 1) and (1, -1) equal",
+    "entries (0, 0) and (1, -1) equal",
+    "entries (0, 1) and (1, 0) equal"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam + 2*mu)*(2*lam + 3*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-4",
+     "4"
+    ],
+    "j": "35152/9",
+    "conductor": "24",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D - S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     -1,
+     1
+    ]
+   ],
+   "proportionality_constants": [
+    "2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-3)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (-1, 1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam + mu)*(2*lam + 3*mu)",
+    "weierstrass": [
+     "0",
+     "1",
+     "0",
+     "-2",
+     "0"
+    ],
+    "j": "21952/9",
+    "conductor": "96",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (1)X1^2 + (2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     1
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "1/2"
+   ],
+   "square_class_group": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-1)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-3*D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/2",
+    "3/2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-4)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(lam + mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-9",
+       "0"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     -1
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (2)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, -1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     1
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "1/2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (-2)X2^2 + (4)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-2)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, 1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = 16*lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + 2*S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "2/3",
+    "1/3",
+    "1/2"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (-3)X2^2 + (6)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-3)X2^2 + (0)X3^2 + (3)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 54*lam*mu*(lam + mu)*(2*lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-84",
+     "160"
+    ],
+    "j": "21952/9",
+    "conductor": "576",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-84",
+       "160"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-21",
+       "20"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "1/3",
+    "-1/3"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (3)X1^2 + (-2)X2^2 + (3)X3^2 + (0)X4^2 = 0; (3)X1^2 + (2)X2^2 + (0)X3^2 + (3)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -54*lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-36",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "576",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/3",
+    "-1/3",
+    "-1"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (3)X2^2 + (3)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (6)X2^2 + (0)X3^2 + (3)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -27*lam*mu*(lam + 2*mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-39",
+     "-70"
+    ],
+    "j": "35152/9",
+    "conductor": "72",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-39",
+       "70"
+      ],
+      "conductor": "144",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-39",
+       "-70"
+      ],
+      "conductor": "72",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-4",
+       "-4"
+      ],
+      "conductor": "48",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (-1)X2^2 + (4)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (1)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 8*lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/4",
+    "-1/2",
+    "-2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (2)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (4)X2^2 + (0)X3^2 + (4)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -16*lam*mu*(lam - mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-2",
+     "0"
+    ],
+    "j": "21952/9",
+    "conductor": "96",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1/2",
+    "-2",
+    "-2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (-2)X2^2 + (6)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (1)X2^2 + (0)X3^2 + (3)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 18*lam*mu*(lam + mu)*(2*lam - mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-4*D**2 + 4*D*S - S**2 - 12*S*m - 12*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "2*u**2",
+    "-24*t**2 - 48*t*u - 26*u**2",
+    "-12*t**2 - 12*t*u - u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 1)": "3",
+    "(0, -1)": "3",
+    "(0, 0)": "2",
+    "(1, 0)": "-24",
+    "(1, 1)": "-1"
+   },
+   "square_class_group": [
+    -3,
+    -2,
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(-2), sqrt(-3))",
+   "transversal_forms_on_conic": [
+    "-12*t**2 - 12*t*u + u**2",
+    "-12*t**2 - 36*t*u - 23*u**2"
+   ],
+   "model_over_Q": "z1^2 = -12*t**2 - 12*t*u + u**2, z2^2 = -12*t**2 - 36*t*u - 23*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -48*lam*mu*(lam**2 - lam*mu + mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "6",
+     "-7"
+    ],
+    "j": "2048/3",
+    "conductor": "72",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "1",
+       "0"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "24",
+       "56"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "6",
+       "-7"
+      ],
+      "conductor": "72",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "3",
+       "-3"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "4*D**2 - 4*D*S + 4*S**2 - 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-6*t**2 + 12*t*u - 8*u**2",
+    "6*t**2 - 12*t*u + 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 1)": "-1",
+    "(0, -1)": "-1",
+    "(0, 1)": "-3",
+    "(1, -1)": "-3",
+    "(1, 0)": "-4"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "transversal_forms_on_conic": [
+    "-2*(3*t**2 - 6*t*u + 4*u**2)",
+    "3*t**2 - 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = -2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = 3*t**2 - 8*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 12*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-30",
+     "52"
+    ],
+    "j": "16000/3",
+    "conductor": "1152",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-30",
+       "52"
+      ],
+      "conductor": "1152",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-3",
+       "3"
+      ],
+      "conductor": "384",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, 0) and (0, -1) equal",
+    "entries (-1, 1) and (0, 0) equal",
+    "entries (-1, 1) and (1, -1) equal",
+    "entries (0, 0) and (1, -1) equal",
+    "entries (0, 1) and (1, 0) equal"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam + mu)*(3*lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D - S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     -1,
+     1
+    ]
+   ],
+   "proportionality_constants": [
+    "2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-4)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (-1, 1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -8*lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (1)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "3*D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/2",
+    "3/4",
+    "1/2"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-2)X1^2 + (2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-9",
+       "0"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/3",
+    "-1/3",
+    "-1"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-3)X2^2 + (6)X3^2 + (0)X4^2 = 0; (-2)X1^2 + (3)X2^2 + (0)X3^2 + (3)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -54*lam*mu*(lam - 2*mu)*(lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-36",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "576",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D - S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1/2",
+    "-1/2",
+    "-2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 2*lam*mu*(lam + mu)*(3*lam + mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "D**2 + 4*D*S + 12*D*m + 4*S**2 + 12*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-2*u**2",
+    "-3*t**2 + 6*t*u - u**2",
+    "6*t**2 + 2*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, -1)": "-3",
+    "(-1, 1)": "1",
+    "(0, 0)": "-2",
+    "(0, 1)": "6",
+    "(1, 0)": "-3"
+   },
+   "square_class_group": [
+    -3,
+    -2,
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(-2), sqrt(-3))",
+   "transversal_forms_on_conic": [
+    "-9*t**2 + 6*t*u - 5*u**2",
+    "3*t**2 + 6*t*u - u**2"
+   ],
+   "model_over_Q": "z1^2 = -9*t**2 + 6*t*u - 5*u**2, z2^2 = 3*t**2 + 6*t*u - u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 12*lam*mu*(lam - mu)*(3*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-39",
+     "-70"
+    ],
+    "j": "35152/9",
+    "conductor": "72",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-156",
+       "560"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-39",
+       "-70"
+      ],
+      "conductor": "72",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-17",
+       "-15"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "25*D**2 - 14*D*S + 6*D*m + 25*S**2 + 6*S*m - 15*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-18*t**2 + 36*t*u - 50*u**2",
+    "15*t**2 - 54*t*u + 23*u**2",
+    "15*t**2 - 6*t*u - 25*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, -1)": "-48",
+    "(-1, 1)": "-2",
+    "(0, 1)": "-3",
+    "(1, -1)": "-2",
+    "(1, 0)": "-3"
+   },
+   "square_class_group": [
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(6))",
+   "transversal_forms_on_conic": [
+    "-2*(9*t**2 - 18*t*u + 25*u**2)",
+    "4*(3*t**2 - 6*t*u - 13*u**2)"
+   ],
+   "model_over_Q": "z1^2 = -2*(9*t**2 - 18*t*u + 25*u**2), z2^2 = 4*(3*t**2 - 6*t*u - 13*u**2) over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 192*lam*mu*(lam + 2*mu)*(3*lam - 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-156",
+     "560"
+    ],
+    "j": "35152/9",
+    "conductor": "576",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-156",
+       "560"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-3)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, 0) and (0, -1) equal",
+    "entries (-1, 1) and (0, 0) equal",
+    "entries (-1, 1) and (1, -1) equal",
+    "entries (0, 0) and (1, -1) equal",
+    "entries (0, 1) and (1, 0) equal"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam + 2*mu)*(2*lam + 3*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-4",
+     "4"
+    ],
+    "j": "35152/9",
+    "conductor": "24",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (1)X1^2 + (1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-2*D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/2",
+    "2",
+    "3"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-4)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-2)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -8*lam*mu*(lam + mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-9",
+       "0"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "-1"
+   ],
+   "square_class_group": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-2)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam - 2*mu)*(lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-3"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (1)X1^2 + (4)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 2*lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "D**2 + 4*D*S - 12*D*m + 4*S**2 + 12*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-2*u**2",
+    "3*t**2 + 6*t*u + u**2",
+    "-6*t**2 - 2*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-3",
+    "(0, -1)": "6",
+    "(0, 0)": "-2",
+    "(1, -1)": "1",
+    "(1, 1)": "-3"
+   },
+   "square_class_group": [
+    -3,
+    -2,
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(-2), sqrt(-3))",
+   "transversal_forms_on_conic": [
+    "-2*(3*t**2 + 2*u**2)",
+    "3*t**2 + 6*t*u - u**2"
+   ],
+   "model_over_Q": "z1^2 = -2*(3*t**2 + 2*u**2), z2^2 = 3*t**2 + 6*t*u - u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 6*lam*mu*(4*lam**2 - lam*mu - 2*mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-300",
+     "-592"
+    ],
+    "j": "62500/33",
+    "conductor": "6336",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-33",
+       "33"
+      ],
+      "conductor": "2112",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-75",
+       "74"
+      ],
+      "conductor": "1584",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-300",
+       "-592"
+      ],
+      "conductor": "6336",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-8",
+       "0"
+      ],
+      "conductor": "528",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     4,
+     4
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "4*D**2 - 4*D*S + 4*S**2 - 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-6*t**2 + 12*t*u - 8*u**2",
+    "6*t**2 - 12*t*u + 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-12",
+    "(0, -1)": "-1",
+    "(0, 1)": "-3",
+    "(1, -1)": "-3",
+    "(1, 0)": "-4"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "transversal_forms_on_conic": [
+    "-2*(3*t**2 - 6*t*u + 4*u**2)",
+    "3*t**2 - 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = -2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = 3*t**2 - 8*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 12*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-30",
+     "52"
+    ],
+    "j": "16000/3",
+    "conductor": "1152",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-30",
+       "52"
+      ],
+      "conductor": "1152",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-3",
+       "3"
+      ],
+      "conductor": "384",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-9*D**2 - 16*S**2 + 8*S*m + 8*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "16*t**2 + 9*u**2",
+    "-8*t**2 + 9*u**2",
+    "24*t*u"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "24",
+    "(0, -1)": "1",
+    "(0, 1)": "1",
+    "(1, -1)": "2",
+    "(1, 1)": "2"
+   },
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "transversal_forms_on_conic": [
+    "16*t**2 + 9*u**2",
+    "2*(4*t**2 + 9*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 16*t**2 + 9*u**2, z2^2 = 2*(4*t**2 + 9*u**2) over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 72*lam*mu*(lam + 2*mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "1",
+     "0",
+     "-17",
+     "15"
+    ],
+    "j": "35152/9",
+    "conductor": "192",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-17",
+       "15"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-156",
+       "560"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-39",
+       "70"
+      ],
+      "conductor": "144",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-3)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, 0) and (0, -1) equal",
+    "entries (-1, 1) and (0, 0) equal",
+    "entries (-1, 1) and (1, -1) equal",
+    "entries (0, 0) and (1, -1) equal",
+    "entries (0, 1) and (1, 0) equal"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam + 2*mu)*(2*lam + 3*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-4",
+     "4"
+    ],
+    "j": "35152/9",
+    "conductor": "24",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D - S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "2",
+    "2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (-1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (-2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (-1, -1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam - 2*mu)*(lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-3*D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/2",
+    "3/2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (2)X1^2 + (-3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(lam + mu)*(3*lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "1",
+     "0",
+     "-2",
+     "0"
+    ],
+    "j": "21952/9",
+    "conductor": "96",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-21",
+       "20"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-84",
+       "160"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-2*D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/2",
+    "2",
+    "3"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam + mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-9",
+       "0"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     -1
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, -1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam - mu)*(2*lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "-1"
+   ],
+   "square_class_group": [
+    -2,
+    -1,
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-3)X1^2 + (2)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(2*lam + mu)*(3*lam + mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-9",
+       "-9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-3",
+    "-1"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (2)X1^2 + (1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (4)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 2*lam*mu*(lam - mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-84",
+       "-160"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-9",
+       "-9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-84",
+       "160"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "1/3"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-3)X1^2 + (3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(3*lam + mu)*(3*lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-36",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "576",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/3",
+    "-1/3",
+    "-1"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-3)X1^2 + (2)X2^2 + (3)X3^2 + (0)X4^2 = 0; (6)X1^2 + (-5)X2^2 + (0)X3^2 + (3)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -27*lam*mu*(lam - 2*mu)*(2*lam - 5*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-63",
+     "-162"
+    ],
+    "j": "148176/25",
+    "conductor": "720",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-7",
+       "6"
+      ],
+      "conductor": "80",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-63",
+       "162"
+      ],
+      "conductor": "360",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-63",
+       "-162"
+      ],
+      "conductor": "720",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-7",
+       "-6"
+      ],
+      "conductor": "40",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/3",
+    "-1/3",
+    "-1"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-4)X1^2 + (3)X2^2 + (3)X3^2 + (0)X4^2 = 0; (-2)X1^2 + (3)X2^2 + (0)X3^2 + (3)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -54*lam*mu*(lam + mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-36",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "576",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D - S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-2",
+    "-1/2",
+    "4"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (2)X1^2 + (-1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (3)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam + mu)*(2*lam + 3*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D - S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-2",
+    "-1/2",
+    "-2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(2*lam - mu)*(3*lam + mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-25",
+     "25"
+    ],
+    "j": "438976/225",
+    "conductor": "960",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-6",
+       "0"
+      ],
+      "conductor": "480",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-25",
+       "25"
+      ],
+      "conductor": "960",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/4",
+    "-1/2",
+    "-2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-4)X1^2 + (3)X2^2 + (4)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-1)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -16*lam*mu*(2*lam - mu)*(3*lam - mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-2",
+     "0"
+    ],
+    "j": "21952/9",
+    "conductor": "96",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "4*D**2 + 4*D*S + S**2 - 12*S*m + 12*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-2*u**2",
+    "-24*t**2 + 48*t*u - 26*u**2",
+    "12*t**2 - 12*t*u + u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "24",
+    "(-1, 1)": "1",
+    "(0, -1)": "-3",
+    "(0, 0)": "-2",
+    "(1, 1)": "-3"
+   },
+   "square_class_group": [
+    -3,
+    -2,
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(-2), sqrt(-3))",
+   "transversal_forms_on_conic": [
+    "-36*t**2 + 60*t*u - 29*u**2",
+    "-4*(6*t**2 - 12*t*u + 7*u**2)"
+   ],
+   "model_over_Q": "z1^2 = -36*t**2 + 60*t*u - 29*u**2, z2^2 = -4*(6*t**2 - 12*t*u + 7*u**2) over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 24*lam*mu*(2*lam + mu)*(3*lam + 4*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-588",
+     "2288"
+    ],
+    "j": "470596/225",
+    "conductor": "2880",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-65",
+       "-63"
+      ],
+      "conductor": "960",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-147",
+       "-286"
+      ],
+      "conductor": "720",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-588",
+       "2288"
+      ],
+      "conductor": "2880",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-16",
+       "16"
+      ],
+      "conductor": "240",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "4*D**2 - 4*D*S + 4*S**2 - 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-6*t**2 + 12*t*u - 8*u**2",
+    "6*t**2 - 12*t*u + 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-12",
+    "(-1, 1)": "-1",
+    "(0, -1)": "-1",
+    "(1, -1)": "-3",
+    "(1, 0)": "-4"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "transversal_forms_on_conic": [
+    "-2*(3*t**2 - 6*t*u + 4*u**2)",
+    "3*t**2 - 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = -2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = 3*t**2 - 8*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 12*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-30",
+     "52"
+    ],
+    "j": "16000/3",
+    "conductor": "1152",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-30",
+       "52"
+      ],
+      "conductor": "1152",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-3",
+       "3"
+      ],
+      "conductor": "384",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "25*D**2 - 14*D*S - 6*D*m + 25*S**2 - 6*S*m - 15*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-150*t**2 + 180*t*u - 150*u**2",
+    "75*t**2 - 210*t*u + 19*u**2",
+    "75*t**2 + 30*t*u - 125*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-1",
+    "(-1, 1)": "-6",
+    "(0, -1)": "-25",
+    "(1, -1)": "-6",
+    "(1, 1)": "-256"
+   },
+   "square_class_group": [
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(6))",
+   "transversal_forms_on_conic": [
+    "-30*(5*t**2 - 6*t*u + 5*u**2)",
+    "-75*t**2 - 30*t*u - 131*u**2"
+   ],
+   "model_over_Q": "z1^2 = -30*(5*t**2 - 6*t*u + 5*u**2), z2^2 = -75*t**2 - 30*t*u - 131*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 4800*lam*mu*(lam + 2*mu)*(3*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-93",
+     "308"
+    ],
+    "j": "1906624/225",
+    "conductor": "1440",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-93",
+       "308"
+      ],
+      "conductor": "1440",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-41",
+       "105"
+      ],
+      "conductor": "960",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-16*D**2 + 8*D*m - 9*S**2 + 8*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "16*t**2 + 9*u**2",
+    "24*t*u",
+    "-8*t**2 + 9*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "1",
+    "(-1, 1)": "2",
+    "(0, -1)": "24",
+    "(1, 0)": "1",
+    "(1, 1)": "2"
+   },
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "transversal_forms_on_conic": [
+    "16*t**2 + 9*u**2",
+    "24*t*(t + u)"
+   ],
+   "model_over_Q": "z1^2 = 16*t**2 + 9*u**2, z2^2 = 24*t*(t + u) over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 72*lam*mu*(lam + 2*mu)*(2*lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-28",
+     "48"
+    ],
+    "j": "148176/25",
+    "conductor": "320",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-28",
+       "48"
+      ],
+      "conductor": "320",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-7",
+       "6"
+      ],
+      "conductor": "80",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-252",
+       "1296"
+      ],
+      "conductor": "2880",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-63",
+       "162"
+      ],
+      "conductor": "360",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "D**2 + 4*D*S - 12*D*m + 4*S**2 + 12*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-2*u**2",
+    "3*t**2 + 6*t*u + u**2",
+    "-6*t**2 - 2*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-3",
+    "(0, -1)": "6",
+    "(0, 0)": "-2",
+    "(1, -1)": "1",
+    "(1, 1)": "-3"
+   },
+   "square_class_group": [
+    -3,
+    -2,
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(-2), sqrt(-3))",
+   "transversal_forms_on_conic": [
+    "-9*t**2 - 6*t*u - 5*u**2",
+    "3*t**2 + 6*t*u - u**2"
+   ],
+   "model_over_Q": "z1^2 = -9*t**2 - 6*t*u - 5*u**2, z2^2 = 3*t**2 + 6*t*u - u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 12*lam*mu*(3*lam**2 + lam*mu - mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-30",
+     "29"
+    ],
+    "j": "256000/117",
+    "conductor": "936",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-3",
+       "0"
+      ],
+      "conductor": "312",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-120",
+       "-232"
+      ],
+      "conductor": "7488",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-30",
+       "29"
+      ],
+      "conductor": "936",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-13",
+       "13"
+      ],
+      "conductor": "2496",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     3,
+     3
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-4*D**2 + 4*D*S - S**2 - 12*S*m - 12*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "2*u**2",
+    "-24*t**2 - 48*t*u - 26*u**2",
+    "-12*t**2 - 12*t*u - u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 1)": "3",
+    "(0, -1)": "3",
+    "(0, 0)": "2",
+    "(1, 0)": "-24",
+    "(1, 1)": "-1"
+   },
+   "square_class_group": [
+    -3,
+    -2,
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(-2), sqrt(-3))",
+   "transversal_forms_on_conic": [
+    "4*(6*t**2 + 12*t*u + 7*u**2)",
+    "-12*t**2 - 36*t*u - 23*u**2"
+   ],
+   "model_over_Q": "z1^2 = 4*(6*t**2 + 12*t*u + 7*u**2), z2^2 = -12*t**2 - 36*t*u - 23*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 24*lam*mu*(4*lam**2 - lam*mu - 2*mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-300",
+     "-592"
+    ],
+    "j": "62500/33",
+    "conductor": "6336",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-33",
+       "33"
+      ],
+      "conductor": "2112",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "-2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-75",
+       "74"
+      ],
+      "conductor": "1584",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-300",
+       "-592"
+      ],
+      "conductor": "6336",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-8",
+       "0"
+      ],
+      "conductor": "528",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     4,
+     4
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "config": "7f",
+   "board": "X.X/XXX/X.X",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-3",
+    "-1"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (2)X1^2 + (-1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "config": "7f",
+   "board": "X.X/XXX/X.X",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D - S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-3"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (1)X1^2 + (2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "64",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (1)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-3*D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/2",
+    "3/2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (2)X1^2 + (-3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(2*lam + mu)*(3*lam + mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-84",
+       "160"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-21",
+       "20"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     -1
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-1)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, -1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(lam + mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + 2*S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "2/3",
+    "1/3",
+    "1/2"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-3)X2^2 + (3)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-3)X2^2 + (0)X3^2 + (3)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -27*lam*mu*(lam + mu)*(lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-9",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "288",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-9",
+       "0"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + 3*S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "3/4",
+    "1/2",
+    "1/2"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-4)X2^2 + (4)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-2)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -16*lam*mu*(lam + mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-9",
+       "0"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1/2",
+    "-1/2",
+    "-2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (1)X2^2 + (4)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-3)X2^2 + (0)X3^2 + (4)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -32*lam*mu*(lam - 3*mu)*(lam - mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "9*D**2 + 16*S**2 + 8*S*m - 8*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "rational quartic",
+   "genus": 0,
+   "B": 3,
+   "r": 2,
+   "conic_param": [
+    "-8*t**2 - 18*u**2",
+    "8*t**2 - 9*u**2",
+    "-24*t*u"
+   ],
+   "tangency_constants": {
+    "(-1, -1)": "-1",
+    "(-1, 1)": "-1",
+    "(0, -1)": "-2",
+    "(0, 1)": "-2",
+    "(1, 0)": "-27"
+   },
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "transversal_forms_on_conic": [
+    "3*u*(8*t - 9*u)",
+    "-3*u*(8*t + 9*u)"
+   ],
+   "model_over_Q": "z1^2 = 3*u*(8*t - 9*u), z2^2 = -3*u*(8*t + 9*u) over the conic",
+   "degenerate": false,
+   "degeneracy": []
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-25*D**2 - 14*D*S + 6*D*m - 25*S**2 - 6*S*m + 15*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "18*t**2 - 36*t*u + 50*u**2",
+    "-15*t**2 + 54*t*u - 23*u**2",
+    "15*t**2 - 6*t*u - 25*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, -1)": "2",
+    "(-1, 1)": "48",
+    "(0, -1)": "3",
+    "(1, 0)": "3",
+    "(1, 1)": "2"
+   },
+   "square_class_group": [
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(6))",
+   "transversal_forms_on_conic": [
+    "33*t**2 - 42*t*u + 25*u**2",
+    "-4*(3*t**2 - 6*t*u - 13*u**2)"
+   ],
+   "model_over_Q": "z1^2 = 33*t**2 - 42*t*u + 25*u**2, z2^2 = -4*(3*t**2 - 6*t*u - 13*u**2) over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 384*lam*mu*(lam**2 + 5*lam*mu - 2*mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-372",
+     "2720"
+    ],
+    "j": "1906624/33",
+    "conductor": "6336",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-372",
+       "2720"
+      ],
+      "conductor": "6336",
+      "rank_bounds": [
+       2,
+       2
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-10",
+       "16"
+      ],
+      "conductor": "1056",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     3,
+     3
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     2,
+     2
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "6*t**2 - 12*t*u + 8*u**2",
+    "-6*t**2 + 12*t*u - 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, -1)": "1",
+    "(0, -1)": "3",
+    "(0, 1)": "1",
+    "(1, 0)": "4",
+    "(1, 1)": "3"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "transversal_forms_on_conic": [
+    "15*t**2 - 24*t*u + 8*u**2",
+    "-3*t**2 + 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = 15*t**2 - 24*t*u + 8*u**2, z2^2 = -3*t**2 + 8*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -24*lam*mu*(lam**2 - 4*lam*mu + mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-156",
+     "736"
+    ],
+    "j": "140608/3",
+    "conductor": "288",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-156",
+       "736"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-17",
+       "33"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-3)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, 0) and (0, -1) equal",
+    "entries (-1, 1) and (0, 0) equal",
+    "entries (-1, 1) and (1, -1) equal",
+    "entries (0, 0) and (1, -1) equal",
+    "entries (0, 1) and (1, 0) equal"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam + 2*mu)*(2*lam + 3*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-4",
+     "4"
+    ],
+    "j": "35152/9",
+    "conductor": "24",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D - 3*S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "2",
+    "3/2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-4)X1^2 + (1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(lam - mu)*(4*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-28",
+     "48"
+    ],
+    "j": "148176/25",
+    "conductor": "320",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-28",
+       "48"
+      ],
+      "conductor": "320",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-7",
+       "6"
+      ],
+      "conductor": "80",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-252",
+       "1296"
+      ],
+      "conductor": "2880",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-63",
+       "162"
+      ],
+      "conductor": "360",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D - 2*S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "2",
+    "2",
+    "3"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (-1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (-2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = lam*mu*(lam + 2*mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-4",
+     "4"
+    ],
+    "j": "35152/9",
+    "conductor": "24",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-17",
+       "15"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-39",
+       "70"
+      ],
+      "conductor": "144",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-156",
+       "560"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam - 2*mu)*(lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     1
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "1/2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 4,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-4)X1^2 + (3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-2)X1^2 + (2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, 1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(2*lam + mu)*(3*lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-4",
+     "4"
+    ],
+    "j": "35152/9",
+    "conductor": "24",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "1",
+       "0",
+       "-17",
+       "15"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "2*D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/2",
+    "2/3",
+    "1/3"
+   ],
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-5)X1^2 + (4)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-3)X1^2 + (3)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(4*lam + 3*mu)*(5*lam + 3*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-252",
+     "1296"
+    ],
+    "j": "148176/25",
+    "conductor": "2880",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-252",
+       "1296"
+      ],
+      "conductor": "2880",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-63",
+       "162"
+      ],
+      "conductor": "360",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-28",
+       "48"
+      ],
+      "conductor": "320",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-7",
+       "6"
+      ],
+      "conductor": "80",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1/3"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-3)X1^2 + (3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(3*lam + mu)*(3*lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-36",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "576",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "25*D**2 - 14*D*S - 6*D*m + 25*S**2 - 6*S*m - 15*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-150*t**2 + 180*t*u - 150*u**2",
+    "75*t**2 - 210*t*u + 19*u**2",
+    "75*t**2 + 30*t*u - 125*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-1",
+    "(-1, 1)": "-6",
+    "(0, -1)": "-25",
+    "(1, -1)": "-6",
+    "(1, 1)": "-256"
+   },
+   "square_class_group": [
+    1,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(6))",
+   "transversal_forms_on_conic": [
+    "-5*(15*t**2 - 42*t*u + 55*u**2)",
+    "-75*t**2 - 30*t*u - 131*u**2"
+   ],
+   "model_over_Q": "z1^2 = -5*(15*t**2 - 42*t*u + 55*u**2), z2^2 = -75*t**2 - 30*t*u - 131*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 4800*lam*mu*(2*lam**2 + 7*lam*mu + 2*mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-111",
+     "434"
+    ],
+    "j": "810448/33",
+    "conductor": "792",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-111",
+       "434"
+      ],
+      "conductor": "792",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-49",
+       "145"
+      ],
+      "conductor": "2112",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-16*D**2 + 8*D*m - 9*S**2 + 8*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "16*t**2 + 9*u**2",
+    "24*t*u",
+    "-8*t**2 + 9*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "1",
+    "(-1, 1)": "2",
+    "(0, -1)": "24",
+    "(1, 0)": "1",
+    "(1, 1)": "2"
+   },
+   "square_class_group": [
+    1,
+    2,
+    3,
+    6
+   ],
+   "field_of_definition": "Q(sqrt(2), sqrt(3))",
+   "transversal_forms_on_conic": [
+    "2*(4*t**2 + 9*u**2)",
+    "24*t*(t + u)"
+   ],
+   "model_over_Q": "z1^2 = 2*(4*t**2 + 9*u**2), z2^2 = 24*t*(t + u) over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 144*lam*mu*(lam**2 + 3*lam*mu - mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-4",
+     "3"
+    ],
+    "j": "442368/13",
+    "conductor": "208",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "3"
+      ],
+      "conductor": "208",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-16",
+       "24"
+      ],
+      "conductor": "832",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "81"
+      ],
+      "conductor": "468",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "6": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-144",
+       "648"
+      ],
+      "conductor": "7488",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     3,
+     3
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 16,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "6*t**2 - 12*t*u + 8*u**2",
+    "-6*t**2 + 12*t*u - 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "12",
+    "(0, -1)": "3",
+    "(0, 1)": "1",
+    "(1, 0)": "4",
+    "(1, 1)": "3"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "transversal_forms_on_conic": [
+    "15*t**2 - 24*t*u + 8*u**2",
+    "-3*t**2 + 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = 15*t**2 - 24*t*u + 8*u**2, z2^2 = -3*t**2 + 8*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -24*lam*mu*(lam**2 - 4*lam*mu + mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-156",
+     "736"
+    ],
+    "j": "140608/3",
+    "conductor": "288",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-156",
+       "736"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-17",
+       "33"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8a",
+   "board": "XXX/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (1)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (1)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(lam - mu)*(lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8a",
+   "board": "XXX/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     -1
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "1/2",
+    "2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (2)X3^2 + (0)X4^2 = 0; (1)X1^2 + (-1)X2^2 + (0)X3^2 + (2)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, -1) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -4*lam*mu*(lam + mu)*(2*lam + mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "2": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8a",
+   "board": "XXX/XXX/XX.",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1/2",
+    "1/4",
+    "-1/2",
+    "-2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 16,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-2)X1^2 + (1)X2^2 + (4)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-3)X2^2 + (0)X3^2 + (4)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -32*lam*mu*(lam - 3*mu)*(lam - mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-9",
+     "9"
+    ],
+    "j": "21952/9",
+    "conductor": "192",
+    "twists": {
+     "-2": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-2",
+       "0"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-9",
+       "9"
+      ],
+      "conductor": "192",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8b",
+   "board": "X.X/XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "-D + S = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-3)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, 0) and (0, -1) equal",
+    "entries (-1, 1) and (0, 0) equal",
+    "entries (-1, 1) and (1, -1) equal",
+    "entries (0, 0) and (1, -1) equal",
+    "entries (0, 1) and (1, 0) equal"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam + 2*mu)*(2*lam + 3*mu)",
+    "weierstrass": [
+     "0",
+     "-1",
+     "0",
+     "-4",
+     "4"
+    ],
+    "j": "35152/9",
+    "conductor": "24",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-4",
+       "4"
+      ],
+      "conductor": "24",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8b",
+   "board": "X.X/XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 8,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-1)X1^2 + (1)X2^2 + (1)X3^2 + (0)X4^2 = 0; (2)X1^2 + (-1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam - 2*mu)*(lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8b",
+   "board": "X.X/XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "D + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "1/3",
+    "-1/3"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 16,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (-3)X1^2 + (3)X2^2 + (2)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (2)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -2*lam*mu*(3*lam + mu)*(3*lam + 2*mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-36",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "576",
+    "twists": {
+     "-3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-36",
+       "0"
+      ],
+      "conductor": "576",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-4",
+       "0"
+      ],
+      "conductor": "64",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8b",
+   "board": "X.X/XXX/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "4*D**2 - 4*D*S + 4*S**2 - 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 32,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "-6*t**2 + 12*t*u - 8*u**2",
+    "6*t**2 - 12*t*u + 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-12",
+    "(-1, 1)": "-1",
+    "(0, -1)": "-1",
+    "(0, 1)": "-3",
+    "(1, -1)": "-3",
+    "(1, 0)": "-4"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "transversal_forms_on_conic": [
+    "-2*(3*t**2 - 6*t*u + 4*u**2)",
+    "3*t**2 - 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = -2*(3*t**2 - 6*t*u + 4*u**2), z2^2 = 3*t**2 - 8*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = 12*lam*mu*(lam**2 + 2*lam*mu - 2*mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-30",
+     "52"
+    ],
+    "j": "16000/3",
+    "conductor": "1152",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-30",
+       "52"
+      ],
+      "conductor": "1152",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-3",
+       "3"
+      ],
+      "conductor": "384",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     2,
+     2
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8c",
+   "board": "XXX/X.X/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 16,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam - mu)*(2*lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8c",
+   "board": "XXX/X.X/XXX",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "construction": "K: preimage of a line of the del Pezzo surface X_{A5} over the conic tangent to five cell lines; span contains e_c for the two transversal cells c",
+   "plane_image": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 4,
+   "tangent_cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "transversal_cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     1,
+     -1
+    ]
+   ],
+   "conic_has_Q_point": true,
+   "components_in_orbit": 32,
+   "kind": "genus-one quartic",
+   "genus": 1,
+   "B": 4,
+   "r": 2,
+   "conic_param": [
+    "6*t**2 - 12*t*u + 8*u**2",
+    "-6*t**2 + 12*t*u - 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, -1)": "1",
+    "(-1, 0)": "12",
+    "(0, -1)": "3",
+    "(0, 1)": "1",
+    "(1, 0)": "4",
+    "(1, 1)": "3"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "transversal_forms_on_conic": [
+    "15*t**2 - 24*t*u + 8*u**2",
+    "-3*t**2 + 8*u**2"
+   ],
+   "model_over_Q": "z1^2 = 15*t**2 - 24*t*u + 8*u**2, z2^2 = -3*t**2 + 8*u**2 over the conic",
+   "degenerate": false,
+   "degeneracy": [],
+   "jacobian": {
+    "quartic": "y^2 = -24*lam*mu*(lam**2 - 4*lam*mu + mu**2)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-156",
+     "736"
+    ],
+    "j": "140608/3",
+    "conductor": "288",
+    "twists": {
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-156",
+       "736"
+      ],
+      "conductor": "288",
+      "rank_bounds": [
+       1,
+       1
+      ]
+     },
+     "3": {
+      "weierstrass": [
+       "0",
+       "-1",
+       "0",
+       "-17",
+       "33"
+      ],
+      "conductor": "96",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     1,
+     1
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     1,
+     1
+    ]
+   }
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "9a",
+   "board": "XXX/XXX/XXX",
+   "kind": "genus-one quartic",
+   "span_dim": 3,
+   "degree_P6": 4,
+   "genus": 1,
+   "construction": "L: lift of a plane line with N = 4 (r = 3)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 8,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 16,
+   "model_over_Q": "X_j^2 = l_rep(j) on the line, i.e. (1)X1^2 + (-2)X2^2 + (1)X3^2 + (0)X4^2 = 0; (-1)X1^2 + (1)X2^2 + (0)X3^2 + (1)X4^2 = 0",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "jacobian": {
+    "quartic": "y^2 = -lam*mu*(lam - mu)*(2*lam - mu)",
+    "weierstrass": [
+     "0",
+     "0",
+     "0",
+     "-1",
+     "0"
+    ],
+    "j": "1728",
+    "conductor": "32",
+    "twists": {
+     "-1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     },
+     "1": {
+      "weierstrass": [
+       "0",
+       "0",
+       "0",
+       "-1",
+       "0"
+      ],
+      "conductor": "32",
+      "rank_bounds": [
+       0,
+       0
+      ]
+     }
+    },
+    "rank_over_K_bounds": [
+     0,
+     0
+    ],
+    "rank_over_Q_of_this_model_bounds": [
+     0,
+     0
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,2856 @@
+{
+ "six_tangent_conics": [
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "equation": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2 = 0"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "equation": "4*D**2 - 4*D*S + 4*S**2 - 3*m**2 = 0"
+  }
+ ],
+ "lines_through_two_crossings": 69,
+ "records": [
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7a",
+   "board": ".XX/XXX/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, -1)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7a",
+   "board": ".XX/XXX/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "S = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-1) X_(-1, -1)^2 + (-1) X_(-1, 1)^2 + (2) X_(0, 0)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (0, -1) equal",
+    "entries (-1, -1) and (1, -1) equal",
+    "entries (0, -1) and (1, -1) equal",
+    "entries (-1, 0) and (0, 0) equal",
+    "entries (-1, 0) and (1, 0) equal",
+    "entries (0, 0) and (1, 0) equal",
+    "entries (-1, 1) and (0, 1) equal",
+    "entries (-1, 1) and (1, 1) equal",
+    "entries (0, 1) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, 1, -1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7a",
+   "board": ".XX/XXX/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 8,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-1) X_(-1, -1)^2 + (1) X_(-1, 1)^2 + (2) X_(0, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "rational_points": "no component is defined over Q; rational points of X_A on these curves lie over the crossing points of the line"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, 1)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7b",
+   "board": "X.X/XXX/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "S = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-1) X_(-1, 1)^2 + (-1) X_(0, -1)^2 + (2) X_(0, 0)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (0, -1) equal",
+    "entries (-1, -1) and (1, -1) equal",
+    "entries (0, -1) and (1, -1) equal",
+    "entries (-1, 0) and (0, 0) equal",
+    "entries (-1, 0) and (1, 0) equal",
+    "entries (0, 0) and (1, 0) equal",
+    "entries (-1, 1) and (0, 1) equal",
+    "entries (-1, 1) and (1, 1) equal",
+    "entries (0, 1) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, 1, -1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, -1)^2 + (-2) X_(0, 0)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D + S + m = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     1,
+     1
+    ]
+   ],
+   "proportionality_constants": [
+    "1/2",
+    "1/2",
+    "1/2"
+   ],
+   "square_class_group": [
+    1,
+    2
+   ],
+   "field_of_definition": "Q(sqrt(2))",
+   "components_in_orbit": 8,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-1) X_(-1, -1)^2 + (1) X_(-1, 1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (1, 1) vanishes"
+   ],
+   "rational_points": "no component is defined over Q; rational points of X_A on these curves lie over the crossing points of the line"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7c",
+   "board": "XXX/XXX/.X.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D + S + 3*m = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/4",
+    "-1/2",
+    "-1/2",
+    "-2"
+   ],
+   "square_class_group": [
+    -2,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-2))",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, -1)^2 + (-2) X_(-1, 1)^2 + (4) X_(0, 1)^2 = 0 (X = root of the class representative)",
+   "degenerate": false,
+   "degeneracy": [],
+   "rational_points": "no component is defined over Q; rational points of X_A on these curves lie over the crossing points of the line"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, 0)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "S = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-2) X_(-1, 0)^2 + (1) X_(0, -1)^2 + (1) X_(0, 1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (0, -1) equal",
+    "entries (-1, -1) and (1, -1) equal",
+    "entries (0, -1) and (1, -1) equal",
+    "entries (-1, 0) and (0, 0) equal",
+    "entries (-1, 0) and (1, 0) equal",
+    "entries (0, 0) and (1, 0) equal",
+    "entries (-1, 1) and (0, 1) equal",
+    "entries (-1, 1) and (1, 1) equal",
+    "entries (0, 1) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [-1, 1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7d",
+   "board": "X.X/.XX/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "S + 2*m = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1/3",
+    "-1/3",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -3,
+    -1,
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(-1), sqrt(-3))",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-2) X_(-1, 0)^2 + (3) X_(0, -1)^2 + (3) X_(0, 1)^2 = 0 (X = root of the class representative)",
+   "degenerate": false,
+   "degeneracy": [],
+   "rational_points": "no component is defined over Q; rational points of X_A on these curves lie over the crossing points of the line"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, 0)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7e",
+   "board": "X../XXX/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "S = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-2) X_(-1, 0)^2 + (1) X_(-1, 1)^2 + (1) X_(0, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (0, -1) equal",
+    "entries (-1, -1) and (1, -1) equal",
+    "entries (0, -1) and (1, -1) equal",
+    "entries (-1, 0) and (0, 0) equal",
+    "entries (-1, 0) and (1, 0) equal",
+    "entries (0, 0) and (1, 0) equal",
+    "entries (-1, 1) and (0, 1) equal",
+    "entries (-1, 1) and (1, 1) equal",
+    "entries (0, 1) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [-1, 1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "config": "7f",
+   "board": "X.X/XXX/X.X",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "I: preimage of a line of the K3 surface X_{A minus (0, 0)} over a conic tangent to six cell lines; e_(0, 0) lies in the span",
+   "plane_image": "4*D**2 - 4*D*S + 4*S**2 - 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 2,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "conic_param": [
+    "-6*t**2 + 12*t*u - 8*u**2",
+    "6*t**2 - 12*t*u + 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-12",
+    "(-1, 1)": "-1",
+    "(0, -1)": "-1",
+    "(0, 1)": "-3",
+    "(1, -1)": "-3",
+    "(1, 0)": "-4"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "components_in_orbit": 32,
+   "equations": "x_c = eps_c sqrt(k_c) w_c(t,u) for c in A minus d (l_c|conic = k_c w_c^2), x_d^2 = l_d(param(t,u))",
+   "l_d_on_conic": "-2*(3*t**2 - 6*t*u + 4*u**2)",
+   "degenerate": false,
+   "degeneracy": [],
+   "rational_points": "no component is defined over Q (square class 3); rational points of X_A on them lie over the two points where l_d meets the conic"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "config": "7f",
+   "board": "X.X/XXX/X.X",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, 0)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "config": "7f",
+   "board": "X.X/XXX/X.X",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "-D + S = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      0,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, 0)^2 + (-2) X_(-1, 1)^2 + (1) X_(0, 1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, 0) and (0, -1) equal",
+    "entries (-1, 1) and (0, 0) equal",
+    "entries (-1, 1) and (1, -1) equal",
+    "entries (0, 0) and (1, -1) equal",
+    "entries (0, 1) and (1, 0) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "config": "7f",
+   "board": "X.X/XXX/X.X",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "m = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [
+    [
+     0,
+     0
+    ]
+   ],
+   "proportionality_constants": [
+    "-1",
+    "-1",
+    "-1"
+   ],
+   "square_class_group": [
+    -1,
+    1
+   ],
+   "field_of_definition": "Q(sqrt(-1))",
+   "components_in_orbit": 8,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-1) X_(-1, 0)^2 + (1) X_(-1, 1)^2 + (1) X_(0, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entry (0, 0) vanishes"
+   ],
+   "rational_points": "no component is defined over Q; rational points of X_A on these curves lie over the crossing points of the line"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, -1)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7g",
+   "board": "XXX/X.X/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "S = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-1) X_(-1, -1)^2 + (-1) X_(-1, 1)^2 + (2) X_(1, 0)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (0, -1) equal",
+    "entries (-1, -1) and (1, -1) equal",
+    "entries (0, -1) and (1, -1) equal",
+    "entries (-1, 0) and (0, 0) equal",
+    "entries (-1, 0) and (1, 0) equal",
+    "entries (0, 0) and (1, 0) equal",
+    "entries (-1, 1) and (0, 1) equal",
+    "entries (-1, 1) and (1, 1) equal",
+    "entries (0, 1) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, 1, -1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "I: preimage of a line of the K3 surface X_{A minus (1, 1)} over a conic tangent to six cell lines; e_(1, 1) lies in the span",
+   "plane_image": "4*D**2 - 4*D*S + 4*S**2 - 3*m**2 = 0",
+   "plane_degree": 2,
+   "map_degree": 2,
+   "tangent_cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ]
+   ],
+   "transversal_cells": [
+    [
+     1,
+     1
+    ]
+   ],
+   "conic_param": [
+    "-6*t**2 + 12*t*u - 8*u**2",
+    "6*t**2 - 12*t*u + 4*u**2",
+    "3*t**2 - 4*u**2"
+   ],
+   "tangency_constants": {
+    "(-1, 0)": "-12",
+    "(-1, 1)": "-1",
+    "(0, -1)": "-1",
+    "(0, 1)": "-3",
+    "(1, -1)": "-3",
+    "(1, 0)": "-4"
+   },
+   "square_class_group": [
+    1,
+    3
+   ],
+   "field_of_definition": "Q(sqrt(3))",
+   "components_in_orbit": 32,
+   "equations": "x_c = eps_c sqrt(k_c) w_c(t,u) for c in A minus d (l_c|conic = k_c w_c^2), x_d^2 = l_d(param(t,u))",
+   "l_d_on_conic": "3*t**2 - 8*u**2",
+   "degenerate": false,
+   "degeneracy": [],
+   "rational_points": "no component is defined over Q (square class 3); rational points of X_A on them lie over the two points where l_d meets the conic"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "7h",
+   "board": "X.X/X.X/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 16,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, 0)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8a",
+   "board": "XXX/XXX/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 32,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, -1)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8a",
+   "board": "XXX/XXX/XX.",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "S = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      0,
+      -1
+     ],
+     [
+      1,
+      -1
+     ]
+    ],
+    [
+     [
+      -1,
+      1
+     ],
+     [
+      0,
+      1
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      0
+     ],
+     [
+      1,
+      0
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 32,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (-1) X_(-1, -1)^2 + (-1) X_(-1, 1)^2 + (2) X_(0, 0)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (0, -1) equal",
+    "entries (-1, -1) and (1, -1) equal",
+    "entries (0, -1) and (1, -1) equal",
+    "entries (-1, 0) and (0, 0) equal",
+    "entries (-1, 0) and (1, 0) equal",
+    "entries (0, 0) and (1, 0) equal",
+    "entries (-1, 1) and (0, 1) equal",
+    "entries (-1, 1) and (1, 1) equal",
+    "entries (0, 1) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, 1, -1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8b",
+   "board": "X.X/XXX/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 32,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, 0)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "8c",
+   "board": "XXX/X.X/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 32,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, -1)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  },
+  {
+   "cells": [
+    [
+     -1,
+     -1
+    ],
+    [
+     -1,
+     0
+    ],
+    [
+     -1,
+     1
+    ],
+    [
+     0,
+     -1
+    ],
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     1
+    ],
+    [
+     1,
+     -1
+    ],
+    [
+     1,
+     0
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   "config": "9a",
+   "board": "XXX/XXX/XXX",
+   "kind": "conic",
+   "span_dim": 2,
+   "degree_P6": 2,
+   "genus": 0,
+   "construction": "II: lift of a plane line with N = 3 (r = 2)",
+   "plane_image": "D = 0",
+   "plane_degree": 1,
+   "map_degree": 4,
+   "zero_classes": [
+    [
+     [
+      -1,
+      -1
+     ],
+     [
+      -1,
+      0
+     ],
+     [
+      -1,
+      1
+     ]
+    ],
+    [
+     [
+      0,
+      -1
+     ],
+     [
+      0,
+      0
+     ],
+     [
+      0,
+      1
+     ]
+    ],
+    [
+     [
+      1,
+      -1
+     ],
+     [
+      1,
+      0
+     ],
+     [
+      1,
+      1
+     ]
+    ]
+   ],
+   "vanishing_cells": [],
+   "proportionality_constants": [
+    "1",
+    "1",
+    "1",
+    "1",
+    "1",
+    "1"
+   ],
+   "square_class_group": [
+    1
+   ],
+   "field_of_definition": "Q",
+   "components_in_orbit": 64,
+   "equations": "x_c = sqrt(kappa_c) x_rep(c) within each zero class; conic (1) X_(-1, -1)^2 + (-2) X_(0, -1)^2 + (1) X_(1, -1)^2 = 0 (X = root of the class representative)",
+   "degenerate": true,
+   "degeneracy": [
+    "entries (-1, -1) and (-1, 0) equal",
+    "entries (-1, -1) and (-1, 1) equal",
+    "entries (-1, 0) and (-1, 1) equal",
+    "entries (0, -1) and (0, 0) equal",
+    "entries (0, -1) and (0, 1) equal",
+    "entries (0, 0) and (0, 1) equal",
+    "entries (1, -1) and (1, 0) equal",
+    "entries (1, -1) and (1, 1) equal",
+    "entries (1, 0) and (1, 1) equal"
+   ],
+   "rational_points": "P^1 over Q (point [1, -1, 1]~)"
+  }
+ ],
+ "summary_orbits_per_config": {
+  "7a": {
+   "type_I": 0,
+   "type_II": 3,
+   "non_degenerate": 0,
+   "over_Q": 2,
+   "non_degenerate_over_Q": 0
+  },
+  "7b": {
+   "type_I": 0,
+   "type_II": 2,
+   "non_degenerate": 0,
+   "over_Q": 2,
+   "non_degenerate_over_Q": 0
+  },
+  "7c": {
+   "type_I": 0,
+   "type_II": 3,
+   "non_degenerate": 1,
+   "over_Q": 1,
+   "non_degenerate_over_Q": 0
+  },
+  "7d": {
+   "type_I": 0,
+   "type_II": 3,
+   "non_degenerate": 1,
+   "over_Q": 2,
+   "non_degenerate_over_Q": 0
+  },
+  "7e": {
+   "type_I": 0,
+   "type_II": 2,
+   "non_degenerate": 0,
+   "over_Q": 2,
+   "non_degenerate_over_Q": 0
+  },
+  "7f": {
+   "type_I": 1,
+   "type_II": 3,
+   "non_degenerate": 1,
+   "over_Q": 2,
+   "non_degenerate_over_Q": 0
+  },
+  "7g": {
+   "type_I": 0,
+   "type_II": 2,
+   "non_degenerate": 0,
+   "over_Q": 2,
+   "non_degenerate_over_Q": 0
+  },
+  "7h": {
+   "type_I": 1,
+   "type_II": 1,
+   "non_degenerate": 1,
+   "over_Q": 1,
+   "non_degenerate_over_Q": 0
+  },
+  "8a": {
+   "type_I": 0,
+   "type_II": 2,
+   "non_degenerate": 0,
+   "over_Q": 2,
+   "non_degenerate_over_Q": 0
+  },
+  "8b": {
+   "type_I": 0,
+   "type_II": 1,
+   "non_degenerate": 0,
+   "over_Q": 1,
+   "non_degenerate_over_Q": 0
+  },
+  "8c": {
+   "type_I": 0,
+   "type_II": 1,
+   "non_degenerate": 0,
+   "over_Q": 1,
+   "non_degenerate_over_Q": 0
+  },
+  "9a": {
+   "type_I": 0,
+   "type_II": 1,
+   "non_degenerate": 0,
+   "over_Q": 1,
+   "non_degenerate_over_Q": 0
+  }
+ }
+}

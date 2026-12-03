@@ -1,0 +1,5568 @@
+[
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 40,
+  "solutions": 8,
+  "predicted": 8,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 40,
+  "solutions": 8,
+  "predicted": 8,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 40,
+  "solutions": 8,
+  "predicted": 8,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7a",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 40,
+  "solutions": 8,
+  "predicted": 8,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7b",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 88,
+  "solutions": 56,
+  "predicted": 56,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7c",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7d",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7e",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 88,
+  "solutions": 56,
+  "predicted": 56,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 88,
+  "solutions": 56,
+  "predicted": 56,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7f",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 56,
+  "solutions": 24,
+  "predicted": 24,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7g",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 64,
+  "solutions": 64,
+  "predicted": 64,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    -1,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": -1,
+  "vdim": -1,
+  "solutions": -1,
+  "predicted": 0,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    -1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 48,
+  "solutions": 48,
+  "predicted": 48,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "dim": 0,
+  "vdim": 16,
+  "solutions": 16,
+  "predicted": 16,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    -1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ },
+ {
+  "config": "7h",
+  "B": [
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "dim": 0,
+  "vdim": 32,
+  "solutions": 32,
+  "predicted": 32,
+  "agree": true
+ }
+]

@@ -1,0 +1,90 @@
+[
+ {
+  "config": "7a",
+  "chart": "A",
+  "h_prime_root": "-a**3 + a - 1",
+  "s_order": [
+   "-a**3 + a - 1",
+   "a**3 - a - 1"
+  ],
+  "dim": -1,
+  "note": "all 8 systems over Q(zeta_8), no Galois reduction"
+ },
+ {
+  "config": "7a",
+  "chart": "A",
+  "h_prime_root": "-a**3 + a - 1",
+  "s_order": [
+   "a**3 - a - 1",
+   "-a**3 + a - 1"
+  ],
+  "dim": -1,
+  "note": "all 8 systems over Q(zeta_8), no Galois reduction"
+ },
+ {
+  "config": "7a",
+  "chart": "A",
+  "h_prime_root": "a**3 - a - 1",
+  "s_order": [
+   "-a**3 + a - 1",
+   "a**3 - a - 1"
+  ],
+  "dim": -1,
+  "note": "all 8 systems over Q(zeta_8), no Galois reduction"
+ },
+ {
+  "config": "7a",
+  "chart": "A",
+  "h_prime_root": "a**3 - a - 1",
+  "s_order": [
+   "a**3 - a - 1",
+   "-a**3 + a - 1"
+  ],
+  "dim": -1,
+  "note": "all 8 systems over Q(zeta_8), no Galois reduction"
+ },
+ {
+  "config": "7a",
+  "chart": "B",
+  "h_prime_root": "-a**3 + a - 1",
+  "s_order": [
+   "-a**3 + a - 1",
+   "a**3 - a - 1"
+  ],
+  "dim": -1,
+  "note": "all 8 systems over Q(zeta_8), no Galois reduction"
+ },
+ {
+  "config": "7a",
+  "chart": "B",
+  "h_prime_root": "-a**3 + a - 1",
+  "s_order": [
+   "a**3 - a - 1",
+   "-a**3 + a - 1"
+  ],
+  "dim": -1,
+  "note": "all 8 systems over Q(zeta_8), no Galois reduction"
+ },
+ {
+  "config": "7a",
+  "chart": "B",
+  "h_prime_root": "a**3 - a - 1",
+  "s_order": [
+   "-a**3 + a - 1",
+   "a**3 - a - 1"
+  ],
+  "dim": -1,
+  "note": "all 8 systems over Q(zeta_8), no Galois reduction"
+ },
+ {
+  "config": "7a",
+  "chart": "B",
+  "h_prime_root": "a**3 - a - 1",
+  "s_order": [
+   "a**3 - a - 1",
+   "-a**3 + a - 1"
+  ],
+  "dim": -1,
+  "note": "all 8 systems over Q(zeta_8), no Galois reduction"
+ }
+]

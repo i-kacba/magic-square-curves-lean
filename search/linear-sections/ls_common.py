@@ -1,0 +1,181 @@
+"""Shared definitions for the linear-sections track.
+
+Cells c = (i, j) in {-1,0,1}^2 carry the forms l_c = m + i*S + j*D on P^2 = {(m:S:D)}, in the board
+layout of the repository README:
+
+    m+S     m-S-D   m+D          (1,0)   (-1,-1)  (0,1)
+    m-S+D   m       m+S-D   =    (-1,1)  (0,0)    (1,-1)
+    m-D     m+S+D   m-S          (0,-1)  (1,1)    (-1,0)
+
+For a cell set A, X_A in P^(|A|-1) has coordinates x_c (c in A) and equations
+sum_c lam_c x_c^2 = 0 for every linear relation sum_c lam_c l_c = 0 (the space V_A).
+Configuration names (7a..7h, 8a..8c, 9a) are those of surfaces/invariants/configurations.json.
+
+Everything here is exact (Python integers and Fractions, sympy rationals).
+"""
+import itertools
+import json
+import os
+from fractions import Fraction
+
+import sympy as sp
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+REPO = os.path.abspath(os.path.join(HERE, '..', '..'))
+
+CELLS = [(i, j) for i in (-1, 0, 1) for j in (-1, 0, 1)]
+BOARD = [[(1, 0), (-1, -1), (0, 1)],
+         [(-1, 1), (0, 0), (1, -1)],
+         [(0, -1), (1, 1), (-1, 0)]]
+
+m, S, D = sp.symbols('m S D')
+
+
+def form(c):
+    """Coefficient vector of l_c in the basis (m, S, D)."""
+    return (1, c[0], c[1])
+
+
+def lform(c, MSD=(m, S, D)):
+    return MSD[0] + c[0] * MSD[1] + c[1] * MSD[2]
+
+
+# the 8 board symmetries act on (i, j) by signed permutation matrices, and on (S, D) the same way
+SYMS = []
+for perm in ((0, 1), (1, 0)):
+    for sg in itertools.product((1, -1), repeat=2):
+        SYMS.append((perm, sg))
+
+
+def act(g, c):
+    perm, sg = g
+    return (sg[0] * c[perm[0]], sg[1] * c[perm[1]])
+
+
+def act_set(g, A):
+    return tuple(sorted(act(g, c) for c in A))
+
+
+def act_point(g, p):
+    """Action on (m, S, D) compatible with act on cells: l_{g c}(g p) = l_c(p)."""
+    perm, sg = g
+    # l_c(p) = m + c0*S + c1*D. We need (gc)_0 S' + (gc)_1 D' = c0 S + c1 D for all c.
+    # (gc)_k = sg[k] c[perm[k]], so S'_k = sg[k] * (S, D)[perm[k]] works since signs are +-1
+    # and perm is an involution.
+    SD = (p[1], p[2])
+    return (p[0], sg[0] * SD[perm[0]], sg[1] * SD[perm[1]])
+
+
+def board_picture(A):
+    return '/'.join(''.join('X' if c in A else '.' for c in row) for row in BOARD)
+
+
+def key(A):
+    """Record key: the explicit sorted cell list."""
+    return [list(c) for c in sorted(A)]
+
+
+def load_configs():
+    with open(os.path.join(REPO, 'surfaces', 'invariants', 'configurations.json')) as f:
+        d = json.load(f)
+    out = {}
+    for c in d['configurations']:
+        out[c['name']] = tuple(sorted(tuple(x) for x in c['cells']))
+    return out
+
+
+def config_name(A, configs=None):
+    configs = configs or load_configs()
+    for name, rep in configs.items():
+        if len(rep) != len(A):
+            continue
+        for g in SYMS:
+            if act_set(g, rep) == tuple(sorted(A)):
+                return name
+    return None
+
+
+def grid_lines():
+    """The 8 collinear triples of the grid (equivalently, triple points of the arrangement)."""
+    out = []
+    for T in itertools.combinations(CELLS, 3):
+        M = sp.Matrix([form(c) for c in T])
+        if M.det() == 0:
+            out.append(tuple(sorted(T)))
+    return out
+
+
+GRID_LINES = grid_lines()
+assert len(GRID_LINES) == 8
+
+
+def collinear(T):
+    return sp.Matrix([form(c) for c in T]).det() == 0
+
+
+def relations(A):
+    """Basis (list of dicts cell -> Fraction) of the linear relations among l_c, c in A."""
+    A = list(A)
+    M = sp.Matrix([[form(c)[k] for c in A] for k in range(3)])
+    ns = M.nullspace()
+    out = []
+    for v in ns:
+        den = sp.ilcm(*[sp.fraction(x)[1] for x in v])
+        v = [x * den for x in v]
+        out.append({c: sp.Integer(v[i]) for i, c in enumerate(A) if v[i] != 0})
+    return out
+
+
+def express(c, B):
+    """Coefficients a with l_c = sum_k a_k l_{B[k]} (B non-collinear triple)."""
+    M = sp.Matrix([form(b) for b in B]).T
+    return list(M.solve(sp.Matrix(form(c))))
+
+
+def intersection_point(c1, c2):
+    """Common zero of l_c1, l_c2 as a primitive integer vector (m, S, D)."""
+    v = sp.Matrix(form(c1)).cross(sp.Matrix(form(c2)))
+    g = sp.igcd(*[int(x) for x in v])
+    v = [int(x) // g for x in v]
+    for x in v:
+        if x != 0:
+            if x < 0:
+                v = [-y for y in v]
+            break
+    return tuple(v)
+
+
+def crossing_points():
+    """Dict point -> set of cells through it (only points with >= 2 cells)."""
+    pts = {}
+    for c1, c2 in itertools.combinations(CELLS, 2):
+        P = intersection_point(c1, c2)
+        pts.setdefault(P, set()).update([c1, c2])
+    return pts
+
+
+def sqfree_class(q):
+    """Square class of a non-zero rational, as a squarefree integer."""
+    q = sp.Rational(q)
+    n, d = q.p * q.q, 1
+    sign = -1 if n < 0 else 1
+    n = abs(n)
+    f = sp.factorint(n)
+    out = 1
+    for p, e in f.items():
+        if e % 2:
+            out *= p
+    return sign * out
+
+
+def F2_span_classes(vals):
+    """Group generated by square classes (squarefree ints) -> sorted list of its elements."""
+    grp = {1}
+    for v in vals:
+        v = sqfree_class(v)
+        new = set()
+        for g in grp:
+            prod = g * v
+            new.add(sqfree_class(prod))
+        grp |= new
+    return sorted(grp)

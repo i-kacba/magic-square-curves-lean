@@ -1,0 +1,91 @@
+/-
+Statements proposed by the linear-sections track (search/linear-sections/REPORT.md).
+NOT BUILT here (the track does not run lake); proofs are intended to be `decide`, `ring` or
+`linear_combination` and must be checked by the Lean track before anything is called verified.
+Cells are pairs (i, j) with i, j in {-1, 0, 1}; the cell form is l = m + i S + j D.
+-/
+import Mathlib
+
+namespace LinearSections
+
+/-- The nine cells as integer pairs. -/
+def cells : Finset (ℤ × ℤ) :=
+  (({-1, 0, 1} : Finset ℤ) ×ˢ ({-1, 0, 1} : Finset ℤ))
+
+/-- Three cells are collinear in the grid (equivalently, their cell lines are concurrent). -/
+def collinear3 (a b c : ℤ × ℤ) : Prop :=
+  (b.1 - a.1) * (c.2 - a.2) - (b.2 - a.2) * (c.1 - a.1) = 0
+
+instance (a b c : ℤ × ℤ) : Decidable (collinear3 a b c) := by
+  unfold collinear3; infer_instance
+
+/-- No three of the cells of `T` are collinear. -/
+def noThreeCollinear (T : Finset (ℤ × ℤ)) : Prop :=
+  ∀ a ∈ T, ∀ b ∈ T, ∀ c ∈ T, a ≠ b → a ≠ c → b ≠ c → ¬ collinear3 a b c
+
+/-- `T_+` and `T_-`: the complements of the two diagonal grid lines i = j and i = -j. -/
+def Tplus : Finset (ℤ × ℤ) := cells.filter (fun c => c.1 ≠ c.2)
+def Tminus : Finset (ℤ × ℤ) := cells.filter (fun c => c.1 ≠ -c.2)
+
+/-- Lemma 1, combinatorial core: the six-cell subsets of the grid with no three collinear are exactly
+`T_+` and `T_-`, and no seven-cell subset has no three collinear. Finite; intended proof `decide`
+(after unfolding to an enumeration of `cells.powersetCard 6` and `cells.powersetCard 7`). -/
+theorem six_no_three_collinear (T : Finset (ℤ × ℤ)) (hT : T ⊆ cells) (h6 : T.card = 6) :
+    noThreeCollinear T ↔ (T = Tplus ∨ T = Tminus) := by
+  sorry
+
+theorem seven_has_three_collinear (T : Finset (ℤ × ℤ)) (hT : T ⊆ cells) (h7 : T.card = 7) :
+    ¬ noThreeCollinear T := by
+  sorry
+
+/-- The dual points of `T_-` lie on the conic u1^2 - u1 u2 + u2^2 = u0^2 (with u0 = 1), those of
+`T_+` on u1^2 + u1 u2 + u2^2 = u0^2. -/
+theorem dual_conic_Tminus : ∀ c ∈ Tminus, c.1 ^ 2 - c.1 * c.2 + c.2 ^ 2 = 1 := by decide
+theorem dual_conic_Tplus : ∀ c ∈ Tplus, c.1 ^ 2 + c.1 * c.2 + c.2 ^ 2 = 1 := by decide
+
+/-- Michaud-Rodgers' conic on the hourglass (letters a b c / d / e f g, cells
+(1,0) (-1,-1) (0,1) / (0,0) / (0,-1) (1,1) (-1,0)): with x_c = x_a + x_b, x_e = α(x_a - x_b),
+x_f = α(2x_a + x_b), x_g = α(x_a + 2x_b), 3α^2 = 1 and 3 x_d^2 = 2(x_a^2 + x_a x_b + x_b^2), the seven
+squares are the values of m + iS + jD at m = x_d^2, S = x_a^2 - m, D = (x_a + x_b)^2 - m. -/
+theorem mr_conic {K : Type*} [Field K] [CharZero K] (a b d α : K) (hα : 3 * α ^ 2 = 1)
+    (hd : 3 * d ^ 2 = 2 * (a ^ 2 + a * b + b ^ 2)) :
+    let m := d ^ 2
+    let S := a ^ 2 - m
+    let D := (a + b) ^ 2 - m
+    -- cell (-1,-1): m - S - D
+    b ^ 2 = m - S - D ∧
+    -- cell (0,-1): m - D
+    (α * (a - b)) ^ 2 = m - D ∧
+    -- cell (1,1): m + S + D
+    (α * (2 * a + b)) ^ 2 = m + S + D ∧
+    -- cell (-1,0): m - S
+    (α * (a + 2 * b)) ^ 2 = m - S := by
+  intro m S D
+  refine ⟨?_, ?_, ?_, ?_⟩ <;> simp only [m, S, D]
+  · linear_combination (-1 : K) * hd
+  · linear_combination ((a - b) ^ 2 / 3) * hα + (-2 / 3 : K) * hd
+  · linear_combination ((2 * a + b) ^ 2 / 3) * hα + (1 / 3 : K) * hd
+  · linear_combination ((a + 2 * b) ^ 2 / 3) * hα + (-2 / 3 : K) * hd
+
+/-- Carlson's conic 4(S^2 + SD + D^2) = 3m^2 is tangent to the six cell lines of `T_+`: on the
+parametrisation (m, S, D) = (2(t^2 + tu + u^2), -2t^2 - 2tu + u^2, t^2 - 2tu - 2u^2) each cell form of
+`T_+` is a constant (1 or 3) times a square. Identities, intended proof `ring`. -/
+theorem carlson_tangent (t u : ℚ) :
+    let m := 2 * (t ^ 2 + t * u + u ^ 2)
+    let S := -2 * t ^ 2 - 2 * t * u + u ^ 2
+    let D := t ^ 2 - 2 * t * u - 2 * u ^ 2
+    4 * (S ^ 2 + S * D + D ^ 2) = 3 * m ^ 2 ∧
+    m + S = 3 * u ^ 2 ∧ m - S = (2 * t + u) ^ 2 ∧
+    m + D = 3 * t ^ 2 ∧ m - D = (t + 2 * u) ^ 2 ∧
+    m + S + D = (t - u) ^ 2 ∧ m - S - D = 3 * (t + u) ^ 2 := by
+  intro m S D
+  refine ⟨?_, ?_, ?_, ?_, ?_, ?_, ?_⟩ <;> simp only [m, S, D] <;> ring
+
+/-- Michaud-Rodgers' degree-4 curves lie over the line 2m + S = 0, where cells (1,0), (0,0), (-1,0)
+restrict to -m, m, 3m and cells (0,-1), (1,1) to m - D, D - m: the ratios -1, 3, -1 obstruct. -/
+theorem mr_quartic_line (m D : ℚ) :
+    let S := -2 * m
+    (m + S = -m) ∧ (m - S = 3 * m) ∧ (m + S + D = -(m - D)) := by
+  intro S; simp only [S]; refine ⟨?_, ?_, ?_⟩ <;> ring
+
+end LinearSections
