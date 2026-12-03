@@ -1,94 +1,94 @@
 A1 (released {m+S, m+S+D}): 59 seven-line K3/Enriques quotients up to Stab(A)
   r=4 K3 (non-minimal), sing {'A1': 4, 'Q4': 8}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S-D, m-S}; {m, m+S-D}; {m-D, m+S}; {m-S-D, m-S+D, m-D, m}
+     basis: {m-S-D, m-D}; {m-S+D, m}; {m-S, m+D}; {m-S-D, m-S, m-S+D, m+S-D}
   r=4 K3 (non-minimal), sing {'A1': 4, 'Q4': 8}, Q4 points [(0, 1, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m-S}; {m-D, m+D}; {m-S+D, m+S-D}; {m-S-D, m-S+D, m-D, m}
   r=4 K3 (non-minimal), sing {'Q4': 8, 'A1': 4}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-D, m+D}; {m, m+S-D}; {m-S-D, m-S+D, m-D, m}
   r=4 K3 (non-minimal), sing {'A1': 4, 'Q4': 8}, Q4 points [(1, 0, 1), (0, 1, 0)], line through them (1, 0, -1) = cell m-D
-     basis: {m-S-D, m-S}; {m-D, m}; {m-S+D, m+S+D}; {m-S-D, m-S+D, m-D, m+D}
+     basis: {m-S, m-S+D}; {m, m+D}; {m-S-D, m+S-D}; {m-S-D, m-S, m-D, m}
   r=4 K3 (non-minimal), sing {'Q4': 8, 'A1': 4}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-D, m}; {m+D, m+S+D}; {m-S-D, m-S+D, m-D, m+D}
+     basis: {m-S, m-S+D}; {m, m+D}; {m-D, m+S-D}; {m-S-D, m-S, m-D, m}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 10}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-D, m+D}; {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 0)], line through them (1, 0, -1) = cell m-D
-     basis: {m-S-D, m-S+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m+S-D, m+S}
+     basis: {m-S-D, m+S-D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+D}
   r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 4}, Q4 points [(0, 1, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
-     basis: {m-S, m+S}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S+D, m-D, m+S-D}
+     basis: {m-D, m+D}; {m-S, m-S+D, m-D, m}; {m-S-D, m-S, m-S+D, m+S-D}
   r=3 K3 (non-minimal), sing {'A3': 2, 'Q4': 4, 'A1': 5}, Q4 points [(1, 0, 1), (0, 1, 0)], line through them (1, 0, -1) = cell m-D
-     basis: {m-S, m}; {m-S-D, m-S, m+S-D, m+S}; {m-S-D, m-D, m+S-D, m+S+D}
+     basis: {m, m+D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-S+D, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 5}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-D, m+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+S+D}
+     basis: {m-D, m+D}; {m-S, m-S+D, m-D, m}; {m-S-D, m-S+D, m-D, m+S-D}
   r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S-D, m}; {m-S, m-S+D, m-D, m+D}; {m-S-D, m-S, m-S+D, m+S+D}
+     basis: {m-S+D, m}; {m-S-D, m-S, m-D, m+D}; {m-S-D, m-S, m-S+D, m+S-D}
   r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 2}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+D}; {m-S-D, m-S, m-D, m+S+D}
+     basis: {m-S, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+D}; {m-S-D, m-S+D, m-D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 5, 'A3': 2, 'Q4': 4}, Q4 points [(0, 1, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m, m+D}; {m-S-D, m-D, m, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 5, 'A3': 2}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S+D, m+D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(0, 1, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
-     basis: {m-S-D, m+S+D}; {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+D}
+     basis: {m-S+D, m+S-D}; {m-S, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 5, 'A3': 2}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S, m}; {m-S, m-D, m+S-D, m+S}; {m-S-D, m-S, m+S-D, m+S+D}
+     basis: {m, m+D}; {m-S-D, m-S, m-D, m}; {m-S, m-S+D, m-D, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 5}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m}; {m-S, m-S+D, m+D, m+S}; {m-S-D, m-S, m-S+D, m+S+D}
+     basis: {m, m+S-D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 5, 'A3': 2}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m, m+D}; {m-S-D, m-S+D, m-D, m+S+D}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m+D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 5, 'A3': 2, 'Q4': 4}, Q4 points [(0, 1, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
-     basis: {m-S+D, m+S-D}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S, m-D, m+S}
+     basis: {m-S+D, m+S-D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S+D, m+S-D, m+S}
+     basis: {m-S-D, m-D}; {m-S, m-S+D, m, m+D}; {m-S-D, m-S, m, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 10}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S, m}; {m-S-D, m-S, m+S-D, m+S}; {m-S, m-D, m+S-D, m+S+D}
+     basis: {m, m+D}; {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+S-D}
   r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 2}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
      basis: {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+D}; {m-S, m-S+D, m-D, m+S-D}
   r=3 Enriques (non-minimal), sing {'A1': 2, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 0)], line through them (1, 0, -1) = cell m-D
      basis: {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+D}; {m-S-D, m-S, m-S+D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 5, 'Q4': 4, 'A3': 2}, Q4 points [(1, 0, 1), (0, 1, 0)], line through them (1, 0, -1) = cell m-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m+D}; {m-S+D, m-D, m, m+S+D}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m-D, m+D}; {m-S, m-D, m, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 5, 'Q4': 4, 'A3': 2}, Q4 points [(1, 0, 1), (0, 1, 0)], line through them (1, 0, -1) = cell m-D
-     basis: {m-S-D, m-S+D}; {m-S-D, m-S, m, m+S-D}; {m-S-D, m-S, m-D, m+S}
+     basis: {m-S-D, m+S-D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 0)], line through them (1, 0, -1) = cell m-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m, m+D}; {m-S+D, m-D, m, m+S+D}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m-D, m}; {m-S, m-D, m+D, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 4}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m, m+D}; {m-S-D, m-S+D, m-D, m+S-D}
   r=3 K3 (non-minimal), sing {'A3': 2, 'A1': 5, 'Q4': 4}, Q4 points [(0, 1, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-D, m+D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-S+D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S-D, m}; {m-S, m-S+D, m-D, m+D}; {m-S-D, m-S+D, m-D, m+S+D}
+     basis: {m-S+D, m}; {m-S-D, m-S, m-D, m+D}; {m-S, m-S+D, m-D, m+S-D}
   r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S, m-D}; {m-S-D, m-S+D, m, m+D}; {m-S-D, m-S, m-S+D, m+S+D}
+     basis: {m-S, m+D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-S+D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S, m-D}; {m-S-D, m-S+D, m, m+D}; {m-S, m-S+D, m, m+S+D}
+     basis: {m-S, m+D}; {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+S-D}
   r=3 Enriques (non-minimal), sing {'A1': 2, 'Q4': 4}, Q4 points [(0, 1, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
-     basis: {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S+D, m-D, m+S-D}; {m-S-D, m-S, m-D, m+S}
+     basis: {m-S, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+D}; {m-S-D, m-S, m-S+D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(0, 1, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m}; {m-S+D, m-D, m+D, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 4}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m+D}; {m-S-D, m-S+D, m, m+S+D}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m-D, m+D}; {m-S-D, m-S, m, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 5, 'A3': 2}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+D, m+S}; {m-S-D, m-S+D, m, m+S+D}
+     basis: {m-D, m+S-D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+D}
   r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 0)], line through them (1, 0, -1) = cell m-D
-     basis: {m-S, m}; {m-S, m-S+D, m+S-D, m+S}; {m-S+D, m+D, m+S-D, m+S+D}
+     basis: {m, m+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m-S+D, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 10}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m}; {m-S, m-S+D, m+D, m+S}; {m-S-D, m-S, m+D, m+S+D}
+     basis: {m, m+S-D}; {m-S, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 10}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m, m+D}; {m-S-D, m-S+D, m+S, m+S+D}
+     basis: {m-D, m+S-D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+D}
   r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m+S-D}; {m-S-D, m-S+D, m, m+S}
+     basis: {m-S-D, m-D}; {m-S, m-S+D, m, m+D}; {m-S-D, m-S, m-S+D, m+S-D}
 
 A2 (released {m+S-D, m+S+D}): 18 seven-line K3/Enriques quotients up to Stab(A)
   r=4 K3 (non-minimal), sing {'Q4': 8, 'A1': 2}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
      basis: {m-S-D, m-S+D}; {m-D, m+D}; {m, m+S}; {m-S-D, m-S, m-D, m}
   r=4 K3 (non-minimal), sing {'A1': 2, 'Q4': 8}, Q4 points [(0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m-S+D}; {m-D, m+D}; {m-S, m+S}; {m-S-D, m-S, m-D, m}
-  r=3 K3 (non-minimal), sing {'A3': 2, 'A1': 4, 'Q4': 4}, Q4 points [(0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
+  r=3 K3 (non-minimal), sing {'A3': 2, 'Q4': 4, 'A1': 4}, Q4 points [(0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-D, m+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m-S+D, m+S}
   r=3 K3 (non-minimal), sing {'A1': 9, 'Q4': 4}, Q4 points [(0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m-S+D}; {m-S-D, m-S, m-D, m}; {m-S, m-D, m+D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
-     basis: {m-S, m}; {m-S, m-D, m+S-D, m+S}; {m-D, m+D, m+S-D, m+S+D}
+     basis: {m, m+S}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+D}
   r=3 K3 (non-minimal), sing {'A1': 9, 'Q4': 4}, Q4 points [(0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-S, m+S}; {m-S, m-S+D, m-D, m}; {m-S-D, m-S+D, m-D, m+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
@@ -98,79 +98,79 @@ A2 (released {m+S-D, m+S+D}): 18 seven-line K3/Enriques quotients up to Stab(A)
   r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 1}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
      basis: {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+D}; {m-S, m-S+D, m-D, m+S}
   r=3 K3 (non-minimal), sing {'A1': 9, 'Q4': 4}, Q4 points [(0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
-     basis: {m-D, m+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m+S-D, m+S}
+     basis: {m-S, m+S}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
      basis: {m-D, m+D}; {m-S-D, m-S, m-D, m}; {m-S, m-S+D, m-D, m+S}
   r=3 Enriques (non-minimal), sing {'A1': 1, 'Q4': 4}, Q4 points [(0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+D}; {m-S-D, m-S, m-S+D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
-     basis: {m-S, m}; {m-S, m+D, m+S-D, m+S}; {m-D, m+D, m+S-D, m+S+D}
+     basis: {m, m+S}; {m-S, m-S+D, m-D, m}; {m-S-D, m-S+D, m-D, m+D}
   r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 1}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
      basis: {m-S, m-S+D, m-D, m}; {m-S-D, m-S+D, m-D, m+D}; {m-S-D, m-S, m-D, m+S}
 
 A3 (released {m, m+S+D}): 9 seven-line K3/Enriques quotients up to Stab(A)
   r=4 K3 (non-minimal), sing {'Q4': 8}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-D, m+S}; {m+D, m+S+D}; {m-S-D, m-S+D, m-D, m+D}
+     basis: {m-S, m-S+D}; {m-D, m+S-D}; {m+D, m+S}; {m-S-D, m-S, m-D, m+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 8}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S, m-D}; {m-S+D, m+D, m+S-D, m+S}; {m-S, m+D, m+S-D, m+S+D}
+     basis: {m+D, m+S}; {m-S-D, m-S+D, m-D, m+D}; {m-S, m-S+D, m-D, m+S-D}
   r=3 Enriques (non-minimal), sing {'Q4': 4}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
      basis: {m-S-D, m-S, m-D, m+D}; {m-S, m-S+D, m-D, m+S-D}; {m-S-D, m-S+D, m-D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 8}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m+D}; {m-S-D, m-S+D, m+S, m+S+D}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m-D, m+D}; {m-S-D, m-S, m+S-D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 8}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+D, m+S}; {m-S-D, m-S+D, m-D, m+S+D}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m+D, m+S-D}; {m-S-D, m-S, m-D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 8}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S, m-D}; {m-S+D, m+D, m+S-D, m+S}; {m-S, m-S+D, m+S-D, m+S+D}
+     basis: {m+D, m+S}; {m-S-D, m-S, m-D, m+D}; {m-S, m-S+D, m-D, m+S-D}
 
 A4 (released {m+D, m+S-D}): 36 seven-line K3/Enriques quotients up to Stab(A)
   r=4 K3 (non-minimal), sing {'Q4': 8, 'A1': 2}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m, m+S-D}; {m+D, m+S}; {m-S-D, m-S+D, m, m+D}
+     basis: {m-S, m-S+D}; {m-D, m+S}; {m, m+S+D}; {m-S-D, m-S, m-D, m}
   r=4 K3 (non-minimal), sing {'Q4': 8, 'A1': 2}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
      basis: {m-S-D, m-S+D}; {m, m+S}; {m-D, m+S+D}; {m-S-D, m-S, m-D, m}
   r=4 K3 (non-minimal), sing {'A1': 2, 'Q4': 8}, Q4 points [(0, 1, -1), (0, 0, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S+D, m-D}; {m-S, m+S}; {m-S-D, m+S+D}; {m-S-D, m-S, m-S+D, m}
   r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 1}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S+D, m+D, m+S-D}; {m-S-D, m-D, m+D, m+S}
+     basis: {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+S}; {m-S-D, m-S, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 9, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 0, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S+D, m-D}; {m-S-D, m-S+D, m, m+S}; {m-S, m-S+D, m, m+S+D}
   r=3 Enriques (non-minimal), sing {'A1': 1, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 0, 1)], line through them (1, 0, 0) = cell m
-     basis: {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S+D, m+D, m+S-D}; {m-S-D, m-S, m+D, m+S}
+     basis: {m-S-D, m-S, m-S+D, m}; {m-S, m-S+D, m-D, m+S}; {m-S-D, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 9, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 0, 1)], line through them (1, 0, 0) = cell m
-     basis: {m-S-D, m+S+D}; {m-S-D, m-S, m-D, m}; {m-S, m-D, m+D, m+S-D}
+     basis: {m-S-D, m+S+D}; {m-S-D, m-S, m-D, m}; {m-S, m-S+D, m-D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S, m-D}; {m-S, m-S+D, m+D, m+S-D}; {m-S, m-S+D, m, m+S+D}
+     basis: {m-D, m+S}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
-     basis: {m-S-D, m-S+D}; {m-S-D, m-S, m, m+S-D}; {m-S-D, m-S, m+D, m+S}
+     basis: {m-S-D, m-S+D}; {m-S-D, m-S, m-D, m+S}; {m-S-D, m-S, m, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
      basis: {m-S-D, m-S+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m+S, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m}; {m-S+D, m-D, m+D, m+S}; {m-S-D, m-S+D, m-D, m+S+D}
+     basis: {m, m+S+D}; {m-S-D, m-S, m-D, m}; {m-S, m-S+D, m-D, m+S}
   r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 1}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
      basis: {m-S, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+S}; {m-S-D, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 9, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 0, 1)], line through them (1, 0, 0) = cell m
-     basis: {m-D, m+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m+S-D, m+S+D}
+     basis: {m-S, m+S}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A3': 2, 'Q4': 4, 'A1': 4}, Q4 points [(0, 1, -1), (0, 0, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S+D, m-D}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S, m+S, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m, m+D}; {m-S-D, m-S+D, m+S-D, m+S}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m+S, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
-     basis: {m-S, m}; {m-S, m-S+D, m+S-D, m+S}; {m-S+D, m-D, m+S-D, m+S+D}
+     basis: {m, m+S}; {m-S, m-S+D, m-D, m}; {m-S-D, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A3': 2, 'Q4': 4, 'A1': 4}, Q4 points [(0, 1, -1), (0, 0, 1)], line through them (1, 0, 0) = cell m
-     basis: {m-S+D, m+S-D}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S, m+D, m+S}
+     basis: {m-S-D, m+S+D}; {m-S-D, m-S, m-S+D, m}; {m-S, m-S+D, m-D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m}; {m-S+D, m-D, m+D, m+S}; {m-S-D, m-D, m+D, m+S+D}
+     basis: {m, m+S+D}; {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+S}
   r=3 K3 (non-minimal), sing {'A3': 2, 'Q4': 4, 'A1': 4}, Q4 points [(0, 1, -1), (0, 0, 1)], line through them (1, 0, 0) = cell m
-     basis: {m-S, m+S}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S+D, m+D, m+S-D}
+     basis: {m-S, m+S}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
-     basis: {m-S, m}; {m-S-D, m-S, m+S-D, m+S}; {m-S-D, m+D, m+S-D, m+S+D}
+     basis: {m, m+S}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
-     basis: {m-S+D, m-D}; {m-S+D, m, m+S-D, m+S}; {m-S, m, m+S-D, m+S+D}
+     basis: {m-D, m+S+D}; {m-S-D, m-S, m-D, m}; {m-S, m-S+D, m-D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+D, m+S-D}; {m-S-D, m-S+D, m, m+S}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m, m+S}; {m-S-D, m-S, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
-     basis: {m-S+D, m-D}; {m-S, m-S+D, m+S-D, m+S}; {m-S, m, m+S-D, m+S+D}
+     basis: {m-D, m+S+D}; {m-S, m-S+D, m-D, m}; {m-S-D, m-S, m-D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S, m-D}; {m-S, m-S+D, m, m+D}; {m-S, m-S+D, m+S-D, m+S+D}
+     basis: {m-D, m+S}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S+D, m-D, m+S+D}
 
 A5 (released {m-S+D, m+S-D}): 9 seven-line K3/Enriques quotients up to Stab(A)
   r=4 K3 (non-minimal), sing {'Q4': 12}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
@@ -182,108 +182,108 @@ A5 (released {m-S+D, m+S-D}): 9 seven-line K3/Enriques quotients up to Stab(A)
   r=3 K3 (non-minimal), sing {'Q4': 6, 'A1': 8}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m+S+D}; {m-S-D, m-S, m-D, m}; {m-S, m-D, m+D, m+S}
   r=3 K3 (non-minimal), sing {'Q4': 6, 'A1': 8}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
-     basis: {m-S, m+S}; {m-S, m-S+D, m-D, m}; {m-S+D, m-D, m+D, m+S-D}
+     basis: {m-D, m+D}; {m-S-D, m-D, m, m+S}; {m-S, m-D, m, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 6, 'A1': 8}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 0)], line through them (1, 0, 0) = cell m
-     basis: {m-S+D, m+S-D}; {m-S, m-S+D, m-D, m}; {m-S, m-D, m+D, m+S}
+     basis: {m-S-D, m+S+D}; {m-S-D, m-S, m, m+D}; {m-S-D, m-D, m, m+S}
 
 A6 (released {m+D, m+S}): 29 seven-line K3/Enriques quotients up to Stab(A)
   r=4 K3 (non-minimal), sing {'A1': 4, 'Q4': 8}, Q4 points [(0, 1, -1), (0, 1, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S, m-D}; {m-S+D, m+S-D}; {m-S-D, m+S+D}; {m-S-D, m-S, m-S+D, m}
   r=4 K3 (non-minimal), sing {'Q4': 12, 'A1': 2}, Q4 points [(1, 1, 0), (1, 0, 1), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m, m+S-D}; {m+D, m+S+D}; {m-S-D, m-S+D, m, m+D}
-  r=4 K3 (non-minimal), sing {'A1': 4, 'Q4': 8}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
+     basis: {m-S, m-S+D}; {m-D, m+S-D}; {m, m+S+D}; {m-S-D, m-S, m-D, m}
+  r=4 K3 (non-minimal), sing {'Q4': 8, 'A1': 4}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m, m+S-D}; {m-D, m+S+D}; {m-S-D, m-S+D, m-D, m}
   r=3 K3 (non-minimal), sing {'Q4': 6, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (1, 0, 1), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+D, m+S-D}; {m-S-D, m-S+D, m, m+S+D}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m, m+S-D}; {m-S-D, m-S, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A3': 2, 'Q4': 4, 'A1': 5}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S+D, m-D}; {m-S-D, m, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
+     basis: {m-S, m+S+D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-S+D, m+S-D}
+  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 10}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S+D, m+S-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 5}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m}; {m-S, m-S+D, m+D, m+S-D}; {m-S-D, m-S, m-S+D, m+S+D}
+  r=3 K3 (non-minimal), sing {'A3': 2, 'Q4': 4, 'A1': 5}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
+     basis: {m-S+D, m}; {m-S-D, m-S, m-S+D, m+S-D}; {m-S-D, m-S, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 5, 'Q4': 4, 'A3': 2}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
-     basis: {m-S+D, m-D}; {m-S-D, m, m+S-D, m+S}; {m-S+D, m, m+S-D, m+S+D}
+     basis: {m-S, m+S+D}; {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+S-D}
   r=3 K3 (non-minimal), sing {'Q4': 6, 'A1': 9}, Q4 points [(1, 1, 0), (1, 0, 1), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m, m+D}; {m-S-D, m-S+D, m+S-D, m+S+D}
+     basis: {m-S, m-S+D}; {m-S-D, m-S, m-D, m}; {m-S-D, m-S, m+S-D, m+S+D}
   r=3 Enriques (non-minimal), sing {'A1': 2, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 1, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m-S, m-S+D, m}; {m-S, m-S+D, m-D, m+S-D}; {m-S-D, m-S, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 1, 1)], line through them (1, 0, 0) = cell m
-     basis: {m-S+D, m+S-D}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S, m+D, m+S+D}
-  r=3 K3 (non-minimal), sing {'A1': 5, 'A3': 2, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 1, 1)], line through them (1, 0, 0) = cell m
+     basis: {m-S-D, m+S+D}; {m-S-D, m-S, m-S+D, m}; {m-S, m-S+D, m-D, m+S-D}
+  r=3 K3 (non-minimal), sing {'A3': 2, 'A1': 5, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 1, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S+D, m+S-D}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 6, 'A1': 4, 'A3': 2}, Q4 points [(1, 1, 0), (1, 0, 1), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m}; {m-S+D, m+D, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
+     basis: {m, m+S+D}; {m-S-D, m-S, m-D, m}; {m-S, m-S+D, m-D, m+S-D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 1, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S-D, m+S+D}; {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+S-D}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 5, 'A3': 2}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m}; {m-S, m-S+D, m+D, m+S-D}; {m-S-D, m-S, m+D, m+S+D}
-  r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 2}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
+  r=3 K3 (non-minimal), sing {'A1': 5, 'Q4': 4, 'A3': 2}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
+     basis: {m-S+D, m}; {m-S, m-S+D, m-D, m+S-D}; {m-S-D, m-S, m-D, m+S+D}
+  r=3 Enriques (non-minimal), sing {'A1': 2, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
      basis: {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S, m-S+D, m+S-D}; {m-S-D, m-S, m-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 4}, Q4 points [(1, 0, 1), (0, 1, 1)], line through them (1, 1, -1) = cell m+S-D
+  r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 4}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m+S-D}; {m-S-D, m-S+D, m, m+S+D}
   r=3 Enriques (non-minimal), sing {'Q4': 6, 'A1': 1}, Q4 points [(1, 1, 0), (1, 0, 1), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
      basis: {m-S-D, m-S, m-D, m}; {m-S, m-S+D, m-D, m+S-D}; {m-S-D, m-S+D, m-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'A1': 5, 'A3': 2, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 1, 1)], line through them (1, 0, 0) = cell m
+  r=3 K3 (non-minimal), sing {'A3': 2, 'A1': 5, 'Q4': 4}, Q4 points [(0, 1, -1), (0, 1, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S, m-D}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S+D, m+S-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 6, 'A1': 9}, Q4 points [(1, 1, 0), (1, 0, 1), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m}; {m-S+D, m+D, m+S-D, m+S}; {m-S-D, m+D, m+S-D, m+S+D}
+     basis: {m, m+S+D}; {m-S-D, m-S+D, m-D, m}; {m-S, m-S+D, m-D, m+S-D}
 
 A7 (released {m, m+S}): 13 seven-line K3/Enriques quotients up to Stab(A)
   r=4 K3 (non-minimal), sing {'Q4': 8, 'A1': 2}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m-S}; {m-S+D, m+D}; {m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+D, m+S-D}; {m-S-D, m-S+D, m+S, m+S+D}
+     basis: {m-S-D, m-S}; {m-D, m+S-D}; {m+D, m+S+D}; {m-S-D, m-S+D, m-D, m+D}
+  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 4, 'A3': 2}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
+     basis: {m-D, m+S-D}; {m-S-D, m-S+D, m-D, m+D}; {m-S-D, m-S, m-D, m+S+D}
   r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 1}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m-S, m-S+D, m-D}; {m-S-D, m-S, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m-S}; {m-S+D, m+D, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
+     basis: {m-S-D, m-S+D, m-D, m+D}; {m-S-D, m-S, m-D, m+S-D}; {m-S, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m-S}; {m-S+D, m+D, m+S-D, m+S}; {m-S-D, m+D, m+S-D, m+S+D}
+     basis: {m+D, m+S+D}; {m-S-D, m-S, m-D, m+D}; {m-S, m-S+D, m-D, m+S-D}
+  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
+     basis: {m-D, m+S-D}; {m-S-D, m-S+D, m-D, m+D}; {m-S, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+D, m+S-D}; {m-S-D, m-S+D, m-D, m+S+D}
-  r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 1}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m-S, m-S+D, m-D}; {m-S-D, m-S+D, m+S-D, m+S}; {m-S-D, m-S, m+S-D, m+S+D}
+  r=3 Enriques (non-minimal), sing {'Q4': 4, 'A1': 1}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
+     basis: {m-S-D, m-S, m-D, m+D}; {m-S, m-S+D, m-D, m+S-D}; {m-S-D, m-S+D, m-D, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 9}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m-D, m+D}; {m-S-D, m-S+D, m+S-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 4}, Q4 points [(1, 1, 0), (1, 0, -1)], line through them (1, -1, 1) = cell m-S+D
-     basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
+  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 4, 'A3': 2}, Q4 points [(1, 1, 0), (1, 0, 1)], line through them (1, -1, -1) = cell m-S-D
+     basis: {m-D, m+S-D}; {m-S-D, m-S, m-D, m+D}; {m-S-D, m-S+D, m-D, m+S+D}
 
 A8 (released {m-D, m+D}): 28 seven-line K3/Enriques quotients up to Stab(A)
-  r=4 K3 (non-minimal), sing {'Q4': 8, 'A1': 6}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
+  r=4 K3 (non-minimal), sing {'A1': 6, 'Q4': 8}, Q4 points [(0, 1, 1), (1, -1, 0)], line through them (1, 1, -1) = cell m+S-D
      basis: {m-S-D, m-S}; {m-S+D, m}; {m+S, m+S+D}; {m-S-D, m-S+D, m+S-D, m+S}
   r=4 K3 (non-minimal), sing {'A1': 6, 'Q4': 8}, Q4 points [(0, 0, 1), (1, -1, 0)], line through them (1, 1, 0) = cell m+S
      basis: {m-S-D, m-S+D}; {m-S, m}; {m+S-D, m+S+D}; {m-S-D, m-S, m+S-D, m+S}
   r=4 K3 (non-minimal), sing {'A1': 4, 'Q4': 12}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S+D, m+S-D}; {m-S, m+S}; {m-S-D, m+S+D}; {m-S-D, m-S, m-S+D, m}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 11}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
+  r=3 K3 (non-minimal), sing {'A1': 11, 'Q4': 4}, Q4 points [(0, 0, 1), (1, -1, 0)], line through them (1, 1, 0) = cell m+S
      basis: {m-S, m}; {m-S-D, m-S, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 6, 'A3': 2, 'Q4': 4}, Q4 points [(0, 1, 1), (1, -1, 0)], line through them (1, 1, -1) = cell m+S-D
      basis: {m-S-D, m-S}; {m-S-D, m, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 6}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 1)], line through them (1, 0, 0) = cell m
-     basis: {m-D, m+D}; {m-S-D, m-S+D, m-D, m}; {m-S-D, m-S+D, m+S-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'A3': 4, 'A1': 1, 'Q4': 4}, Q4 points [(0, 0, 1), (1, -1, 0)], line through them (1, 1, 0) = cell m+S
+     basis: {m-S, m+S}; {m-S-D, m-S, m, m+S-D}; {m-S, m-S+D, m, m+S+D}
+  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 1, 'A3': 4}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
      basis: {m-S-D, m-S+D}; {m-S-D, m-S, m, m+S-D}; {m-S-D, m-S, m+S, m+S+D}
-  r=3 K3 (non-minimal), sing {'A3': 4, 'A1': 1, 'Q4': 4}, Q4 points [(0, 1, 1), (1, -1, 0)], line through them (1, 1, -1) = cell m+S-D
+  r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 4, 'A1': 1}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+S-D, m+S}; {m-S-D, m-S+D, m, m+S+D}
   r=3 Enriques (non-minimal), sing {'A1': 3, 'Q4': 4}, Q4 points [(0, 0, 1), (1, -1, 0)], line through them (1, 1, 0) = cell m+S
      basis: {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 1, 'Q4': 4, 'A3': 4}, Q4 points [(0, 1, -1), (1, -1, 0)], line through them (1, 1, 1) = cell m+S+D
-     basis: {m-S-D, m}; {m-S+D, m-D, m+D, m+S-D}; {m-S-D, m-D, m+D, m+S+D}
+     basis: {m-S-D, m}; {m-S, m-S+D, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 6}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S+D, m+S-D}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S, m+S, m+S+D}
   r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 1, 'A3': 4}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
   r=3 Enriques (non-minimal), sing {'A1': 3, 'Q4': 4}, Q4 points [(0, 1, 1), (1, -1, 0)], line through them (1, 1, -1) = cell m+S-D
      basis: {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S+D, m+S-D, m+S}; {m-S, m-S+D, m+S-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A1': 11}, Q4 points [(1, 1, 0), (0, 1, -1)], line through them (1, -1, -1) = cell m-S-D
-     basis: {m-S-D, m}; {m-S+D, m-D, m+D, m+S-D}; {m-S-D, m-S+D, m-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 6}, Q4 points [(1, 1, 0), (0, 0, 1)], line through them (1, -1, 0) = cell m-S
+  r=3 K3 (non-minimal), sing {'A1': 11, 'Q4': 4}, Q4 points [(0, 1, -1), (1, -1, 0)], line through them (1, 1, 1) = cell m+S+D
+     basis: {m-S-D, m}; {m-S, m-S+D, m+S-D, m+S}; {m-S-D, m-S, m+S-D, m+S+D}
+  r=3 K3 (non-minimal), sing {'A1': 6, 'A3': 2, 'Q4': 4}, Q4 points [(0, 0, 1), (1, -1, 0)], line through them (1, 1, 0) = cell m+S
      basis: {m-S-D, m-S+D}; {m-S-D, m-S, m+S-D, m+S}; {m-S, m, m+S-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 10, 'Q4': 6}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 1)], line through them (1, 0, 0) = cell m
-     basis: {m-S-D, m+S+D}; {m-S-D, m-S+D, m-D, m}; {m-S+D, m-D, m+D, m+S-D}
+     basis: {m-S+D, m+S-D}; {m-S-D, m-S+D, m, m+S}; {m-S, m-S+D, m, m+S+D}
   r=3 K3 (non-minimal), sing {'A1': 1, 'A3': 4, 'Q4': 4}, Q4 points [(0, 0, 1), (1, -1, 0)], line through them (1, 1, 0) = cell m+S
      basis: {m-S, m}; {m-S, m-S+D, m+S-D, m+S}; {m-S-D, m-S+D, m+S-D, m+S+D}
-  r=3 K3 (non-minimal), sing {'Q4': 4, 'A3': 2, 'A1': 6}, Q4 points [(1, 1, 0), (0, 1, 1)], line through them (1, -1, 1) = cell m-S+D
+  r=3 K3 (non-minimal), sing {'A1': 6, 'A3': 2, 'Q4': 4}, Q4 points [(0, 1, 1), (1, -1, 0)], line through them (1, 1, -1) = cell m+S-D
      basis: {m-S-D, m-S}; {m-S-D, m-S+D, m+S-D, m+S}; {m-S-D, m, m+S-D, m+S+D}
   r=3 K3 (non-minimal), sing {'A3': 4, 'Q4': 6}, Q4 points [(0, 1, -1), (0, 0, 1), (0, 1, 1)], line through them (1, 0, 0) = cell m
      basis: {m-S, m+S}; {m-S-D, m-S, m-S+D, m}; {m-S-D, m-S+D, m+S-D, m+S+D}

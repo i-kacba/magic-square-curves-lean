@@ -1,0 +1,24 @@
+E: (0, -4*p^4 + 7*p^2 - 2, 0, 4*p^8 - 14*p^6 + 16*p^4 - 6*p^2, 0)
+discriminant: (256) * (p - 1)^4 * p^4 * (p + 1)^4 * (p^2 - 2)^2 * (p^2 - 3/2)^2 / 1
+2-torsion x: [0, 2*p^4 - 4*p^2 + 2, 2*p^4 - 3*p^2]
+   halving (0, 0): differences [(-2) * (p - 1)^2 * (p + 1)^2, (-2) * p^2 * (p^2 - 3/2)]
+   halving (2*p^4 - 4*p^2 + 2, 0): differences [(2) * (p - 1)^2 * (p + 1)^2, (-1) * (p^2 - 2)]
+   halving (2*p^4 - 3*p^2, 0): differences [(2) * p^2 * (p^2 - 3/2), p^2 - 2]
+points with polynomial x of degree <= 4, |coeff| <= 3: 2
+   x = (2) * (p - 1) * (p + 1) * p^2
+   x = (p - 1) * (p + 1) * p^2
+specialisation ranks:
+   p0 = 3: rank bounds 0..0
+   p0 = 5: rank bounds 2..2
+   p0 = 7/2: rank bounds 1..1
+   p0 = 7: rank bounds 1..1
+   p0 = 11/3: rank bounds 2..2
+   p0 = 13/4: rank bounds 2..2
+Bremner: x0 = 3336965656752/1697222700625  y0^2 square: True
+   fibre at p0 = 289/205: rank bounds 2..2, torsion 4, R0 of infinite order
+R1 = (2*p^4 - 2*p^2 : 2*p^4 - 2*p^2 : 1)  (infinite order: its specialisation at p0 = 289/205 has positive height, bremner_normal_form.py; PART2.md 3.4)
+Z0 = (p^2(p^2-1), p^2(p^2-1)(2-p^2)) is on E; R1 + Z0 = (2*p^4 - 4*p^2 + 2 : 0 : 1) (2-torsion, so Z0 = -R1 + T2)
+lift test on sections R1 + 2S, S = n0 R1 + n1 G1 + ... + torsion, |n| <= 2 (generators: 1):
+   S = (-2,) + T0: q = (p - 3)^-1 * (p + 3)^-1 * (p^2 + 3); degenerate: False; 2q^2-1 odd part degree 4, odd at infinity False, leading class 1; b = 6
+   S = (-1,) + T0: q = 1; degenerate: True; 2q^2-1 odd part degree 0, odd at infinity False, leading class 1; b = 2
+   S = (2,) + T0: q = (p^3 - 15*p^2 + 3*p + 27)^-1 * (p^3 + 15*p^2 + 3*p - 27)^-1 * (p^6 + 201*p^4 - 837*p^2 + 891); degenerate: False; 2q^2-1 odd part degree 12, odd at infinity False, leading class 1; b = 14

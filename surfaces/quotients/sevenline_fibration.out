@@ -1,0 +1,45 @@
+==============================================================================
+case 1: M = m+S-D, P1-lines ['m-S-D', 'm-D'], P2-lines ['m+S', 'm+S+D'], others ['m', 'm+D']
+   u_M = -2, v_M = -1/2
+   Jacobian (up to isogeny) over Q(w), u = -w^2: (0, -4*w^8 + 23*w^6 - 46*w^4 + 36*w^2 - 8, 0, 4*w^16 - 46*w^14 + 224*w^12 - 598*w^10 + 944*w^8 - 880*w^6 + 448*w^4 - 96*w^2, 0)
+   singular fibres: [('I4', 1, 'w - 1'), ('I4', 1, 'w'), ('I2', 2, 'w^2 - 2'), ('I4', 1, 'w + 1'), ('I2', 2, 'w^2 - 3/2'), ('I4', 1, 'inf')]
+   Euler number 24; sum(m_v - 1) = 16; Shioda-Tate: MW rank = rho - 2 - 16 <= 2
+   Bremner: u0 = -83521/42025, v0 = -139129/277729, -u0 square: True
+      cubic value at Bremner's point: square: True
+      fibre through Bremner: conductor 2 * 3 * 5 * 7 * 13 * 17 * 19 * 23 * 41 * 71 * 577, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+==============================================================================
+case 2: M = m, P1-lines ['m-S-D', 'm+S+D'], P2-lines ['m-D', 'm+D'], others ['m+S-D', 'm+S']
+   u_M = 1, v_M = 1
+   Jacobian (up to isogeny) over Q(w), u = -w^2: (0, -16*w^8 - 64*w^6 - 64*w^4 + 16, 0, 64*w^16 + 512*w^14 + 1472*w^12 + 1664*w^10 - 64*w^8 - 1792*w^6 - 1472*w^4 - 384*w^2, 0)
+   singular fibres: [('I2', 1, 'w - 1'), ('I4', 1, 'w'), ('I2', 1, 'w + 1'), ('I2', 2, 'w^2 + 1'), ('I2', 2, 'w^2 + 2'), ('I2', 2, 'w^2 + 3'), ('I4', 1, 'inf')]
+   Euler number 24; sum(m_v - 1) = 14; Shioda-Tate: MW rank = rho - 2 - 14 <= 4
+   Bremner: u0 = -289/961, v0 = -1681/12769, -u0 square: True
+      cubic value at Bremner's point: square: True
+      fibre through Bremner: conductor 2^6 * 3 * 5 * 7 * 11 * 13 * 17 * 31 * 61 * 67, rank bounds 4..4, torsion 4, Bremner's point of infinite order
+==============================================================================
+case 3: M = m-D, P1-lines ['m-S-D', 'm+S-D'], P2-lines ['m', 'm+D'], others ['m+S', 'm+S+D']
+   u_M = 1, v_M = -1/2
+   Jacobian (up to isogeny) over Q(w), u = -w^2: (0, -4*w^8 + 2*w^6 + 14*w^4 + 6*w^2 - 2, 0, 4*w^16 - 4*w^14 - 28*w^12 - 4*w^10 + 44*w^8 + 20*w^6 - 20*w^4 - 12*w^2, 0)
+   singular fibres: [('I4', 1, 'w - 1'), ('I4', 1, 'w'), ('I4', 1, 'w + 1'), ('I2', 2, 'w^2 - 3'), ('I2', 2, 'w^2 + 1'), ('I4', 1, 'inf')]
+   Euler number 24; sum(m_v - 1) = 16; Shioda-Tate: MW rank = rho - 2 - 16 <= 2
+   Bremner: u0 = -83521/529, v0 = -7225/12769, -u0 square: True
+      cubic value at Bremner's point: square: True
+      fibre through Bremner: conductor 2 * 3 * 5 * 7 * 13 * 17 * 19 * 23 * 41 * 71 * 577, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+==============================================================================
+case 4: M = m-S-D, P1-lines ['m-D', 'm+S-D'], P2-lines ['m', 'm+S+D'], others ['m+D', 'm+S']
+   u_M = -1/2, v_M = -1/2
+   Jacobian (up to isogeny) over Q(w), u = -w^2: (0, 8*w^8 - 20*w^6 + 22*w^4 - 11*w^2 + 2, 0, 32*w^14 - 128*w^12 + 208*w^10 - 176*w^8 + 82*w^6 - 20*w^4 + 2*w^2, 0)
+   singular fibres: [('I4', 1, 'w - 1'), ('I4', 1, 'w'), ('I4', 1, 'w + 1'), ('I2', 2, 'w^2 - 2'), ('I2', 2, 'w^2 - 1/2'), ('I4', 1, 'inf')]
+   Euler number 24; sum(m_v - 1) = 16; Shioda-Tate: MW rank = rho - 2 - 16 <= 2
+   Bremner: u0 = -42025/529, v0 = -625/961, -u0 square: True
+      cubic value at Bremner's point: square: True
+      fibre through Bremner: conductor 2 * 3 * 5 * 7 * 13 * 17 * 19 * 23 * 41 * 71 * 577, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+==============================================================================
+case 5: M = m+S+D, P1-lines ['m-S-D', 'm'], P2-lines ['m+S-D', 'm+S'], others ['m-D', 'm+D']
+   u_M = -2, v_M = -2
+   Jacobian (up to isogeny) over Q(w), u = -w^2: (0, 2*w^8 - 16*w^6 + 44*w^4 - 48*w^2 + 16, 0, w^16 - 16*w^14 + 107*w^12 - 388*w^10 + 824*w^8 - 1024*w^6 + 688*w^4 - 192*w^2, 0)
+   singular fibres: [('I2', 1, 'w - 2'), ('I2', 1, 'w - 1'), ('I4', 1, 'w'), ('I2', 2, 'w^2 - 2'), ('I2', 1, 'w + 1'), ('I2', 1, 'w + 2'), ('I2', 2, 'w^2 - 3'), ('I4', 1, 'inf')]
+   Euler number 24; sum(m_v - 1) = 14; Shioda-Tate: MW rank = rho - 2 - 14 <= 4
+   Bremner: u0 = -289/625, v0 = -529/139129, -u0 square: True
+      cubic value at Bremner's point: square: True
+      fibre through Bremner: conductor 2^6 * 3 * 5 * 7 * 11 * 13 * 17 * 31 * 61 * 67, rank bounds 4..4, torsion 4, Bremner's point of infinite order

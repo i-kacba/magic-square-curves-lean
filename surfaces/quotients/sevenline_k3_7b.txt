@@ -1,0 +1,113 @@
+r=4 (deg X_A->Y = 4) K3 (non-minimal), chi=2, sing {'Q4': 8, 'A1': 4}
+   Q4 points [(1, 0, 1), (1, -1, 0)]; M = m+S-D
+   lines through (1, 0, 1): ['m-S-D', 'm-D', 'm+S-D']
+   lines through (1, -1, 0): ['m+S-D', 'm+S', 'm+S+D']
+   remaining lines: ['m', 'm+D']
+   W basis: {m-S-D, m-D}; {m, m+D}; {m+S, m+S+D}; {m-S-D, m, m+S-D, m+S}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'Q4'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'Q4')]
+r=4 (deg X_A->Y = 4) K3 (non-minimal), chi=2, sing {'A1': 4, 'Q4': 8}
+   Q4 points [(0, 1, -1), (0, 1, 0)]; M = m
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   lines through (0, 1, 0): ['m-D', 'm', 'm+D']
+   remaining lines: ['m+S-D', 'm+S']
+   W basis: {m-D, m+D}; {m+S-D, m+S}; {m-S-D, m+S+D}; {m-S-D, m-D, m, m+S-D}
+   crossing points where X_A -> Y_W can ramify: [((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((0, 1, 0), '{m-D, m, m+D}', 'Q4')]
+r=4 (deg X_A->Y = 4) K3 (non-minimal), chi=2, sing {'Q4': 8, 'A1': 4}
+   Q4 points [(1, 0, 1), (0, 1, 0)]; M = m-D
+   lines through (1, 0, 1): ['m-S-D', 'm-D', 'm+S-D']
+   lines through (0, 1, 0): ['m-D', 'm', 'm+D']
+   remaining lines: ['m+S', 'm+S+D']
+   W basis: {m, m+D}; {m-S-D, m+S-D}; {m+S, m+S+D}; {m-S-D, m-D, m, m+S}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'Q4'), ((0, 1, 0), '{m-D, m, m+D}', 'Q4')]
+r=4 (deg X_A->Y = 4) K3 (non-minimal), chi=2, sing {'Q4': 8, 'A1': 4}
+   Q4 points [(1, 0, 1), (0, 1, -1)]; M = m-S-D
+   lines through (1, 0, 1): ['m-S-D', 'm-D', 'm+S-D']
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   remaining lines: ['m+D', 'm+S']
+   W basis: {m-D, m+S-D}; {m+D, m+S}; {m, m+S+D}; {m-S-D, m-D, m, m+D}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'Q4'), ((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4')]
+r=4 (deg X_A->Y = 4) K3 (non-minimal), chi=2, sing {'A1': 4, 'Q4': 8}
+   Q4 points [(0, 1, -1), (1, -1, 0)]; M = m+S+D
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   lines through (1, -1, 0): ['m+S-D', 'm+S', 'm+S+D']
+   remaining lines: ['m-D', 'm+D']
+   W basis: {m-S-D, m}; {m-D, m+D}; {m+S-D, m+S}; {m-S-D, m-D, m+S-D, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'Q4')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'A1': 10, 'Q4': 4}
+   Q4 points [(0, 1, -1), (1, -1, 0)]; M = m+S+D
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   lines through (1, -1, 0): ['m+S-D', 'm+S', 'm+S+D']
+   remaining lines: ['m-D', 'm+D']
+   W basis: {m-D, m+D}; {m-S-D, m, m+S-D, m+S}; {m-D, m, m+S-D, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((1, -1, 2), '{m-S-D, m+S}', 'A1'), ((0, 1, 1), '{m, m+S-D}', 'A1'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'Q4')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'A1': 5, 'Q4': 4, 'A3': 2}
+   Q4 points [(0, 1, -1), (0, 1, 0)]; M = m
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   lines through (0, 1, 0): ['m-D', 'm', 'm+D']
+   remaining lines: ['m+S-D', 'm+S']
+   W basis: {m-D, m+D}; {m-S-D, m-D, m, m+S}; {m-D, m, m+S-D, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((1, -1, 2), '{m-S-D, m+S}', 'A1'), ((0, 1, 0), '{m-D, m, m+D}', 'Q4'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'A3')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'A3': 2, 'Q4': 4, 'A1': 5}
+   Q4 points [(0, 1, -1), (1, -1, 0)]; M = m+S+D
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   lines through (1, -1, 0): ['m+S-D', 'm+S', 'm+S+D']
+   remaining lines: ['m-D', 'm+D']
+   W basis: {m-S-D, m}; {m-D, m+D, m+S-D, m+S}; {m-S-D, m-D, m+S-D, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'A3'), ((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((1, -1, -1), '{m+D, m+S}', 'A1'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'Q4')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'A1': 5, 'Q4': 4, 'A3': 2}
+   Q4 points [(0, 1, -1), (1, -1, 0)]; M = m+S+D
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   lines through (1, -1, 0): ['m+S-D', 'm+S', 'm+S+D']
+   remaining lines: ['m-D', 'm+D']
+   W basis: {m+S-D, m+S}; {m-S-D, m-D, m, m+D}; {m-D, m, m+S-D, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((1, 2, -1), '{m-S-D, m+D}', 'A1'), ((0, 1, 0), '{m-D, m, m+D}', 'A3'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'Q4')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'A1': 10, 'Q4': 4}
+   Q4 points [(0, 1, -1), (1, -1, 0)]; M = m+S+D
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   lines through (1, -1, 0): ['m+S-D', 'm+S', 'm+S+D']
+   remaining lines: ['m-D', 'm+D']
+   W basis: {m-S-D, m}; {m-D, m+D, m+S-D, m+S}; {m-S-D, m+D, m+S-D, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((1, -1, 1), '{m-D, m+S}', 'A1'), ((1, -2, -1), '{m+D, m+S-D}', 'A1'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'Q4')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'Q4': 4, 'A1': 10}
+   Q4 points [(1, 0, 1), (0, 1, -1)]; M = m-S-D
+   lines through (1, 0, 1): ['m-S-D', 'm-D', 'm+S-D']
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   remaining lines: ['m+D', 'm+S']
+   W basis: {m+D, m+S}; {m-S-D, m, m+D, m+S-D}; {m-S-D, m-D, m+D, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'Q4'), ((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((0, 1, 1), '{m, m+S-D}', 'A1'), ((1, -2, 1), '{m-D, m+S+D}', 'A1')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'Q4': 4, 'A1': 10}
+   Q4 points [(1, 0, 1), (0, 1, 0)]; M = m-D
+   lines through (1, 0, 1): ['m-S-D', 'm-D', 'm+S-D']
+   lines through (0, 1, 0): ['m-D', 'm', 'm+D']
+   remaining lines: ['m+S', 'm+S+D']
+   W basis: {m+S, m+S+D}; {m-S-D, m, m+D, m+S-D}; {m-S-D, m-D, m+D, m+S}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'Q4'), ((1, 2, -1), '{m-S-D, m+D}', 'A1'), ((0, 1, 1), '{m, m+S-D}', 'A1'), ((0, 1, 0), '{m-D, m, m+D}', 'Q4')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'Q4': 4, 'A1': 10}
+   Q4 points [(1, 0, 1), (0, 1, -1)]; M = m-S-D
+   lines through (1, 0, 1): ['m-S-D', 'm-D', 'm+S-D']
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   remaining lines: ['m+D', 'm+S']
+   W basis: {m, m+S+D}; {m-S-D, m, m+D, m+S-D}; {m-S-D, m-D, m, m+S}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'Q4'), ((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((1, -1, 1), '{m-D, m+S}', 'A1'), ((1, -2, -1), '{m+D, m+S-D}', 'A1')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'A3': 4, 'Q4': 4}
+   Q4 points [(0, 1, -1), (0, 1, 0)]; M = m
+   lines through (0, 1, -1): ['m-S-D', 'm', 'm+S+D']
+   lines through (0, 1, 0): ['m-D', 'm', 'm+D']
+   remaining lines: ['m+S-D', 'm+S']
+   W basis: {m-D, m+D}; {m-S-D, m-D, m, m+S-D}; {m-D, m, m+S, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'A3'), ((0, 1, -1), '{m-S-D, m, m+S+D}', 'Q4'), ((0, 1, 0), '{m-D, m, m+D}', 'Q4'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'A3')]
+r=3 (deg X_A->Y = 8) K3 (non-minimal), chi=2, sing {'Q4': 4, 'A1': 5, 'A3': 2}
+   Q4 points [(1, 0, 1), (0, 1, 0)]; M = m-D
+   lines through (1, 0, 1): ['m-S-D', 'm-D', 'm+S-D']
+   lines through (0, 1, 0): ['m-D', 'm', 'm+D']
+   remaining lines: ['m+S', 'm+S+D']
+   W basis: {m, m+D}; {m-S-D, m-D, m, m+S}; {m-D, m, m+S-D, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'Q4'), ((1, -1, 2), '{m-S-D, m+S}', 'A1'), ((0, 1, 0), '{m-D, m, m+D}', 'Q4'), ((1, -1, 0), '{m+S-D, m+S, m+S+D}', 'A3')]
+r=3 (deg X_A->Y = 8) Enriques (non-minimal), chi=1, sing {'Q4': 4, 'A1': 2}
+   Q4 points [(1, 0, 1), (0, 1, 0)]; M = m-D
+   lines through (1, 0, 1): ['m-S-D', 'm-D', 'm+S-D']
+   lines through (0, 1, 0): ['m-D', 'm', 'm+D']
+   remaining lines: ['m+S', 'm+S+D']
+   W basis: {m-S-D, m, m+D, m+S-D}; {m-S-D, m-D, m+D, m+S}; {m-S-D, m-D, m, m+S+D}
+   crossing points where X_A -> Y_W can ramify: [((1, 0, 1), '{m-S-D, m-D, m+S-D}', 'Q4'), ((0, 1, 0), '{m-D, m, m+D}', 'Q4')]
+r=3 (deg X_A->Y = 8) K3 (non-minima

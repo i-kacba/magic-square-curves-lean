@@ -1,4 +1,4 @@
-"""List the quotients of the seven-square surfaces that are K3 (or Enriques)
+"""List (in the coordinates of each configuration A) the quotients of the seven-square surfaces that are K3 (or Enriques)
 surfaces although all seven lines branch ("seven-line K3s"), and the maximal
 ones, with their Q4 points and the line through them.
 
@@ -27,7 +27,8 @@ if __name__ == '__main__':
     names = {A: f"A{k + 1}" for k, A in enumerate(reps7)}
     for A in reps7:
         classes = per_A[A]
-        found = [(key, inv) for key_A, (key, inv) in classes.items()
+        # key_A: the class representative in the coordinates of A (inv is computed on it)
+        found = [(key_A, inv) for key_A, (key, inv) in classes.items()
                  if inv['n'] == 7 and inv['kind'].startswith(('K3', 'Enriques'))]
         found.sort(key=lambda x: -x[1]['r'])
         print(f"{names[A]} (released {setname(FULL ^ A)}): {len(found)} seven-line K3/Enriques quotients up to Stab(A)")

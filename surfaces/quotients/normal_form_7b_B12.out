@@ -1,0 +1,7 @@
+Bremner check OK: P, Q, 2-P, 2Q-1, F1, F2 = ['83521/42025', '139129/277729', '529/42025', '529/277729', '13225/1615441', '6754801/466862449']
+HIT (1, 1, 1, 0) b = 4 degenerate = True
+HIT (2, 0, 1, 1) b = 4 degenerate = True
+HIT (1, -1, 0, -1) b = 4 degenerate = True
+HIT (0, 2, -1, 1) b = 4 degenerate = True
+curves: 175728 histogram of b: [(4, 4), (8, 120), (12, 180), (16, 175424)]
+hits: 4  non-degenerate: 0

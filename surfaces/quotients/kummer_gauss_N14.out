@@ -1,0 +1,118 @@
+# NMAX = 14, twists = all: 172 elliptic subgroups
+HIT type b (7d): phi0=-2 phi1=-I T=(T0,O) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type b (7d): phi0=-2 phi1=-I T=(T0,T0) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type b (7d): phi0=-2 phi1=-I T=(T0,T1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type b (7d): phi0=-2 phi1=-I T=(T0,Tm1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type b (7d): phi0=-2 phi1=I T=(T0,O) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type b (7d): phi0=-2 phi1=I T=(T0,T0) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type b (7d): phi0=-2 phi1=I T=(T0,T1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type b (7d): phi0=-2 phi1=I T=(T0,Tm1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=-1 T=(O,O) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=-1 T=(O,T0) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=-1 T=(T0,T1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=-1 T=(T0,Tm1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=-I T=(O,O) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=-I T=(O,T0) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=-I T=(T0,T1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=-I T=(T0,Tm1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=I T=(O,O) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=I T=(O,T0) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=I T=(T0,T1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=I T=(T0,Tm1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=1 T=(O,O) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=1 T=(O,T0) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=1 T=(T0,T1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-I - 1 phi1=1 T=(T0,Tm1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-1 T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=-1 T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type c (7g): phi0=-1 phi1=-1 T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=-1 T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=-1 T=(O,T0) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type d (7a): phi0=-1 phi1=-1 T=(T0,O) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-1 T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=-1 T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type c (7g): phi0=-1 phi1=-1 T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=-1 T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type a (7b): phi0=-1 phi1=-1 T=(T1,T1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=-1 T=(T1,T1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type c (7g): phi0=-1 phi1=-1 T=(T1,T1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=-1 T=(T1,T1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=-1 T=(T1,Tm1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type d (7a): phi0=-1 phi1=-1 T=(Tm1,T1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-1 T=(Tm1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=-1 T=(Tm1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type c (7g): phi0=-1 phi1=-1 T=(Tm1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=-1 T=(Tm1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=-2*I T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type b (7d): phi0=-1 phi1=-2*I T=(T0,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type b (7d): phi0=-1 phi1=-2*I T=(T1,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type b (7d): phi0=-1 phi1=-2*I T=(Tm1,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-I T=(O,O) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=-I T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type c (7g): phi0=-1 phi1=-I T=(O,O) map_degree=1 b_B=3 b_A=4 degenerate=True
+HIT type c (7g): phi0=-1 phi1=-I T=(O,T0) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-I T=(O,T1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type c (7g): phi0=-1 phi1=-I T=(T0,O) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-I T=(T0,T0) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=-I T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type c (7g): phi0=-1 phi1=-I T=(T0,T0) map_degree=1 b_B=3 b_A=4 degenerate=True
+HIT type a (7b): phi0=-1 phi1=-I T=(T0,Tm1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-I T=(T1,T0) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type c (7g): phi0=-1 phi1=-I T=(T1,T1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-I T=(T1,Tm1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=-I T=(T1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type c (7g): phi0=-1 phi1=-I T=(T1,Tm1) map_degree=1 b_B=3 b_A=4 degenerate=True
+HIT type a (7b): phi0=-1 phi1=-I T=(Tm1,O) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=-I T=(Tm1,T1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=-I T=(Tm1,T1) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type c (7g): phi0=-1 phi1=-I T=(Tm1,T1) map_degree=1 b_B=3 b_A=4 degenerate=True
+HIT type c (7g): phi0=-1 phi1=-I T=(Tm1,Tm1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=I T=(O,O) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=I T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type c (7g): phi0=-1 phi1=I T=(O,O) map_degree=1 b_B=3 b_A=4 degenerate=True
+HIT type c (7g): phi0=-1 phi1=I T=(O,T0) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=I T=(O,T1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type c (7g): phi0=-1 phi1=I T=(T0,O) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=I T=(T0,T0) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=I T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type c (7g): phi0=-1 phi1=I T=(T0,T0) map_degree=1 b_B=3 b_A=4 degenerate=True
+HIT type a (7b): phi0=-1 phi1=I T=(T0,Tm1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=I T=(T1,T0) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type c (7g): phi0=-1 phi1=I T=(T1,T1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=I T=(T1,Tm1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=I T=(T1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type c (7g): phi0=-1 phi1=I T=(T1,Tm1) map_degree=1 b_B=3 b_A=4 degenerate=True
+HIT type a (7b): phi0=-1 phi1=I T=(Tm1,O) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=I T=(Tm1,T1) map_degree=1 b_B=3 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=I T=(Tm1,T1) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type c (7g): phi0=-1 phi1=I T=(Tm1,T1) map_degree=1 b_B=3 b_A=4 degenerate=True
+HIT type c (7g): phi0=-1 phi1=I T=(Tm1,Tm1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type b (7d): phi0=-1 phi1=2*I T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type b (7d): phi0=-1 phi1=2*I T=(T0,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type b (7d): phi0=-1 phi1=2*I T=(T1,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type b (7d): phi0=-1 phi1=2*I T=(Tm1,O) map_degree=1 b_B=3 b_A=3 degenerate=False
+HIT type a (7b): phi0=-1 phi1=1 T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=1 T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type c (7g): phi0=-1 phi1=1 T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=1 T=(O,O) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=1 T=(O,T0) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type d (7a): phi0=-1 phi1=1 T=(T0,O) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=1 T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=1 T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type c (7g): phi0=-1 phi1=1 T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=1 T=(T0,T0) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type a (7b): phi0=-1 phi1=1 T=(T1,T1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=1 T=(T1,T1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type c (7g): phi0=-1 phi1=1 T=(T1,T1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=1 T=(T1,T1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=1 T=(T1,Tm1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type d (7a): phi0=-1 phi1=1 T=(Tm1,T1) map_degree=1 b_B=4 b_A=4 degenerate=False
+HIT type a (7b): phi0=-1 phi1=1 T=(Tm1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type b (7d): phi0=-1 phi1=1 T=(Tm1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type c (7g): phi0=-1 phi1=1 T=(Tm1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=True
+HIT type d (7a): phi0=-1 phi1=1 T=(Tm1,Tm1) map_degree=1 b_B=3 b_A=3 degenerate=True
+type a (7b): histogram of b_A on P^1_w: [(3, 8), (4, 32), (5, 48), (6, 40), (7, 128), (8, 128), (9, 192), (10, 128), (11, 256), (12, 272), (13, 288), (14, 144), (15, 352), (16, 256), (17, 288), (18, 192)]
+type b (7d): histogram of b_A on P^1_w: [(3, 24), (4, 8), (5, 32), (6, 80), (7, 152), (8, 24), (9, 128), (10, 256), (11, 288), (12, 96), (13, 288), (14, 288), (15, 416), (16, 96), (17, 192), (18, 384)]
+type c (7g): histogram of b_A on P^1_w: [(3, 8), (4, 16), (5, 32), (6, 72), (7, 128), (8, 64), (9, 160), (10, 224), (11, 256), (12, 128), (13, 320), (14, 256), (15, 352), (16, 160), (17, 256), (18, 320)]
+type d (7a): histogram of b_A on P^1_w: [(3, 8), (4, 8), (5, 64), (6, 136), (7, 64), (8, 128), (9, 96), (10, 352), (11, 128), (12, 320), (13, 160), (14, 448), (15, 160), (16, 352), (18, 320)]
+# 112 hits; time 158.5s

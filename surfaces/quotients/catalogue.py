@@ -228,9 +228,12 @@ def main():
             key_A = min(tuple(sorted(act(g, T) for T in W)) for g in stab)
             if key_A in classes:
                 continue
-            inv = invariants(W)
+            # invariants are computed on the stored representatives themselves, so that
+            # the coordinates of 'supp' and 'q4' match the stored masks
+            inv = invariants(frozenset(key_A))
             key = canon_W(W)
-            catalogue.setdefault(key, inv)
+            if key not in catalogue:
+                catalogue[key] = invariants(frozenset(key))
             classes[key_A] = (key, inv)
         per_A[A] = classes
     return reps7, catalogue, per_A

@@ -1,0 +1,90 @@
+==============================================================================
+case 1: M = m+S-D; P1-lines a = ['m-S-D', 'm-D']; P2-lines b = ['m+S', 'm+S+D']; others c = ['m', 'm+D']
+   l1(u) = m-S-D + u * m-D,  l2(v) = m+S + v * m+S+D
+   u_M = -2, v_M = -1/2
+   cell m-S-D   = u*(2*v + 1)
+   cell m-D     = -2*v - 1
+   cell m       = u*v + u + 1
+   cell m+D     = 2*u*v + 2*u + 2*v + 3
+   cell m+S-D   = -(u + 2)*(2*v + 1)
+   cell m+S     = -v*(u + 2)
+   cell m+S+D   = u + 2
+   W: y^2 = -u*(2*v + 1)**2    (m-S-D, m-D)
+   W: y^2 = (u*v + u + 1)*(2*u*v + 2*u + 2*v + 3)    (m, m+D)
+   W: y^2 = -v*(u + 2)**2    (m+S, m+S+D)
+   W: y^2 = u*v*(u + 2)**2*(2*v + 1)**2*(u*v + u + 1)    (m-S-D, m, m+S-D, m+S)
+   remaining: g1 = l_M/l_a1 = -(u + 2)/u,   g2 = l_M/l_b1 = (2*v + 1)/v
+   Bremner's point: (u0, v0) = (-83521/42025, -139129/277729);  g1 = 529/83521 (square: True), g2 = 529/139129 (square: True)
+      f_T at Bremner squares: [True, True, True, True]
+==============================================================================
+case 2: M = m; P1-lines a = ['m-S-D', 'm+S+D']; P2-lines b = ['m-D', 'm+D']; others c = ['m+S-D', 'm+S']
+   l1(u) = m-S-D + u * m+S+D,  l2(v) = m-D + v * m+D
+   u_M = 1, v_M = 1
+   cell m-S-D   = 2*u*(v - 1)
+   cell m-D     = 2*v*(u - 1)
+   cell m       = (u - 1)*(v - 1)
+   cell m+D     = -2*(u - 1)
+   cell m+S-D   = 2*(u*v + u - 2*v)
+   cell m+S     = u*v + u - 3*v + 1
+   cell m+S+D   = -2*(v - 1)
+   W: y^2 = -4*v*(u - 1)**2    (m-D, m+D)
+   W: y^2 = 2*(u*v + u - 2*v)*(u*v + u - 3*v + 1)    (m+S-D, m+S)
+   W: y^2 = -4*u*(v - 1)**2    (m-S-D, m+S+D)
+   W: y^2 = 8*u*v*(u - 1)**2*(v - 1)**2*(u*v + u - 2*v)    (m-S-D, m-D, m, m+S-D)
+   remaining: g1 = l_M/l_a1 = (u - 1)/(2*u),   g2 = l_M/l_b1 = (v - 1)/(2*v)
+   Bremner's point: (u0, v0) = (-289/961, -1681/12769);  g1 = 625/289 (square: True), g2 = 7225/1681 (square: True)
+      f_T at Bremner squares: [True, True, True, True]
+==============================================================================
+case 3: M = m-D; P1-lines a = ['m-S-D', 'm+S-D']; P2-lines b = ['m', 'm+D']; others c = ['m+S', 'm+S+D']
+   l1(u) = m-S-D + u * m+S-D,  l2(v) = m + v * m+D
+   u_M = 1, v_M = -1/2
+   cell m-S-D   = 2*u*(2*v + 1)
+   cell m-D     = (u - 1)*(2*v + 1)
+   cell m       = v*(u - 1)
+   cell m+D     = 1 - u
+   cell m+S-D   = -2*(2*v + 1)
+   cell m+S     = -u*v - u - 3*v - 1
+   cell m+S+D   = -2*(u*v + u + v)
+   W: y^2 = -v*(u - 1)**2    (m, m+D)
+   W: y^2 = -4*u*(2*v + 1)**2    (m-S-D, m+S-D)
+   W: y^2 = 2*(u*v + u + v)*(u*v + u + 3*v + 1)    (m+S, m+S+D)
+   W: y^2 = -2*u*v*(u - 1)**2*(2*v + 1)**2*(u*v + u + 3*v + 1)    (m-S-D, m-D, m, m+S)
+   remaining: g1 = l_M/l_a1 = (u - 1)/(2*u),   g2 = l_M/l_b1 = (2*v + 1)/v
+   Bremner's point: (u0, v0) = (-83521/529, -7225/12769);  g1 = 42025/83521 (square: True), g2 = 1681/7225 (square: True)
+      f_T at Bremner squares: [True, True, True, True]
+==============================================================================
+case 4: M = m-S-D; P1-lines a = ['m-D', 'm+S-D']; P2-lines b = ['m', 'm+S+D']; others c = ['m+D', 'm+S']
+   l1(u) = m-D + u * m+S-D,  l2(v) = m + v * m+S+D
+   u_M = -1/2, v_M = -1/2
+   cell m-S-D   = (2*u + 1)*(2*v + 1)
+   cell m-D     = u*(2*v + 1)
+   cell m       = v*(2*u + 1)
+   cell m+D     = 2*u*v - u + 2*v
+   cell m+S-D   = -2*v - 1
+   cell m+S     = -u - v - 1
+   cell m+S+D   = -2*u - 1
+   W: y^2 = -u*(2*v + 1)**2    (m-D, m+S-D)
+   W: y^2 = -(u + v + 1)*(2*u*v - u + 2*v)    (m+D, m+S)
+   W: y^2 = -v*(2*u + 1)**2    (m, m+S+D)
+   W: y^2 = u*v*(2*u + 1)**2*(2*v + 1)**2*(2*u*v - u + 2*v)    (m-S-D, m-D, m, m+D)
+   remaining: g1 = l_M/l_a1 = (2*u + 1)/u,   g2 = l_M/l_b1 = (2*v + 1)/v
+   Bremner's point: (u0, v0) = (-42025/529, -625/961);  g1 = 83521/42025 (square: True), g2 = 289/625 (square: True)
+      f_T at Bremner squares: [True, True, True, True]
+==============================================================================
+case 5: M = m+S+D; P1-lines a = ['m-S-D', 'm']; P2-lines b = ['m+S-D', 'm+S']; others c = ['m-D', 'm+D']
+   l1(u) = m-S-D + u * m,  l2(v) = m+S-D + v * m+S
+   u_M = -2, v_M = -2
+   cell m-S-D   = -u*(v + 2)
+   cell m-D     = -u*v - u - v
+   cell m       = v + 2
+   cell m+D     = u*v + u + 3*v + 4
+   cell m+S-D   = -v*(u + 2)
+   cell m+S     = u + 2
+   cell m+S+D   = (u + 2)*(v + 2)
+   W: y^2 = -u*(v + 2)**2    (m-S-D, m)
+   W: y^2 = -(u*v + u + v)*(u*v + u + 3*v + 4)    (m-D, m+D)
+   W: y^2 = -v*(u + 2)**2    (m+S-D, m+S)
+   W: y^2 = -u*v*(u + 2)**2*(v + 2)**2*(u*v + u + v)    (m-S-D, m-D, m+S-D, m+S+D)
+   remaining: g1 = l_M/l_a1 = -(u + 2)/u,   g2 = l_M/l_b1 = -(v + 2)/v
+   Bremner's point: (u0, v0) = (-289/625, -529/139129);  g1 = 961/289 (square: True), g2 = 277729/529 (square: True)
+      f_T at Bremner squares: [True, True, True, True]
