@@ -66,6 +66,7 @@ README.
      zero-sum hyperplane, a pointless base conic, or degeneracy.
    - Trivial classes with points occur over number fields and on twists.
 
+No semi-magic square of nine distinct positive cubes was found (none was searched for directly).
 
 ## Claims and status
 
