@@ -1,0 +1,54 @@
+type b (phi0, phi1) = (-2, -I) T = (T0, O) b_B = 4 b_A = 4; plane curve of degree 5: XX*YY^4 + 2*XX*YY^2 - 4*YY^3 + XX + 4*YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-2, -I) T = (T0, T0) b_B = 4 b_A = 4; plane curve of degree 5: XX*YY^4 + 2*XX*YY^2 - 4*YY^3 + XX + 4*YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-2, -I) T = (T0, T1) b_B = 4 b_A = 4; plane curve of degree 5: XX*YY^4 + 2*XX*YY^2 - 4*YY^3 + XX + 4*YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-2, -I) T = (T0, Tm1) b_B = 4 b_A = 4; plane curve of degree 5: XX*YY^4 + 2*XX*YY^2 - 4*YY^3 + XX + 4*YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-2, I) T = (T0, O) b_B = 4 b_A = 4; plane curve of degree 5: XX*YY^4 + 2*XX*YY^2 - 4*YY^3 + XX + 4*YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-2, I) T = (T0, T0) b_B = 4 b_A = 4; plane curve of degree 5: XX*YY^4 + 2*XX*YY^2 - 4*YY^3 + XX + 4*YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-2, I) T = (T0, T1) b_B = 4 b_A = 4; plane curve of degree 5: XX*YY^4 + 2*XX*YY^2 - 4*YY^3 + XX + 4*YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-2, I) T = (T0, Tm1) b_B = 4 b_A = 4; plane curve of degree 5: XX*YY^4 + 2*XX*YY^2 - 4*YY^3 + XX + 4*YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type a (phi0, phi1) = (-I - 1, -1) T = (O, O) b_B = 0 b_A = 4; plane curve of degree 2: XX*YY + (1/2*I)*YY^2 + (-1/2*I); plane curve defined over Q(i), not over Q
+type a (phi0, phi1) = (-I - 1, -I) T = (O, O) b_B = 0 b_A = 4; plane curve of degree 2: XX*YY + (-1/2*I)*YY^2 + (1/2*I); plane curve defined over Q(i), not over Q
+type a (phi0, phi1) = (-I - 1, I) T = (O, O) b_B = 0 b_A = 4; plane curve of degree 2: XX*YY + (-1/2*I)*YY^2 + (1/2*I); plane curve defined over Q(i), not over Q
+type a (phi0, phi1) = (-I - 1, 1) T = (O, O) b_B = 0 b_A = 4; plane curve of degree 2: XX*YY + (1/2*I)*YY^2 + (-1/2*I); plane curve defined over Q(i), not over Q
+type d (phi0, phi1) = (-1, -1) T = (O, T0) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY + 1; over Q; constant-class obstruction: X-1/X' = -1 * square
+type d (phi0, phi1) = (-1, -1) T = (T0, O) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY + 1; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type d (phi0, phi1) = (-1, -1) T = (T1, Tm1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY + 1; over Q; constant-class obstruction: X/X+1 = 2 * square
+type d (phi0, phi1) = (-1, -1) T = (Tm1, T1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY + 1; over Q; constant-class obstruction: X-1/X = 2 * square
+type b (phi0, phi1) = (-1, -2*I) T = (O, O) b_B = 0 b_A = 0; plane curve of degree 4: XX^4 + 4*XX^3*YY + 2*XX^2 - 4*XX*YY + 1; over Q; constant-class obstruction: X-1/X'-1 = -1 * square
+type b (phi0, phi1) = (-1, -2*I) T = (T0, O) b_B = 4 b_A = 4; plane curve of degree 4: XX^4 + 4*XX^3*YY + 2*XX^2 - 4*XX*YY + 1; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-1, -2*I) T = (T1, O) b_B = 4 b_A = 4; plane curve of degree 4: XX^4 + 4*XX^3*YY + 2*XX^2 - 4*XX*YY + 1; over Q; constant-class obstruction: X-1/X'-1 = -2 * square
+type b (phi0, phi1) = (-1, -2*I) T = (Tm1, O) b_B = 4 b_A = 4; plane curve of degree 4: XX^4 + 4*XX^3*YY + 2*XX^2 - 4*XX*YY + 1; over Q; constant-class obstruction: X-1/X = 2 * square
+type a (phi0, phi1) = (-1, -I) T = (O, O) b_B = 0 b_A = 4; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X'-1 = -1 * square
+type b (phi0, phi1) = (-1, -I) T = (O, O) b_B = 0 b_A = 0; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X'-1 = -1 * square
+type c (phi0, phi1) = (-1, -I) T = (O, T0) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - 1; over Q; constant-class obstruction: X-1/F = 2 * square
+type a (phi0, phi1) = (-1, -I) T = (O, T1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - XX + YY + 1; over Q; constant-class obstruction: X-1/X'-1 = -2 * square
+type c (phi0, phi1) = (-1, -I) T = (T0, O) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - 1; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-1, -I) T = (T0, T0) b_B = 4 b_A = 4; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type a (phi0, phi1) = (-1, -I) T = (T0, Tm1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - XX + YY + 1; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type a (phi0, phi1) = (-1, -I) T = (T1, T0) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - XX + YY + 1; over Q; constant-class obstruction: X-1/X' = 2 * square
+type c (phi0, phi1) = (-1, -I) T = (T1, T1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - 1; over Q; constant-class obstruction: X-1/X'-1 = -1 * square
+type b (phi0, phi1) = (-1, -I) T = (T1, Tm1) b_B = 4 b_A = 4; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X'+1 = -1 * square
+type a (phi0, phi1) = (-1, -I) T = (Tm1, O) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - XX + YY + 1; over Q; constant-class obstruction: X-1/X = 2 * square
+type b (phi0, phi1) = (-1, -I) T = (Tm1, T1) b_B = 4 b_A = 4; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X = 2 * square
+type c (phi0, phi1) = (-1, -I) T = (Tm1, Tm1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - 1; over Q; constant-class obstruction: X-1/X = 2 * square
+type a (phi0, phi1) = (-1, I) T = (O, O) b_B = 0 b_A = 4; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X'-1 = -1 * square
+type b (phi0, phi1) = (-1, I) T = (O, O) b_B = 0 b_A = 0; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X'-1 = -1 * square
+type c (phi0, phi1) = (-1, I) T = (O, T0) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - 1; over Q; constant-class obstruction: X-1/F = 2 * square
+type a (phi0, phi1) = (-1, I) T = (O, T1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - XX + YY + 1; over Q; constant-class obstruction: X-1/X'-1 = -2 * square
+type c (phi0, phi1) = (-1, I) T = (T0, O) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - 1; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-1, I) T = (T0, T0) b_B = 4 b_A = 4; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type a (phi0, phi1) = (-1, I) T = (T0, Tm1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - XX + YY + 1; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type a (phi0, phi1) = (-1, I) T = (T1, T0) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - XX + YY + 1; over Q; constant-class obstruction: X-1/X' = 2 * square
+type c (phi0, phi1) = (-1, I) T = (T1, T1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - 1; over Q; constant-class obstruction: X-1/X'-1 = -1 * square
+type b (phi0, phi1) = (-1, I) T = (T1, Tm1) b_B = 4 b_A = 4; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X'+1 = -1 * square
+type a (phi0, phi1) = (-1, I) T = (Tm1, O) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - XX + YY + 1; over Q; constant-class obstruction: X-1/X = 2 * square
+type b (phi0, phi1) = (-1, I) T = (Tm1, T1) b_B = 4 b_A = 4; plane curve of degree 1: XX + YY; over Q; constant-class obstruction: X-1/X = 2 * square
+type c (phi0, phi1) = (-1, I) T = (Tm1, Tm1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY - 1; over Q; constant-class obstruction: X-1/X = 2 * square
+type b (phi0, phi1) = (-1, 2*I) T = (O, O) b_B = 0 b_A = 0; plane curve of degree 4: XX^4 + 4*XX^3*YY + 2*XX^2 - 4*XX*YY + 1; over Q; constant-class obstruction: X-1/X'-1 = -1 * square
+type b (phi0, phi1) = (-1, 2*I) T = (T0, O) b_B = 4 b_A = 4; plane curve of degree 4: XX^4 + 4*XX^3*YY + 2*XX^2 - 4*XX*YY + 1; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type b (phi0, phi1) = (-1, 2*I) T = (T1, O) b_B = 4 b_A = 4; plane curve of degree 4: XX^4 + 4*XX^3*YY + 2*XX^2 - 4*XX*YY + 1; over Q; constant-class obstruction: X-1/X'-1 = -2 * square
+type b (phi0, phi1) = (-1, 2*I) T = (Tm1, O) b_B = 4 b_A = 4; plane curve of degree 4: XX^4 + 4*XX^3*YY + 2*XX^2 - 4*XX*YY + 1; over Q; constant-class obstruction: X-1/X = 2 * square
+type d (phi0, phi1) = (-1, 1) T = (O, T0) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY + 1; over Q; constant-class obstruction: X-1/X' = -1 * square
+type d (phi0, phi1) = (-1, 1) T = (T0, O) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY + 1; over Q; constant-class obstruction: X-1/X+1 = -1 * square
+type d (phi0, phi1) = (-1, 1) T = (T1, Tm1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY + 1; over Q; constant-class obstruction: X/X+1 = 2 * square
+type d (phi0, phi1) = (-1, 1) T = (Tm1, T1) b_B = 4 b_A = 4; plane curve of degree 2: XX*YY + 1; over Q; constant-class obstruction: X-1/X = 2 * square

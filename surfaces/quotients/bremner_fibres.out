@@ -1,0 +1,56 @@
+==============================================================================
+triple point Q = (0, 1, 0)  lines ['m-D', 'm', 'm+D']
+  B = A minus m-S-D (XIII, rho = 20):  fibre through Bremner: conductor 2^6 * 7^2 * 11^2, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I0*', 1, 'unram')]; Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 16 = 2
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 16 = 2
+  B = A minus m+S-D (VII, rho = 19):  fibre through Bremner: conductor 2^6 * 3 * 5 * 7 * 11 * 17 * 61 * 73, rank bounds 3..3, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 16 = 1
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 14 = 3
+  B = A minus m+S (XI, rho = 19):  fibre through Bremner: conductor 2^6 * 3 * 5 * 7 * 11 * 17 * 41, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 17 = 0
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 16 = 1
+  B = A minus m+S+D (VIII, rho = 18):  fibre through Bremner: conductor 2^6 * 3 * 7 * 11 * 41 * 61 * 73, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 18 - 2 - 16 = 0
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 18 - 2 - 14 = 2
+==============================================================================
+triple point Q = (1, -1, 0)  lines ['m+S-D', 'm+S', 'm+S+D']
+  B = A minus m-S-D (XIII, rho = 20):  fibre through Bremner: conductor 2^6 * 7^2 * 11^2, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I0*', 1, 'unram')]; Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 16 = 2
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 16 = 2
+  B = A minus m-D (X, rho = 19):  fibre through Bremner: conductor 2^4 * 3 * 5 * 7 * 11 * 17 * 31 * 47 * 11807, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 16 = 1
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 14 = 3
+  B = A minus m (XV, rho = 18):  fibre through Bremner: conductor 2^4 * 3 * 5 * 7 * 11 * 23 * 47 * 11807, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 18 - 2 - 16 = 0
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 18 - 2 - 14 = 2
+  B = A minus m+D (IV, rho = 20):  fibre through Bremner: conductor 2^4 * 3 * 5 * 7 * 11 * 17 * 23 * 31, rank bounds 2..2, torsion 8, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 17 = 1
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 16 = 2
+==============================================================================
+triple point Q = (1, 0, 1)  lines ['m-S-D', 'm-D', 'm+S-D']
+  B = A minus m (XV, rho = 18):  fibre through Bremner: conductor 2^6 * 3 * 7 * 13 * 19 * 23 * 71 * 577, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 18 - 2 - 16 = 0
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 18 - 2 - 14 = 2
+  B = A minus m+D (IV, rho = 20):  fibre through Bremner: conductor 2^4 * 3 * 7 * 13 * 17 * 19 * 23, rank bounds 3..3, torsion 8, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 17 = 1
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 16 = 2
+  B = A minus m+S (XI, rho = 19):  fibre through Bremner: conductor 2^6 * 3 * 5 * 7 * 13 * 17 * 19 * 41, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 17 = 0
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 16 = 1
+  B = A minus m+S+D (VIII, rho = 18):  fibre through Bremner: conductor 2^4 * 3 * 5 * 7 * 13 * 19 * 41 * 71 * 577, rank bounds 2..2, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 18 - 2 - 16 = 0
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 18 - 2 - 14 = 2
+==============================================================================
+triple point Q = (0, 1, -1)  lines ['m-S-D', 'm', 'm+S+D']
+  B = A minus m-D (X, rho = 19):  fibre through Bremner: conductor 2^3 * 3 * 11 * 13 * 31 * 61 * 67, rank bounds 3..3, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 16 = 1
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 14 = 3
+  B = A minus m+D (IV, rho = 20):  fibre through Bremner: conductor 2^4 * 3 * 7 * 17 * 31, rank bounds 2..2, torsion 8, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 17 = 1
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 20 - 2 - 16 = 2
+  B = A minus m+S-D (VII, rho = 19):  fibre through Bremner: conductor 2^6 * 3 * 5 * 7 * 13 * 61, rank bounds 3..3, torsion 4, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 16 = 1
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 14 = 3
+  B = A minus m+S (XI, rho = 19):  fibre through Bremner: conductor 2^3 * 3 * 5 * 11 * 17 * 67, rank bounds 2..2, torsion 8, Bremner's point of infinite order
+      Y_B pencil: singular fibres [('I0*', 1, 'ram'), ('I2', 1, 'unram'), ('I2*', 1, 'ram'), ('I2*', 1, 'ram')]; Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 17 = 0
+      X_B fibration (base change to C): Euler number 24 (24 expected); geometric MW rank = 19 - 2 - 16 = 1

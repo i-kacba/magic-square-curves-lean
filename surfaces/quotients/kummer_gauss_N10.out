@@ -1,0 +1,100 @@
+# NMAX = 10: 92 elliptic subgroups (phi0 : phi1), 16 two-torsion twists each
+HIT type b: phi0=-2 phi1=-I T=(T0,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-2 phi1=-I T=(T0,T0) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-2 phi1=-I T=(T0,T1) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-2 phi1=-I T=(T0,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-2 phi1=I T=(T0,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-2 phi1=I T=(T0,T0) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-2 phi1=I T=(T0,T1) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-2 phi1=I T=(T0,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-I - 1 phi1=-1 T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type a: phi0=-I - 1 phi1=-I T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type a: phi0=-I - 1 phi1=I T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type a: phi0=-I - 1 phi1=1 T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=-1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type b: phi0=-1 phi1=-1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type c: phi0=-1 phi1=-1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type d: phi0=-1 phi1=-1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type d: phi0=-1 phi1=-1 T=(O,T0) b_B=4 b_A=4 degenerate=False
+HIT type d: phi0=-1 phi1=-1 T=(T0,O) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=-1 T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type b: phi0=-1 phi1=-1 T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=-1 T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type d: phi0=-1 phi1=-1 T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type a: phi0=-1 phi1=-1 T=(T1,T1) b_B=4 b_A=4 degenerate=True
+HIT type b: phi0=-1 phi1=-1 T=(T1,T1) b_B=4 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=-1 T=(T1,T1) b_B=4 b_A=4 degenerate=True
+HIT type d: phi0=-1 phi1=-1 T=(T1,T1) b_B=4 b_A=4 degenerate=True
+HIT type d: phi0=-1 phi1=-1 T=(T1,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type d: phi0=-1 phi1=-1 T=(Tm1,T1) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=-1 T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type b: phi0=-1 phi1=-1 T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=-1 T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type d: phi0=-1 phi1=-1 T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type b: phi0=-1 phi1=-2*I T=(O,O) b_B=0 b_A=0 degenerate=False
+HIT type b: phi0=-1 phi1=-2*I T=(T0,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=-2*I T=(T1,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=-2*I T=(Tm1,O) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=-I T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=-I T=(O,O) b_B=0 b_A=0 degenerate=False
+HIT type c: phi0=-1 phi1=-I T=(O,O) b_B=0 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=-I T=(O,T0) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=-I T=(O,T1) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=-I T=(T0,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=-I T=(T0,T0) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=-I T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type a: phi0=-1 phi1=-I T=(T0,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=-I T=(T1,T0) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=-I T=(T1,T1) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=-I T=(T1,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=-I T=(T1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type a: phi0=-1 phi1=-I T=(Tm1,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=-I T=(Tm1,T1) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=-I T=(Tm1,T1) b_B=4 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=-I T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=I T=(O,O) b_B=0 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=I T=(O,O) b_B=0 b_A=0 degenerate=False
+HIT type c: phi0=-1 phi1=I T=(O,O) b_B=0 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=I T=(O,T0) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=I T=(O,T1) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=I T=(T0,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=I T=(T0,T0) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=I T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type a: phi0=-1 phi1=I T=(T0,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=I T=(T1,T0) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=I T=(T1,T1) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=I T=(T1,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=I T=(T1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type a: phi0=-1 phi1=I T=(Tm1,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=I T=(Tm1,T1) b_B=4 b_A=4 degenerate=False
+HIT type c: phi0=-1 phi1=I T=(Tm1,T1) b_B=4 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=I T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=2*I T=(O,O) b_B=0 b_A=0 degenerate=False
+HIT type b: phi0=-1 phi1=2*I T=(T0,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=2*I T=(T1,O) b_B=4 b_A=4 degenerate=False
+HIT type b: phi0=-1 phi1=2*I T=(Tm1,O) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type b: phi0=-1 phi1=1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type c: phi0=-1 phi1=1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type d: phi0=-1 phi1=1 T=(O,O) b_B=0 b_A=0 degenerate=True
+HIT type d: phi0=-1 phi1=1 T=(O,T0) b_B=4 b_A=4 degenerate=False
+HIT type d: phi0=-1 phi1=1 T=(T0,O) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=1 T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type b: phi0=-1 phi1=1 T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=1 T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type d: phi0=-1 phi1=1 T=(T0,T0) b_B=4 b_A=4 degenerate=True
+HIT type a: phi0=-1 phi1=1 T=(T1,T1) b_B=4 b_A=4 degenerate=True
+HIT type b: phi0=-1 phi1=1 T=(T1,T1) b_B=4 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=1 T=(T1,T1) b_B=4 b_A=4 degenerate=True
+HIT type d: phi0=-1 phi1=1 T=(T1,T1) b_B=4 b_A=4 degenerate=True
+HIT type d: phi0=-1 phi1=1 T=(T1,Tm1) b_B=4 b_A=4 degenerate=False
+HIT type d: phi0=-1 phi1=1 T=(Tm1,T1) b_B=4 b_A=4 degenerate=False
+HIT type a: phi0=-1 phi1=1 T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type b: phi0=-1 phi1=1 T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type c: phi0=-1 phi1=1 T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=True
+HIT type d: phi0=-1 phi1=1 T=(Tm1,Tm1) b_B=4 b_A=4 degenerate=True
+type a: histogram of b_A: [(0, 2), (4, 20), (8, 54), (12, 52), (16, 80), (20, 128), (24, 216), (28, 152), (32, 160), (36, 296), (40, 216), (44, 96)]
+type b: histogram of b_A: [(0, 6), (4, 26), (8, 8), (12, 104), (16, 86), (20, 90), (24, 80), (28, 304), (32, 168), (36, 216), (40, 192), (44, 192)]
+type c: histogram of b_A: [(0, 2), (4, 22), (8, 8), (12, 96), (16, 80), (20, 88), (24, 136), (28, 272), (32, 160), (36, 200), (40, 248), (44, 160)]
+type d: histogram of b_A: [(0, 2), (4, 14), (8, 16), (12, 184), (16, 16), (20, 176), (24, 24), (28, 424), (32, 32), (36, 416), (44, 160)]
+# 94 hits; time 266.3s

@@ -1,0 +1,7 @@
+line X + X' = 0 (type a): obstruction, product of ['X-1', "X'+1"] = -1 * square
+line X + X' = 0 (type b): obstruction, product of ['X-1', "X'+1"] = -1 * square
+conic X X' = 1 (type c): obstruction, product of ['X', 'seventh'] = 2 * square
+conic X X' = -1 (type d): obstruction, product of ['X', "X'"] = -1 * square
+conic X X' - X + X' + 1 = 0 (type a): obstruction, product of ['X+1', "X'-1"] = -2 * square
+quartic Gamma_A2: X' = -R2(X) (type b): obstruction, product of ["X'-1", 'seventh'] = -1 * square
+quintic X (X'^2+1)^2 = 4 X'(X'^2-1) (type b): obstruction, product of ['X-1', 'X+1'] = -1 * square

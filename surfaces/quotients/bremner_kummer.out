@@ -1,0 +1,8 @@
+  ***   Warning: new maximum stack size = 1000001536 (953.676 Mbytes).
+rank bounds: [2, 2]
+generators (saturated at p <= 100): [[-88200, 31752000], [315000, 158760000]]
+torsion: [2, 2]
+Q0 = [-88200, -31752000]   Q1 = [-60984, -30735936]
+Q0 = [-1, 0]~ . G mod torsion;   Q1 = [0, -1]~ . G mod torsion
+differences are torsion: 1 1   ([0], [0, 0])
+seventh cell 2x(2Q0) - x(2Q1) - D = 83521 = 289^2: 1

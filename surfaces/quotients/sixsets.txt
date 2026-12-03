@@ -1,0 +1,30 @@
+I     B={m-S-D, m-S+D, m-D, m, m+D, m+S} board ###/##./#.. triples=1 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=19
+II    B={m-S-D, m-S+D, m-D, m+D, m+S-D, m+S+D} board .##/#.#/##. triples=2 parallel pairs=1 on a conic=True (smooth: False) rho(X_B)=20
+III   B={m-S, m-S+D, m-D, m+D, m+S-D, m+S} board #.#/#.#/#.# triples=0 parallel pairs=0 on a conic=True (smooth: True) rho(X_B)=20
+IV    B={m-S-D, m-S, m-S+D, m-D, m, m+S-D} board .#./###/#.# triples=3 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=20
+V     B={m-S-D, m-S+D, m, m+D, m+S-D, m+S} board ###/###/... triples=1 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=20
+VI    B={m-S-D, m-S, m-S+D, m, m+S-D, m+S+D} board .#./###/.## triples=3 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=20
+VII   B={m-S, m-S+D, m-D, m, m+D, m+S-D} board ..#/###/#.# triples=2 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=19
+VIII  B={m-S-D, m-S, m-D, m, m+D, m+S-D} board .##/.##/#.# triples=2 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=18
+IX    B={m-S-D, m-S, m-S+D, m+D, m+S-D, m+S} board ###/#.#/..# triples=1 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=18
+X     B={m-S-D, m-S, m-S+D, m, m+D, m+S-D} board .##/###/..# triples=2 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=19
+XI    B={m-S-D, m-S+D, m-D, m, m+D, m+S-D} board .##/###/#.. triples=3 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=19
+XII   B={m-S-D, m-S, m-S+D, m-D, m+S-D, m+S+D} board .#./#.#/### triples=2 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=19
+XIII  B={m-S-D, m-S, m-S+D, m-D, m, m+D} board .##/##./#.# triples=2 parallel pairs=1 on a conic=True (smooth: False) rho(X_B)=20
+XIV   B={m-S-D, m-S, m-D, m, m+D, m+S} board ###/.#./#.# triples=2 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=19
+XV    B={m-S-D, m-S, m-S+D, m-D, m+D, m+S-D} board .##/#.#/#.# triples=2 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=18
+XVI   B={m-S-D, m-S, m-S+D, m-D, m+D, m+S} board ###/#../#.# triples=1 parallel pairs=0 on a conic=False (smooth: False) rho(X_B)=19
+
+A1 (released {m+S, m+S+D}): X_A covers X_B for B = A minus m-S-D: VII, m-S: XI, m-S+D: VIII, m-D: X, m: XV, m+D: IV, m+S-D: XIII
+A2 (released {m+S-D, m+S+D}): X_A covers X_B for B = A minus m-S-D: XIV, m-S: I, m-S+D: XIV, m-D: VIII, m: XVI, m+D: VIII, m+S: XIII
+A3 (released {m, m+S+D}): X_A covers X_B for B = A minus m-S-D: III, m-S: IX, m-S+D: XVI, m-D: IX, m+D: XV, m+S-D: XVI, m+S: XV
+A4 (released {m+D, m+S-D}): X_A covers X_B for B = A minus m-S-D: I, m-S: V, m-S+D: VII, m-D: XI, m: IX, m+S: X, m+S+D: VIII
+A5 (released {m-S+D, m+S-D}): X_A covers X_B for B = A minus m-S-D: XIV, m-S: VII, m-D: VII, m: III, m+D: VII, m+S: VII, m+S+D: XIV
+A6 (released {m+D, m+S}): X_A covers X_B for B = A minus m-S-D: V, m-S: VI, m-S+D: X, m-D: VI, m: XII, m+S-D: X, m+S+D: IV
+A7 (released {m, m+S}): X_A covers X_B for B = A minus m-S-D: IX, m-S: II, m-S+D: IX, m-D: XII, m+D: XII, m+S-D: XV, m+S+D: XV
+A8 (released {m-D, m+D}): X_A covers X_B for B = A minus m-S-D: XI, m-S: VI, m-S+D: XI, m: II, m+S-D: XI, m+S: VI, m+S+D: XI
+Bremner's square: released {m-S, m-S+D}, configuration A1; m-S-D: XIII, m-D: X, m: XV, m+D: IV, m+S-D: VII, m+S: XI, m+S+D: VIII
+
+six points on a smooth conic: {m-S-D, m-S, m-D, m+D, m+S, m+S+D} III
+six points on a smooth conic: {m-S, m-S+D, m-D, m+D, m+S-D, m+S} III
+number of six-sets on a smooth conic: 2
