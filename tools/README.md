@@ -56,6 +56,15 @@ Expected key output: the curve y² = x³ − 49x has rank 1, generator (25, 120)
 The intersection x₁² + x₂² = 2x₀² = x₃² + x₄² in P⁴ has 36, 64, 144 and 196 points over
 F₅, F₇, F₁₁ and F₁₃, and Sage and a brute-force count agree on every one.
 
+## Remote runs
+
+Longer jobs were also run on a separate Apple-silicon machine. A job directory is copied
+there, the command runs inside it under `nice`, and new or changed files are copied back.
+That machine had an osx-arm64 environment with the same versions (Sage 10.10, Singular 4.4.1,
+PARI/GP 2.19.1) and a Python 3.14 with sympy, python-flint and cypari2. The Linux lockfiles in
+this folder do not apply there, so those versions were pinned by number. The three checks
+above give identical output on both machines. Results do not depend on where a job ran.
+
 ## Pitfalls
 
 - Sage's `Curve(F).genus()` and Singular's `genus` assume that the curve is irreducible over the
