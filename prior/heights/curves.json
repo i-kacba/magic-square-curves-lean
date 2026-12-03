@@ -1,0 +1,2470 @@
+{
+ "description": "Plane curves singled out by effective-heights-lean for magic squares of squares, in coordinates (m:S:D) with cells m + iS + jD (layout of README.md). Their coordinates [r:t:z] are exactly (m:S:D). Each curve is an orbit representative under the 8 board symmetries (S -> -S, D -> -D, S <-> D).",
+ "source_commit": "3e0565b9665857be23b8927b15edd0d86205c9d8",
+ "count": 115,
+ "curves": [
+  {
+   "id": "line-S0",
+   "family": "line",
+   "equation": "S",
+   "degree": 1,
+   "known": [
+    "Step-zero line S = 0: the cells take three values m-D, m, m+D, each three times.",
+    "On the nine-square surface X_9 its preimage is 64 smooth conics u^2 + w^2 = 2 v^2 (Auel-Singer's boundary conics); these are 64 of the 128 conics.",
+    "Boundary: no board with nine distinct entries; also a branch line of the six-mark cover T_6."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-D0",
+   "family": "line",
+   "equation": "D",
+   "degree": 1,
+   "known": [
+    "Step-zero line D = 0; the other 64 of the 128 conics (exchange S and D)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-m0",
+   "family": "line",
+   "equation": "m",
+   "degree": 1,
+   "known": [
+    "Centre-zero line m = 0: 16 curves of genus one on X_9 (each a degree-8 square-ratio cover of the line with four branch points; copies of y^2 = x^3 - x over Q(i), Auel-Singer Prop. 3.3).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/exotic/generic/SPECIAL-SET.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-cell-1-1",
+   "family": "line (cell line)",
+   "equation": "-D - S + m",
+   "degree": 1,
+   "known": [
+    "Zero-cell line m-S-D = 0 (magic position [1, 2]).",
+    "Components of its preimage on X_9 have genus 5 (agrees with Auel-Singer Prop. 3.6).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-cell-1+0",
+   "family": "line (cell line)",
+   "equation": "-S + m",
+   "degree": 1,
+   "known": [
+    "Zero-cell line m-S = 0 (magic position [3, 3]).",
+    "Components of its preimage on X_9 have genus 17 (agrees with Auel-Singer Prop. 3.6).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-cell-1+1",
+   "family": "line (cell line)",
+   "equation": "D - S + m",
+   "degree": 1,
+   "known": [
+    "Zero-cell line m-S+D = 0 (magic position [2, 1]).",
+    "Components of its preimage on X_9 have genus 5 (agrees with Auel-Singer Prop. 3.6).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-cell+0-1",
+   "family": "line (cell line)",
+   "equation": "-D + m",
+   "degree": 1,
+   "known": [
+    "Zero-cell line m-D = 0 (magic position [3, 1]).",
+    "Components of its preimage on X_9 have genus 17 (agrees with Auel-Singer Prop. 3.6).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-cell+0+1",
+   "family": "line (cell line)",
+   "equation": "D + m",
+   "degree": 1,
+   "known": [
+    "Zero-cell line m+D = 0 (magic position [1, 3]).",
+    "Components of its preimage on X_9 have genus 17 (agrees with Auel-Singer Prop. 3.6).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-cell+1-1",
+   "family": "line (cell line)",
+   "equation": "-D + S + m",
+   "degree": 1,
+   "known": [
+    "Zero-cell line m+S-D = 0 (magic position [2, 3]).",
+    "Components of its preimage on X_9 have genus 5 (agrees with Auel-Singer Prop. 3.6).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-cell+1+0",
+   "family": "line (cell line)",
+   "equation": "S + m",
+   "degree": 1,
+   "known": [
+    "Zero-cell line m+S = 0 (magic position [1, 1]).",
+    "Components of its preimage on X_9 have genus 17 (agrees with Auel-Singer Prop. 3.6).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-cell+1+1",
+   "family": "line (cell line)",
+   "equation": "D + S + m",
+   "degree": 1,
+   "known": [
+    "Zero-cell line m+S+D = 0 (magic position [3, 2]).",
+    "Components of its preimage on X_9 have genus 5 (agrees with Auel-Singer Prop. 3.6).",
+    "Boundary (zero cell)."
+   ],
+   "status": "written proof, independently refereed (their PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/root_genus.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-S-D",
+   "family": "line (repeated-value line)",
+   "equation": "-D + S",
+   "degree": 1,
+   "known": [
+    "Repeated-value line S = D: two cells coincide; excluded as boundary in their relation-curve computations.",
+    "Branch line of the eight-mark cover T_8 (diagonal step zero)."
+   ],
+   "status": "elementary",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-S+D",
+   "family": "line (repeated-value line)",
+   "equation": "D + S",
+   "degree": 1,
+   "known": [
+    "Repeated-value line S = -D: two cells coincide; excluded as boundary in their relation-curve computations.",
+    "Branch line of the eight-mark cover T_8 (diagonal step zero)."
+   ],
+   "status": "elementary",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-S-2D",
+   "family": "line (repeated-value line)",
+   "equation": "-2*D + S",
+   "degree": 1,
+   "known": [
+    "Repeated-value line S = 2D: two cells coincide; excluded as boundary in their relation-curve computations."
+   ],
+   "status": "elementary",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-S+2D",
+   "family": "line (repeated-value line)",
+   "equation": "2*D + S",
+   "degree": 1,
+   "known": [
+    "Repeated-value line S = -2D: two cells coincide; excluded as boundary in their relation-curve computations."
+   ],
+   "status": "elementary",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-2S-D",
+   "family": "line (repeated-value line)",
+   "equation": "-D + 2*S",
+   "degree": 1,
+   "known": [
+    "Repeated-value line 2S = D: two cells coincide; excluded as boundary in their relation-curve computations."
+   ],
+   "status": "elementary",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "line-2S+D",
+   "family": "line (repeated-value line)",
+   "equation": "D + 2*S",
+   "degree": 1,
+   "known": [
+    "Repeated-value line 2S = -D: two cells coincide; excluded as boundary in their relation-curve computations."
+   ],
+   "status": "elementary",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "lines-through-two-crossings",
+   "family": "line census",
+   "known": [
+    "Of the 60 non-cell lines through two of the 20 crossings of the arrangement (cell lines plus S = 0, D = 0), only S = 0 and D = 0 have at most four branch points on X_9; every other line lifts to genus > 1 on X_9. Lift genera on the seven- and eight-square surfaces were not computed there.",
+    "Their referee re-ran all 69 lines through two crossings directly."
+   ],
+   "status": "computer algebra, independently replayed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/REVIEW-PART5.md"
+   ]
+  },
+  {
+   "id": "J0",
+   "family": "anomalous quartic (six-mark cover)",
+   "equation": "-D^4 + 2*D^2*S^2 - 6*D^2*m^2 - S^4 - 6*S^2*m^2 + 3*m^4",
+   "degree": 4,
+   "known": [
+    "Plane genus 1, two ordinary nodes at (m:S:D) = (0:1:1), (0:1:-1) (diagonal triple points).",
+    "Above it P_- + P_0 + P_+ = O on both axes (after ordinate signs): an anomalous curve of the six-mark surface T_6, rank four (16 lifts, genus 13 on the six-mark cover).",
+    "Meets the positive distinct chamber (S = 3, D = 1, some m > 4).",
+    "No primitive rational board: J0(m,S,D) = 3 mod 144 for a primitive board.",
+    "On X_9: 32 components of genus 9 (Kummer rank 3, four branch places over the two nodes).",
+    "Also the single-axis profile (1,1,1) curve; every cell restriction is a square (pure quartic).",
+    "Six-mark anomaly classification through plane degree 4: J0 is the only one meeting the positive distinct chart (PART6, unrefereed; uses Prior short-support exclusion)."
+   ],
+   "status": "computer algebra and written proof, independently refereed (REVIEW.md, REVIEW-PART5.md)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "J1",
+   "family": "anomalous quartic (six-mark cover)",
+   "equation": "D^4 - 2*D^2*S^2 - 2*D^2*m^2 + S^4 - 2*S^2*m^2 + 5*m^4",
+   "degree": 4,
+   "known": [
+    "Plane genus 1, nodes at (0:1:1), (0:1:-1).",
+    "Gaussian relation iP_- + P_0 + iP_+ = O on both axes: anomalous on T_6.",
+    "Misses the positive chamber (J1 > 0 for m > S + D > 0).",
+    "On X_9: 32 components of genus 9."
+   ],
+   "status": "computer algebra, independently refereed (REVIEW.md, REVIEW-PART5.md)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "pure-quartic-0",
+   "family": "pure quartic (all nine cell restrictions squares)",
+   "equation": "D^2*S^2 - D^2*m^2 - S^2*m^2 + 2*m^4",
+   "degree": 4,
+   "known": [
+    "Plane genus 1; singular points on crossings: [{'point_mSD': [0, -1, 0], 'cells': [[0, -1], [0, 0], [0, 1]], 'tangent_cone': '-u**2 + v**2'}, {'point_mSD': [0, 0, -1], 'cells': [[-1, 0], [0, 0], [1, 0]], 'tangent_cone': '-u**2 + v**2'}].",
+    "Every cell-line restriction is a square up to scale, so the lift to any k-square surface ramifies only at singular branches.",
+    "Six-mark Wronskian rank >= 5 (witness columns [0, 1, 2, 3, 4]): not anomalous.",
+    "On X_9 every lift has genus > 1 (PART6 \u00a72)."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_root_checks.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_linear_verify.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "pure-quartic-2",
+   "family": "pure quartic (all nine cell restrictions squares)",
+   "equation": "D^4 + 2*D^2*S^2 - 4*D^2*S*m - 2*D^2*m^2 + S^4 + 4*S^3*m - 2*S^2*m^2 - 4*S*m^3 + 5*m^4",
+   "degree": 4,
+   "known": [
+    "Plane genus 3; singular points on crossings: none.",
+    "Every cell-line restriction is a square up to scale, so the lift to any k-square surface ramifies only at singular branches.",
+    "Six-mark Wronskian rank >= 5 (witness columns [0, 1, 3, 4, 5]): not anomalous.",
+    "On X_9 every lift has genus > 1 (PART6 \u00a72)."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_root_checks.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_linear_verify.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "pure-quartic-4",
+   "family": "pure quartic (all nine cell restrictions squares)",
+   "equation": "D^4 - 2*D^3*m + 2*D^2*S^2 + 6*D^2*S*m - 3*D^2*m^2 + 6*D*S^2*m - 6*D*S*m^2 - 4*D*m^3 + S^4 - 2*S^3*m - 3*S^2*m^2 - 4*S*m^3 + 12*m^4",
+   "degree": 4,
+   "known": [
+    "Plane genus 3; singular points on crossings: none.",
+    "Every cell-line restriction is a square up to scale, so the lift to any k-square surface ramifies only at singular branches.",
+    "Six-mark Wronskian rank >= 5 (witness columns [0, 1, 2, 3, 4]): not anomalous.",
+    "On X_9 every lift has genus > 1 (PART6 \u00a72)."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_root_checks.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_linear_verify.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "cubic-wronskian-0",
+   "family": "cubic",
+   "equation": "-D^2*S - D^2*m - D*S^2 + 3*D*S*m - S^2*m + m^3",
+   "degree": 3,
+   "known": [
+    "One of the two cubics that passed the contact conditions for a six-mark anomaly with a four-mark block (orbits 4 and 5) and was rejected by the Wronskian: not anomalous. Root-cover genus not stated there; by PART6 no cubic lifts to genus <= 1 on X_9."
+   ],
+   "status": "computer algebra, independently replayed (PART3 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/cubic_elimination.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "cubic-wronskian-1",
+   "family": "cubic",
+   "equation": "2*D^2*S - D^2*m - S^2*m + m^3",
+   "degree": 3,
+   "known": [
+    "One of the two cubics that passed the contact conditions for a six-mark anomaly with a four-mark block (orbits 4 and 5) and was rejected by the Wronskian: not anomalous. Root-cover genus not stated there; by PART6 no cubic lifts to genus <= 1 on X_9."
+   ],
+   "status": "computer algebra, independently replayed (PART3 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART3.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/cubic_elimination.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-0",
+   "family": "one-omission quartic",
+   "equation": "2*D^2*S*m - 2*D^2*m^2 + 2*D*S^2*m - 2*D*S*m^2 - S^4 + 2*S^3*m - S^2*m^2 - 2*S*m^3 + m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-1",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 2*D^3*S + 4*D^3*m - 3*D^2*S^2 + 2*D^2*S*m - 2*D^2*m^2 - 2*D*S^3 + 2*D*S^2*m + 6*D*S*m^2 - 4*D*m^3 - S^4 + 4*S^3*m - 2*S^2*m^2 - 4*S*m^3 + 2*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-2",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^3*S - D^2*S^2 + 2*D^2*S*m - 2*D^2*m^2 - 2*D*S^3 + 2*D*S^2*m - 2*D*S*m^2 + S^4 + 2*S^2*m^2 - 4*S*m^3 + 2*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-3",
+   "family": "one-omission quartic",
+   "equation": "D^2*S^2 - D^2*m^2 - S^2*m^2 + 2*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Same curve as pure-quartic-0 (all nine restrictions are squares).",
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "same_as": [
+    "pure-quartic-0"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-4",
+   "family": "one-omission quartic",
+   "equation": "-9*D^4 - 18*D^3*S + 24*D^3*m - 27*D^2*S^2 + 12*D^2*S*m + 2*D^2*m^2 - 18*D*S^3 + 12*D*S^2*m + 34*D*S*m^2 - 24*D*m^3 - 9*S^4 + 24*S^3*m + 2*S^2*m^2 - 24*S*m^3 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-5",
+   "family": "one-omission quartic",
+   "equation": "4*D^2*S^2 + 2*D^2*S*m - 2*D^2*m^2 + 4*D*S^3 + 2*D*S^2*m - 2*D*S*m^2 + S^4 + 2*S^3*m + S^2*m^2 - 6*S*m^3 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-6",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 2*D^3*S + D^2*S^2 - 6*D^2*m^2 + 2*D*S^3 - 6*D*S*m^2 - S^4 + 4*S^3*m - 6*S^2*m^2 - 4*S*m^3 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-7",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 2*D^3*S + 8*D^3*m - 3*D^2*S^2 + 12*D^2*S*m - 10*D^2*m^2 - 2*D*S^3 - 12*D*S^2*m - 10*D*S*m^2 - S^4 - 8*S^3*m - 10*S^2*m^2 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 0 (Singular), geometrically integral.",
+    "Rational, three ordinary nodes on crossings: [{'point_mSD': [-1, 0, -1], 'cells': [[-1, -1], [0, -1], [1, -1]], 'tangent_cone': '-25*u**2 + 8*u*v + 8*v**2'}, {'point_mSD': [-1, 1, 0], 'cells': [[1, -1], [1, 0], [1, 1]], 'tangent_cone': '8*u**2 + 8*u*v - 25*v**2'}, {'point_mSD': [-1, -1, 1], 'cells': [[-1, 0], [0, 1]], 'tangent_cone': '-25*u**2 - 58*u*v - 25*v**2'}]. Every lift to X_9 has at least six branch places, genus > 1 (PART6)."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-8",
+   "family": "one-omission quartic",
+   "equation": "-D^4 + 2*D^2*S^2 - 6*D^2*m^2 - S^4 - 6*S^2*m^2 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Same curve as J0 (all nine restrictions are squares).",
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "same_as": [
+    "J0"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-9",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 4*D^3*S + 6*D^3*m - 2*D^2*S^2 + 14*D^2*S*m - 5*D^2*m^2 + 4*D*S^3 - 10*D*S^2*m + 2*D*S*m^2 - 4*D*m^3 - S^4 + 6*S^3*m - 13*S^2*m^2 - 12*S*m^3 + 4*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-10",
+   "family": "one-omission quartic",
+   "equation": "-D^4 + 6*D^3*m - 2*D^2*S^2 - 2*D^2*S*m - 5*D^2*m^2 - 2*D*S^2*m + 6*D*S*m^2 - 4*D*m^3 - S^4 + 6*S^3*m - 5*S^2*m^2 - 4*S*m^3 + 4*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-11",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^3*S + 4*D^3*m + 3*D^2*S^2 + 8*D^2*S*m - 2*D^2*m^2 + 2*D*S^3 + 2*D*S*m^2 - 4*D*m^3 + S^4 + 2*S^2*m^2 - 8*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-12",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^3*S - D^2*S^2 + 4*D^2*S*m - 2*D^2*m^2 - 2*D*S^3 + 4*D*S^2*m - 2*D*S*m^2 + S^4 + 2*S^2*m^2 - 8*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-13",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^3*S + 4*D^3*m + 3*D^2*S^2 - 4*D^2*S*m - 2*D^2*m^2 - 2*D*S^3 - 4*D*S^2*m + 6*D*S*m^2 - 4*D*m^3 + S^4 + 4*S^3*m - 2*S^2*m^2 - 4*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-14",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^2*S^2 - 4*D^2*S*m - 2*D^2*m^2 + S^4 + 4*S^3*m - 2*S^2*m^2 - 4*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Same curve as pure-quartic-2 (all nine restrictions are squares).",
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "same_as": [
+    "pure-quartic-2"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-15",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^2*S^2 - 2*D^2*m^2 + S^4 - 2*S^2*m^2 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Same curve as J1 (all nine restrictions are squares).",
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "same_as": [
+    "J1"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-16",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^3*S + 4*D^3*m + 3*D^2*S^2 + 6*D^2*S*m - 2*D^2*m^2 + 2*D*S^3 - 6*D*S^2*m - 2*D*S*m^2 + S^4 - 4*S^3*m - 2*S^2*m^2 + 6*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-17",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 2*D^3*S + 7*D^2*S^2 + 10*D^2*S*m - 10*D^2*m^2 + 8*D*S^3 + 10*D*S^2*m - 10*D*S*m^2 - 16*S^4 + 24*S^3*m - 17*S^2*m^2 - 14*S*m^3 + 7*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-18",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 2*D^3*S + 8*D^3*m - 5*D^2*S^2 + 6*D^2*S*m - 10*D^2*m^2 - 4*D*S^3 - 2*D*S^2*m + 14*D*S*m^2 - 8*D*m^3 - 4*S^4 + 12*S^3*m - 5*S^2*m^2 - 10*S*m^3 + 7*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-19",
+   "family": "one-omission quartic",
+   "equation": "-4*D^4 + 4*D^3*S - 4*D^3*m + 3*D^2*S^2 + 2*D^2*S*m - 13*D^2*m^2 - 2*D*S^3 - 2*D*S^2*m + 6*D*S*m^2 - 2*D*m^3 - S^4 + 4*S^3*m - 10*S^2*m^2 - 4*S*m^3 + 7*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-20",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^3*S + 4*D^3*m + 5*D^2*S^2 - 6*D^2*S*m - 6*D^2*m^2 - 4*D*S^3 - 6*D*S^2*m + 6*D*S*m^2 - 4*D*m^3 + 4*S^4 + 12*S^3*m - 3*S^2*m^2 - 6*S*m^3 + 9*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-21",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^3*m + 2*D^2*S^2 + 6*D^2*S*m - 3*D^2*m^2 + 6*D*S^2*m - 6*D*S*m^2 - 4*D*m^3 + S^4 - 2*S^3*m - 3*S^2*m^2 - 4*S*m^3 + 12*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Same curve as pure-quartic-4 (all nine restrictions are squares).",
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "same_as": [
+    "pure-quartic-4"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-22",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 4*D^3*S + 10*D^3*m - 6*D^2*S^2 + 14*D^2*S*m - 25*D^2*m^2 - 4*D*S^3 + 14*D*S^2*m + 30*D*S*m^2 - 16*D*m^3 - S^4 + 10*S^3*m - 25*S^2*m^2 - 16*S*m^3 + 16*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-23",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^3*S + 5*D^2*S^2 - 2*D^2*S*m + 2*D^2*m^2 + 4*D*S^3 + 14*D*S^2*m + 2*D*S*m^2 - 16*D*m^3 + 4*S^4 + 12*S^3*m - 11*S^2*m^2 - 18*S*m^3 + 17*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-24",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 + 4*D^3*S + 4*D^3*m - 3*D^2*S^2 + 10*D^2*S*m - 11*D^2*m^2 - 2*D*S^3 + 6*D*S^2*m - 2*D*S*m^2 - 10*D*m^3 + S^4 + 2*S^2*m^2 - 16*S*m^3 + 17*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-25",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 6*D^3*m + 2*D^2*S^2 + 10*D^2*S*m + 5*D^2*m^2 + 10*D*S^2*m - 30*D*S*m^2 - 4*D*m^3 + S^4 - 6*S^3*m + 5*S^2*m^2 - 4*S*m^3 + 20*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-26",
+   "family": "one-omission quartic",
+   "equation": "36*D^2*S^2 + 12*D^2*S*m - 23*D^2*m^2 + 12*D*S^2*m + 14*D*S*m^2 - 6*D*m^3 - 23*S^2*m^2 - 6*S*m^3 + 33*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-27",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 + 4*D^3*S + 20*D^3*m + 13*D^2*S^2 + 26*D^2*S*m - 11*D^2*m^2 + 6*D*S^3 - 46*D*S^2*m + 22*D*S*m^2 - 6*D*m^3 + 9*S^4 - 12*S^3*m - 14*S^2*m^2 - 36*S*m^3 + 57*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit0-quartic-28",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 8*D^3*S + 2*D^3*m + 18*D^2*S^2 + 18*D^2*S*m - 11*D^2*m^2 - 8*D*S^3 + 18*D*S^2*m + 74*D*S*m^2 - 132*D*m^3 + S^4 + 2*S^3*m - 11*S^2*m^2 - 132*S*m^3 + 204*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    -1
+   ],
+   "known": [
+    "Representative with omitted cell additive corner (-1,-1) = m-S-D (magic position [1, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_0.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_0.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-0",
+   "family": "one-omission quartic",
+   "equation": "D^2*S^2 - D^2*m^2 - S^2*m^2 + 2*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Same curve as pure-quartic-0 (all nine restrictions are squares).",
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "same_as": [
+    "pure-quartic-0"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-1",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 2*D^2*S^2 + 12*D^2*S*m - 6*D^2*m^2 - S^4 + 4*S^3*m - 6*S^2*m^2 - 4*S*m^3 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-2",
+   "family": "one-omission quartic",
+   "equation": "-D^4 + 2*D^2*S^2 - 6*D^2*m^2 - S^4 - 6*S^2*m^2 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Same curve as J0 (all nine restrictions are squares).",
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "same_as": [
+    "J0"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-3",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 2*D^3*S - 2*D^3*m + 3*D^2*S^2 - 2*D^2*S*m - 13*D^2*m^2 + 4*D*S^3 - 4*D*S^2*m - 12*D*S*m^2 - 4*D*m^3 - 4*S^4 + 8*S^3*m - 16*S^2*m^2 - 8*S*m^3 + 4*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-4",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 + 4*D^2*S^2 - 56*D^2*S*m + 56*D^2*m^2 + S^4 + 8*S^3*m - 4*S^2*m^2 - 8*S*m^3 + 4*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-5",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 4*D^3*S + 4*D^3*m + 2*D^2*S^2 - 2*D^2*m^2 + 4*D*S^3 - 4*D*S^2*m + 4*D*S*m^2 - 4*D*m^3 + S^4 + 2*S^2*m^2 - 8*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-6",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^2*S^2 - 4*D^2*S*m - 2*D^2*m^2 + S^4 + 4*S^3*m - 2*S^2*m^2 - 4*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Same curve as pure-quartic-2 (all nine restrictions are squares).",
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "same_as": [
+    "pure-quartic-2"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-7",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^2*S^2 - 2*D^2*m^2 + S^4 - 2*S^2*m^2 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Same curve as J1 (all nine restrictions are squares).",
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "same_as": [
+    "J1"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-8",
+   "family": "one-omission quartic",
+   "equation": "-9*D^4 - 6*D^2*S^2 - 92*D^2*S*m - 62*D^2*m^2 - S^4 + 12*S^3*m - 14*S^2*m^2 - 4*S*m^3 + 7*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-9",
+   "family": "one-omission quartic",
+   "equation": "-D^4 - 2*D^2*S^2 + 20*D^2*S*m - 22*D^2*m^2 - S^4 + 4*S^3*m - 10*S^2*m^2 - 4*S*m^3 + 7*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-10",
+   "family": "one-omission quartic",
+   "equation": "9*D^2*S^2 + 4*D^2*S*m - 4*D^2*m^2 + 6*D*S^3 + 10*D*S^2*m - 4*D*S*m^2 + S^4 + 10*S^3*m + S^2*m^2 - 16*S*m^3 + 8*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-11",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^3*S + 2*D^3*m - 3*D^2*S^2 + 2*D^2*S*m + D^2*m^2 + 4*D*S^3 + 4*D*S*m^2 - 8*D*m^3 + 4*S^4 - 4*S^2*m^2 - 8*S*m^3 + 8*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-12",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^3*S - 6*D^3*m + 5*D^2*S^2 + 10*D^2*S*m + D^2*m^2 - 4*D*S^3 + 8*D*S^2*m - 4*D*S*m^2 + 4*S^4 - 4*S^2*m^2 - 8*S*m^3 + 8*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-13",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^2*S^2 - 12*D^2*S*m + 6*D^2*m^2 + S^4 + 4*S^3*m - 6*S^2*m^2 - 4*S*m^3 + 9*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-14",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 - 4*D^3*S + 8*D^3*m + 5*D^2*S^2 - 12*D^2*S*m - 2*D*S^3 - 6*D*S^2*m + 12*D*S*m^2 - 8*D*m^3 + S^4 + 6*S^3*m - 3*S^2*m^2 - 12*S*m^3 + 12*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-15",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^3*m + 2*D^2*S^2 + 6*D^2*S*m - 3*D^2*m^2 + 6*D*S^2*m - 6*D*S*m^2 - 4*D*m^3 + S^4 - 2*S^3*m - 3*S^2*m^2 - 4*S*m^3 + 12*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Same curve as pure-quartic-4 (all nine restrictions are squares).",
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "same_as": [
+    "pure-quartic-4"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-16",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^2*S^2 - 20*D^2*S*m + 22*D^2*m^2 + S^4 + 4*S^3*m - 10*S^2*m^2 - 4*S*m^3 + 13*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-17",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 8*D^3*m + 6*D^2*S^2 + 4*D^2*S*m - 2*D^2*m^2 - 40*D*S^2*m + 16*D*S*m^2 - 8*D*m^3 + 9*S^4 + 12*S^3*m + 14*S^2*m^2 - 36*S*m^3 + 17*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-18",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 4*D^3*S + 8*D^3*m + 2*D^2*S^2 - 2*D^2*m^2 + 4*D*S^3 - 8*D*S^2*m + 4*D*S*m^2 - 8*D*m^3 + S^4 + 2*S^2*m^2 - 16*S*m^3 + 17*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-19",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 - 4*D^2*S^2 - 8*D^2*S*m - 8*D^2*m^2 + S^4 + 8*S^3*m + 4*S^2*m^2 - 56*S*m^3 + 68*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit1-quartic-20",
+   "family": "one-omission quartic",
+   "equation": "25*D^4 - 10*D^2*S^2 + 28*D^2*S*m - 98*D^2*m^2 + S^4 + 20*S^3*m + 94*S^2*m^2 - 188*S*m^3 + 137*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    -1,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell additive side (-1,0) = m-S (magic position [3, 3]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_1.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_1.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-0",
+   "family": "one-omission quartic",
+   "equation": "-D^4 + D^2*S^2 + 4*D^2*S*m - D^2*m^2 - S^4 + 2*S^3*m - 4*S^2*m^2 - 2*S*m^3 + m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-1",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^3*S + 2*D^2*S^2 - 2*D^2*S*m - D^2*m^2 - 2*D*S^3 + 2*D*S*m^2 - 2*D*m^3 + S^4 + 2*S^3*m - 2*S^2*m^2 - 2*S*m^3 + 2*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-2",
+   "family": "one-omission quartic",
+   "equation": "D^4 - D^2*S^2 + 2*D^2*S*m - D^2*m^2 + 2*D*S^2*m - 2*D*m^3 + S^4 - S^2*m^2 - 2*S*m^3 + 2*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-3",
+   "family": "one-omission quartic",
+   "equation": "3*D^2*S^2 - 3*D^2*m^2 - 4*S^4 - 7*S^2*m^2 + 2*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-4",
+   "family": "one-omission quartic",
+   "equation": "D^2*S^2 - D^2*m^2 - S^2*m^2 + 2*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Same curve as pure-quartic-0 (all nine restrictions are squares).",
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "same_as": [
+    "pure-quartic-0"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-5",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 7*D^2*S^2 - 3*D^2*m^2 + S^4 + 6*S^3*m - 6*S*m^3 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-6",
+   "family": "one-omission quartic",
+   "equation": "D^4 - D^2*S^2 - 3*D^2*m^2 + S^4 + 2*S^3*m - 2*S*m^3 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-7",
+   "family": "one-omission quartic",
+   "equation": "-D^4 + 2*D^2*S^2 - 6*D^2*m^2 - S^4 - 6*S^2*m^2 + 3*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Same curve as J0 (all nine restrictions are squares).",
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "same_as": [
+    "J0"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-8",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 + 8*D^3*S - 4*D^2*S^2 - 4*D^2*m^2 - 8*D*S^3 - 4*D*S*m^2 + 16*S^4 - 11*S^2*m^2 + 4*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-9",
+   "family": "one-omission quartic",
+   "equation": "12*D^2*S^2 - 3*D^2*m^2 + 4*S^4 - 8*S^2*m^2 + 4*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 0 (Singular), geometrically integral.",
+    "Rational, three ordinary nodes on crossings: [{'point_mSD': [-1, -1, 0], 'cells': [[-1, -1], [-1, 0], [-1, 1]], 'tangent_cone': '16*u**2 + 9*v**2'}, {'point_mSD': [-1, 1, 0], 'cells': [[1, -1], [1, 0], [1, 1]], 'tangent_cone': '16*u**2 + 9*v**2'}, {'point_mSD': [0, 0, -1], 'cells': [[-1, 0], [0, 0], [1, 0]], 'tangent_cone': '-3*u**2 + 12*v**2'}]. Every lift to X_9 has at least six branch places, genus > 1 (PART6)."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-10",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 + 4*D^3*S + 8*D^3*m + 16*D^2*S*m + D^2*m^2 + 4*D*S^3 + 16*D*S^2*m + 6*D*S*m^2 - 14*D*m^3 + 4*S^4 + 8*S^3*m + S^2*m^2 - 14*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-11",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 + 4*D^3*S - 4*D^2*S^2 + 4*D^2*S*m - 7*D^2*m^2 - 4*D*S^3 + 4*D*S^2*m - 2*D*S*m^2 - 2*D*m^3 + 4*S^4 + S^2*m^2 - 6*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-12",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 2*D^2*S^2 - 4*D^2*S*m - 2*D^2*m^2 + S^4 + 4*S^3*m - 2*S^2*m^2 - 4*S*m^3 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Same curve as pure-quartic-2 (all nine restrictions are squares).",
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "same_as": [
+    "pure-quartic-2"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-13",
+   "family": "one-omission quartic",
+   "equation": "9*D^4 - 2*D^2*S^2 - 10*D^2*m^2 + 9*S^4 - 10*S^2*m^2 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-14",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^2*S^2 - 2*D^2*m^2 + S^4 - 2*S^2*m^2 + 5*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Same curve as J1 (all nine restrictions are squares).",
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "same_as": [
+    "J1"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-15",
+   "family": "one-omission quartic",
+   "equation": "D^4 + 4*D^3*S + 4*D^3*m + 15*D^2*S^2 + 6*D^2*S*m - 5*D^2*m^2 + 4*D*S^3 + 6*D*S^2*m - 4*D*S*m^2 - 6*D*m^3 + S^4 + 4*S^3*m - 5*S^2*m^2 - 6*S*m^3 + 6*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 1 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-16",
+   "family": "one-omission quartic",
+   "equation": "D^4 - D^2*S^2 - 4*D^2*S*m + D^2*m^2 + S^4 + 2*S^3*m - 4*S^2*m^2 - 2*S*m^3 + 7*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-17",
+   "family": "one-omission quartic",
+   "equation": "9*D^4 + 6*D^3*S + 6*D^3*m - 15*D^2*S^2 + 2*D^2*S*m - 7*D^2*m^2 - 8*D*S^2*m - 8*D*S*m^2 + 16*S^4 + 8*S^3*m - 8*S^2*m^2 - 8*S*m^3 + 8*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-18",
+   "family": "one-omission quartic",
+   "equation": "4*D^4 - 4*D^2*S^2 + 8*D^2*S*m - 8*D^2*m^2 + 16*S^4 - 8*S^3*m - 11*S^2*m^2 - 4*S*m^3 + 8*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-19",
+   "family": "one-omission quartic",
+   "equation": "16*D^4 + 16*D^3*S - 8*D^3*m + D^2*S^2 + 4*D^2*S*m - 20*D^2*m^2 - 6*D*S^3 + 10*D*S^2*m - 8*D*S*m^2 + 9*S^4 + 6*S^3*m - 11*S^2*m^2 - 12*S*m^3 + 12*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-20",
+   "family": "one-omission quartic",
+   "equation": "D^4 - 2*D^3*m + 2*D^2*S^2 + 6*D^2*S*m - 3*D^2*m^2 + 6*D*S^2*m - 6*D*S*m^2 - 4*D*m^3 + S^4 - 2*S^3*m - 3*S^2*m^2 - 4*S*m^3 + 12*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Same curve as pure-quartic-4 (all nine restrictions are squares).",
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "same_as": [
+    "pure-quartic-4"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-21",
+   "family": "one-omission quartic",
+   "equation": "16*D^4 - 8*D^3*S + 16*D^3*m - 12*D^2*S^2 - 12*D^2*S*m - 23*D^2*m^2 - 8*D*S^3 - 12*D*S^2*m + 14*D*S*m^2 - 6*D*m^3 + 16*S^4 + 16*S^3*m - 23*S^2*m^2 - 6*S*m^3 + 33*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-22",
+   "family": "one-omission quartic",
+   "equation": "81*D^4 + 36*D^3*S - 90*D^2*S^2 - 50*D^2*m^2 + 36*D*S^3 - 68*D*S*m^2 + 81*S^4 - 50*S^2*m^2 + 33*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 2 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-23",
+   "family": "one-omission quartic",
+   "equation": "25*D^4 - 58*D^2*S^2 + 20*D^2*S*m - 2*D^2*m^2 + 49*S^4 + 28*S^3*m - 50*S^2*m^2 - 52*S*m^3 + 41*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-24",
+   "family": "one-omission quartic",
+   "equation": "16*D^4 - 32*D^2*S^2 + 24*D^2*S*m + 25*S^4 - 48*S^2*m^2 - 24*S*m^3 + 48*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-quartic-25",
+   "family": "one-omission quartic",
+   "equation": "49*D^4 - 26*D^2*S^2 - 84*D^2*S*m - 114*D^2*m^2 + 121*S^4 + 132*S^3*m - 114*S^2*m^2 - 12*S*m^3 + 129*m^4",
+   "degree": 4,
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "known": [
+    "Representative with omitted cell centre (0,0) = m (magic position [2, 2]): the restrictions to the other eight cell lines are squares up to scale.",
+    "Plane genus 3 (Singular), geometrically integral.",
+    "Lift genus on the eight-square surface without the omitted cell, and on seven-square surfaces, not computed there."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "omit4-family-113276",
+   "family": "one-omission quartic family (parameter p)",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "equation_family": "D^4*(p^2 + 2*p + 1) + D^2*S^2*(-2*p^2 + 4*p - 6) + D^2*m^2*(6*p^2 - 8*p - 2) + S^4*(p^2 - 6*p + 9) + S^2*m^2*(6*p^2 - 16*p + 6) + m^4*(-3*p^2 + 6*p + 1)",
+   "known": [
+    "Pencil of quartics even in m, S, D (a degree-4 cover of a conic in (m^2:S^2:D^2)); generic plane genus 3; special parameters and their genera or degenerations: [['p + 1', 2], ['p - 1', 'degenerate conic'], ['p - 2', 'degenerate conic'], ['p - 3', 2], ['p**2 - 2*p - 1/3', 2], ['p', 'degenerate conic']].",
+    "No geometrically integral rational member (PART6)."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ]
+  },
+  {
+   "id": "omit4-family-119883",
+   "family": "one-omission quartic family (parameter p)",
+   "omitted_cell": [
+    0,
+    0
+   ],
+   "equation_family": "D^4*(9*p^2 - 6*p + 1) + D^2*S^2*(-2*p^2 - 4*p + 2) + D^2*m^2*(-10*p^2 + 8*p - 2) + S^4*(9*p^2 - 6*p + 1) + S^2*m^2*(-10*p^2 + 8*p - 2) + m^4*(5*p^2 - 2*p + 1)",
+   "known": [
+    "Pencil of quartics even in m, S, D (a degree-4 cover of a conic in (m^2:S^2:D^2)); generic plane genus 3; special parameters and their genera or degenerations: [['p - 1', 'degenerate conic'], ['p - 1/2', 1], ['p - 1/3', 1], ['p - 2/5', 'degenerate conic'], ['p**2 - 2*p/5 + 1/5', 2], ['p', 'degenerate conic']].",
+    "No geometrically integral rational member (PART6)."
+   ],
+   "status": "computer algebra; unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_omit_checks_4.out",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/quartic_reconstruct_4.out"
+   ]
+  },
+  {
+   "id": "profile-012",
+   "family": "single-axis profile curve",
+   "equation": "-D^4 - 2*D^2*S^2 - 8*D^2*S*m - 6*D^2*m^2 - S^4 + 6*S^2*m^2 + 8*S*m^3 + 3*m^4",
+   "degree": 4,
+   "profile": [
+    0,
+    1,
+    2
+   ],
+   "parametrisation": {
+    "m": "(x**2 + 1)**2",
+    "S": "3*x**4 - 6*x**2 - 1",
+    "D": "4*x*(x - 1)*(x + 1)",
+    "parameter": "x = (m + S)/D, the abscissa of P_+; then m/D = x([2]P_+)"
+   },
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (0, 1, 2) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 0; every component of its preimage on X_9 has genus 89.",
+    "Rational curve: the relation has two non-zero coefficients, so it is an identity x(P_a) = x([2]P_b) between two marks; parametrised by the abscissa of the halved mark (parametrisation checked here by substitution).",
+    "Excluded on nine-square boards by the signed sum modulo 4 (refereed sieve). On these curves the 2-descent forces a second row to consist of squares once the first does (see REPORT.md, 'Seven squares')."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "profile-021",
+   "family": "single-axis profile curve",
+   "equation": "-D^4 - 4*D^2*S*m - 6*D^2*m^2 + 4*S*m^3 + 3*m^4",
+   "degree": 4,
+   "profile": [
+    0,
+    2,
+    1
+   ],
+   "parametrisation": {
+    "m": "4*x**2*(x - 1)*(x + 1)",
+    "S": "-3*x**4 + 6*x**2 + 1",
+    "D": "4*x*(x - 1)*(x + 1)",
+    "parameter": "x = m/D, the abscissa of P_0; then (m + S)/D = x([2]P_0)"
+   },
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (0, 2, 1) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 0; every component of its preimage on X_9 has genus 89.",
+    "Rational curve: the relation has two non-zero coefficients, so it is an identity x(P_a) = x([2]P_b) between two marks; parametrised by the abscissa of the halved mark (parametrisation checked here by substitution).",
+    "Excluded on nine-square boards by the signed sum modulo 4 (refereed sieve). On these curves the 2-descent forces a second row to consist of squares once the first does (see REPORT.md, 'Seven squares')."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "profile-102",
+   "family": "single-axis profile curve",
+   "equation": "-D^4 + 2*D^2*S^2 - 4*D^2*S*m - 6*D^2*m^2 - 5*S^4 - 12*S^3*m - 6*S^2*m^2 + 4*S*m^3 + 3*m^4",
+   "degree": 4,
+   "profile": [
+    1,
+    0,
+    2
+   ],
+   "parametrisation": {
+    "m": "5*x**4 - 2*x**2 + 1",
+    "S": "3*x**4 - 6*x**2 - 1",
+    "D": "8*x*(x - 1)*(x + 1)",
+    "parameter": "x = (m + S)/D, the abscissa of P_+; then (m - S)/D = x([2]P_+)"
+   },
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (1, 0, 2) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 0; every component of its preimage on X_9 has genus 89.",
+    "Rational curve: the relation has two non-zero coefficients, so it is an identity x(P_a) = x([2]P_b) between two marks; parametrised by the abscissa of the halved mark (parametrisation checked here by substitution).",
+    "Excluded on nine-square boards by the signed sum modulo 4 (refereed sieve). On these curves the 2-descent forces a second row to consist of squares once the first does (see REPORT.md, 'Seven squares')."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "profile-111",
+   "family": "single-axis profile curve",
+   "equation": "-D^4 + 2*D^2*S^2 - 6*D^2*m^2 - S^4 - 6*S^2*m^2 + 3*m^4",
+   "degree": 4,
+   "profile": [
+    1,
+    1,
+    1
+   ],
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (1, 1, 1) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 1; every component of its preimage on X_9 has genus 9.",
+    "This is J0."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "profile-112",
+   "family": "single-axis profile curve",
+   "equation": "-25*D^8*S - 24*D^8*m + 20*D^6*S^3 + 136*D^6*S^2*m + 260*D^6*S*m^2 + 144*D^6*m^3 - 14*D^4*S^5 - 168*D^4*S^4*m - 484*D^4*S^3*m^2 - 520*D^4*S^2*m^3 - 190*D^4*S*m^4 + 4*D^2*S^7 + 56*D^2*S^6*m + 204*D^2*S^5*m^2 + 192*D^2*S^4*m^3 - 292*D^2*S^3*m^4 - 744*D^2*S^2*m^5 - 556*D^2*S*m^6 - 144*D^2*m^7 - S^9 - 12*S^7*m^2 - 104*S^6*m^3 - 246*S^5*m^4 - 216*S^4*m^5 + 20*S^3*m^6 + 168*S^2*m^7 + 111*S*m^8 + 24*m^9",
+   "degree": 9,
+   "profile": [
+    1,
+    1,
+    2
+   ],
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (1, 1, 2) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 4; every component of its preimage on X_9 has genus 85."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "profile-121",
+   "family": "single-axis profile curve",
+   "equation": "-D^8 + 8*D^6*m^2 - 4*D^4*S^2*m^2 - 10*D^4*m^4 + 8*D^2*S^2*m^4 - 16*D^2*m^6 - 4*S^2*m^6 + 3*m^8",
+   "degree": 8,
+   "profile": [
+    1,
+    2,
+    1
+   ],
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (1, 2, 1) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 3; every component of its preimage on X_9 has genus 57."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ],
+   "irreducible_over_Q": true
+  },
+  {
+   "id": "profile-122",
+   "family": "single-axis profile curve",
+   "equation": "-D^16 + 4*D^14*S^2 - 32*D^14*S*m - 56*D^14*m^2 - 14*D^12*S^4 - 104*D^12*S^3*m - 612*D^12*S^2*m^2 - 608*D^12*S*m^3 - 172*D^12*m^4 + 20*D^10*S^6 + 376*D^10*S^5*m + 1236*D^10*S^4*m^2 + 2320*D^10*S^3*m^3 + 3380*D^10*S^2*m^4 + 2400*D^10*S*m^5 + 600*D^10*m^6 - 25*D^8*S^8 - 216*D^8*S^7*m - 700*D^8*S^6*m^2 - 1144*D^8*S^5*m^3 - 2362*D^8*S^4*m^4 - 6360*D^8*S^3*m^5 - 10004*D^8*S^2*m^6 - 7392*D^8*S*m^7 - 2070*D^8*m^8 - 24*D^6*S^9*m - 140*D^6*S^8*m^2 - 160*D^6*S^7*m^3 + 1160*D^6*S^6*m^4 + 4080*D^6*S^5*m^5 + 6712*D^6*S^4*m^6 + 9696*D^6*S^3*m^7 + 11340*D^6*S^2*m^8 + 7072*D^6*S*m^9 + 1592*D^6*m^10 - 16*D^4*S^10*m^2 - 120*D^4*S^9*m^3 - 590*D^4*S^8*m^4 - 1872*D^4*S^7*m^5 - 3640*D^4*S^6*m^6 - 5040*D^4*S^5*m^7 - 5730*D^4*S^4*m^8 - 4760*D^4*S^3*m^9 - 2156*D^4*S^2*m^10 - 288*D^4*S*m^11 + 52*D^4*m^12 + 32*D^2*S^10*m^4 + 216*D^2*S^9*m^5 + 484*D^2*S^8*m^6 + 480*D^2*S^7*m^7 + 420*D^2*S^6*m^8 + 408*D^2*S^5*m^9 - 716*D^2*S^4*m^10 - 2544*D^2*S^3*m^11 - 2692*D^2*S^2*m^12 - 1248*D^2*S*m^13 - 216*D^2*m^14 - 16*S^10*m^6 - 72*S^9*m^7 - 129*S^8*m^8 - 152*S^7*m^9 - 204*S^6*m^10 - 216*S^5*m^11 - 22*S^4*m^12 + 216*S^3*m^13 + 228*S^2*m^14 + 96*S*m^15 + 15*m^16",
+   "degree": 16,
+   "profile": [
+    1,
+    2,
+    2
+   ],
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (1, 2, 2) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 9; every component of its preimage on X_9 has genus 177."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ]
+  },
+  {
+   "id": "profile-212",
+   "family": "single-axis profile curve",
+   "equation": "-D^16 + 24*D^14*S^2 - 56*D^14*m^2 - 220*D^12*S^4 + 168*D^12*S^2*m^2 - 172*D^12*m^4 + 936*D^10*S^6 + 456*D^10*S^4*m^2 - 1480*D^10*S^2*m^4 + 600*D^10*m^6 - 1734*D^8*S^8 + 488*D^8*S^6*m^2 - 2452*D^8*S^4*m^4 + 5512*D^8*S^2*m^6 - 2070*D^8*m^8 + 936*D^6*S^10 - 3944*D^6*S^8*m^2 + 1040*D^6*S^6*m^4 + 10672*D^6*S^4*m^6 - 10296*D^6*S^2*m^8 + 1592*D^6*m^10 - 220*D^4*S^12 + 3512*D^4*S^10*m^2 - 11540*D^4*S^8*m^4 + 14672*D^4*S^6*m^6 - 7620*D^4*S^4*m^8 + 1144*D^4*S^2*m^10 + 52*D^4*m^12 + 24*D^2*S^14 - 552*D^2*S^12*m^2 + 3128*D^2*S^10*m^4 - 7688*D^2*S^8*m^6 + 9672*D^2*S^6*m^8 - 6392*D^2*S^4*m^10 + 2024*D^2*S^2*m^12 - 216*D^2*m^14 - S^16 - 72*S^14*m^2 + 468*S^12*m^4 - 1240*S^10*m^6 + 1770*S^8*m^8 - 1464*S^6*m^10 + 692*S^4*m^12 - 168*S^2*m^14 + 15*m^16",
+   "degree": 16,
+   "profile": [
+    2,
+    1,
+    2
+   ],
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (2, 1, 2) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 9; every component of its preimage on X_9 has genus 177."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ]
+  },
+  {
+   "id": "profile-123",
+   "family": "single-axis profile curve",
+   "equation": "-25*D^24*S - 24*D^24*m + 120*D^22*S^3 + 816*D^22*S^2*m + 1424*D^22*S*m^2 + 720*D^22*m^3 - 444*D^20*S^5 - 4704*D^20*S^4*m - 13164*D^20*S^3*m^2 - 14304*D^20*S^2*m^3 - 5958*D^20*S*m^4 - 544*D^20*m^5 + 840*D^18*S^7 + 6912*D^18*S^6*m + 15576*D^18*S^5*m^2 - 13680*D^18*S^4*m^3 - 103536*D^18*S^3*m^4 - 161232*D^18*S^2*m^5 - 108808*D^18*S*m^6 - 27920*D^18*m^7 - 1238*D^16*S^9 - 6992*D^16*S^8*m - 19992*D^16*S^7*m^2 - 3600*D^16*S^6*m^3 + 168900*D^16*S^5*m^4 + 558576*D^16*S^4*m^5 + 885780*D^16*S^3*m^6 + 781440*D^16*S^2*m^7 + 368813*D^16*S*m^8 + 72840*D^16*m^9 + 840*D^14*S^11 + 4192*D^14*S^10*m + 33976*D^14*S^9*m^2 + 217584*D^14*S^8*m^3 + 772512*D^14*S^7*m^4 + 1619712*D^14*S^6*m^5 + 2068128*D^14*S^5*m^6 + 1523520*D^14*S^4*m^7 + 463632*D^14*S^3*m^8 - 153504*D^14*S^2*m^9 - 166208*D^14*S*m^10 - 38624*D^14*m^11 - 444*D^12*S^13 - 5088*D^12*S^12*m - 43536*D^12*S^11*m^2 - 276368*D^12*S^10*m^3 - 1236384*D^12*S^9*m^4 - 3860208*D^12*S^8*m^5 - 8444640*D^12*S^7*m^6 - 12992064*D^12*S^6*m^7 - 13990392*D^12*S^5*m^8 - 10331520*D^12*S^4*m^9 - 4989528*D^12*S^3*m^10 - 1420608*D^12*S^2*m^11 - 180932*D^12*S*m^12 + 120*D^10*S^15 + 3456*D^10*S^14*m + 30792*D^10*S^13*m^2 + 155184*D^10*S^12*m^3 + 584856*D^10*S^11*m^4 + 1887488*D^10*S^10*m^5 + 5171096*D^10*S^9*m^6 + 11288496*D^10*S^8*m^7 + 18809328*D^10*S^7*m^8 + 23462400*D^10*S^6*m^9 + 21654672*D^10*S^5*m^10 + 14561760*D^10*S^4*m^11 + 6940224*D^10*S^3*m^12 + 2226144*D^10*S^2*m^13 + 432464*D^10*S*m^14 + 38624*D^10*m^15 - 25*D^8*S^17 - 600*D^8*S^16*m - 5736*D^8*S^15*m^2 - 29232*D^8*S^14*m^3 - 87348*D^8*S^13*m^4 - 164976*D^8*S^12*m^5 - 304992*D^8*S^11*m^6 - 1109488*D^8*S^10*m^7 - 4253052*D^8*S^9*m^8 - 11441104*D^8*S^8*m^9 - 21472848*D^8*S^7*m^10 - 29010144*D^8*S^6*m^11 - 28640472*D^8*S^5*m^12 - 20588640*D^8*S^4*m^13 - 10526136*D^8*S^3*m^14 - 3633792*D^8*S^2*m^15 - 760207*D^8*S*m^16 - 72840*D^8*m^17 - 16*D^6*S^18*m - 360*D^6*S^17*m^2 - 3456*D^6*S^16*m^3 - 17232*D^6*S^15*m^4 - 47808*D^6*S^14*m^5 - 71760*D^6*S^13*m^6 - 40992*D^6*S^12*m^7 + 84600*D^6*S^11*m^8 + 593376*D^6*S^10*m^9 + 2542504*D^6*S^9*m^10 + 7182288*D^6*S^8*m^11 + 13656096*D^6*S^7*m^12 + 18110208*D^6*S^6*m^13 + 17101728*D^6*S^5*m^14 + 11522112*D^6*S^4*m^15 + 5435832*D^6*S^3*m^16 + 1711728*D^6*S^2*m^17 + 323952*D^6*S*m^18 + 27920*D^6*m^19 - 4*D^4*S^19*m^2 - 80*D^4*S^18*m^3 - 810*D^4*S^17*m^4 - 5232*D^4*S^16*m^5 - 23760*D^4*S^15*m^6 - 83232*D^4*S^14*m^7 - 248292*D^4*S^13*m^8 - 669120*D^4*S^12*m^9 - 1599120*D^4*S^11*m^10 - 3199856*D^4*S^10*m^11 - 5119312*D^4*S^9*m^12 - 6379344*D^4*S^8*m^13 - 6088800*D^4*S^7*m^14 - 4371264*D^4*S^6*m^15 - 2293452*D^4*S^5*m^16 - 833184*D^4*S^4*m^17 - 185532*D^4*S^3*m^18 - 15840*D^4*S^2*m^19 + 2474*D^4*S*m^20 + 544*D^4*m^21 + 8*D^2*S^19*m^4 + 144*D^2*S^18*m^5 + 1056*D^2*S^17*m^6 + 4416*D^2*S^16*m^7 + 12888*D^2*S^15*m^8 + 33216*D^2*S^14*m^9 + 88200*D^2*S^13*m^10 + 215280*D^2*S^12*m^11 + 400296*D^2*S^11*m^12 + 485056*D^2*S^10*m^13 + 236808*D^2*S^9*m^14 - 370032*D^2*S^8*m^15 - 1001208*D^2*S^7*m^16 - 1241856*D^2*S^6*m^17 - 1008552*D^2*S^5*m^18 - 572400*D^2*S^4*m^19 - 227088*D^2*S^3*m^20 - 60432*D^2*S^2*m^21 - 9736*D^2*S*m^22 - 720*D^2*m^23 - 4*S^19*m^6 - 48*S^18*m^7 - 261*S^17*m^8 - 888*S^16*m^9 - 2376*S^15*m^10 - 6192*S^14*m^11 - 16044*S^13*m^12 - 35568*S^12*m^13 - 59904*S^11*m^14 - 70928*S^10*m^15 - 50622*S^9*m^16 - 3744*S^8*m^17 + 40872*S^7*m^18 + 57456*S^6*m^19 + 45972*S^5*m^20 + 24816*S^4*m^21 + 9252*S^3*m^22 + 2304*S^2*m^23 + 347*S*m^24 + 24*m^25",
+   "degree": 25,
+   "profile": [
+    1,
+    2,
+    3
+   ],
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (1, 2, 3) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 16; every component of its preimage on X_9 has genus 277."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ]
+  },
+  {
+   "id": "profile-132",
+   "family": "single-axis profile curve",
+   "equation": "25*D^24*S - 24*D^24*m - 20*D^22*S^3 - 328*D^22*S^2*m - 428*D^22*S*m^2 + 720*D^22*m^3 + 14*D^20*S^5 + 904*D^20*S^4*m + 3332*D^20*S^3*m^2 - 1528*D^20*S^2*m^3 - 1334*D^20*S*m^4 - 544*D^20*m^5 - 4*D^18*S^7 - 248*D^18*S^6*m - 2172*D^18*S^5*m^2 + 7168*D^18*S^4*m^3 + 23828*D^18*S^3*m^4 + 18696*D^18*S^2*m^5 - 19180*D^18*S*m^6 - 27920*D^18*m^7 + D^16*S^9 - 48*D^16*S^8*m + 1708*D^16*S^7*m^2 + 7016*D^16*S^6*m^3 + 24190*D^16*S^5*m^4 + 11096*D^16*S^4*m^5 - 62756*D^16*S^3*m^6 - 112264*D^16*S^2*m^7 + 6079*D^16*S*m^8 + 72840*D^16*m^9 + 24*D^14*S^9*m^2 - 288*D^14*S^8*m^3 - 18576*D^14*S^7*m^4 - 82656*D^14*S^6*m^5 - 164112*D^14*S^5*m^6 - 137088*D^14*S^4*m^7 + 84408*D^14*S^3*m^8 + 306480*D^14*S^2*m^9 + 143080*D^14*S*m^10 - 38624*D^14*m^11 + 204*D^12*S^9*m^4 + 2016*D^12*S^8*m^5 + 49392*D^12*S^7*m^6 + 229152*D^12*S^6*m^7 + 432540*D^12*S^5*m^8 + 384080*D^12*S^4*m^9 + 50472*D^12*S^3*m^10 - 225456*D^12*S^2*m^11 - 134740*D^12*S*m^12 + 648*D^10*S^9*m^6 + 10080*D^10*S^8*m^7 - 13560*D^10*S^7*m^8 - 263184*D^10*S^6*m^9 - 710056*D^10*S^5*m^10 - 750464*D^10*S^4*m^11 - 121048*D^10*S^3*m^12 + 382736*D^10*S^2*m^13 + 258952*D^10*S*m^14 + 38624*D^10*m^15 + 54*D^8*S^9*m^8 - 14208*D^8*S^8*m^9 - 53144*D^8*S^7*m^10 + 35760*D^8*S^6*m^11 + 436076*D^8*S^5*m^12 + 772016*D^8*S^4*m^13 + 490296*D^8*S^3*m^14 - 60176*D^8*S^2*m^15 - 212441*D^8*S*m^16 - 72840*D^8*m^17 - 1944*D^6*S^9*m^10 - 5472*D^6*S^8*m^11 + 10416*D^6*S^7*m^12 + 31392*D^6*S^6*m^13 - 76176*D^6*S^5*m^14 - 294528*D^6*S^4*m^15 - 297828*D^6*S^3*m^16 - 60264*D^6*S^2*m^17 + 64580*D^6*S*m^18 + 27920*D^6*m^19 + 1836*D^4*S^9*m^12 + 11808*D^4*S^8*m^13 + 34992*D^4*S^7*m^14 + 61344*D^4*S^6*m^15 + 65046*D^4*S^5*m^16 + 37032*D^4*S^4*m^17 + 6548*D^4*S^3*m^18 - 2008*D^4*S^2*m^19 + 298*D^4*S*m^20 + 544*D^4*m^21 - 648*D^2*S^9*m^14 - 4320*D^2*S^8*m^15 - 10020*D^2*S^7*m^16 - 6840*D^2*S^6*m^17 + 9412*D^2*S^5*m^18 + 19840*D^2*S^4*m^19 + 11652*D^2*S^3*m^20 - 152*D^2*S^2*m^21 - 2588*D^2*S*m^22 - 720*D^2*m^23 + 81*S^9*m^16 + 432*S^8*m^17 + 844*S^7*m^18 + 552*S^6*m^19 - 426*S^5*m^20 - 904*S^4*m^21 - 468*S^3*m^22 + 24*S^2*m^23 + 97*S*m^24 + 24*m^25",
+   "degree": 25,
+   "profile": [
+    1,
+    3,
+    2
+   ],
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (1, 3, 2) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 16; every component of its preimage on X_9 has genus 277."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ]
+  },
+  {
+   "id": "profile-213",
+   "family": "single-axis profile curve",
+   "equation": "-169*D^24*S - 120*D^24*m - 676*D^22*S^3 + 1832*D^22*S^2*m + 6668*D^22*S*m^2 + 3600*D^22*m^3 - 1690*D^20*S^5 - 16552*D^20*S^4*m - 47020*D^20*S^3*m^2 - 44648*D^20*S^2*m^3 - 16586*D^20*S*m^4 - 2720*D^20*m^5 + 3900*D^18*S^7 + 6200*D^18*S^6*m + 95892*D^18*S^5*m^2 + 342144*D^18*S^4*m^3 + 348452*D^18*S^3*m^4 - 112104*D^18*S^2*m^5 - 352884*D^18*S*m^6 - 139600*D^18*m^7 + 4225*D^16*S^9 - 44336*D^16*S^8*m - 422932*D^16*S^7*m^2 - 1135528*D^16*S^6*m^3 - 1260970*D^16*S^5*m^4 - 96568*D^16*S^4*m^5 + 1504652*D^16*S^3*m^6 + 2117864*D^16*S^2*m^7 + 1380401*D^16*S*m^8 + 364200*D^16*m^9 + 6136*D^14*S^11 + 104208*D^14*S^10*m + 536696*D^14*S^9*m^2 + 1635168*D^14*S^8*m^3 + 2983152*D^14*S^7*m^4 + 2680032*D^14*S^6*m^5 - 328272*D^14*S^5*m^6 - 3713664*D^14*S^4*m^7 - 4531176*D^14*S^3*m^8 - 2957936*D^14*S^2*m^9 - 1111848*D^14*S*m^10 - 193120*D^14*m^11 - 69196*D^12*S^13 - 277968*D^12*S^12*m - 593208*D^12*S^11*m^2 - 1542608*D^12*S^10*m^3 - 3764820*D^12*S^9*m^4 - 5556384*D^12*S^8*m^5 - 4035216*D^12*S^7*m^6 + 42720*D^12*S^6*m^7 + 2481228*D^12*S^5*m^8 + 1472624*D^12*S^4*m^9 - 343992*D^12*S^3*m^10 - 651024*D^12*S^2*m^11 - 187436*D^12*S*m^12 + 108824*D^10*S^15 + 530416*D^10*S^14*m + 964264*D^10*S^13*m^2 + 1139520*D^10*S^12*m^3 + 2468504*D^10*S^11*m^4 + 5265488*D^10*S^10*m^5 + 5795560*D^10*S^9*m^6 + 2912736*D^10*S^8*m^7 + 929544*D^10*S^7*m^8 + 224912*D^10*S^6*m^9 - 2257736*D^10*S^5*m^10 - 3940736*D^10*S^4*m^11 - 1908408*D^10*S^3*m^12 + 555824*D^10*S^2*m^13 + 780728*D^10*S*m^14 + 193120*D^10*m^15 - 65335*D^8*S^17 - 462808*D^8*S^16*m - 1265448*D^8*S^15*m^2 - 1439120*D^8*S^14*m^3 - 131428*D^8*S^13*m^4 + 524784*D^8*S^12*m^5 - 1155416*D^8*S^11*m^6 - 1482256*D^8*S^10*m^7 + 606486*D^8*S^9*m^8 - 821248*D^8*S^8*m^9 - 3617944*D^8*S^7*m^10 + 1345488*D^8*S^6*m^11 + 8462812*D^8*S^5*m^12 + 5691536*D^8*S^4*m^13 - 2250600*D^8*S^3*m^14 - 4597808*D^8*S^2*m^15 - 2188759*D^8*S*m^16 - 364200*D^8*m^17 + 10796*D^6*S^19 + 110152*D^6*S^18*m + 428220*D^6*S^17*m^2 + 694032*D^6*S^16*m^3 + 47472*D^6*S^15*m^4 - 1208736*D^6*S^14*m^5 - 1144848*D^6*S^13*m^6 - 1175808*D^6*S^12*m^7 - 5137560*D^6*S^11*m^8 - 6834896*D^6*S^10*m^9 + 4593800*D^6*S^9*m^10 + 18927648*D^6*S^8*m^11 + 13898544*D^6*S^7*m^12 - 5812896*D^6*S^6*m^13 - 14773968*D^6*S^5*m^14 - 7402368*D^6*S^4*m^15 + 1062348*D^6*S^3*m^16 + 2563272*D^6*S^2*m^17 + 1015196*D^6*S*m^18 + 139600*D^6*m^19 - 954*D^4*S^21 - 17416*D^4*S^20*m - 91996*D^4*S^19*m^2 - 149704*D^4*S^18*m^3 + 287838*D^4*S^17*m^4 + 1451520*D^4*S^16*m^5 + 1582896*D^4*S^15*m^6 - 1669152*D^4*S^14*m^7 - 5570004*D^4*S^13*m^8 - 3359472*D^4*S^12*m^9 + 4239832*D^4*S^11*m^10 + 7261840*D^4*S^10*m^11 + 1922764*D^4*S^9*m^12 - 3613536*D^4*S^8*m^13 - 3219408*D^4*S^7*m^14 - 288672*D^4*S^6*m^15 + 803598*D^4*S^5*m^16 + 379320*D^4*S^4*m^17 + 35364*D^4*S^3*m^18 + 2552*D^4*S^2*m^19 + 10070*D^4*S*m^20 + 2720*D^4*m^21 + 44*D^2*S^23 + 856*D^2*S^22*m + 3972*D^2*S^21*m^2 - 1088*D^2*S^20*m^3 - 56860*D^2*S^19*m^4 - 153000*D^2*S^18*m^5 - 30228*D^2*S^17*m^6 + 554736*D^2*S^16*m^7 + 922104*D^2*S^15*m^8 - 177488*D^2*S^14*m^9 - 2040856*D^2*S^13*m^10 - 1754688*D^2*S^12*m^11 + 1191944*D^2*S^11*m^12 + 2953072*D^2*S^10*m^13 + 1073304*D^2*S^9*m^14 - 1578336*D^2*S^8*m^15 - 1684068*D^2*S^7*m^16 - 135432*D^2*S^6*m^17 + 653780*D^2*S^5*m^18 + 370432*D^2*S^4*m^19 - 4524*D^2*S^3*m^20 - 75464*D^2*S^2*m^21 - 28612*D^2*S*m^22 - 3600*D^2*m^23 - S^25 - 132*S^23*m^2 - 1480*S^22*m^3 - 5682*S^21*m^4 - 7032*S^20*m^5 + 13100*S^19*m^6 + 51816*S^18*m^7 + 39105*S^17*m^8 - 77864*S^16*m^9 - 168840*S^15*m^10 - 37200*S^14*m^11 + 208900*S^13*m^12 + 215760*S^12*m^13 - 54600*S^11*m^14 - 225968*S^10*m^15 - 101775*S^9*m^16 + 82224*S^8*m^17 + 98060*S^7*m^18 + 13464*S^6*m^19 - 28914*S^5*m^20 - 16600*S^4*m^21 - 228*S^3*m^22 + 2760*S^2*m^23 + 1007*S*m^24 + 120*m^25",
+   "degree": 25,
+   "profile": [
+    2,
+    1,
+    3
+   ],
+   "known": [
+    "Single-axis relation curve: c_- P_- + c_0 P_0 + c_+ P_+ = O with |c| = (2, 1, 3) for the D-axis marks P_i at x = (m + iS)/D on y^2 = x^3 - x (some ordinate signs).",
+    "Plane genus 16; every component of its preimage on X_9 has genus 277."
+   ],
+   "status": "computer algebra, independently recomputed (PART5 review)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART5.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/REPORT.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/reviews/squares-exceptional/part5_profiles_equations.out"
+   ]
+  },
+  {
+   "id": "profiles-norm-4",
+   "family": "single-axis profile curve",
+   "known": [
+    "Profiles 114, 141: plane degree 34, genus 21. Profiles 134, 314: degree 49, plane genus 34, X_9 root genus 565 (PART6, unrefereed). Profile 132 has root genus 277.",
+    "Equations: run their squares/effective/curves.py --select ... --equations."
+   ],
+   "status": "computer algebra; degree-49 genera unrefereed (PART6)",
+   "source": [
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/exceptional/PART6.md",
+    "https://github.com/i-kacba/effective-heights-lean/blob/3e0565b9665857be23b8927b15edd0d86205c9d8/squares/effective/curves.py"
+   ]
+  }
+ ]
+}
