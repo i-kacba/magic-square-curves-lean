@@ -5,6 +5,17 @@ locus. `7f` is the hourglass, which `exotic/REPORT.md` shows is birational to (H
 g(H_i) = 9, G ≅ C₄ × C₂ × C₂, and singularities 24 A₁ and 16 points of type 1/4(1,1)
 (refereed: `reviews/hourglass-product/REPORT.md`).
 
+> **Revised after the referee's report** (`reviews/surfaces-invariants-part3/REPORT.md`). Changed:
+> - the table of §2 is the catalogue of the conics in P⁶, not of all known smooth rational curves: the
+>   (−6)-curves on `7g` and the (−10)-curves on `7d` are added, and the full catalogue of known curves of
+>   genus ≤ 1 is in `PART4.md` §3;
+> - the index-two lemma of §1.3 is stated for the diagonal cyclic subgroup with an element exchanging its
+>   eigenlines, and the scan conclusions use exact ratios;
+> - the product maps quasi-étale onto the quotient, N₁ counts normalisation places, K·C is the canonical
+>   degree, and the degree bound holds for fibres as well;
+> - on `7h` the missing 24 is necessary only when all the specified singularities are retained;
+> - failure of the sufficient tests leaves bigness open.
+
 ## Outcome
 
 1. **Local invariants of cyclic quotient singularities, exactly.** The extension codimension ℏ⁰ and the
@@ -39,23 +50,28 @@ g(H_i) = 9, G ≅ C₄ × C₂ × C₂, and singularities 24 A₁ and 16 points 
 
      For the 304 dihedral stars scanned (b ∈ {4,5,6,8}, third arm of length ≤ 3 with entries in
      {2,4,5,6}), the index-2 cyclic cover gives h¹ ≤ (c₂ − c₁²)/6 − ℏ⁰(cover)/2. The ratio is then at
-     most 0.0401, attained by ⟨4; 2, 2, 2⟩ (a (−4)-curve with three node curves).
+     most 35020/874503 ≈ 0.04005, attained by ⟨4; 2, 2, 2⟩ (a (−4)-curve with three node curves).
    - **The budget.** Miyaoka's orbifold BMY inequality caps Σ(3c₂ − c₁²)(y) at 3c₂ − c₁² of X̃_A,
      which is 224 for k = 7 and 640 for k = 8.
-   - **Result.** For k = 7, Σh¹ ≤ 0.0401·224 = 8.97 < 10.67, so the criterion fails for every such
-     model. For k = 8 and cyclic points only, Σh¹ ≤ 21.07 < 21.33. It also fails with up to five
-     points of the one star that exceeds the eight-square threshold, ⟨6; 2, 2, 2⟩ (ratio bound
-     0.0353 > 1/30).
+   - **Result.**
+     - For k = 7, Σh¹ ≤ 224·35020/874503 ≈ 8.97 < 32/3, so the criterion fails for every such model.
+     - For k = 8 and cyclic points only, Σh¹ ≤ 640·8/243 < 64/3.
+     - Among the eight-cell point types in the scan (entries 2 or even ≥ 6), only ⟨6; 2, 2, 2⟩
+       exceeds the ratio 1/30. Each such point adds at most 23365/529254 to the budget bound, so the
+       criterion fails with up to five of them.
    - **What is not covered.** Strings and stars outside the scanned ranges, eight-square models with
      six or more ⟨6; 2, 2, 2⟩ points, and models whose minimal resolution blows up X̃_A. Quasi-étale
      covers are a different matter: the smooth 96-node double cover of `8a` passes (referee of
      `PART2.md`).
-   - *(written proof from published inequalities + exact scan, unrefereed)*
+   - *(written proof from published inequalities + exact scan; refereed within the scanned ranges)*
 4. **What the product structure gives on `7f`.**
-   - **Explicit bound** *(written proof, unrefereed)*. Grivaux–Restrepo–Rousseau's Proposition 4.2,
-     valid for every product-quotient surface, gives K·C ≤ 4g − 4 + 2N₁ − Exc·C ≤ 4g − 4 + N₁ for
-     every curve C ⊄ Exc of geometric genus g. Here N₁ is the number of points of the normalisation
-     lying over the 40 exceptional curves, and K·C is the degree of C in P⁶.
+   - **Explicit bound** *(written proof, refereed)*. K·C ≤ 4g − 4 + N₁ for every curve C ⊄ Exc of
+     geometric genus g, including curves in fibres of the two isotrivial fibrations.
+     - N₁ is the number of places of the normalisation lying over the 40 exceptional curves; distinct
+       branches through one point count separately.
+     - K·C is the canonical degree, i.e. the degree of the canonical image of C in P⁶.
+     - The proof is Riemann–Hurwitz on the product (P1′). For curves transverse to both fibrations it
+       is also the intermediate inequality in the proof of Grivaux–Restrepo–Rousseau, Prop. 4.2.
    - **Bounded-incidence finiteness.** For each N there are only finitely many curves of genus ≤ 1
      with N₁ ≤ N.
    - **Ramified places.** By Riemann–Hurwitz on H₁ × H₂, a rational curve has at least 4 ramified
@@ -66,19 +82,25 @@ g(H_i) = 9, G ≅ C₄ × C₂ × C₂, and singularities 24 A₁ and 16 points 
      - K − E − F is not pseudo-effective, since K·(K − E − F) = 16 − 32 = −16 < 0 with K nef. So the
        inequality bounds nothing without control of N₁.
      - The same fact kills Grivaux–Restrepo–Rousseau's sufficient condition, bigness of K − E − F.
-     - Bigness of Ω_X̃ is undecided.
      - The quotient-singularity criterion fails (item 2).
+     - Bigness of Ω_X̃ is one sufficient route to finiteness. The failure of these sufficient tests
+       leaves open both bigness and other routes. (`PART4.md` §2: H⁰(X̃_7f, S^mΩ) = 0 for m ≤ 15.)
    - The G-invariant forms p₁*K^a ⊗ p₂*K^b have explicit poles along the exceptional curves (§1.4):
      at most m/2 along node curves and 3m/4 along the (−4)-curves, for a form of degree m.
-5. **Negative curves on every seven-square surface** (`negative_curves.json`).
-   - All known smooth rational curves have C² = −4: 32 to 88 per surface. They lie over the
-     candidate lines with n = 3, and on `7f` and `7h` also over the conic Q−.
+5. **Conics in P⁶ on every seven-square surface** (`negative_curves.json`), plus the known
+   higher-degree smooth rational curves.
+   - The conics of the canonical model are smooth rational (−4)-curves: 32 to 88 per surface. They lie
+     over the lines with n = 3, and on `7f` and `7h` also over the conic Q−.
+   - The census also gives smooth rational curves of higher degree: 16 (−6)-curves on `7g` (K·C = 4)
+     and 16 (−10)-curves on `7d` (K·C = 8). Both are nodal on the canonical model and smooth on the
+     resolution. All known curves of genus ≤ 1 are catalogued in `PART4.md` §3.
    - On `7h` the 32 lifts of Q− are again (−4)-curves avoiding the nodes. Their intersection graph is
      the same bipartite 6-regular Cayley graph as on `7f`.
-   - A product-quotient model with minimal resolution X̃₇ needs Σ(2c₂ − c₁²)(y) = 144 over its
-     singular points. `7f` meets this exactly (24·3 + 16·9/2). For `7h` the 16 nodes and 16 disjoint
-     conics give only 120, so `7h` has no product-quotient model with exactly those singularities.
-     Other models are not excluded. *(written proof + exact computation, unrefereed)*
+   - For an unmixed product-quotient model with small diagonal action and minimal resolution X̃₇,
+     Σ(2c₂ − c₁²)(y) = 144 over its singular points. `7f` meets this exactly (24·3 + 16·9/2). For
+     `7h` the 16 nodes and 16 disjoint conics give only 120: a model retaining exactly these
+     singularities is not such a product quotient. Models with other exceptional configurations are
+     not excluded. *(written proof + exact computation, refereed)*
 6. **The referee's own unrefereed computations in the `PART2.md` review: I agree with both** (§1.5).
    - The scalar contractions: same values by an independent method.
    - The eight-square sign quotients: every step checked, including the local bound
@@ -134,8 +156,8 @@ and Asega–De Oliveira–Weiss via Xu, arXiv:2609.27625 (4.1) (A₅). (`local_i
 
 ### 1.2 The hourglass product-quotient model
 
-X′ = (H₁ × H₂)/G is quasi-étale over itself (G acts faithfully on each factor, so no element fixes a
-curve). Its orbifold Chern numbers are 1/16 of those of H₁ × H₂:
+The product H₁ × H₂ maps quasi-étale onto X′ = (H₁ × H₂)/G (G acts faithfully on each factor, so no
+element fixes a curve). So the orbifold Chern numbers of X′ are 1/16 of those of H₁ × H₂:
 
   K_{X′}² = 8·8·8/16 = 32,   e_orb(X′) = 4·8·8/16 = 16,   s₂^orb(X′) = 16 > 0.
 
@@ -174,11 +196,14 @@ resolution graph of a quotient singularity.
     resolution branched along the two [2] arms turns them into (−1)-curves, doubles the centre to
     square −2b and splits the third arm; contracting the two (−1)-curves gives the string. Check:
     D₄ ↦ A₃, and the group orders agree with the star determinants.
-  - **Lemma** *(written proof, unrefereed)*. For G ⊃ H of index 2, ℏ⁰(G) ≥ ℏ⁰(H)/2.
+  - **Lemma** *(written proof, refereed for this case)*. Let H ⊂ G be a diagonal cyclic subgroup of
+    index 2, and suppose an element of G ∖ H exchanges the two eigenlines of H. Then
+    ℏ⁰(G) ≥ ℏ⁰(H)/2. This holds for the dihedral stars: H is not scalar, and a group preserving both
+    lines would be abelian.
     - The resolution of C²/H maps to that of C²/G by a rational map that is a morphism off finitely
       many points, so forms extending over the G-resolution extend over the H-resolution (Hartogs).
     - Hence the G-obstruction space contains the R = G/H invariants of the H-obstruction space.
-    - The non-trivial element of R normalises the diagonal torus and swaps the weights
+    - The exchanging element normalises the diagonal torus and swaps the weights
       (e₁, e₂) ↔ (e₂, e₁). Its trace on the torus-graded H-obstruction space comes only from the
       O(m) fixed weights e₁ = e₂, each of dimension ≤ m + 1, so it is O(m²).
     - This is the referee's averaging argument with weights in place of eigenvalues.
@@ -199,14 +224,15 @@ resolution graph of a quotient singularity.
   Such stars do occur: a (−4)-curve over S = 0 on `7a` meets four node curves, and any three of them
   can be contracted with it.
 - **Conclusion.**
-  - For k = 7, Σh¹ ≤ 0.0401·224 ≈ 8.97 < 10.67. **No such model satisfies the criterion.** With
-    cyclic points only the bound is (8/243)·224 ≈ 7.37.
-  - For k = 8 with cyclic points only, Σh¹ ≤ (8/243)·640 ≈ 21.07 < 21.33, so it fails.
+  - For k = 7, Σh¹ ≤ 224·35020/874503 ≈ 8.97 < 32/3. **No such model satisfies the criterion.**
+    With cyclic points only the bound is 224·8/243 ≈ 7.37.
+  - For k = 8 with cyclic points only, Σh¹ ≤ 640·8/243 ≈ 21.07 < 64/3, so it fails.
   - With eight-square stars the bound does not quite close. The threshold ratio is
-    (64/3)/640 = 1/30, and among the scanned stars with entries in {2, 6, 8} only ⟨6; 2, 2, 2⟩
-    exceeds it (0.0353; ⟨8; 2, 2, 2⟩ is at 0.0318).
-    - Each such point adds at most 0.0442 to the budget bound, and the slack is 0.2634. So the
-      criterion fails for every model with at most five ⟨6; 2, 2, 2⟩ points.
+    (64/3)/640 = 1/30. Among the scanned stars of eight-cell type (all entries 2 or even ≥ 6,
+    including the third arm), only ⟨6; 2, 2, 2⟩ exceeds it (≈ 0.0353; ⟨8; 2, 2, 2⟩ is at ≈ 0.0318).
+    - Each such point adds at most 23365/529254 ≈ 0.0441 to the budget bound, and the slack is
+      64/3 − 5120/243 = 64/243 ≈ 0.263. So the criterion fails for every model built from scanned
+      point types with at most five ⟨6; 2, 2, 2⟩ points.
     - Either a better lower bound for ℏ⁰ of that star, or a count of the (−6)-curves meeting three
       node curves, would settle the rest.
 
@@ -242,17 +268,17 @@ On `7f` it is not: **K − E − F is not even pseudo-effective**, because K is 
 
 So this route gives nothing *(written proof, unrefereed)*. Non-bigness of Ω is not proved.
 
-**What is proved for `7f`** *(written proof, unrefereed)*.
-- (P1) *Degree bound.* Grivaux–Restrepo–Rousseau, Proposition 4.2 and Lemma 4.1, hold for every
-  product-quotient surface. They use Serrano's decomposition K_S + E_red = N*_{F₁}(E) + N*_{F₂}(E) for
-  the two isotrivial fibrations. For f: C → X̃_7f not contained in Exc (E + F reduced, 40 curves), and
-  not in a fibre:
+**What is proved for `7f`** *(written proof; P1–P2 refereed)*.
+- (P1) *Degree bound.* For f: C → X̃_7f not contained in Exc (E + F reduced, 40 curves):
 
-    K·C + Exc·C ≤ 2(2g − 2 + N₁),   N₁ = #f⁻¹(Exc),
+    K·C ≤ 4g − 4 + N₁,   N₁ = number of places of the normalisation over Exc.
 
-  so K·C ≤ 4g − 4 + N₁. Rational curves have degree ≤ N₁ − 4 in P⁶; elliptic curves have degree
-  ≤ N₁. Curves in fibres of the two isotrivial fibrations satisfy (K − Exc)·C ≤ 2g − 2 by the same
-  proposition.
+  Rational curves have canonical degree ≤ N₁ − 4; elliptic curves have canonical degree ≤ N₁. The proof
+  is P1′ and covers fibres of the two isotrivial fibrations too. For curves transverse to both
+  fibrations, the proof of Grivaux–Restrepo–Rousseau, Prop. 4.2 (with Serrano's decomposition
+  K_S + E_red = N*_{F₁}(E) + N*_{F₂}(E)) gives the stronger intermediate (K + Exc)·C ≤ 4g − 4 + 2N₁.
+  Their literal fibre case, (K − Exc)·C ≤ 2g − 2, does not give the incidence bound on its own. On a
+  reduced multiple fibre (rational, four scalar and six node places) K·C = 2.
 - (P1′) *The same bound by Riemann–Hurwitz on the product.*
   - Let C′ be a component of the preimage of C in H₁ × H₂, of degree n | 16 over C, with
     ramification indices e_Q ∈ {1, 2, 4} at the places Q of C̃ over the 40 singular points of X′.
@@ -277,8 +303,9 @@ So this route gives nothing *(written proof, unrefereed)*. Non-bigness of Ω is 
 - **Not provable with the present tools:** finiteness without a bound on N₁.
   - The product structure says exactly (K − E − F)·C ≤ 4g − 4. Since K − E − F is not
     pseudo-effective, this constrains nothing without control of the incidences.
-  - Finiteness needs bigness of Ω_X̃ or of a suitable subsheaf. Every known sufficient criterion fails
-    (item 2, §1.3 and the computation above), and no known inequality rules bigness out. **Open.**
+  - Bigness of Ω_X̃ (or of a suitable subsheaf) would be one route. Every known sufficient criterion
+    for it fails (item 2, §1.3 and the computation above), and no known inequality rules it out.
+    Other routes are not excluded either. **Open.**
 
 The orbifold X′ has c₁² > c₂^orb, so orbifold Bogomolov arguments control exactly the "orbifold"
 curves of non-negative orbifold Euler characteristic. Those are the curves whose lift to H₁ × H₂ has
@@ -319,10 +346,22 @@ genus ≤ 1, and there are none. So this adds nothing to P3.
   |L|/2^j (j ≤ 2) or |L|/16 (j = 3) for the old point. Each case j = 0…3, e_b ∈ {1, 2} increases.
   K² can only drop by the negative-definite discrepancy term.
 
-## 2. Negative curves on the seven-square surfaces
+## 2. Conics and other negative curves on the seven-square surfaces
 
-`negative_curves.py` lists the known smooth rational curves. All have C² = −4 and K·C = 2, i.e. they
-are conics in P⁶. For each family it gives the number of components and their incidences.
+`negative_curves.py` lists the conics of the canonical models in P⁶, i.e. the smooth rational curves
+with K·C = 2 and C² = −4. These are the components over the lines with n = 3 and over Q±; the
+conic list is complete (`search/linear-sections/`, Theorem LS-plane). For each family it gives the
+number of components and their incidences.
+
+They are not all the known smooth rational curves. The census also has the following, nodal on the
+canonical model and smooth on the resolution (referee of this report; `PART4.md` §3):
+- 16 (−6)-curves on `7g` (K·C = 4), over the conic 9D² + 16S² + 8Sm − 8m² = 0, each meeting one node
+  curve in two points;
+- 16 (−10)-curves on `7d` (K·C = 8), over the plane quartic Z = −R(X) of `surfaces/quotients/`
+  (Theorem 7), each meeting three node curves twice.
+
+The catalogue of all known curves of genus ≤ 1, with (K·C, C², δ, node incidence) on the resolution,
+is `curve_catalogue.json` (`PART4.md` §3).
 
 Incidence rules *(written proof, unrefereed; from the Kummer structure of `REPORT.md` §7)*:
 - Over a non-branch line through a triple point p of A, a component meets 2^{n−2} distinct node
@@ -331,7 +370,7 @@ Incidence rules *(written proof, unrefereed; from the Kummer structure of `REPOR
 - The components of one branch line are pairwise disjoint.
 - Over a conic tangent to l_c, a component C meets e_c(C) in the 2 points over the tangency point.
 
-| config | known smooth rational (−4)-curves | families (plane curve: number × node curves met each) |
+| config | conics in P⁶ ((−4)-curves) | families (plane curve: number × node curves met each) |
 |---|---|---|
 | 7a | 40 | D = 0: 16 × 2; S = 0: 16 × 4; m = 0 (branch): 8 × 6 |
 | 7b | 32 | D = 0: 16 × 4; S = 0: 16 × 2 |
@@ -361,16 +400,17 @@ Michaud-Rodgers' orientation of the hourglass uses Q+.
 - **Criterion fails here too.** Contracting the 16 nodes and one colour class gives a model with
   K² = 32 and e_orb = 80 − 24 − 28 = 28, so s₂^orb = 4. The criterion still fails:
   Σh¹ = 16·4/27 + 16·4/75 ≈ 3.22.
-- **A product-quotient test.** Every product-quotient surface (C₁ × C₂)/G is quasi-étale over the
-  product, so K² = 2e_orb on its quotient model. With minimal resolution X̃₇ this means
-  Σ_y (2c₂ − c₁²)(y) = 2·80 − 16 = 144, where 2c₂ − c₁² is 3 for A₁, 9/2 for 1/4(1,1), 48/7 for
-  [4,2] and 55/6 for [2,4,2].
+- **A product-quotient test.** For an unmixed product quotient (C₁ × C₂)/G with small diagonal
+  action, the product maps quasi-étale onto the quotient, so K² = 2e_orb on the quotient model. With
+  minimal resolution X̃₇ this means Σ_y (2c₂ − c₁²)(y) = 2·80 − 16 = 144. Here 2c₂ − c₁² is 3 for A₁,
+  9/2 for 1/4(1,1), 48/7 for [4,2] and 55/6 for [2,4,2].
   - `7f`: 24·3 + 16·9/2 = 144 ✓.
-  - `7h` with its 16 nodes and 16 disjoint conics: 48 + 72 = 120 ≠ 144. Any product-quotient model of
-    `7h` would have to contract further curves contributing exactly 24, for instance strings through
-    the coincidence-line conics and the nodes.
-  - Whether such a model exists is open. The hourglass track's function-field approach is the natural
-    way to test it.
+  - `7h` with its 16 nodes and 16 disjoint conics: 48 + 72 = 120 ≠ 144. A model retaining exactly
+    these singularities as separate exceptional fibres would need further contracted curves
+    contributing 24. Models with different exceptional fibres, which change the local invariants,
+    are not excluded by this arithmetic.
+  - Whether `7h` is a product quotient at all is open. The hourglass track's function-field approach
+    is the natural way to test it.
 
 ## 3. Task 3 (involution quotients)
 

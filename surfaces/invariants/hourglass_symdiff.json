@@ -1,0 +1,1080 @@
+{
+ "10@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 2024,
+  "kernel_nodes_only": 16,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 460,
+    "rank": 418,
+    "rows": 460,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 460,
+    "rank": 418,
+    "rows": 460,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 134,
+    "rank": 116,
+    "rows": 128,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 134,
+    "rank": 116,
+    "rows": 128,
+    "type": "A1"
+   }
+  ],
+  "m": 10,
+  "nodes_used": 24,
+  "p": 1073741953,
+  "quarter_used": 7,
+  "seconds": 22.0
+ },
+ "11@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 2720,
+  "kernel_nodes_only": 0,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 607,
+    "rank": 553,
+    "rows": 607,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 607,
+    "rank": 553,
+    "rows": 607,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 174,
+    "rank": 150,
+    "rows": 170,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 174,
+    "rank": 150,
+    "rows": 170,
+    "type": "A1"
+   }
+  ],
+  "m": 11,
+  "nodes_used": 23,
+  "p": 1073741953,
+  "quarter_used": 7,
+  "seconds": 12.1
+ },
+ "12@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 3656,
+  "kernel_nodes_only": 21,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 778,
+    "rank": 714,
+    "rows": 778,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 778,
+    "rank": 714,
+    "rows": 778,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 222,
+    "rank": 194,
+    "rows": 216,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 222,
+    "rank": 194,
+    "rows": 216,
+    "type": "A1"
+   }
+  ],
+  "m": 12,
+  "nodes_used": 24,
+  "p": 1073741953,
+  "quarter_used": 7,
+  "seconds": 24.8
+ },
+ "13@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 4576,
+  "kernel_nodes_only": -1,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 980,
+    "rank": 898,
+    "rows": 980,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 980,
+    "rank": 898,
+    "rows": 980,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 274,
+    "rank": 238,
+    "rows": 268,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 274,
+    "rank": 238,
+    "rows": 268,
+    "type": "A1"
+   }
+  ],
+  "m": 13,
+  "nodes_used": 0,
+  "p": 1073741953,
+  "quarter_used": 7,
+  "seconds": 25.8
+ },
+ "14@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 5976,
+  "kernel_nodes_only": -1,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 1218,
+    "rank": 1124,
+    "rows": 1218,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 1218,
+    "rank": 1124,
+    "rows": 1218,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 345,
+    "rank": 305,
+    "rows": 337,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 345,
+    "rank": 305,
+    "rows": 337,
+    "type": "A1"
+   }
+  ],
+  "m": 14,
+  "nodes_used": 0,
+  "p": 1073741953,
+  "quarter_used": 7,
+  "seconds": 52.0
+ },
+ "15@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 7392,
+  "kernel_nodes_only": -1,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 1493,
+    "rank": 1381,
+    "rows": 1493,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 1493,
+    "rank": 1381,
+    "rows": 1493,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 411,
+    "rank": 365,
+    "rows": 405,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 411,
+    "rank": 365,
+    "rows": 405,
+    "type": "A1"
+   }
+  ],
+  "m": 15,
+  "nodes_used": 0,
+  "p": 1073741953,
+  "quarter_used": 7,
+  "seconds": 89.7
+ },
+ "2@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 9,
+  "kernel_nodes_only": 3,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 5,
+    "rank": 5,
+    "rows": 5,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 5,
+    "rank": 5,
+    "rows": 5,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 3,
+    "rank": 1,
+    "rows": 1,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 3,
+    "rank": 1,
+    "rows": 1,
+    "type": "A1"
+   }
+  ],
+  "m": 2,
+  "nodes_used": 24,
+  "p": 1073741953,
+  "quarter_used": 15,
+  "seconds": 0.0
+ },
+ "3@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 32,
+  "kernel_nodes_only": 0,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 17,
+    "rank": 14,
+    "rows": 16,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 17,
+    "rank": 14,
+    "rows": 16,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 5,
+    "rank": 5,
+    "rows": 5,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 5,
+    "rank": 5,
+    "rows": 5,
+    "type": "A1"
+   }
+  ],
+  "m": 3,
+  "nodes_used": 20,
+  "p": 1073741953,
+  "quarter_used": 6,
+  "seconds": 0.0
+ },
+ "4@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 104,
+  "kernel_nodes_only": 5,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 34,
+    "rank": 31,
+    "rows": 34,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 34,
+    "rank": 31,
+    "rows": 34,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 12,
+    "rank": 10,
+    "rows": 10,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 12,
+    "rank": 10,
+    "rows": 10,
+    "type": "A1"
+   }
+  ],
+  "m": 4,
+  "nodes_used": 24,
+  "p": 1073741953,
+  "quarter_used": 5,
+  "seconds": 0.1
+ },
+ "5@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 160,
+  "kernel_nodes_only": 0,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 62,
+    "rank": 55,
+    "rows": 62,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 62,
+    "rank": 55,
+    "rows": 62,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 21,
+    "rank": 15,
+    "rows": 19,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 21,
+    "rank": 15,
+    "rows": 19,
+    "type": "A1"
+   }
+  ],
+  "m": 5,
+  "nodes_used": 21,
+  "p": 1073741953,
+  "quarter_used": 6,
+  "seconds": 0.3
+ },
+ "6@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 376,
+  "kernel_nodes_only": 8,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 107,
+    "rank": 97,
+    "rows": 107,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 107,
+    "rank": 97,
+    "rows": 107,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 34,
+    "rank": 28,
+    "rows": 30,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 34,
+    "rank": 28,
+    "rows": 30,
+    "type": "A1"
+   }
+  ],
+  "m": 6,
+  "nodes_used": 24,
+  "p": 1073741953,
+  "quarter_used": 5,
+  "seconds": 0.7
+ },
+ "7@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 608,
+  "kernel_nodes_only": 0,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 166,
+    "rank": 150,
+    "rows": 166,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 166,
+    "rank": 150,
+    "rows": 166,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 49,
+    "rank": 41,
+    "rows": 47,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 49,
+    "rank": 41,
+    "rows": 47,
+    "type": "A1"
+   }
+  ],
+  "m": 7,
+  "nodes_used": 24,
+  "p": 1073741953,
+  "quarter_used": 5,
+  "seconds": 1.2
+ },
+ "8@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 984,
+  "kernel_nodes_only": 12,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 244,
+    "rank": 220,
+    "rows": 244,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 244,
+    "rank": 220,
+    "rows": 244,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 75,
+    "rank": 63,
+    "rows": 71,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 75,
+    "rank": 63,
+    "rows": 71,
+    "type": "A1"
+   }
+  ],
+  "m": 8,
+  "nodes_used": 24,
+  "p": 1073741953,
+  "quarter_used": 7,
+  "seconds": 4.3
+ },
+ "9@1073741953": {
+  "h0_upper": 0,
+  "invariant_dim": 1344,
+  "kernel_nodes_only": 0,
+  "kernel_quarter_only": 0,
+  "local": [
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 335,
+    "rank": 303,
+    "rows": 335,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "0"
+    ],
+    "local_obstruction": 335,
+    "rank": 303,
+    "rows": 335,
+    "type": "1/4(1,1)"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     0
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 98,
+    "rank": 82,
+    "rows": 94,
+    "type": "A1"
+   },
+   {
+    "g": [
+     0,
+     0,
+     0,
+     1
+    ],
+    "labels": [
+     "0",
+     "1"
+    ],
+    "local_obstruction": 98,
+    "rank": 82,
+    "rows": 94,
+    "type": "A1"
+   }
+  ],
+  "m": 9,
+  "nodes_used": 24,
+  "p": 1073741953,
+  "quarter_used": 5,
+  "seconds": 4.9
+ }
+}

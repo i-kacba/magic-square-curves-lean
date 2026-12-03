@@ -1,0 +1,89 @@
+{
+ "k=7": {
+  "max K.Y, negative, genus 0": 331,
+  "max K.Y, negative, genus 1": 335,
+  "max K.Y, smooth rational": 220
+ },
+ "k=8": {
+  "max K.Y, negative, genus 0": 955,
+  "max K.Y, negative, genus 1": 959
+ },
+ "k=7, Y^2 >= 0": [
+  {
+   "K.Y": 100,
+   "min Y^2 (g=0)": 0,
+   "min Y^2 (g=1)": 0,
+   "Hodge max Y^2": 625
+  },
+  {
+   "K.Y": 200,
+   "min Y^2 (g=0)": 0,
+   "min Y^2 (g=1)": 0,
+   "Hodge max Y^2": 2500
+  },
+  {
+   "K.Y": 300,
+   "min Y^2 (g=0)": 0,
+   "min Y^2 (g=1)": 0,
+   "Hodge max Y^2": 5625
+  },
+  {
+   "K.Y": 332,
+   "min Y^2 (g=0)": 2,
+   "min Y^2 (g=1)": 0,
+   "Hodge max Y^2": 6889
+  },
+  {
+   "K.Y": 334,
+   "min Y^2 (g=0)": 8,
+   "min Y^2 (g=1)": 0,
+   "Hodge max Y^2": 6972
+  },
+  {
+   "K.Y": 336,
+   "min Y^2 (g=0)": 14,
+   "min Y^2 (g=1)": 0,
+   "Hodge max Y^2": 7056
+  },
+  {
+   "K.Y": 338,
+   "min Y^2 (g=0)": 20,
+   "min Y^2 (g=1)": 8,
+   "Hodge max Y^2": 7140
+  },
+  {
+   "K.Y": 400,
+   "min Y^2 (g=0)": 246,
+   "min Y^2 (g=1)": 230,
+   "Hodge max Y^2": 10000
+  },
+  {
+   "K.Y": 448,
+   "min Y^2 (g=0)": 468,
+   "min Y^2 (g=1)": 448,
+   "Hodge max Y^2": 12544
+  },
+  {
+   "K.Y": 600,
+   "min Y^2 (g=0)": 1442,
+   "min Y^2 (g=1)": 1416,
+   "Hodge max Y^2": 22500
+  },
+  {
+   "K.Y": 1000,
+   "min Y^2 (g=0)": 5978,
+   "min Y^2 (g=1)": 5930,
+   "Hodge max Y^2": 62500
+  },
+  {
+   "K.Y": 2000,
+   "min Y^2 (g=0)": 29816,
+   "min Y^2 (g=1)": 29716,
+   "Hodge max Y^2": 250000
+  }
+ ],
+ "Campedelli, Y disjoint from its translates: max K.Y": {
+  "genus 0": 289,
+  "genus 1": 336
+ }
+}

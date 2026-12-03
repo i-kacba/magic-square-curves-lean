@@ -1,8 +1,10 @@
-"""Smooth rational curves on the seven-square surfaces and how they meet (PART3.md section 2).
+"""The conics of the canonical seven-square models (K.C = 2, C^2 = -4) and how they meet (PART3.md
+section 2).
 
 On X~_A (k = 7) every smooth rational curve is either one of the node curves (C^2 = -2, pairwise
-disjoint) or has C^2 = -2 - K.C <= -4.  The known ones lie over lines with n = 3 (Proposition 7.1
-of REPORT.md) and over the conics Q+- (conic_test.json).  For each family we record:
+disjoint) or has C^2 = -2 - K.C <= -4.  The conics lie over lines with n = 3 (Proposition 7.1 of
+REPORT.md) and over the conics Q+- (conic_test.json).  Smooth rational curves of higher canonical degree
+(the (-6)-curves on 7g, the (-10)-curves on 7d) are in curve_catalogue.py.  For each family we record:
   N       number of components (all smooth rational, C^2 = -4, K.C = 2),
   nodes   node curves met by one component (each once, transversally),
   partners  other components of the same family met by one component, and the number of points
