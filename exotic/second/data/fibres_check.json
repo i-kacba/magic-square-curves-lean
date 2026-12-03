@@ -1,0 +1,758 @@
+{
+ "7a": {
+  "distinct genus<=1 fibre conics over Q": 4,
+  "distinct genus<=1 fibre conics over quadratic fields": 0,
+  "distinct genus<=1 fibre lines": 13,
+  "census conics (genus<=1, tangent to >= 4 lines of A), mapped": 4,
+  "in census but not found here": [],
+  "found here but not in census": [],
+  "line genus disagreements with lines.json": [],
+  "conics": {
+   "-D**2 + S**2 - 2*S*m + 2*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -2,
+     -1,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-8*D**2 - 8*D*S + 16*S**2 + 9*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -2,
+     -1,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-8*D**2 + 8*D*S + 16*S**2 + 9*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -2,
+     -1,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-D**2 + S**2 + 2*S*m + 2*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -2,
+     -1,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   }
+  },
+  "quadratic conics": {}
+ },
+ "7b": {
+  "distinct genus<=1 fibre conics over Q": 3,
+  "distinct genus<=1 fibre conics over quadratic fields": 1,
+  "distinct genus<=1 fibre lines": 15,
+  "census conics (genus<=1, tangent to >= 4 lines of A), mapped": 3,
+  "in census but not found here": [],
+  "found here but not in census": [],
+  "line genus disagreements with lines.json": [],
+  "conics": {
+   "4*D**2 - 4*D*S + S**2 + 12*S*m + 12*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -3,
+     -2,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-64*D**2 - 16*D*S - 32*D*m - S**2 + 32*S*m + 32*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   }
+  },
+  "quadratic conics": {
+   "conic over Q(sqrt -2): matrix ['2*w - 5/4', 'w - 1', '1/2*w - 1/2', 'w - 1', '-1', '-1/2', '1/2*w - 1/2', '-1/2', '2']": {
+    "field": "Q(sqrt -2)",
+    "genus": 1,
+    "components_over_K_A": true
+   }
+  }
+ },
+ "7c": {
+  "distinct genus<=1 fibre conics over Q": 3,
+  "distinct genus<=1 fibre conics over quadratic fields": 1,
+  "distinct genus<=1 fibre lines": 13,
+  "census conics (genus<=1, tangent to >= 4 lines of A), mapped": 3,
+  "in census but not found here": [],
+  "found here but not in census": [],
+  "line genus disagreements with lines.json": [],
+  "conics": {
+   "D**2 + 4*D*S + 12*D*m + 4*S**2 + 12*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -3,
+     -2,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "4*D**2 + 4*D*S + S**2 + 12*S*m + 12*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -3,
+     -2,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   }
+  },
+  "quadratic conics": {
+   "conic over Q(sqrt -3): matrix ['15/4', '1/4*w + 3/2', '-1/4*w + 3/2', '1/4*w + 3/2', 'w - 1/4', '1/4', '-1/4*w + 3/2', '1/4', '-w - 1/4']": {
+    "field": "Q(sqrt -3)",
+    "genus": 1,
+    "components_over_K_A": true
+   }
+  }
+ },
+ "7d": {
+  "distinct genus<=1 fibre conics over Q": 5,
+  "distinct genus<=1 fibre conics over quadratic fields": 0,
+  "distinct genus<=1 fibre lines": 11,
+  "census conics (genus<=1, tangent to >= 4 lines of A), mapped": 5,
+  "in census but not found here": [],
+  "found here but not in census": [],
+  "line genus disagreements with lines.json": [],
+  "conics": {
+   "D**2 + 4*D*S - 12*D*m + 4*S**2 + 12*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -3,
+     -2,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-9*D**2 - 16*S**2 + 8*S*m + 8*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "D**2 - 4*D*S + 12*D*m + 4*S**2 + 12*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -3,
+     -2,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   }
+  },
+  "quadratic conics": {}
+ },
+ "7e": {
+  "distinct genus<=1 fibre conics over Q": 8,
+  "distinct genus<=1 fibre conics over quadratic fields": 1,
+  "distinct genus<=1 fibre lines": 16,
+  "census conics (genus<=1, tangent to >= 4 lines of A), mapped": 8,
+  "in census but not found here": [],
+  "found here but not in census": [],
+  "line genus disagreements with lines.json": [],
+  "conics": {
+   "4*D**2 + 4*D*S + S**2 - 12*S*m + 12*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -3,
+     -2,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-81*D**2 + 144*D*S - 64*S**2 - 32*S*m + 32*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-25*D**2 + 14*D*S + 6*D*m - 25*S**2 + 6*S*m + 15*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-16*D**2 + 8*D*m - 9*S**2 + 8*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "D**2 + 4*D*S - 12*D*m + 4*S**2 + 12*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -3,
+     -2,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "4*D**2 - 4*D*S + S**2 + 12*S*m + 12*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -3,
+     -2,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-24*D*S - 96*D*m + 25*S**2 + 104*S*m + 160*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   }
+  },
+  "quadratic conics": {
+   "conic over Q(sqrt 6): matrix ['-24*w - 237/4', '-23/2*w - 57/2', 'w + 3', '-23/2*w - 57/2', '-4*w - 10', '2*w + 11/2', 'w + 3', '2*w + 11/2', '-1']": {
+    "field": "Q(sqrt 6)",
+    "genus": 1,
+    "components_over_K_A": true
+   }
+  }
+ },
+ "7f": {
+  "distinct genus<=1 fibre conics over Q": 7,
+  "distinct genus<=1 fibre conics over quadratic fields": 0,
+  "distinct genus<=1 fibre lines": 10,
+  "census conics (genus<=1, tangent to >= 4 lines of A), mapped": 7,
+  "in census but not found here": [],
+  "found here but not in census": [],
+  "line genus disagreements with lines.json": [],
+  "conics": {
+   "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 0,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D*S + 4*D*m + 4*S**2 - 8*S*m + 5*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "4*D*S - 4*D*m - 4*S*m + 5*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "4*D**2 - 4*D*S + 8*D*m - 4*S*m + 5*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "4*D**2 - 4*D*S - 8*D*m + 4*S*m + 5*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "4*D*S + 4*D*m + 4*S*m + 5*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D*S - 4*D*m + 4*S**2 + 8*S*m + 5*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   }
+  },
+  "quadratic conics": {}
+ },
+ "7g": {
+  "distinct genus<=1 fibre conics over Q": 5,
+  "distinct genus<=1 fibre conics over quadratic fields": 4,
+  "distinct genus<=1 fibre lines": 13,
+  "census conics (genus<=1, tangent to >= 4 lines of A), mapped": 5,
+  "in census but not found here": [],
+  "found here but not in census": [],
+  "line genus disagreements with lines.json": [],
+  "conics": {
+   "-9*D**2 - 16*S**2 - 8*S*m + 8*m**2": {
+    "genus": 0,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-25*D**2 - 14*D*S + 6*D*m - 25*S**2 - 6*S*m + 15*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   }
+  },
+  "quadratic conics": {
+   "conic over Q(sqrt -3): matrix ['1', '0', '0', '0', '-1/2*w - 1/2', '0', '0', '0', '1/2*w - 1/2']": {
+    "field": "Q(sqrt -3)",
+    "genus": 1,
+    "components_over_K_A": true
+   },
+   "conic over Q(sqrt -2): matrix ['4/9*w + 11/9', '2/27*w + 10/27', '-4/27*w + 7/27', '2/27*w + 10/27', '32/81*w - 56/81', '-22/81*w - 2/81', '-4/27*w + 7/27', '-22/81*w - 2/81', '-76/81*w - 29/81']": {
+    "field": "Q(sqrt -2)",
+    "genus": 1,
+    "components_over_K_A": true
+   },
+   "conic over Q(sqrt -2): matrix ['4/9*w + 11/9', '2/27*w + 10/27', '4/27*w - 7/27', '2/27*w + 10/27', '32/81*w - 56/81', '22/81*w + 2/81', '4/27*w - 7/27', '22/81*w + 2/81', '-76/81*w - 29/81']": {
+    "field": "Q(sqrt -2)",
+    "genus": 1,
+    "components_over_K_A": true
+   },
+   "conic over Q(sqrt 3): matrix ['w - 2', '1/2*w - 1', '0', '1/2*w - 1', '-1', '0', '0', '0', '1/4']": {
+    "field": "Q(sqrt 3)",
+    "genus": 1,
+    "components_over_K_A": true
+   }
+  }
+ },
+ "7h": {
+  "distinct genus<=1 fibre conics over Q": 10,
+  "distinct genus<=1 fibre conics over quadratic fields": 0,
+  "distinct genus<=1 fibre lines": 13,
+  "census conics (genus<=1, tangent to >= 4 lines of A), mapped": 10,
+  "in census but not found here": [],
+  "found here but not in census": [],
+  "line genus disagreements with lines.json": [],
+  "conics": {
+   "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 0,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-289*D**2 + 256*D*S + 16*D*m - 256*S**2 - 32*S*m + 224*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-25*D**2 + 14*D*S + 6*D*m - 25*S**2 + 6*S*m + 15*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-9*D**2 + 14*D*S - 2*D*m - 9*S**2 - 2*S*m + 7*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-16*D**2 + 8*D*m - 9*S**2 + 8*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-9*D**2 - 16*S**2 + 8*S*m + 8*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-D**2 - S**2 + m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "-256*D**2 + 256*D*S - 32*D*m - 289*S**2 + 16*S*m + 224*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   },
+   "49*D**2 + 226*D*S + 450*D*m + 49*S**2 + 450*S*m + 657*m**2": {
+    "genus": 1,
+    "kappa_classes": [
+     -2,
+     -1,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "components_over_Q": false
+   }
+  },
+  "quadratic conics": {}
+ }
+}

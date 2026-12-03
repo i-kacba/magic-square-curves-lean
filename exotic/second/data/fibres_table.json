@@ -1,0 +1,4234 @@
+{
+ "summary": {
+  "7a": {
+   "distinct curves": 17,
+   "non-degenerate": 8,
+   "of which genus 0": 0,
+   "reducible fibres (components per fibre > 1)": 13,
+   "components outside K_A": 0,
+   "non-degenerate with components over Q": 0,
+   "non-degenerate passing 24 | F(1,0,0)": 0,
+   "non-degenerate passing the Z_2 ball": 0,
+   "through P_0 with a rational place": 2,
+   "through P_0, non-degenerate": 0
+  },
+  "7b": {
+   "distinct curves": 19,
+   "non-degenerate": 11,
+   "of which genus 0": 0,
+   "reducible fibres (components per fibre > 1)": 15,
+   "components outside K_A": 0,
+   "non-degenerate with components over Q": 0,
+   "non-degenerate passing 24 | F(1,0,0)": 0,
+   "non-degenerate passing the Z_2 ball": 0,
+   "through P_0 with a rational place": 3,
+   "through P_0, non-degenerate": 0
+  },
+  "7c": {
+   "distinct curves": 17,
+   "non-degenerate": 10,
+   "of which genus 0": 1,
+   "reducible fibres (components per fibre > 1)": 16,
+   "components outside K_A": 0,
+   "non-degenerate with components over Q": 0,
+   "non-degenerate passing 24 | F(1,0,0)": 0,
+   "non-degenerate passing the Z_2 ball": 0,
+   "through P_0 with a rational place": 3,
+   "through P_0, non-degenerate": 0
+  },
+  "7d": {
+   "distinct curves": 16,
+   "non-degenerate": 10,
+   "of which genus 0": 1,
+   "reducible fibres (components per fibre > 1)": 14,
+   "components outside K_A": 0,
+   "non-degenerate with components over Q": 0,
+   "non-degenerate passing 24 | F(1,0,0)": 0,
+   "non-degenerate passing the Z_2 ball": 0,
+   "through P_0 with a rational place": 4,
+   "through P_0, non-degenerate": 0
+  },
+  "7e": {
+   "distinct curves": 25,
+   "non-degenerate": 18,
+   "of which genus 0": 0,
+   "reducible fibres (components per fibre > 1)": 19,
+   "components outside K_A": 0,
+   "non-degenerate with components over Q": 0,
+   "non-degenerate passing 24 | F(1,0,0)": 0,
+   "non-degenerate passing the Z_2 ball": 0,
+   "through P_0 with a rational place": 3,
+   "through P_0, non-degenerate": 0
+  },
+  "7f": {
+   "distinct curves": 17,
+   "non-degenerate": 13,
+   "of which genus 0": 1,
+   "reducible fibres (components per fibre > 1)": 11,
+   "components outside K_A": 0,
+   "non-degenerate with components over Q": 0,
+   "non-degenerate passing 24 | F(1,0,0)": 0,
+   "non-degenerate passing the Z_2 ball": 0,
+   "through P_0 with a rational place": 3,
+   "through P_0, non-degenerate": 0
+  },
+  "7g": {
+   "distinct curves": 22,
+   "non-degenerate": 17,
+   "of which genus 0": 1,
+   "reducible fibres (components per fibre > 1)": 15,
+   "components outside K_A": 0,
+   "non-degenerate with components over Q": 0,
+   "non-degenerate passing 24 | F(1,0,0)": 0,
+   "non-degenerate passing the Z_2 ball": 0,
+   "through P_0 with a rational place": 2,
+   "through P_0, non-degenerate": 0
+  },
+  "7h": {
+   "distinct curves": 23,
+   "non-degenerate": 18,
+   "of which genus 0": 1,
+   "reducible fibres (components per fibre > 1)": 14,
+   "components outside K_A": 0,
+   "non-degenerate with components over Q": 0,
+   "non-degenerate passing 24 | F(1,0,0)": 0,
+   "non-degenerate passing the Z_2 ball": 0,
+   "through P_0 with a rational place": 3,
+   "through P_0, non-degenerate": 0
+  }
+ },
+ "curves": {
+  "7a": [
+   {
+    "curve": "-D - S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 11,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-D - S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 6,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D - S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D - S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "D**2 - S**2 + 2*S*m - 2*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "8*D**2 + 8*D*S - 16*S**2 - 9*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "8*D**2 - 8*D*S - 16*S**2 - 9*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "D**2 - S**2 - 2*S*m - 2*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   }
+  ],
+  "7b": [
+   {
+    "curve": "D - S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "D + 2*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 11,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-3*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - S**2 - 12*S*m - 12*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     -3,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-64*D**2 - 16*D*S - 32*D*m - S**2 + 32*S*m + 32*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "conic over Q(sqrt -2): matrix ['2*w - 5/4', 'w - 1', '1/2*w - 1/2', 'w - 1', '-1', '-1/2', '1/2*w - 1/2', '-1/2', '2']",
+    "kind": "conic",
+    "field": "Q(sqrt -2)",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     "(-13*w - 41/16)",
+     "(-2597/64*w + 3217/128)",
+     "(-7/2*w + 17/16)",
+     "(5/4*w + 23/8)",
+     "(7/4*w + 97/8)"
+    ],
+    "filter_L": null,
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   }
+  ],
+  "7c": [
+   {
+    "curve": "m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 6,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "D + S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D - S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D - S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "D + 3*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "3*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D**2 - 4*D*S - 12*D*m - 4*S**2 - 12*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     -3,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-4*D**2 - 4*D*S - S**2 - 12*S*m - 12*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     -3,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "conic over Q(sqrt -3): matrix ['15/4', '1/4*w + 3/2', '-1/4*w + 3/2', '1/4*w + 3/2', 'w - 1/4', '1/4', '-1/4*w + 3/2', '1/4', '-w - 1/4']",
+    "kind": "conic",
+    "field": "Q(sqrt -3)",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     "-27/8",
+     "-6561/64",
+     "-81/4",
+     "243/8",
+     "81/16"
+    ],
+    "filter_L": null,
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   }
+  ],
+  "7d": [
+   {
+    "curve": "m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-D + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 11,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-2*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "2*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D**2 - 4*D*S + 12*D*m - 4*S**2 - 12*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     -3,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-9*D**2 - 16*S**2 + 8*S*m + 8*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-D**2 + 4*D*S - 12*D*m - 4*S**2 - 12*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     -3,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   }
+  ],
+  "7e": [
+   {
+    "curve": "-S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D - S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-2*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-3*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-4*D**2 - 4*D*S - S**2 + 12*S*m - 12*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     -3,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-81*D**2 + 144*D*S - 64*S**2 - 32*S*m + 32*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-25*D**2 + 14*D*S + 6*D*m - 25*S**2 + 6*S*m + 15*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D - S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-D - S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-16*D**2 + 8*D*m - 9*S**2 + 8*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-D**2 - 4*D*S + 12*D*m - 4*S**2 - 12*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     -3,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "conic over Q(sqrt 6): matrix ['-24*w - 237/4', '-23/2*w - 57/2', 'w + 3', '-23/2*w - 57/2', '-4*w - 10', '2*w + 11/2', 'w + 3', '2*w + 11/2', '-1']",
+    "kind": "conic",
+    "field": "Q(sqrt 6)",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     "(-24057/4*w - 117855/8)",
+     "(-702*w - 27513/16)",
+     "(1323753921/64*w + 6485043303/128)",
+     "(1701/4*w + 8343/8)",
+     "(19845/2*w + 388881/16)"
+    ],
+    "filter_L": null,
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - S**2 - 12*S*m - 12*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     -3,
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "24*D*S + 96*D*m - 25*S**2 - 104*S*m - 160*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   }
+  ],
+  "7f": [
+   {
+    "curve": "-S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 6,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "D - S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-D + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 0,
+    "r": 1,
+    "B": 2,
+    "components_of_lift": 32,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 15,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "4*D*S - 4*D*m - 4*S**2 + 8*S*m - 5*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-4*D*S + 4*D*m + 4*S*m - 5*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - 8*D*m + 4*S*m - 5*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S + 8*D*m - 4*S*m - 5*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-4*D*S - 4*D*m - 4*S*m - 5*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "4*D*S + 4*D*m - 4*S**2 - 8*S*m - 5*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   }
+  ],
+  "7g": [
+   {
+    "curve": "S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 11,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + 3*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + 2*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + 3*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + 2*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "3*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-3*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-9*D**2 - 16*S**2 - 8*S*m + 8*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-25*D**2 - 14*D*S + 6*D*m - 25*S**2 - 6*S*m + 15*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-25*D**2 + 14*D*S - 6*D*m - 25*S**2 - 6*S*m + 15*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "conic over Q(sqrt -3): matrix ['1', '0', '0', '0', '-1/2*w - 1/2', '0', '0', '0', '1/2*w - 1/2']",
+    "kind": "conic",
+    "field": "Q(sqrt -3)",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     "-1",
+     "-3",
+     "1",
+     "3"
+    ],
+    "filter_L": null,
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "D + S + 3*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -2,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "conic over Q(sqrt -2): matrix ['4/9*w + 11/9', '2/27*w + 10/27', '-4/27*w + 7/27', '2/27*w + 10/27', '32/81*w - 56/81', '-22/81*w - 2/81', '-4/27*w + 7/27', '-22/81*w - 2/81', '-76/81*w - 29/81']",
+    "kind": "conic",
+    "field": "Q(sqrt -2)",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     "(-16/9*w - 8/9)",
+     "(-2240/81*w + 32/81)",
+     "(-560/81*w + 8/81)",
+     "(32/9*w + 124/9)",
+     "4"
+    ],
+    "filter_L": null,
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "conic over Q(sqrt -2): matrix ['4/9*w + 11/9', '2/27*w + 10/27', '4/27*w - 7/27', '2/27*w + 10/27', '32/81*w - 56/81', '22/81*w + 2/81', '4/27*w - 7/27', '22/81*w + 2/81', '-76/81*w - 29/81']",
+    "kind": "conic",
+    "field": "Q(sqrt -2)",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     "(-16/9*w - 8/9)",
+     "(-2240/81*w + 32/81)",
+     "(-560/81*w + 8/81)",
+     "(32/9*w + 124/9)",
+     "4"
+    ],
+    "filter_L": null,
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "conic over Q(sqrt 3): matrix ['w - 2', '1/2*w - 1', '0', '1/2*w - 1', '-1', '0', '0', '0', '1/4']",
+    "kind": "conic",
+    "field": "Q(sqrt 3)",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     "(-24*w + 42)",
+     "(-672*w + 1164)",
+     "(-8*w + 14)",
+     "(12*w - 21)",
+     "(16*w - 28)",
+     "(24*w - 42)",
+     "(8*w - 14)"
+    ],
+    "filter_L": null,
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   }
+  ],
+  "7h": [
+   {
+    "curve": "D - 2*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D - 3*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 4,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D + 2*S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "D",
+    "kind": "line",
+    "field": "Q",
+    "genus": 0,
+    "r": 2,
+    "B": 3,
+    "components_of_lift": 16,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 8,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-2*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "2*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-3*D + S + m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 4,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-4*D**2 + 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 0,
+    "r": 1,
+    "B": 2,
+    "components_of_lift": 32,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 15,
+    "components_per_fibre": [
+     4
+    ]
+   },
+   {
+    "curve": "-289*D**2 + 256*D*S + 16*D*m - 256*S**2 - 32*S*m + 224*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-25*D**2 + 14*D*S + 6*D*m - 25*S**2 + 6*S*m + 15*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-9*D**2 + 14*D*S - 2*D*m - 9*S**2 - 2*S*m + 7*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-D + S",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": true,
+    "kappa_classes": [
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": true,
+     "Z2_ball": true,
+     "Z3_ball": true
+    },
+    "through_P0_rational_place": true,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-16*D**2 + 8*D*m - 9*S**2 + 8*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": true,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     1
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "D + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-9*D**2 - 16*S**2 + 8*S*m + 8*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2,
+     3,
+     6
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-4*D**2 - 4*D*S - 4*S**2 + 3*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 2,
+    "B": 4,
+    "components_of_lift": 16,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 5,
+    "components_per_fibre": [
+     2
+    ]
+   },
+   {
+    "curve": "-D**2 - S**2 + m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "-256*D**2 + 256*D*S - 32*D*m - 289*S**2 + 16*S*m + 224*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   },
+   {
+    "curve": "S + 2*m",
+    "kind": "line",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -3,
+     1,
+     3
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 3,
+    "components_per_fibre": []
+   },
+   {
+    "curve": "-49*D**2 - 226*D*S - 450*D*m - 49*S**2 - 450*S*m - 657*m**2",
+    "kind": "conic",
+    "field": "Q",
+    "genus": 1,
+    "r": 3,
+    "B": 4,
+    "components_of_lift": 8,
+    "degenerate": false,
+    "components_over_K_A": true,
+    "components_over_Q": false,
+    "kappa_classes": [
+     -1,
+     -2,
+     1,
+     2
+    ],
+    "filter_L": {
+     "24_divides_F(1,0,0)": false,
+     "Z2_ball": false,
+     "Z3_ball": false
+    },
+    "through_P0_rational_place": false,
+    "fibrations": 1,
+    "components_per_fibre": [
+     1
+    ]
+   }
+  ]
+ }
+}

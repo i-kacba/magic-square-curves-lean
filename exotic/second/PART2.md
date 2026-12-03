@@ -15,15 +15,16 @@ Track `exotic2`, 2026-12-03, follow-up to [`REPORT.md`](REPORT.md) (Theorem F). 
    - The bound: on the resolution of every seven-, eight- and nine-square surface, an irreducible curve
      of geometric genus `g` satisfies `δ(Y) ≥ K·Y − 4g + 4 − (3c₂ − K²)`. For seven squares this reads
      `δ(Y) ≥ K·Y − 4g − 220`.
-   - Consequently a curve of genus ≤ 1 with `Y² < 0` has `K·Y < 448` (seven squares; precisely
-     `≤ 441` in genus 0 and `≤ 447` in genus 1), `< 1280` (eight) or `< 3456` (nine).
+   - Consequently a curve of genus ≤ 1 with `Y² < 0` has `K·Y < 448` (seven squares), `< 1280` (eight)
+     or `< 3456` (nine). Miyaoka's Theorem 1.3 (ii) sharpens this (referee, `reviews/exotic-second-part2/`,
+     and `surfaces/invariants/PART4.md`) to **`K·Y ≤ 331` in genus 0 and `≤ 335` in genus 1** on
+     seven squares (955 / 959 on eight). Use these in every enumeration.
    - These curves are **finite in number** on every seven- and eight-square surface. For nine squares
      this is already known (Bruin–Thomas–Várilly-Alvarado).
    - Smooth curves of genus ≤ 1 on a seven-square surface have `K·Y ≤ 224`.
-   - Status: for seven squares the bound and the finiteness are **independently refereed**
-     (`reviews/ns-field/`, which states them with `−2 − K·Y ≤ Y² ≤ −1`). The eight-square case and
-     (d) are a written proof, unrefereed, by the same argument. The inputs are Miyaoka 2008,
-     Theorem 1.3 (i) and Corollary 1.4, plus the Hodge index theorem.
+   - Status: written proof, **independently refereed** on all three resolutions, including the smooth
+     bound (`reviews/ns-field/`, `reviews/exotic-second-part2/`, with `−2 − K·Y ≤ Y² ≤ −1`). The inputs
+     are Miyaoka 2008, Theorem 1.3 (i), (ii) and Corollary 1.4, plus the Hodge index theorem.
 
    The possible infinitude of curves of genus ≤ 1 on a seven- or eight-square surface is thus confined
    to curves with `Y² ≥ 0`. These are singular, with `δ(Y) ≥ max(1 − g + K·Y/2, K·Y − 4g − 220)` on
@@ -37,35 +38,47 @@ Track `exotic2`, 2026-12-03, follow-up to [`REPORT.md`](REPORT.md) (Theorem F). 
    - For a plane curve over `Q` whose lifts are such curves, every obstruction constant is `±2^a 3^b`.
    - For eight and nine squares this replaces the projection hypothesis of Corollary F3 of `REPORT.md`
      and needs no computation of the eight-line pieces.
-   - Status: written proof, unrefereed.
+   - Status: written proof, independently refereed (`reviews/exotic-second-part2/`).
 3. **Test against the literature: no field ramified at 5.** Auel–Singer (arXiv:2609.09351v1, §4)
    describe divisor classes on the nine-square surface from lines on quartic del Pezzo projections as
    "defined over Q(i, √2, √3, √5)". Theorem F″ forbids √5 in the field of any negative component. I
    recomputed the line-preimages for **all 126 coordinate projections** (`as_lines_batch.sage`,
-   `as_summary.py`; result in §1.4). Every component field is ramified only at 2 and 3. So the √5 of that sentence is not needed
-   for any component; I read it as an overstatement of the field.
+   `as_summary.py`; result in §1.4). This gives two corrections to their §4, both independently
+   refereed by recomputation:
+   - the line count is **1,144** geometric lines in 624 Galois orbits, not 1,148 (76 projections with
+     one kept collinear triple and 22 with two, against their 77 and 21);
+   - every component field is ramified only at 2 and 3, and the compositum is exactly `Q(ζ₂₄)`, so no
+     component needs √5.
+   This is a statement about the lines and the fields of the individual components. It says nothing
+   about their 384 equivalence classes or about the field of the full nine-square `NS`, which stay
+   separate questions.
 4. **Theorems F′ and M: the gap of Theorem F.**
    - A curve with `h⁰(O(Y)) = 1` is defined over `K_A`. This includes some curves with `Y² ≥ 0`.
    - A curve of genus ≤ 1 not defined over `K_A` must move: `h⁰(O(Y)) ≥ 2`, `Y² ≥ 0`, and its
      conjugates over `K_A` are linearly equivalent to it.
    - If moreover `Y² = 0`, then `|Y|` is a base-point-free pencil defined over `K_A`, and `Y` is a fibre
      of the resulting fibration `X̃_A → P¹` over a point outside `P¹(K_A)`.
-   - Status: written proof, unrefereed.
+   - Status: written proof, independently refereed (`reviews/exotic-second-part2/`); (ii) with the distinct-conjugate clause of §1.2.
 5. **Where the singularities of a curve with `Y² ≥ 0` sit (Proposition Δ).** Call a cell of `A` *free*
-   for `C` when it occurs in no relation `T ∈ N(C)`. Over a smooth plane curve, `Y` is singular exactly
-   at the contacts of `C` with free cells: tangencies, crossing points, and tangencies at triple
-   points. A single-cell sign change lies in the stabiliser of `Y` iff the cell is free. Over a singular
-   plane curve, nodes of `C` contribute in addition. Status: written proof, unrefereed.
+   for `C` when it occurs in no relation `T ∈ N(C)`.
+   - A single-cell sign change lies in the stabiliser of `Y` iff the cell is free.
+   - Over a smooth plane curve, the singular points of `Y` lie **only over** contacts of `C` with free
+     cells. A contact with a free cell need not be singular: the local tests of §1.2b decide. In the
+     `7h` pencil at `λ = 1/2` there is a smooth branch over a crossing with a free cell (referee's
+     counterexample).
+   - Over a singular plane curve, singular points of `C` contribute in addition.
+   - Status: written proof, independently refereed with this wording.
 6. **The census exception on `7h` is explained.**
-   - The genus-one conic lift with `Y² = 0` is a **full fibre** of one of the genus-5 fibrations of
-     `surfaces/picard` (Proposition F1 there). That is the ruling fibration of the rank-4 quadric of
-     the tangent cells `{(−1,0), (−1,1), (0,−1), (1,−1)}`, defined over `Q`.
+   - The genus-one conic lift with `Y² = 0` is a **full, irreducible, four-nodal fibre** of one of the
+     genus-5 fibrations of `surfaces/picard` (Proposition F1 there). That is the ruling fibration of the
+     rank-4 quadric of the tangent cells `{(−1,0), (−1,1), (0,−1), (1,−1)}`, defined over `Q`.
    - It moves in a pencil: it spans a `P⁴`, so `h⁰(K − Y) = 2`, and Riemann–Roch gives
      `h⁰(O(Y)) ≥ 2`; the argument of Theorem M (iii), which needs only `Y² = 0` and irreducibility,
      gives exactly 2.
    - It is defined over `Q(i, √2) ⊂ K_{7h}`.
-   - The only other smooth fibre of genus ≤ 1 in that fibration is Carlson's conic (genus 0, over
-     `Q(√3)`).
+   - Every smooth full fibre has genus 5. The only other smooth plane member with lifted components of
+     genus ≤ 1 is Carlson's conic (`λ = 2`). Above it the fibres are **reducible**: each fibre over a
+     ruling line consists of four rational components over `Q(√3)` (32 in all over the two rulings).
    - No counterexample to "every curve of genus ≤ 1 is defined over `K_A`" exists among the special
      fibres of the 35–56 genus-5 fibrations of `surfaces/picard`: their components of genus ≤ 1 lie
      over lines and conics, which item 7 covers.
@@ -96,7 +109,7 @@ Track `exotic2`, 2026-12-03, follow-up to [`REPORT.md`](REPORT.md) (Theorem F). 
      genus identity. The degenerate `Q`-curves of genus ≤ 1 satisfy every lattice condition. So lattice
      numerics alone cannot separate non-degenerate prize curves.
    - What remains is bounded enumeration over the band `−2 − K·Y ≤ Y² ≤ −1`. Theorem N gives the finite
-     range for it: `K·Y ≤ 447`, or
+     range for it: `K·Y ≤ 331` (genus 0) or `≤ 335` (genus 1), and
      `≤ 224` for smooth curves.
    - Status: written proof (Proposition G); the assessment is argued, not a theorem.
 10. **New exotic idea (task 3).** I chose the good-reduction principle (item 2), because it is
@@ -141,7 +154,8 @@ Write `c = 3c₂ − K²`:
 - (d) For `g = 1`, Corollary 1.4 of Miyaoka gives `K·Y ≤ 0 + √224·√224/2 + 112 = 224`. For `g = 0`,
   Remark A gives `K·Y = n − 2 ≤ c − 5 = 219` (`Y² = −n`). ∎
 
-*Status: written proof, unrefereed; the inputs are refereed (Miyaoka's theorem).*
+*Status: written proof, independently refereed (`reviews/exotic-second-part2/`) for seven, eight and nine
+squares, including (d).*
 
 Meaning for the classification:
 - On seven and eight squares, the curves of genus ≤ 1 split into finitely many negative ones and
@@ -166,8 +180,11 @@ A curve with `Y² < 0` has `h⁰ = 1`, so Theorem F is the special case.
 
 **Theorem M.** Let `Y` be an irreducible curve of geometric genus ≤ 1 not defined over `K`.
 - (i) `h⁰(O(Y)) ≥ 2`, `|Y|` has no fixed part, and `Y² ≥ 0`.
-- (ii) For `σ ∈ Gal(Q̄/K)`, `σY ≠ Y`, `σY ~ Y` and `Y·σY = Y²`. The genus-≤1 members of `|Y|` form a
-  finite Galois-stable set containing the orbit, so `[K(Y) : K]` is at most its size.
+- (ii) Every conjugate `σY` (`σ ∈ Gal(Q̄/K)`) is linearly equivalent to `Y`, and some conjugate is
+  distinct from `Y`. For a distinct conjugate `σY ≠ Y`, `Y·σY = Y² ≥ 0`: the curves are disjoint if
+  `Y² = 0` and meet properly if `Y² > 0`; in the latter case `|Y|` moves with no fixed component but
+  possibly with base points. The genus-≤1 members of `|Y|` form a finite Galois-stable set containing
+  the orbit, so `[K(Y) : K]` is at most its size.
 - (iii) If `Y² = 0`, then `h⁰(O(Y)) = 2` and `|Y|` is a base-point-free pencil defined over `K`. Its
   morphism `φ: X̃ → P¹` has connected fibres, and `Y = φ⁻¹(t)` with `t ∉ P¹(K)`. The general fibre has
   arithmetic genus `1 + K·Y/2 ≥ 2`.
@@ -184,7 +201,7 @@ A curve with `Y² < 0` has `h⁰ = 1`, so Theorem F is the special case.
     `Y` forces degree 1.
   - `|Y|` descends to `K` because its class is Galois-invariant and `X̃(Q) ≠ ∅` (degenerate points). ∎
 
-*Status: written proof, unrefereed.*
+*Status: written proof, independently refereed (`reviews/exotic-second-part2/`), with the distinct-conjugate clause in (ii).*
 
 **Consequence for the fibrations of `surfaces/picard`.** Every curve of genus ≤ 1 is a fibre component
 or a multisection of each of the 35–56 genus-5 fibrations (Proposition F1 there). Fibre components of
@@ -201,11 +218,15 @@ be the number of free cells.
 **Proposition Δ.**
 - (a) The sign change `e_c` lies in `H_Y` iff `c` is free.
 - (b) Let `C` be smooth. At a kept triple point `C` meets at least two of the three lines
-  transversally. Then the singular points of `Y` lie exactly over the points where `C` meets a free cell
-  (tangencies, crossing points, tangencies at triple points; the local table of `REPORT.md` §2.3 with
-  "pairing element in `H_Y`" read as "pairing cell free"). Moreover `δ(Y) ≤ 2^{r−2} f d`.
-- (c) For smooth `C` and genus ≤ 1, `Y² ≥ 0` forces `f ≥ 1` (`f ≥ 2` if `g = 0`) and `f ≤ 3` (`f ≤ 2`
-  if `r ≤ 2`). If `f = 1`, then also `d ≤ 448/2^{r−1}`.
+  transversally. Then every singular point of `Y` lies over a point where `C` meets a free cell. The
+  converse fails: whether such a contact is singular on `Y` is decided by the local tests of
+  `REPORT.md` §2.3, with "pairing element in `H_Y`" read as "the sign of the cell of higher order lies
+  in `H_Y`". In the `7h` pencil at `λ = 1/2` the conic crosses `(1:1:−1)`, tangent to the non-free
+  cell `(−1,0)` and transverse to the free cell `(0,1)`; the two local branches `(u, ±u²)` lie on
+  different components, so each component is smooth there. Moreover `δ(Y) ≤ 2^{r−2} f d`.
+- (c) For smooth `C` and genus ≤ 1, `Y² ≥ 0` forces `f ≥ 1` (`f ≥ 2` if `g = 0`) and `f ≤ r ≤ 3` (the
+  relation space of dimension `6 − r` needs support at least `7 − r`). If `f = 1`, then `g = 1` and
+  also `d ≤ 448/2^{r−1}`.
 
 *Proof.*
 - (a) `H_Y` is the annihilator of `N(C)` (Theorem C1 and Proposition C2 of `search/low-degree`), and
@@ -214,12 +235,13 @@ be the number of free cells.
   `2^{r−2}` times the local intersection number of `C` with the free cells, and those numbers add up to
   at most `f·d`.
 - (c) `Y² ≥ 0` means `δ(Y) ≥ 1 − g + 2^{r−2} d`. Compare with (b) to get the lower bounds on `f`.
-  - `dim N(C) = 6 − r ≥ 3`, and a space of even subsets of dimension `s` has support at least `s + 1`.
-    So at most `7 − 4 = 3` cells are free (at most 2 when `r ≤ 2`).
+  - `dim N(C) = 6 − r`, and a space of even subsets of dimension `s` has support at least `s + 1`. So
+    at least `7 − r` cells lie in some relation and at most `r` are free (`r ≤ 3` in genus ≤ 1).
   - If `f = 1`, Theorem N (a) gives `2^{r−1}d − 224 ≤ δ(Y) ≤ 2^{r−2}d`, so `d ≤ 448/2^{r−1}`. ∎
 
-*Status: written proof, unrefereed.* So, over smooth plane images, the singularities of a curve with
-`Y² ≥ 0` are forced onto the free cell lines, not onto the degenerate lines. The `7h` example has
+*Status: written proof, independently refereed with the corrected wording of (b).* So, over smooth plane
+images, the singularities of a curve with `Y² ≥ 0` can only sit on the free cell lines, not on the
+degenerate lines. The `7h` example has
 `f = 3` free cells (`(−1,−1), (0,1), (1,0)`) and its four nodes lie over two crossing points of free
 cells. For singular plane images, `δ(Y)` also gets contributions from singular points of `C` whose two
 branches lift to the same component (an element `g_x ∈ G/H_Y` attached to each node `x` of `C` must be
@@ -235,9 +257,11 @@ The census curve is the conic `C₀: 49D² + 226DS − 450Dm + 49S² − 450Sm +
     quadric relation `2x² − y² − 2z² + w² = 0` (`λ = (2, −1, −2, 1)`).
   - `Πλ` is a square, so the two rulings, and the two genus-5 fibrations they define, are over `Q`. In
     agreement with item 8, `c_T = 1`.
-  - `C₀` is the member `λ = 32/41` of the pencil of conics tangent to the lines of `T`.
-  - Its lift is irreducible over each ruling line, hence a **full fibre**. This confirms `Y² = 0`
-    independently of `negativity.py`.
+  - `C₀` is the member `λ = 32/41` of the pencil of conics tangent to the lines of `T`. This is a
+    dual-pencil parameter: above it lie four different fibres of each ruling fibration.
+  - Its lift is irreducible over each ruling line, hence an **irreducible full fibre with four nodes**
+    (two over each of the two crossing points). This confirms `Y² = 0` independently of
+    `negativity.py`.
 - **It moves.**
   - On `Y`, the four `T`-coordinates are multiples of linear forms in the parameter (rank 2). The three
     other coordinates are square roots of quadratics with three distinct odd parts, independent by
@@ -248,12 +272,14 @@ The census curve is the conic `C₀: 49D² + 226DS − 450Dm + 49S² − 450Sm +
 - **Its field.** `Q(i, √2) ⊂ K_{7h}`: the relation constants are 2, −2, −1 (census).
 - **The other special fibres of that fibration.** The pencil has three degenerate members, at
   `λ = 0, 4/5, 1` (double lines, whose fibres lie over lines). Among the smooth members:
-  - `λ = 2` is tangent to `(0,1)` and `(1,0)` as well, i.e. to six cell lines: Carlson's conic. Its lift
-    has genus 0 and lives over `Q(√3)`; these are the 32 conics of `7h`.
+  - `λ = 2` is tangent to `(0,1)` and `(1,0)` as well, i.e. to six cell lines: Carlson's conic. Its
+    lift has rank `r = 1`, so each fibre over a ruling line is **reducible**. It consists of four
+    rational components over `Q(√3)`, which are Carlson's conics on `7h` (32 in all over the two
+    rulings).
   - `λ = 32/41` is the census curve.
   - `λ = 9/5` (through the crossing point of `(0,1)` and `(1,0)`) has genus 3.
 
-  No smooth member is tangent to `(−1,−1)`.
+  No smooth member is tangent to `(−1,−1)`. Every smooth full fibre of the fibration has genus 5.
 - **Conclusion.** The exception is a special fibre of a fibration defined over `Q`, of the kind
   Theorem M describes. It is defined over `K_{7h}`, so it is no counterexample.
 
@@ -284,7 +310,7 @@ unramified outside {2, 3}. Every irreducible curve with `h⁰(O(Y)) = 1` on `X̃
 - The components of the lift are defined over `Q(√κ_n)` (Proposition C2). These fields are unramified
   outside {2, 3}, so `κ_n = ±2^a 3^b`. ∎
 
-*Status: written proof, unrefereed.*
+*Status: written proof, independently refereed (`reviews/exotic-second-part2/`).*
 - For seven cells, Theorem F makes `K_B` explicit (`K_A`).
 - For eight and nine cells the field is not computed. Only the ramification is controlled, which is
   all the obstruction statement needs.
@@ -306,12 +332,13 @@ primes over `Q`) recompute every line and the ramification of every component fi
 **Result** (`data/as_lines_summary.json`):
 - All 126 projections were processed. In every one the number of lines found is the expected one:
   16 on a smooth quartic del Pezzo, 8 when two of the five cells' lines are concurrent with a third
-  (one collinear triple, two nodes), and 4 with two collinear triples. That makes 1144 lines in 624
-  Galois orbits.
+  (one collinear triple, two nodes), and 4 with two collinear triples. There are 28, 76 and 22
+  projections of the three kinds, which makes **1,144 lines in 624 Galois orbits**.
   - Nine projections needed a second random chart (seed 2) because the first chart missed lines meeting
     its excluded plane.
-  - Auel–Singer's Table 1 gives 1148: they count 77 surfaces with two nodes and 21 with four, we find
-    76 and 22.
+  - This corrects the count of Auel–Singer (Table 1, Proposition 4.3), 1,148, which comes from 77
+    projections with two nodes and 21 with four instead of 76 and 22. The referee's independent census
+    (`reviews/exotic-second-part2/check_del_pezzo.py`) reproduces 1,144 and the four-line discrepancy.
 - The preimage components, with genus, degree in `P⁸` and self-intersection if smooth (`K_V = O(3)`):
 
   | lines | genus | degree | `Y²` if smooth |
@@ -327,9 +354,11 @@ primes over `Q`) recompute every line and the ramification of every component fi
   field ramifies over the line field.
 - So no component of any line-preimage needs `√5`, whether or not it is negative. The genus-5 and
   genus-17 components are exactly the types Auel–Singer describe.
-- I read their "Q(i, √2, √3, √5)" as an overstatement of the field of these classes. It is consistent
-  with Theorem F″ and with the referee's remark that representative fields need not determine the
-  action on `NS`.
+- The compositum of all component fields is exactly `Q(ζ₂₄)`. Their "Q(i, √2, √3, √5)" is a sufficient
+  field for the classes they discuss; for the components themselves √5 is not needed.
+- Scope: this is a correction of the line count and a field computation for the components. Their 384
+  distinct classes involve numerical equivalences, and the field of the full nine-square `NS` is a
+  different question (it is `Q(ζ₂₄)` by `PART3.md` §3, a separate computation).
 
 *Status: computer algebra (exact: minimal associated primes over `Q`, number-field factorisation).*
 
@@ -339,9 +368,15 @@ primes over `Q`) recompute every line and the ramification of every component fi
 lift to `X̃_A` that is defined over `Q`, i.e. every `κ_T`, `T ∈ N(C)`, is a square. Then:
 - (a) `e_T[Y] ∈ (NS_T ⊗ Q)^{Gal_Q}` for every even `T ⊆ A`.
 - (b) `e_T[Y] = 0` for `T ∉ N(C)`.
-- (c) For `T ∈ N(C)`, `e_T[Y] = 2^{r−6} φ_T*δ_{C,T}`, where `δ_{C,T} = C⁺_T − C⁻_T` on the resolved
-  double cover `W̃_T`. On a Galois-null piece this forces `δ_{C,T} = 0`: the two sheets of `C` in `W_T`
-  are numerically equivalent.
+- (c) For non-empty `T ∈ N(C)`, `e_T[Y] = 2^{r−6} φ_T*δ_{C,T}`, where `δ_{C,T} = C⁺_T − C⁻_T` on the
+  resolved double cover `W̃_T`. On a Galois-null piece this forces `δ_{C,T} = 0`: the two sheets of `C`
+  in `W_T` are numerically equivalent.
+  - The model: `W_T = X_A / ker χ_T` is the normal quotient. It is the double cover of the plane, blown
+    up at the kept triple points, branched along the lines of `T` (and the exceptional curves over
+    triple points carrying an odd number of them). It has `A₁` points over the branch crossings.
+  - `W̃_T` is its minimal resolution, and `φ_T*` is the pull-back from the normal quotient.
+  - The deck involution fixes the class of each exceptional curve. So `δ_{C,T}`, taken between the
+    strict transforms of the sheets, is orthogonal to them.
 - (d) In addition, with `μ_p` the multiplicity of `C` at the kept triple point `p`:
 
   `2^{7−2r} Y² = 2(d² − Σ_p μ_p²) + Σ_{T ∈ N(C), T ≠ ∅} δ_{C,T}²`.   (★★)
@@ -355,11 +390,16 @@ lift to `X̃_A` that is defined over `Q`, i.e. every `κ_T`, `T ∈ N(C)`, is a 
 - (d) The pieces are orthogonal, `(e_∅[Y])² = 2^{2r−6}(d² − Σ_p μ_p²)` (`REPORT.md` §3), and
   `(e_T[Y])² = 2^{2r−7} δ_{C,T}²` (pull-back multiplies the form by 32). ∎
 
-*Status: written proof, unrefereed.*
+*Status: written proof, independently refereed (`reviews/exotic-second-part2/`), with the finite quotient `W_T` and the nonempty relations as stated.*
 
-For smooth `C`, `δ_{C,T}² = 2C̄_T² − 2C̄_T·B_T` (Lemma L1 of `surfaces/picard`). For singular `C`,
-`4×` the intersection of the two sheets at singular points of `C` off the branch locus has to be
-subtracted. On a Galois-null piece the vanishing of `δ_{C,T}` is therefore a numerical condition on
+The uniform identity, on the double cover `W̃_T` and its base with the branch crossings blown up, is
+`δ_{C,T}² = 2C̄_T² − 4 (C⁺_T·C⁻_T)`. For smooth `C̄` the sheets meet only over the branch locus, with
+`C⁺_T·C⁻_T = C̄_T·B_T/2`, which gives `δ_{C,T}² = 2C̄_T² − 2C̄_T·B_T` (Lemma L1 of `surfaces/picard`).
+
+For singular `C̄`, the sheets can meet in additional points at singular points of `C̄`, **both off and on
+the branch locus**. The referee's example: with `u² = x` and branch `x = 0`, the curve
+`(x − y²)² = xy⁶` splits into `u² − y² ± uy³ = 0`, whose sheets meet to order 8 at the origin, while the
+branch intersection downstairs is 4. So `C⁺_T·C⁻_T` must be computed locally. On a Galois-null piece the vanishing of `δ_{C,T}` is therefore a numerical condition on
 the plane curve and its singularities relative to the lines of `T`.
 
 **Galois-null pieces** (`galois_null.py`): even subsets `T` with `NS_T ≠ 0` and no invariant vector.
@@ -396,8 +436,8 @@ there.
 there, not yet run at the time of writing; its input `inv_<name>.json` does not exist yet) enumerates
 invariant classes of small degree with **smooth** numerics (`D² = −2 − d` or `−d`), which misses
 singular curves. Theorem N makes the search finite for every negative curve, with:
-- `K·Y ≤ 441` (genus 0) or `≤ 447` (genus 1) and the band `−2 − K·Y ≤ Y² ≤ −1`, for negative curves of
-  geometric genus ≤ 1, singular ones included;
+- `K·Y ≤ 331` (genus 0) or `≤ 335` (genus 1), by Miyaoka 1.3 (ii), and the band
+  `−2 − K·Y ≤ Y² ≤ −1`, for negative curves of geometric genus ≤ 1, singular ones included;
 - `K·Y ≤ 224` and `Y² = 2g − 2 − K·Y` for smooth ones.
 
 Proposition G adds, for the prize, `δ_{C,T} = 0` on the Galois-null pieces. Missing:
@@ -450,7 +490,7 @@ here):
 ## Next
 
 1. **Run the invariant enumeration with the range of Theorem N** (`surfaces/picard`): `K·Y ≤ 224` for
-   smooth classes and `≤ 447` for negative ones, plus `δ_{C,T} = 0` on the Galois-null pieces for prize
+   smooth classes and `≤ 331` / `≤ 335` (genus 0 / 1) for negative ones, plus `δ_{C,T} = 0` on the Galois-null pieces for prize
    classes. This would turn "no negative `Q`-curve of genus ≤ 1 with trivial obstruction" into a finite
    check on each surface.
 2. **Moving curves of genus ≤ 1:** study the fibrations of `X̃_A` with fibre class `F`, `F² = 0`,

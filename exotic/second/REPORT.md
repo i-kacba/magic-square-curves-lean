@@ -3,7 +3,8 @@
 Track `exotic2`, 2026-12-03. The ranked ideas and the one-line kills are in [`IDEAS.md`](IDEAS.md). The
 scripts are in `exotic/second/scripts/`, their outputs in `exotic/second/data/`, and the Lean proposals in
 `exotic/second/lean/NSField.lean.draft`. Follow-up results (curves with `Y² ≥ 0`, curves over `Q`, good
-reduction for 7, 8 and 9 squares): [`PART2.md`](PART2.md).
+reduction for 7, 8 and 9 squares): [`PART2.md`](PART2.md). Fibres of the quadric fibrations, `NS` fields for
+eight and nine squares, and free-cell descent: [`PART3.md`](PART3.md).
 
 Refereed in [`reviews/ns-field/REPORT.md`](../../reviews/ns-field/REPORT.md). Its corrections are applied
 below:
@@ -90,7 +91,8 @@ below:
    - The earlier "visibility exactly when `p` splits" and the completeness claim are **withdrawn**.
    - Status: splitting table written proof, independently refereed.
 7. **By-product (Miyaoka).** On `X̃_A`, Theorem 1.3 (i) of Miyaoka (2008) with `α = 1` bounds every
-   negative curve of geometric genus ≤ 1: `K·Y ≤ 441` in genus 0 and `≤ 447` in genus 1.
+   negative curve of geometric genus ≤ 1: `K·Y ≤ 441` in genus 0 and `≤ 447` in genus 1, sharpened
+   by Theorem 1.3 (ii) to `≤ 331` and `≤ 335` (`PART2.md`, Theorem N).
    - Each negative class contains at most one integral curve, and the classes of bounded degree are
      finite. So these curves form a **finite set** (the finiteness is stated in `PART2.md`, Theorem N,
      also for eight squares).
@@ -306,10 +308,13 @@ Theorem 1.3 (i) of Miyaoka (Publ. RIMS 44 (2008), quoted verbatim in
 [`literature/MIYAOKA.md`](../../literature/MIYAOKA.md)) holds on any smooth surface of non-negative
 Kodaira dimension. For `X̃_A`, `3c₂ − K² = 224`; with `α = 1` it reads `Y² ≥ K·Y − 6g − 442`.
 - A negative curve of geometric genus `g ≤ 1` therefore has `K·Y ≤ 441` (`g = 0`) or `≤ 447` (`g = 1`),
-  i.e. `d ≤ 447/2^{r−1}`.
+  i.e. `d ≤ 447/2^{r−1}`. Theorem 1.3 (ii) of the same paper sharpens this to `K·Y ≤ 331` (`g = 0`) and
+  `≤ 335` (`g = 1`) (`PART2.md`, Theorem N).
 - Conversely, a curve of genus ≤ 1 with `K·Y ≥ 448` has `Y² ≥ 0`.
-- Theorem F is therefore a statement about a bounded and finite part of the classification (`PART2.md`,
-  Theorem N), and that part contains everything found so far.
+- Theorem F is therefore a statement about a bounded and finite part of the classification, the
+  negative curves (`PART2.md`, Theorem N). It does not cover the curves of genus ≤ 1 with `Y² ≥ 0`:
+  the census check above already contains one, the genus-one conic lift on `7h` with `Y² = 0`
+  (`data/negativity.json`). Such curves are governed by Theorem M of `PART2.md` instead.
 
 *Status: written proof, independently refereed.*
 
@@ -515,7 +520,7 @@ Proposed in `exotic/second/lean/NSField.lean.draft` (not compiled by this track)
 ## Next (by expected value)
 
 1. **Exclude non-degenerate `Q`-curves through `NS^{Gal_Q}`** (rank 30–36, all generators explicit).
-   - Enumerate the classes `v` with `v·H = e ≤ 447` and `−2 − e ≤ v² ≤ −1` (all negative curves of
+   - Enumerate the classes `v` with `v·H = e ≤ 331` (genus 0) or `≤ 335` (genus 1) and `−2 − e ≤ v² ≤ −1` (all negative curves of
      geometric genus ≤ 1, singular ones included).
    - Keep those non-negative on the node curves and on the lifts of the degenerate lines, using (★) and
      Refinement F2.
