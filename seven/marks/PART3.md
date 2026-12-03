@@ -12,13 +12,17 @@
      lines. On `7a`, `7b`, `7d`, `7g` it is enough to prescribe the class of one of the two parallel
      lines.
 2. **The all-equal point `(1:0:0)` (Theorem 3, proved here, degree-free).**
-   - Every geometrically integral curve over `Q` through `(1:0:0)` with a rational branch there has
-     **all relation constants trivial**. Its whole lift to any seven-square surface is defined over `Q` and
+   - Every geometrically integral curve over `Q` with **a `Q`-rational place of its normalisation above
+     `(1:0:0)`** (a rational branch there) has **all relation constants trivial**. Mere incidence is not
+     enough: `m D² = 8 S²(m + S)` passes through `(1:0:0)` only along two conjugate branches and has a
+     non-trivial constant (§2.2, Remark). Its whole lift to any seven-square surface is defined over `Q` and
      has rational points above `(1:0:0)`.
-   - Hence a non-degenerate curve through `(1:0:0)` whose lift has a component of genus 0, or of genus 1
-     with positive rank, **carries infinitely many rational seven-square boards**.
+   - Hence a non-degenerate curve with a rational branch at `(1:0:0)` whose lift has a component of
+     genus 0, or of genus 1 with positive rank, **carries infinitely many rational seven-square boards**.
    - Together with Theorem L (every board-carrying curve passes 2-adically within `1/8` and 3-adically
-     within `1/3` of `(1:0:0)`), this makes curves through `(1:0:0)` the natural constructive target.
+     within `1/3` of `(1:0:0)`), this makes curves with a rational branch at `(1:0:0)` the natural
+     constructive target. For a parametrised rational curve this means `S(t₀) = D(t₀) = 0` at a
+     parameter `t₀ ∈ P¹(Q)`; a root `t₀` outside `Q` does not count.
    - None is known: every curve of plane degree ≤ 3 through `(1:0:0)` is degenerate or has lifts of genus
      ≥ 2 (from the line, conic and cubic censuses). All constant-class curves, the quotients' curves and
      Φ miss it.
@@ -26,7 +30,8 @@
    fixed: the `7b` entries of part 2's table were in Bremner's orientation, not the canonical one.
 4. Not done:
    - task 2(a), the degree-≤ 6 pattern lists cut down by the 2-adic condition;
-   - the necessity half of task 2(b);
+   - the necessity half of task 2(b) (a first experiment is in [`PART4.md`](PART4.md): it fails for
+     `(1:0:0)` itself);
    - task 4, the large-content sieve.
 
 Labels: **proved here** (written proof, unrefereed), **computed** (exact computer algebra), **open**.
@@ -155,8 +160,8 @@ over no cell line, then `κ_n ≡ ∏_{c∈n} l_c(P) mod Q*²`.
 Lemma F of `search/low-degree/PART2.md` is the analogous statement at crossing points (for relations
 avoiding the cells through the point). Lemma F′ is the simpler case of a point off all cell lines.
 
-**Theorem 3 (proved here).** Let `C` be a geometrically integral plane curve over `Q` with a rational
-place `P` over `(1:0:0)`. Then:
+**Theorem 3 (proved here).** Let `C` be a geometrically integral plane curve over `Q` whose
+normalisation `C̃` has a `Q`-rational place `P` above `(1:0:0)` (a rational branch of `C` there). Then:
 
 - (a) every relation constant `κ_n` is trivial;
 - (b) every component of the lift of `C` to any seven-square surface `X_A` is defined over `Q` and has a
@@ -170,6 +175,13 @@ magic squares with seven square entries (configuration `A`):
 - the seven kept entries non-zero, except at finitely many points.
 
 Positivity of the two released entries is a real condition not addressed here.
+
+**Remark (incidence is not enough; from the referee's interim report).** The hypothesis is a rational
+place of `C̃`, not a rational point of `C`. The cubic `m D² = 8 S²(m + S)`, parametrised by
+`(m : S : D) = (1 : t²/2 − 1 : t(t² − 2))`, has a node at `(1:0:0)` with branches `t = ±√2`, so no
+rational place lies above it. Along the curve `m(m + S) = t²/2`, so the relation `{(0,0), (1,0)}` has
+constant `κ = 2`, which is not trivial. Lemma F′ does not apply at the node because neither branch is
+defined over `Q`.
 
 *Proof.*
 
@@ -189,8 +201,8 @@ Positivity of the two released entries is a real condition not addressed here.
    `C(Q₃)` in `U₃` (Theorem L);
 2. a smooth point of `C(Q₂) ∩ U₂` implies trivial classes, for negative curves (part 2, Proposition L3
    with Theorem F);
-3. a rational point of `C` at `(1:0:0)` implies trivial classes for every curve (Theorem 3, no
-   hypothesis);
+3. a rational place of `C̃` above `(1:0:0)` implies trivial classes for every curve (Theorem 3). A
+   rational point of `C` there is not enough if the branches through it are conjugate (Remark);
 4. at most two free odd places plus trivial classes put the crossing odd places of a rational curve on
    one of the lines `S = 0`, `D = 0`, `S = ±D`. These are the four lines through `(1:0:0)` that are
    coincidence lines of every configuration with two complete rows: Theorem P of
@@ -198,10 +210,11 @@ Positivity of the two released entries is a real condition not addressed here.
    points only).
 
 The target statement "a rational curve with a lift of genus ≤ 1 over `Q` and a non-degenerate rational
-point passes through `(1:0:0)`, or has at least three free odd places" is **not proved**. I found no
+point has a rational branch at `(1:0:0)`, or has at least three free odd places" is **not proved**, and
+[`PART4.md`](PART4.md) finds that its analogue fails for every known infinite family. I found no
 argument that turns 2-adic nearness into incidence, and I ran no counterexample search this round.
-Theorem 3 supplies the converse-type statement: incidence suffices for trivial classes and rational
-points.
+Theorem 3 supplies the converse-type statement: a rational branch at `(1:0:0)` suffices for trivial
+classes and rational points.
 
 ### 2.3 Known curves through `(1:0:0)`
 
@@ -225,10 +238,12 @@ A plane curve passes through `(1:0:0)` iff `F(1,0,0) = 0`.
 Hence **no non-degenerate curve of genus ≤ 1 through `(1:0:0)` is known**, and none exists in plane
 degree ≤ 3. The cubic part is unrefereed.
 
-**Where to look next (open).** Rational curves through `(1:0:0)` of degree 4–6 with at most four odd
-places. In the branch-pattern systems of `search/branch-census` this is one extra linear condition: the
-parametrisation sends one parameter value to `(1:0:0)`, i.e. `S(t₀) = D(t₀) = 0`. By Theorem 3 every
-solution off the coincidence lines with a genus-0 lift is a new infinite family of seven-square boards.
+**Where to look next (open).** Rational curves with a rational branch at `(1:0:0)`, of degree 4–6 with at
+most four odd places. In the branch-pattern systems of `search/branch-census` this is one extra linear
+condition: the parametrisation sends a **rational** parameter value `t₀ ∈ P¹(Q)` to `(1:0:0)`, i.e.
+`S(t₀) = D(t₀) = 0`. A solution with `S, D` sharing only an irrational root passes through `(1:0:0)`
+without a rational branch and is not covered (Remark). By Theorem 3 every solution off the coincidence
+lines with a genus-0 lift is a new infinite family of seven-square boards.
 The condition costs one parameter, so in the dimension count it is as expensive as one more odd place.
 
 ## 3. Task 4
@@ -276,9 +291,11 @@ Full report (`reviews/seven-marks-part2/REPORT.md`):
 
 ## Next
 
-1. **The constructive target of Theorem 3.** Rational curves through `(1:0:0)` of degree 4–6 with at most
-   four odd places. Ask `search/branch-census` and `ff-census` to add `S(t₀) = D(t₀) = 0`: a cheap
-   linear condition on their systems and parametrisations.
+1. **The constructive target of Theorem 3.** Rational curves with a rational branch at `(1:0:0)`, of
+   degree 4–6 with at most four odd places. Ask `search/branch-census` and `ff-census` to add
+   `S(t₀) = D(t₀) = 0` with `t₀ ∈ P¹(Q)`: a cheap linear condition on their systems and
+   parametrisations. [`PART4.md`](PART4.md) §1 widens the target from `(1:0:0)` to every degenerate
+   seed point (Theorem 3′).
 2. **Task 2(a)** with the proved direction only:
    - Theorem P survivors;
    - an explicit linear system per pattern and degree;

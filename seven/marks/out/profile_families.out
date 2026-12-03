@@ -1,0 +1,10 @@
+run6: got slot 3 after 30s
+== profile 012: (m:S:D) = ((1/4) * (x^2 + 1)^2 : (3/4) * (x^4 - 2*x^2 - 1/3) : (x - 1) * x * (x + 1)), degree 4
+   through P0 (rational branches): no
+   A6 = ((0, -1), (0, 0), (0, 1), (1, -1), (1, 0), (1, 1)): lift genus 0; non-degenerate rational point at t = -25/24; degenerate rational branches with rational lift: [('oo', (1/4, 3/4, 0))]
+== profile 021: (m:S:D) = ((x - 1) * (x + 1) * x^2 : (-3/4) * (x^4 - 2*x^2 - 1/3) : (x - 1) * x * (x + 1)), degree 4
+   through P0 (rational branches): no
+   A6 = ((0, -1), (0, 0), (0, 1), (1, -1), (1, 0), (1, 1)): lift genus 0; non-degenerate rational point at t = -25/24; degenerate rational branches with rational lift: [('oo', (1, -3/4, 0))]
+== profile 102: (m:S:D) = ((5/8) * (x^4 - 2/5*x^2 + 1/5) : (3/8) * (x^4 - 2*x^2 - 1/3) : (x - 1) * x * (x + 1)), degree 4
+   through P0 (rational branches): no
+   A6 = ((-1, -1), (-1, 0), (-1, 1), (1, -1), (1, 0), (1, 1)): lift genus 0; non-degenerate rational point at t = -25/24; degenerate rational branches with rational lift: [('oo', (5/8, 3/8, 0))]
