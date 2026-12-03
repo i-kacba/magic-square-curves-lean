@@ -1,0 +1,243 @@
+{
+ "7a": {
+  "labellings": 12,
+  "by_KC": {
+   "1": {
+    "known": 24
+   },
+   "2": {
+    "known": 192,
+    "not effective": 896
+   },
+   "3": {
+    "not effective": 848
+   },
+   "4": {
+    "open": 960,
+    "not effective": 160,
+    "known": 16
+   }
+  },
+  "open_types": {
+   "4": {
+    "open: (m=2, e=4)": 960
+   }
+  }
+ },
+ "7b": {
+  "labellings": 14,
+  "by_KC": {
+   "1": {
+    "not effective": 160,
+    "known": 32
+   },
+   "2": {
+    "not effective": 1960,
+    "known": 290
+   },
+   "3": {
+    "not effective": 3536,
+    "open": 1920
+   },
+   "4": {
+    "open": 8844,
+    "not effective": 288
+   }
+  },
+  "open_types": {
+   "3": {
+    "open: (m=1, e=6)": 1920
+   },
+   "4": {
+    "open: (m=1, e=8)": 2400,
+    "open: (m=2, e=4)": 6444
+   }
+  }
+ },
+ "7c": {
+  "labellings": 14,
+  "by_KC": {
+   "1": {
+    "not effective": 208,
+    "known": 12
+   },
+   "2": {
+    "not effective": 2266,
+    "known": 296
+   },
+   "3": {
+    "not effective": 4288,
+    "open": 3696
+   },
+   "4": {
+    "open": 11320,
+    "not effective": 444
+   }
+  },
+  "open_types": {
+   "3": {
+    "open: (m=1, e=6)": 3696
+   },
+   "4": {
+    "open: (m=1, e=8)": 4512,
+    "open: (m=2, e=4)": 6808
+   }
+  }
+ },
+ "7d": {
+  "labellings": 16,
+  "by_KC": {
+   "1": {
+    "not effective": 536,
+    "known": 24
+   },
+   "2": {
+    "not effective": 4152,
+    "known": 368
+   },
+   "3": {
+    "not effective": 4568,
+    "open": 13600
+   },
+   "4": {
+    "open": 35824,
+    "not effective": 312
+   }
+  },
+  "open_types": {
+   "3": {
+    "open: (m=1, e=6)": 13600
+   },
+   "4": {
+    "open: (m=1, e=8)": 27776,
+    "open: (m=2, e=4)": 8048
+   }
+  }
+ },
+ "7e": {
+  "labellings": 17,
+  "by_KC": {
+   "1": {
+    "not effective": 640,
+    "known": 30
+   },
+   "2": {
+    "not effective": 5108,
+    "known": 399
+   },
+   "3": {
+    "not effective": 5572,
+    "open": 18816
+   },
+   "4": {
+    "open": 49136,
+    "not effective": 468
+   }
+  },
+  "open_types": {
+   "3": {
+    "open: (m=1, e=6)": 18816
+   },
+   "4": {
+    "open: (m=1, e=8)": 40120,
+    "open: (m=2, e=4)": 9016
+   }
+  }
+ },
+ "7f": {
+  "labellings": 16,
+  "by_KC": {
+   "1": {
+    "not effective": 64
+   },
+   "2": {
+    "known": 416,
+    "not effective": 3104
+   },
+   "3": {
+    "not effective": 2176,
+    "open": 9216
+   },
+   "4": {
+    "open": 16528,
+    "not effective": 336,
+    "known": 48
+   }
+  },
+  "open_types": {
+   "3": {
+    "open: (m=1, e=6)": 9216
+   },
+   "4": {
+    "open: (m=2, e=4)": 3984,
+    "open: (m=1, e=8)": 12544
+   }
+  }
+ },
+ "7g": {
+  "labellings": 16,
+  "by_KC": {
+   "1": {
+    "not effective": 512,
+    "known": 24
+   },
+   "2": {
+    "not effective": 648,
+    "open": 3280,
+    "known": 368
+   },
+   "3": {
+    "not effective": 3864,
+    "open": 13264
+   },
+   "4": {
+    "open": 34992,
+    "not effective": 256,
+    "known": 32
+   }
+  },
+  "open_types": {
+   "2": {
+    "open: (m=1, e=4)": 3280
+   },
+   "3": {
+    "open: (m=1, e=6)": 13264
+   },
+   "4": {
+    "open: (m=2, e=4)": 7344,
+    "open: (m=1, e=8)": 27648
+   }
+  }
+ },
+ "7h": {
+  "labellings": 20,
+  "by_KC": {
+   "1": {
+    "known": 32,
+    "not effective": 592
+   },
+   "2": {
+    "known": 532,
+    "not effective": 7732
+   },
+   "3": {
+    "open": 37184,
+    "not effective": 3688
+   },
+   "4": {
+    "open": 98496,
+    "known": 24,
+    "not effective": 360
+   }
+  },
+  "open_types": {
+   "3": {
+    "open: (m=1, e=6)": 37184
+   },
+   "4": {
+    "open: (m=1, e=8)": 91600,
+    "open: (m=2, e=4)": 6896
+   }
+  }
+ }
+}

@@ -1,7 +1,8 @@
 # Campedelli quotients, Chevalley–Weil twists and the square-class obstructions
 
 Track `campedelli` (Stage II/III). Status labels as in the repository README. "Computer algebra" means an
-exact computation by the scripts in this folder. Nothing here is refereed yet.
+exact computation by the scripts in this folder. Refereed (`reviews/campedelli/REPORT.md`); its six defects
+are applied in this version (sections 3, 4.3, 4.5, 4.6, 5 and Outcome items 5–7). Continued in `PART2.md`.
 
 ## Outcome
 
@@ -39,23 +40,28 @@ exact computation by the scripts in this folder. Nothing here is refereed yet.
    algebra (exact) on top of written local criteria, unrefereed.*
 5. **Non-trivial twists carry non-degenerate rational points; the trivial twist is the locally largest.**
    A search on all 274 locally soluble twists (three square roots ≤ 600) finds non-degenerate points on 20
-   twists: on 3 of them infinitely many, along genus-0 lifts of census lines (e.g. `7c`, entries in the
-   classes (1, 1, 1, −2, 1, −2, −2)·□ along 3m + S + D = 0), and sporadic points on the others, e.g. the
-   board 98 71 50 / 25 73 121 / 96 75 48 (`7h`, seven entries in {1, 2, 3, 6}·□). On the trivial twist only
+   twists: on at least 5 of them infinitely many — 3 along genus-0 lifts of census lines (e.g. `7c`, entries
+   in the classes (1, 1, 1, −2, 1, −2, −2)·□ along 3m + S + D = 0) and 2 along a genus-one lift of rank 1
+   (`7h`, through the board 98 71 50 / 25 73 121 / 96 75 48, seven entries in {1, 2, 3, 6}·□, and its mirror
+   image; corrected after review, see section 5) — and sporadic points on the others. On the trivial twist only
    Bremner's square. By Monte Carlo the trivial twist has at least 35 times more local points (at ∞, 2, 3)
    than any other locally soluble twist: **local solubility does not explain why the known curves avoid it.**
-6. **Proposition 4: the obstruction is read off at crossing points.** If a curve over Q passes through a
-   crossing point P₀ of the seven lines (at a rational point of its normalisation), its obstruction constants
-   are the products of the cell values at P₀ — grid determinants. No crossing point of any configuration has
-   all its non-zero cell values in one square class. This explains the non-triviality (and the constants) of
-   53 of the 71 parametrised non-degenerate curves (all lines, all conics through crossing points, Γ_A2, the
-   quintic); the 18 others are conics tangent to five or six cell lines. *Written proof plus computer
-   algebra.*
-7. **Twist versus Theorem F** (section 4.5): the twist of a curve over Q on S_A^L and the field of definition
-   of its lifted components are the same datum (δ restricted to N is κ). The bad primes of the covers match
-   Theorem F on `7a` (⟨−1, 2⟩); on `7f` they do not, and combining both: *a negative curve of genus ≤ 1 over Q
-   on the hourglass with a rational point lies on the trivial twist or on one of six sign twists.* The
-   rank-8 lattice of S_A cannot see the twist (it lives in the Galois action on the covers).
+6. **Proposition 4: the obstruction is read off at crossing points.** If a curve over Q has a rational place
+   over a crossing point P₀ of the seven lines, every relation T ∈ N avoiding the cells that vanish at P₀ has
+   constant κ(T) = ∏_T l_c(P₀), a product of grid determinants. For 53 of the 71 parametrised non-degenerate
+   curves (all lines, the conics through crossing points, Γ_A2, the quintic) some such tested relation has a
+   non-square value, which explains their obstruction; the 18 others are conics tangent to five or six cell
+   lines. (That no crossing point has all its non-zero cell values in one square class is true but not
+   sufficient by itself: the relation must lie in N and avoid the vanishing cells.) *Written proof plus
+   computer algebra.*
+7. **Twist versus Theorem F** (section 4.5): where the H_L-cover of a curve is geometrically split (genus 0,
+   or genus 1 with N + W_L = E), the twist of the curve and the field of definition of its lifted components
+   are the same datum (δ restricted to N is κ); when the cover is not split, δ|_N = κ leaves a stabiliser
+   term (the quintic has eight such descended images). The bad primes of the covers match Theorem F on `7a`
+   (⟨−1, 2⟩); on `7f` they do not, and combining both: *a negative curve of genus ≤ 1 over Q on the hourglass,
+   with geometrically split H_L-cover and a rational place on its normalisation, lies on the trivial twist or
+   on one of six sign twists.* The rank-8 lattice of S_A gives geometric information only; it carries no rule
+   identifying point twists.
 8. **Néron–Severi of S̃_A^L** (section 6): NS/tors ≅ I_{1,7}, K^⊥ ≅ E₇(−1) containing seven explicit
    orthogonal roots (the nodes and one class per character); a rational basis with diagonal form. The
    enumeration of curve classes is not done (Next, item 1).
@@ -159,7 +165,9 @@ affine function on F₂² has two points. ∎
 **Theorem 1.** *Let L be admissible and P a rational point of S_A^L. Then P lies on exactly one twist
 X_A^d → S_A^L (the class of the H_L-torsor X_A ×_S P), and d ∈ H_L ⊗ ⟨−1, 2, 3⟩. If P is off the lines of
 A, then, writing d = h₋₁⊗(−1) + h₂⊗2 + h₃⊗3 with h_p ∈ H_L,*
-1. *h₃ = 0 unless A contains a broken diagonal that is a Fano line of L, and then h₃ is that line or 0;*
+1. *h₃ = 0 or a broken diagonal of the grid contained in A that is a Fano line of L (a labelling can have
+   several such lines: one labelling of `7e` and two of `7h` have two; a given point has at most one non-zero
+   prime-3 support);*
 2. *h₂ is 0 or a Fano line U such that U or A \ U lies in a union of two parity classes;*
 3. *h₋₁ is the sign vector of P modulo the global sign (P lies in a real region whose sign vector is 0 or a
    Fano line of L).*
@@ -244,11 +252,11 @@ i.e. R₀ or R₁ itself — a collinear triple as a Fano line, contradicting ad
 the reduction of the closure of Γ in P²_{Z_p} has a component of multiplicity one not contained in any of the
 lines l_c ≡ 0 mod p, c ∈ T. Then v_p(κ(T)) is even.* (At the generic point of that component the local ring
 of the closure is a discrete valuation ring with uniformiser p; there ∏_T l_c / l₀^{|T|} is a unit, while
-κ(T)·h² has valuation v_p(κ(T)) + 2v(h).) For a line through two crossing points, p | κ forces the line to
-coincide with a cell line mod p, which bounds p by the size of 2×2 minors of small vectors; for the census
-lines and conics the only such primes are 2 and 3 (the census shows no other). This is the mechanism for
-every curve, whether or not it descends; Theorem 1 is the mechanism forced by *rational points* on S_A^L.
-*(written proof, unrefereed.)*
+κ(T)·h² has valuation v_p(κ(T)) + 2v(h).) The lemma gives no prime bound when the special fibre lies in the
+relevant branch lines: the line l_a = 5 l_b has relation constant 5 and reduces to a branch line at 5. For the
+census lines through two crossing points, p | κ forces the line to coincide with a cell line mod p, and only
+2 and 3 occur. Theorem 1 is the mechanism forced by *rational points* on S_A^L.
+*(written proof; refereed with this restriction, `reviews/campedelli/`.)*
 
 ### 4.3 The genus-one quartic Φ
 
@@ -259,8 +267,10 @@ Result: dim N = 4 (the census lists three of its four generators; the fourth is
 {(−1,−1), (−1,0), (0,−1), (1,−1)} with κ = 2) and κ takes exactly the values 2, 3, 6. Φ descends to S_A^L over Q
 for 4 of the 16 admissible L, with twists (on the census cell order (−1,−1), (−1,0), (−1,1), (0,−1), (0,1),
 (1,−1), (1,1)) d = (1, 6, 2, 1, 3, 3, 2) and (1, 3, 2, 6, 2, 1, 6). Both fail to be soluble at Q₂ and Q₃, so
-the images of Φ on S_A^L have no rational points, in accordance with the census remark that its only
-rational points with non-zero A-entries lie over the cusps. *(computer algebra, exact.)*
+the images of Φ on S_A^L have no rational points on the open part where the kept entries are non-zero. They
+do have rational points on the nodal model: the cusps (±1 : 0 : 1) of Φ are kept triple points, and each
+image contains the unique rational node above each cusp (*correction after review*: the first version said
+the images have no rational points). *(computer algebra, exact.)*
 
 ### 4.4 Which twists carry curves, and which carry points
 
@@ -289,26 +299,30 @@ soluble; none is the trivial twist (Proposition 3). The trivial twist carries on
 The two results are about the same datum seen from two sides.
 - For a curve Γ over Q with lift data (N, κ): the components of its lift to X_A are defined over
   Q(√κ(T) : T ∈ N) (Proposition C2 of `search/low-degree`). If its image C on S_A^L is defined over Q
-  (κ trivial on N ∩ W_L), the twist δ ∈ Hom(E/W_L, Q*/Q*²) of C (of any rational point on it) restricts to
-  κ on N; when N + W_L = E (always for genus 0) δ and κ determine each other. Equivalently, δ(χ) is the
-  character by which Galois swaps the two components of the preimage of C in the étale double cover S_χ of
-  S_A^L: the twist is the Galois action on the classes of the lifted components in NS(X̃_A), which is what
-  Theorem F controls. So for a negative curve over Q on S_A^L, Theorem F gives δ ∈ H_L ⊗ Γ_A.
+  (κ trivial on N ∩ W_L) and its H_L-cover is geometrically split (N + W_L = E: always for genus 0), the
+  twist δ ∈ Hom(E/W_L, Q*/Q*²) of C (of any rational place on its normalisation) restricts to κ on N and the
+  two determine each other; δ(χ) is the character by which Galois swaps the two components of the preimage
+  of C in the étale double cover S_χ of S_A^L, which is what Theorem F controls, so for such a negative curve
+  Theorem F gives δ ∈ H_L ⊗ Γ_A. When N + W_L ≠ E (geometrically non-split cover, e.g. the eight descended
+  images of the quintic), δ|_N = κ|_N still holds at rational places but δ is not determined by κ: a
+  stabiliser term remains, and twists vary along the curve. At a singular rational point there need not be a
+  rational place on the normalisation; the statements apply at rational places.
 - The mechanisms differ. Theorem F needs negativity and no rational point; Theorem 1 needs a rational point
   of S_A^L and no negativity (it covers isolated points such as the sporadic boards of section 5).
   Theorem F also covers the three ramified exceptions, which Theorem 1 does not.
 - Per-configuration groups. The bad primes of the étale covers X_A → S_A^L are {2} when no broken diagonal
   is a Fano line, {2, 3} otherwise. On `7a` (no broken diagonal) Theorem 1 gives ⟨−1, 2⟩, the same group as
   Γ_{7a}. On `7f` Theorem 1 allows ⟨−1, 2, 3⟩ but Γ_{7f} = ⟨−1, 3⟩, while every locally soluble twist of
-  `7f` lies in ⟨−1, 2⟩ (section 5). **Combined: a negative curve of genus ≤ 1 over Q on `7f` with a rational
-  point lies on the trivial twist or on one of the six pure sign twists of `twists.md`.** On the other six
-  configurations the groups agree.
+  `7f` lies in ⟨−1, 2⟩ (section 5). **Combined: a negative curve of genus ≤ 1 over Q on `7f` whose H_L-cover
+  is geometrically split and which has a rational place on its normalisation lies on the trivial twist or on
+  one of the six pure sign twists of `twists.md`.** The genus-one case with a non-split cover is not covered.
+  On the other six configurations the groups agree.
 - Galois-invariant classes of S̃_A^L: K and the E_i are defined over Q, and
   Galois acts on r_T by the character of c_T (the del Pezzo character of `exotic/second`, §2.1: the halves
   M± of a diagonal are defined over Q(√c_T)); the invariant part of NS(S̃)⊗Q is ⟨K, E_i, r_T : c_T ∈ Q*²⟩.
-  The lattice of S_A alone does **not** decide the twist of a curve over Q: a curve over Q has a
-  Galois-invariant class on S̃ whatever its twist, and the twist is the Galois action on the classes of its
-  preimages in the étale covers (rank 54–61), not on S̃ (rank 8).
+  The lattice of S_A alone gives geometric information only and no rule identifying twists: a curve over Q
+  has a Galois-invariant class on S̃ whatever its twist, and the twist is the Galois action on the classes of
+  its preimages in the étale covers (rank 54–61), not on S̃ (rank 8).
 
 ### 4.6 Proposition 4: the constants are values at crossing points
 
@@ -322,13 +336,11 @@ P̃₀ because f_T is a unit there; so h(P̃₀) ∈ Q* and κ(T) = f_T(P₀)/h(
 Taking P₀ a crossing point of the lines of A (two or three cells vanish), the values l_c(P₀) are grid
 determinants in {±1, ±2, ±3, ±4} up to a common factor (this is Proposition W of `exotic/second` from the
 curve side). **No crossing point of any of the eight configurations has all its non-zero cell values in one
-square class** (`crossing_explain.py`, all 114 crossing points). Hence: *a curve over Q through a crossing
-point P₀ (at a rational point of its normalisation) whose relation group N contains some T ⊂ A ∖ Z(P₀) on which
-the class vector of P₀ is non-trivial is obstructed, with constant ∏_T l_c(P₀)*. A curve carrying infinitely
-many seven-square boards must have N ∩ E_{A∖Z(P₀)} inside the kernel of the class vector of P₀ at every
-crossing point it passes through: a cheap necessary condition for searches. In twist language: the twist of
-a curve with constant twist equals the twist of any of its rational points, and the rational points over
-crossing points have non-trivial twists.
+square class** (`crossing_explain.py`, all 114 crossing points); this alone is not sufficient. What
+Proposition 4 gives is: *a curve over Q with a rational place over a crossing point P₀, whose relation group
+N contains some T ⊂ A ∖ Z(P₀) with ∏_T l_c(P₀) not a square, is obstructed, with that constant*. A curve
+carrying infinitely many seven-square boards must have N ∩ E_{A∖Z(P₀)} inside the kernel of the class vector
+of P₀ at every rational place over a crossing point: a cheap necessary condition for searches.
 
 Check (`crossing_explain.py`, exact): the evaluation identity holds on every record. Of the 69 non-degenerate
 census curves over Q, 51 have their obstruction already non-trivial at a crossing point they pass through
@@ -393,14 +405,18 @@ Bremner's square on the trivial twist, lie on no known curve. Examples (board la
 |---|---|---|
 | 7h | 98 [71] 50 / 25 [73] 121 / 96 75 48 | 1, 2, 3, 6 times squares (on m − 2S + D = 0, the image of the census line m − 2S − D = 0; genus-1 lift) |
 | 7c | 48672 72962 9409 / 4418 43681 82944 / [77953] 14400 [38690] | squares and twice squares (no known curve) |
-| 7d | −7056 [9839] 12769 / [25009] 5184 −14641 / −2401 529 17424 | ± squares, eight of nine entries (no known curve) |
+| 7d | −7056 [9839] 12769 / [25009] 5184 −14641 / −2401 529 17424 | seven signed squares; the free entries 9839 and 25009 are not squares (no known curve) |
 | 7g | −22801 98 140450 / 202500 [39249] −124002 / −61952 78400 [101299] | ±1, ±2 times squares (no known curve) |
 
-(The `7d` board with eight entries ±□ is of the kind recorded by Morgenstern on multimagie; it is on the
-twist with h₋₁ only.) For the first example the genus-1 lift is the intersection b² = 6(e² − a²),
-c² = 4e² − 3a² (with S = 3a²λ, D = λ(3a² − b²)); its Jacobian is the curve of conductor 24
-[0, −1, 0, −4, 4] of rank 0 (`rank7h.gp`: PARI `ellrank` and analytic rank 0), so that twist carries only
-finitely many points along this line. Ranks of the other genus-1 lifts with points: Next.
+(The `7d` board, with seven signed squares, is of the kind recorded by Morgenstern on multimagie; it is on
+the twist with h₋₁ only. *Correction after review:* the first version claimed eight signed squares.) For the first example the genus-1 lift is the intersection b² = 6(e² − a²),
+c² = 4e² − 3a² (with S = 3a²λ, D = λ(3a² − b²)), through (a, b, c, e) = (5, 12, 11, 7). Its Jacobian is
+y² = x³ − 156x + 560, conductor 576, of rank 1 (`rank7h.gp`: PARI `ellrank` returns [1, 1, 0, [[−8, 36]]];
+2·(−8, 36) has x = 65/4, so the point has infinite order). Hence this twist and its mirror image under
+S ↔ D carry infinitely many non-degenerate points: five locally soluble twists carry infinite families.
+*Correction after review:* the first version of `rank7h.gp` divided the quartic by its content 24, whose
+square class 6 is not trivial, and so computed a quadratic twist (conductor 24, rank 0); the content is
+now kept. No other rank in this report was computed. Ranks of the other genus-1 lifts with points: Next.
 
 **Local weights (numerics, Monte Carlo, `local_density.py`, 10⁵ samples per place, seed 1).** The product of
 the densities at ∞, 2 and 3 is 1.5–1.9·10⁻⁴ for the trivial twist of every configuration and at most 4.3·10⁻⁶
@@ -450,8 +466,9 @@ a finite group of isometries. (4) Seven orthogonal roots in E₇ span A₁⁷ of
 **Dictionary.** X_A ⊂ P⁶ is canonically embedded (four quadrics: K_X = O(1)) and X_A → S is étale, so a
 curve C ⊂ S̃ of genus 0 lifts to eight curves of degree K·C in P⁶. With C = (d/2)K + Σ_k c_k r_k (d = K·C,
 c_k = −(C·r_k)/2), C² = d²/2 − 2Σ c_k² and p_a(C) = 1 + d²/4 + d/2 − Σ c_k². So a *smooth rational* curve of
-canonical degree d has Σ_k (C·r_k)² = (d + 2)², a smooth genus-one curve Σ_k (C·r_k)² = d(d + 2), and each node
-or cusp lowers the sum by 4. Moreover C·E_i ≥ 0, and C·r_T = 0 unless the plane image Γ of C has
+canonical degree d has Σ_k (C·r_k)² = d² + 2d + 4, a smooth genus-one curve Σ_k (C·r_k)² = d² + 2d, and each
+node or cusp lowers the sum by 4. (*Correction:* the first version printed (d + 2)² and d(d + 2), an
+arithmetic slip; the formula p_a = 1 + d²/4 + d/2 − Σ c_k² above it was right. PART2 section 2.) Moreover C·E_i ≥ 0, and C·r_T = 0 unless the plane image Γ of C has
 ∏_T l_c = constant × square along it (T ∈ N(Γ)): otherwise the preimage of Γ in the double plane of T is
 irreducible and invariant. This makes the task-4 enumeration a finite search over vectors in Z⁷ for each d,
 once the glue (which half-sums of the r_k are integral, a [7, 3, 4] code) is identified from the classes of
@@ -517,8 +534,8 @@ Ordered by expected value.
 
 1. **Task 4 proper: the curve classification by the lattice.** Identify the glue of A₁⁷ ⊂ E₇ (which half-sums
    of the seven roots E_i, r_T are integral) from the classes of the census curves on S̃; then, for canonical
-   degree d ≤ 6 (degree in P⁶ on X_A), enumerate the vectors (C·r_k) ∈ Z⁷ with Σ(C·r_k)² = (d+2)² − 4δ (genus 0)
-   or d(d+2) − 4δ (genus 1), C·E_i ≥ 0, and decide each class from its plane image (degree and contacts are
+   degree d ≤ 6 (degree in P⁶ on X_A), enumerate the vectors (C·r_k) ∈ Z⁷ with Σ(C·r_k)² = d² + 2d + 4 − 4δ
+   (genus 0) or d² + 2d − 4δ (genus 1), C·E_i ≥ 0, and decide each class from its plane image (degree and contacts are
    determined by C·E_i, C·r_T and K·C). This is the step that can turn the census into a theorem "all curves of
    genus ≤ 1 and degree ≤ d in P⁶". One agent, standard complexity; inputs here and in `search/low-degree/`.
 2. **Brauer–Manin on the 19–41 locally soluble twists.** Galois acts on NS(S̄) by signs on the r_T (the halves
@@ -526,7 +543,8 @@ Ordered by expected value.
    leaving fewer Diophantine problems. Then descend to X_A^d.
 3. **Ranks of the genus-1 lifts on locally soluble twists.** Every census genus-1 lift with a rational point
    on a locally soluble twist (eight found, section 5) is a torsor under y² = c·(product of its four branch
-   forms); one is done (rank 0, conductor 24). Compute the rest (PARI `ellrank`, seconds each); a positive
+   forms, *keeping its content*); one is done (rank 1, conductor 576). Compute the rest (PARI `ellrank`,
+   seconds each); a positive
    rank gives an infinite family of seven-entry boards in fixed classes, and their conductors show whether
    only 2 and 3 occur, as Theorem 1 suggests.
 4. **Use Proposition 4 as a search filter.** A curve carrying infinitely many seven-square boards must have

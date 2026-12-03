@@ -1,7 +1,8 @@
 \\ genus-1 lift of the line m - 2S + D = 0 on the 7h twist (1,3,2,6,3,6,1): b^2 = 6(e^2-a^2), c^2 = 4e^2-3a^2
 u = (30/11 - 56*t/11)/(4*t^2-3);
 x = 5/11 + u; y = 7/11 + t*u;
-q = 6*(y^2 - x^2)*(4*t^2-3)^2; q = numerator(q*denominator(q)); q = q/content(q);
+\\ keep the content: dividing by a content of non-square class would compute a quadratic twist
+q = 6*(y^2 - x^2)*(11*(4*t^2-3))^2;
 print("quartic: ", factor(q));
 \\ Jacobian via Cremona's invariants of a quartic a t^4 + b t^3 + c t^2 + d t + e
 a=polcoeff(q,4); b=polcoeff(q,3); c=polcoeff(q,2); d=polcoeff(q,1); e=polcoeff(q,0);
