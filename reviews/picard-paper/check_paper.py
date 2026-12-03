@@ -47,6 +47,11 @@ TABLE_9 = [
     (0, 2, 4, 6, 30, 7, 4, 3), (0, 2, 0, 13, 36, 0, 7, 0),
     (0, 0, 2, 1, 31, 12, 4, 4), (0, 2, 0, 1, 30, 8, 9, 4),
 ]
+TABLE_11 = [
+    (0, 2, 15, 18, 86, 34, 5, 4), (0, 5, 7, 23, 86, 21, 11, 4),
+    (0, 4, 4, 5, 82, 32, 15, 8), (0, 8, 28, 57, 222, 84, 19, 8),
+]
+CHARACTERS = (-6, -3, -2, -1, 1, 2, 3, 6)
 
 
 def cell_form(cell):
@@ -147,7 +152,8 @@ def check_geometry():
         result = (len(tri), comb(k, 2) - 3*len(tri), 2**(k - 4)*len(tri),
                   sum6, sum8, euler - 2 - sum6 - sum8)
         assert result == TABLE_1[idx]
-        characters = [1] * (1 + len(tri))
+        invariant = [1] * (1 + len(tri))
+        nodes = []
         for incident in tri:
             a, b, _ = sorted(incident)
             point = cell_form(a).cross_product(cell_form(b))
@@ -157,26 +163,33 @@ def check_geometry():
                     value = ZZ(1)
                     for c in subset:
                         value *= cell_form(c).dot_product(point)
-                    characters.append(square_class(value))
+                    nodes.append(square_class(value))
+        four_line = []
         for subset in combinations(cells, 4):
             if triples(subset):
                 continue
             a, b, c, d = [cell_form(i) for i in subset]
             p, q = a.cross_product(b), c.cross_product(d)
-            characters.append(square_class((c*p)*(d*p)*(a*q)*(b*q)))
+            four_line.append(square_class((c*p)*(d*p)*(a*q)*(b*q)))
+        six_line = []
         for subset in combinations(cells, 6):
-            characters.extend(split_classes[six[frozenset(subset)]])
+            six_line.extend(split_classes[six[frozenset(subset)]])
+        eight_line = []
         for subset in combinations(cells, 8):
             if eight[frozenset(subset)] == 2:
-                characters.extend((1, -1, 3))
-        counts = tuple(characters.count(d) for d in (-6, -3, -2, -1, 1, 2, 3, 6))
+                eight_line.extend((1, -1, 3))
+        pieces = (invariant, nodes, four_line, six_line, eight_line)
+        counts = tuple(sum(piece.count(d) for piece in pieces) for d in CHARACTERS)
         assert sum(counts) == result[-1]
         if k == 7:
             assert counts == TABLE_9[idx]
         else:
-            assert counts[4] == (86, 86, 82, 222)[idx - 8]
+            assert counts == TABLE_11[idx - 8]
             assert counts[3] > 0 and counts[5] > 0 and counts[6] > 0
-            print('Remark 8.7:', '8' + chr(97 + idx - 8) if k == 8 else '9a', counts)
+            print('Table 11:', '8' + chr(97 + idx - 8) if k == 8 else '9a', counts)
+            if idx == 10:
+                for label, piece in zip(('invariant', 'node', 'four-line', 'six-line', 'eight-line'), pieces):
+                    print('8c:', label, tuple(piece.count(d) for d in CHARACTERS))
 
     # Work in the dual plane: send each covector to a target grid covector.
     data = [
@@ -185,12 +198,17 @@ def check_geometry():
         ([[0, 1, -1], [0, 1, 1], [1, 0, 0]],
          [(0, 1, 0), (1, -1, 0), (1, 1, 0), (0, 0, 1), (2, 1, -1), (-2, 1, -1)], 11),
     ]
-    for rows, source, target in data:
+    for (rows, source, target), expected in zip(data, (16, 4)):
         transform = matrix(QQ, rows)
         assert transform.det() != 0
         image = [transform * vector(QQ, line) for line in source]
         assert {tuple((w / w[0])[1:]) for w in image} == reps6[target]
-        print('Lemma 6.5: determinant', transform.det(), 'target', '6' + chr(97 + target))
+        factor = QQ(1)
+        for w in image:
+            factor *= w[0]
+        assert factor == expected and square_class(-factor) == -1
+        print('Lemma 6.5: determinant', transform.det(), 'target', '6' + chr(97 + target),
+              'branch coefficient', -factor)
 
     ring = PolynomialRing(QQ, names=('m2', 's', 'd'))
     m2, s, d = ring.gens()
@@ -266,6 +284,20 @@ def check_sums():
         print('Table 7:', label, p, result, flush=True)
 
 
+def check_twist():
+    for label, target in [('8a+', 6), ('8c+', 11)]:
+        cells = sorted(BOARD.difference(RELEASED_6[target]))
+        for p in (7, 11):
+            traces = []
+            for r in (1, 2, 3):
+                field = GF(p**r, 'v')
+                plane = plane_sum(field, cells)
+                weierstrass = weierstrass_sum(field, label)
+                assert weierstrass == square_counts(field)[-field.one()] * plane
+                traces.append((plane, weierstrass))
+            print('Lemma 6.5:', label, p, traces, flush=True)
+
+
 def check_orbit_four():
     # Auel–Singer Table 2, rows of coefficients of the six squares.
     net = matrix(ZZ, [[2, 0, 0, -1, 0, -1],
@@ -288,3 +320,4 @@ if __name__ == '__main__':
     check_geometry()
     check_orbit_four()
     check_sums()
+    check_twist()
