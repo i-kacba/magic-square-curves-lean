@@ -79,3 +79,23 @@ for label in ("(1,3)", "(3,1)"):
                 found += 1
                 print(label, "candidate r =", rv, "lambda =", lv, "residuals", vals)
     print(label, "common solutions found:", found)
+
+# exact version of the gcd test: resultants as polynomials over Q(sqrt -3); no common root in r means no solution
+# with r finite (r = oo was excluded: it makes f ramified at the point over oo).
+from sympy import QQ, sqrt as _sqrt, together, fraction
+from sympy import I as _I
+Kf = QQ.algebraic_field(_sqrt(3), _I)   # coefficients lie in Q(zeta12) after clearing denominators
+for label in ("(1,3)", "(3,1)"):
+    if label == "(1,3)":
+        P = expand((u - r)**2)
+        Q0 = interp([P.subs(u, x) / x for x in [1, w, w**2]]); Q = expand(Q0 + lam * (u**3 - 1))
+    else:
+        Q = expand(u * (u - r)**2)
+        P0 = interp([x * Q.subs(u, x) for x in [1, w, w**2]]); P = expand(P0 + lam * (u**3 - 1))
+    eqs = conditions(P, Q)
+    Rs = []
+    for k in (1, 2):
+        num, den = fraction(together(resultant(eqs[0], eqs[k], lam)))
+        Rs.append(SPoly(expand(num), r, domain=Kf))
+    g = Rs[0].gcd(Rs[1])
+    print(label, "EXACT gcd over Q(sqrt 3, i) of the two resultants: degree", g.degree(), g)

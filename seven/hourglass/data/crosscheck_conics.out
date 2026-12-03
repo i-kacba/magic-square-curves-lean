@@ -1,0 +1,5 @@
+census records for 7f (free cells (1,-1),(-1,1) or (1,1),(-1,-1)) over Q(sqrt 3):
+   free [(-1, 1), (1, -1)]  form -D*S + sqrt(3)*D*m/2 - sqrt(3)*S*m/2 + m**2  genus 1  B 4  equals: ['C_A+']
+   free [(-1, 1), (1, -1)]  form D**2 + D*S + sqrt(3)*D*m + sqrt(3)*S*m/2 + m**2  genus 1  B 4  equals: ['C_C-']
+C_A+ base point (0, 0, 1) : odd places 4 {'t - 1': [(-1, 0), (0, -1)], 't - 2*sqrt(3)/3': [(-1, 0), (0, 0), (1, 0)], 't': [(0, -1), (0, 0), (0, 1)], 't + 1': [(0, 1), (1, 0)]}
+C_B+ base point (0, 0, 1) : odd places 4 {'t': [(-1, -1), (0, 0), (1, 1)], 't + 1': [(-1, -1), (1, 0)], 't - 1': [(-1, 0), (1, 1)], 't - 2*sqrt(3)/3': [(-1, 0), (0, 0), (1, 0)]}

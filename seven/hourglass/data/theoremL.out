@@ -1,0 +1,6 @@
+Groebner basis of (t0, t2) in lex order u1 > u2: [3*u1 + 8*u2**4 - 11*u2, 8*u2**6 - 7*u2**3 - 1]
+lam = 1 : (u1, u2) = (-2, -1/2)  V^2 = -81/16  = -81 lam/16: True
+lam = -1/2 - sqrt(3)*I/2 : (u1, u2) = (1 + sqrt(3)*I, 1/4 + sqrt(3)*I/4)  V^2 = 81/32 + 81*sqrt(3)*I/32  = -81 lam/16: True
+lam = -1/2 + sqrt(3)*I/2 : (u1, u2) = (1 - sqrt(3)*I, 1/4 - sqrt(3)*I/4)  V^2 = 81/32 - 81*sqrt(3)*I/32  = -81 lam/16: True
+base points (lam, lam), lam^3 = 1, and (oo, 0): the four matching crossings; V = 0 there
+at u1 = oo: u2 , -u2**2
