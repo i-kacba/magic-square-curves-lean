@@ -182,10 +182,14 @@ Chart `x₀ = 1`, `(a, b) = (x₁, x₂)`. A point of the projectivised tangent 
 dual `K^∨` of a smooth cubic `K` of Carlson's pencil) every component of the preimage in `W` has genus `> 1`. So a
 curve of genus 1 on `W` on which `ω₄` vanishes lies over the centre line.
 
-*Proof.* The normalisation of `K^∨` is `K` (Gauss map). Let `c` be a grid point; it lies on `K`. Projection from
-`c` is a double cover `K → ℙ¹` with four distinct branch points `q ≠ c`, none of them a flex (a flex tangent meets
-`K` nowhere else). At such `q` the dual curve has a smooth branch at the point `T_qK` whose tangent is the line
-dual to `q`, different from `L_c`; so `ℓ_c` vanishes there to order exactly 1 and the cover of `K` is ramified.
+*Proof* (corrected after the referee report `reviews/hourglass-curves/REPORT.md`, part B, defect 6: the first
+version claimed four ramification points different from `c`). The normalisation of `K^∨` is `K` (Gauss map). Let
+`c` be a grid point; it lies on `K`. Projection from `c` is a double cover `K → ℙ¹` with four distinct
+ramification points. One of them is `c` itself exactly when `c` is a flex of `K` (the grid centre is a flex of the
+smooth members of the pencil); so at least three ramification points `q` differ from `c`. None of these is a flex
+(a flex tangent meets `K` nowhere else, and the tangent at `q` passes through `c ≠ q`). At such `q` the dual curve
+has a smooth branch at the point `T_qK` whose tangent is the line dual to `q`, different from `L_c`; so `ℓ_c`
+vanishes there to order exactly 1 and the cover of `K` is ramified.
 A ramified cover of a curve of genus 1 has genus `> 1`. The rational leaves are Carlson's 15 lines and 2 conics,
 over which the genus is 1 only for the centre line (his Proposition 6.2). ∎
 

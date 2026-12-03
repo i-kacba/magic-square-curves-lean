@@ -1,0 +1,338 @@
+{
+"tau-beta1": {
+"degree": 107,
+"factors": [
+{
+"degree": 1,
+"multiplicity": 2,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-2*p + u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 2,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-2*p + u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 2,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u - 2"
+},
+{
+"degree": 1,
+"multiplicity": 2,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u + 2"
+},
+{
+"degree": 1,
+"multiplicity": 2,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u - 2"
+},
+{
+"degree": 1,
+"multiplicity": 2,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u + 2"
+},
+{
+"degree": 1,
+"multiplicity": 2,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "2*p + u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 2,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "2*p + u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 3,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p"
+},
+{
+"degree": 1,
+"multiplicity": 6,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u"
+},
+{
+"degree": 1,
+"multiplicity": 6,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 6,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 6,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u"
+},
+{
+"degree": 1,
+"multiplicity": 12,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p - 1"
+},
+{
+"degree": 1,
+"multiplicity": 12,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + 1"
+},
+{
+"degree": 40,
+"multiplicity": 1,
+"kind": "not a leaf of either",
+"factor": null
+}
+],
+"seconds": 27
+},
+"tau-omicron12": {
+"degree": 70,
+"factors": [
+{
+"degree": 1,
+"multiplicity": 1,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-2*p + u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 1,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-2*p + u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 1,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u - 2"
+},
+{
+"degree": 1,
+"multiplicity": 1,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u + 2"
+},
+{
+"degree": 1,
+"multiplicity": 1,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u - 2"
+},
+{
+"degree": 1,
+"multiplicity": 1,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u + 2"
+},
+{
+"degree": 1,
+"multiplicity": 1,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "2*p + u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 1,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "2*p + u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p"
+},
+{
+"degree": 1,
+"multiplicity": 7,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u"
+},
+{
+"degree": 1,
+"multiplicity": 7,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 7,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 7,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u"
+},
+{
+"degree": 1,
+"multiplicity": 9,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p - 1"
+},
+{
+"degree": 1,
+"multiplicity": 9,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + 1"
+},
+{
+"degree": 4,
+"multiplicity": 1,
+"kind": "not a leaf of either",
+"factor": "-p^4 - p^2*u^2 + 2*u^4 + 2*p^2 - u^2 - 1"
+},
+{
+"degree": 8,
+"multiplicity": 1,
+"kind": "not a leaf of either",
+"factor": "-p^8 + 3*p^6*u^2 - 3*p^4*u^4 + p^2*u^6 + 4*p^6 + 3*p^4*u^2 - 8*p^2*u^4 + u^6 - 6*p^4 + 3*p^2*u^2 - 3*u^4 + 4*p^2 + 3*u^2 - 1"
+}
+],
+"seconds": 0
+},
+"beta1-beta2": {
+"degree": 168,
+"factors": [
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-2*p + u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-2*p + u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u - 2"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u + 2"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u - 2"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u + 2"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "2*p + u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 4,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "2*p + u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 9,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "-p + u"
+},
+{
+"degree": 1,
+"multiplicity": 9,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "u - 1"
+},
+{
+"degree": 1,
+"multiplicity": 9,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "u + 1"
+},
+{
+"degree": 1,
+"multiplicity": 9,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + u"
+},
+{
+"degree": 1,
+"multiplicity": 12,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p"
+},
+{
+"degree": 1,
+"multiplicity": 16,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p - 1"
+},
+{
+"degree": 1,
+"multiplicity": 16,
+"kind": "line of the dual plane (a pencil of lines, not a curve)",
+"factor": "p + 1"
+},
+{
+"degree": 40,
+"multiplicity": 1,
+"kind": "not a leaf of either",
+"factor": null
+}
+],
+"seconds": 85
+}
+}
