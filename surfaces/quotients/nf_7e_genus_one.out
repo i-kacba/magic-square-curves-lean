@@ -1,0 +1,29 @@
+7e [1, 0] [[-1, 0], [0, 0]] [[1, -1], [1, 1]] [[-1, 1], [0, -1]]
+== R0 - 2G1 : T = Q = (1/9) * (p + 5/3)^-2 * (p + 3)^2
+   P = p^2
+   Q = (1/9) * (p + 5/3)^-2 * (p + 3)^2
+   gamma = (-1) * (p^2 - 2)
+   delta = (20/9) * (p + 5/3)^-2 * (p^2 + 18/5*p + 17/5)
+   eps1 = (1/9) * (p + 5/3)^-2 * (p^2 + 3*p + 4)^2
+   eps2 = (16/9) * (p + 5/3)^-2 * (p^2 + 3/2*p - 1/2)^2
+   plane point (m:S:D) ~ [(10/9) * (p + 5/3)^-2 * (p^2 + 18/5*p + 17/5), (-10/9) * (p + 5/3)^-2 * (p - 1) * (p + 1) * (p^2 + 18/5*p + 17/5), (-8/9) * (p + 5/3)^-2 * (p + 1) * (p + 2) * (p^2 - 2)]
+   lift: y^2 = (5/2) * (a^2 - a + 1/2) * (a^2 - 2/5*a + 1/5)  degree 4
+   rational points (height <= 200): [[0, 1/2], [0, -1/2], [1, 1], [1, -1]] count 4
+   Jacobian: (0, -1, 0, -24, -36) conductor 24 rank bounds [0, 0] torsion 4
+     a = 0: p = -1, (m:S:D) = (2 : 0 : 0); kept cells all lambda*squares True; non-zero True; 9 distinct False
+     a = 0: p = -1, (m:S:D) = (2 : 0 : 0); kept cells all lambda*squares True; non-zero True; 9 distinct False
+     a = 1: p = -1, (m:S:D) = (2 : 0 : 0); kept cells all lambda*squares True; non-zero True; 9 distinct False
+     a = 1: p = -1, (m:S:D) = (2 : 0 : 0); kept cells all lambda*squares True; non-zero True; 9 distinct False
+== R0 - 2G1 + 2G2 : T = Q = (1/9) * (p - 5/3)^-2 * (p - 3)^2
+   P = p^2
+   Q = (1/9) * (p - 5/3)^-2 * (p - 3)^2
+   gamma = (-1) * (p^2 - 2)
+   delta = (20/9) * (p - 5/3)^-2 * (p^2 - 18/5*p + 17/5)
+   eps1 = (1/9) * (p - 5/3)^-2 * (p^2 - 3*p + 4)^2
+   eps2 = (16/9) * (p - 5/3)^-2 * (p^2 - 3/2*p - 1/2)^2
+   plane point (m:S:D) ~ [(10/9) * (p - 5/3)^-2 * (p^2 - 18/5*p + 17/5), (-10/9) * (p - 5/3)^-2 * (p - 1) * (p + 1) * (p^2 - 18/5*p + 17/5), (-8/9) * (p - 5/3)^-2 * (p - 2) * (p - 1) * (p^2 - 2)]
+   lift: y^2 = (4) * (a^2 + 2*a + 2) * (a^2 + 2*a + 5)  degree 4
+   rational points (height <= 200): [[-1, 4], [-1, -4]] count 2
+   Jacobian: (0, -1, 0, -24, -36) conductor 24 rank bounds [0, 0] torsion 4
+     a = -1: p = 1, (m:S:D) = (2 : 0 : 0); kept cells all lambda*squares True; non-zero True; 9 distinct False
+     a = -1: p = 1, (m:S:D) = (2 : 0 : 0); kept cells all lambda*squares True; non-zero True; 9 distinct False

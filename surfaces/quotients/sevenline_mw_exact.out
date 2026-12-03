@@ -1,0 +1,22 @@
+case 1:   exact certificate: points ['R_D(w0)', 'R0'] on the minimal model (1, 0, 0, -245498753103666801, 46812363797195323095345705), torsion order 4
+     l = 11: #E(F_l) = 12, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 1]
+     l = 53: #E(F_l) = 60, logs of (#E/3) * points w.r.t. a generator of the 3-part: [0, 1]
+   rank over F_3 of the certificate matrix: 2 of 2 => points independent: True
+case 2:   exact certificate: points ['R_D(w0)', 'R0', 'P(w0)'] on the minimal model (0, 1, 0, -367497403105, 34002778003363103), torsion order 4
+     l = 19: #E(F_l) = 24, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 2, 1]
+     l = 43: #E(F_l) = 48, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 1, 0]
+     l = 113: #E(F_l) = 120, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 0, 1]
+   rank over F_3 of the certificate matrix: 3 of 3 => points independent: True
+case 3:   exact certificate: points ['R_D(w0)', 'R0'] on the minimal model (1, 0, 0, -245498753103666801, 46812363797195323095345705), torsion order 4
+     l = 11: #E(F_l) = 12, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 1]
+     l = 53: #E(F_l) = 60, logs of (#E/3) * points w.r.t. a generator of the 3-part: [0, 1]
+   rank over F_3 of the certificate matrix: 2 of 2 => points independent: True
+case 4:   exact certificate: points ['R_D(w0)', 'R0'] on the minimal model (1, 0, 0, -245498753103666801, 46812363797195323095345705), torsion order 4
+     l = 11: #E(F_l) = 12, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 1]
+     l = 53: #E(F_l) = 60, logs of (#E/3) * points w.r.t. a generator of the 3-part: [0, 1]
+   rank over F_3 of the certificate matrix: 2 of 2 => points independent: True
+case 5:   exact certificate: points ['R_D(w0)', 'R0', 'P(w0)'] on the minimal model (0, 1, 0, -367497403105, 34002778003363103), torsion order 4
+     l = 19: #E(F_l) = 24, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 2, 2]
+     l = 43: #E(F_l) = 48, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 1, 0]
+     l = 113: #E(F_l) = 120, logs of (#E/3) * points w.r.t. a generator of the 3-part: [1, 0, 2]
+   rank over F_3 of the certificate matrix: 3 of 3 => points independent: True

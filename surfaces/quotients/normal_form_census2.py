@@ -22,7 +22,6 @@ from math import gcd
 
 import flint
 
-MODE, BOUND, PART, NPARTS = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4])
 Z = flint.fmpz_poly
 PRIMES = [10007, 10009]
 
@@ -72,6 +71,7 @@ def lower_bound_mod(F1, F2, fdeg, l):
 
 
 def main():
+    MODE, BOUND, PART, NPARTS = sys.argv[1], int(sys.argv[2]), int(sys.argv[3]), int(sys.argv[4])
     t = Z([0, 1])
     rng = range(-BOUND, BOUND + 1)
     seen = 0

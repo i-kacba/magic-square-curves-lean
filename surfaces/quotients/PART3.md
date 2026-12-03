@@ -4,15 +4,15 @@ Continuation of `REPORT.md` and `PART2.md` (same folder). Configuration names ar
 
 ## 0. Outcome
 
-1. **Mordell-Weil groups of the five fibrations of `7b` (Theorem 17).** For each of the five degree-four seven-line K3 quotients Y of `7b` and its elliptic fibration φ_u (the pencil of lines through the first Q4 crossing; base the conic w^2 = -u):
-   - E(Q(w)) = Z·R_D ⊕ (Z/2)^2, where R_D is the section from the degenerate line D = 0. The rank over Q is exactly 1 in every case; case 1 was settled by the PART2 referee.
+1. **Mordell-Weil groups of the five fibrations of `7b` (Theorem 17, refereed).** For each of the five degree-four seven-line K3 quotients Y of `7b` and the Jacobian E of its elliptic fibration φ_u (the pencil of lines through the first Q4 crossing; base the conic w^2 = -u):
+   - E(Q(w)) = Z·R_D ⊕ (Z/2)^2, where R_D is the point from the degenerate line D = 0 (a section of the genus-one model D itself in cases 1, 2, 3, 5; in case 4 D has no real section). The rank over Q is exactly 1 in every case; case 1 was settled by the PART2 referee.
    - The geometric ranks are 1, 2, 1, 2, 2, from the refereed Picard numbers.
    - In cases 2, 4, 5 the second generator H is defined over Q(√-2), Q(i), Q(√-2) respectively. It spans the anti-invariant part, so E(Q̄(w)) ⊗ Q = Q·R_D ⊕ Q·H.
-2. **Bremner's point lies on no section of any of the five fibrations, over any number field (Corollary 18).** The Q-rank is 1, Bremner's point is independent of R_D on its fibre, and the Galois trace of a section through a rational point is a Q(w)-section through a multiple of that point. This extends the referee's case-1 result (sections over Q) to all five fibrations and to every field of definition.
-3. **Lift tests on sections.** Over Q the sections that are sections of the genus-one model are the odd multiples of R_D. For 1, 3, 5, 7 times R_D the branch numbers are 2, 6, 14, 26 (cases 1, 3, 4) and 2, 10, 26, 50 (cases 2, 5); b = 2 is the degenerate line D = 0. The tested sections (2j+1)R_D + 2kH over Q(√d) have b >= 6. **No non-degenerate section tested lifts to genus <= 1.**
+2. **Bremner's point lies on no section of any of the five fibrations, over any number field (Corollary 18, refereed).** The Q-rank is 1, Bremner's point is independent of R_D on its fibre (exact certificates), and the Galois trace of a section through a rational point is a Q(w)-section through a multiple of that point. This extends the referee's case-1 result (sections over Q) to all five fibrations and to every field of definition.
+3. **Lift tests on sections.** In cases 1, 2, 3, 5 the sections of the genus-one model over Q are the odd multiples of R_D; in case 4 the rows concern image curves on the cubic model. For 1, 3, 5, 7 times R_D the branch numbers are 2, 6, 14, 26 (cases 1, 3, 4) and 2, 10, 26, 50 (cases 2, 5); b = 2 is the degenerate line D = 0. The tested sections (2j+1)R_D + 2kH over Q(√d) have b >= 6. **No non-degenerate section tested lifts to genus <= 1** (checked for the listed multiples only).
 4. **Bisections through the known board.** These are quadratic twists E^δ with δ a product of at most two bad-fibre factors, split at Bremner's fibre; there are 94 twists over the five cases:
    - 85 have rank 0 over Q(w), by Gusić-Tadić injectivity and PARI.
-   - Exactly two have rank 1: cases 2 and 5, in both cases δ is the class of the branch function g1. Bremner's point is not in the span (3x3 height determinant 281.17), and the genus-one-model bisections over these conics lift with b >= 16.
+   - Exactly two have rank 1: cases 2 and 5, in both cases δ is the class of the branch function g1. Bremner's point is not in the span (exact certificate), and the genus-one-model bisections over these conics lift with b >= 16.
    - 7 are undetermined (rank <= 1, no point found).
 5. **Bidegrees (2,1) and (1,2)** in the conic-parametrised normal form of `7b`, coefficients in [-7, 7]: 11,081,920 curves, none with b <= 4. Bidegree (2,2) was not run.
 6. **All eight configurations (Proposition 19).** There are 19 degree-four seven-line K3 quotients up to symmetry: `7a` 3, `7b` 5, `7c` 3, `7d` 2, `7e` 3, `7f` 1, `7g` 1, `7h` 1. Each has an explicit normal form with six square conditions in (P, Q) and a Picard number from the refereed table. X_A -> Y ramifies only over the Q4 crossings in all 19. The hexagon identities for `7h`, `7f` were not done (section 6).
@@ -29,9 +29,9 @@ Continuation of `REPORT.md` and `PART2.md` (same folder). Configuration names ar
 - the fibre over w is D_w: r^2 = A1 T + B1, s^2 = A2 T + B2;
 - the Jacobian is E: y^2 = x(x + B1 A2)(x + A1 B2), with x = A1 A2 T.
 
-The sections of D over a field L(w) map onto the coset R_D + 2E(L(w)). Here R_D is the image of the section over the degenerate line D = 0, with q = r = s = 1 up to scaling. The argument is that of `reviews/quotients-part2` §3, which is valid over any L.
+Theorem 17 is a statement about the Jacobian (cubic) model E. Here R_D is the point of E coming from the degenerate line D = 0. If D has a section over L(w), the sections of D map onto a coset of 2E(L(w)) (`reviews/quotients-part2` §3, valid over any L). Away from the 2-torsion, a point R of E is the image of a section of D iff x, x + B1A2, x + A1B2 have the square classes of A1A2, A2, A1. In cases 1, 2, 3, 5 these conditions hold at T_D = 1, so the sections of D over Q map onto the odd multiples of R_D. **In case 4 they fail:** the smooth fibre over w = 1/2 has no real point, so D has no real section, and R_D is only a point of the Jacobian (`reviews/quotients-part3` §1; there is a section over Q(i), R_D + H + (-V, 0)).
 
-A section R of D lifts to X_7b with branch number b = #(odd points of g1 on the base) + #(odd points of g2(T(R)) off them), counted over the algebraic closure (Lemma 6). Here g1 = l_M/l_a1 and g2 = l_M/l_b1 (`PART2.md`, Proposition 11).
+A section R of D (or, in case 4, the image curve q^2 = T(R) on the cubic model) lifts to X_7b with branch number b = #(odd points of g1 on the base) + #(odd points of g2(T(R)) off them), counted over the algebraic closure (Lemma 6). Here g1 = l_M/l_a1 and g2 = l_M/l_b1 (`PART2.md`, Proposition 11).
 
 ### 1.2 Theorem 17
 
@@ -55,7 +55,7 @@ A section R of D lifts to X_7b with branch number b = #(odd points of g1 on the 
 - **Geometric rank.** By Shioda-Tate, the rank is ρ(Y) - 2 - Σ(m_v - 1), with the fibre types of `PART2.md` §3.2 (4 I4 + 4 I2 or 2 I4 + 8 I2). Here ρ(Y) is ρ of the six-square K3 of the unique |T| = 6 character in W (`normal_forms.txt`; refereed values, `reviews/picard-k3`).
 - **Second generator.** In cases 2, 4, 5 the search found points on E^(d) (several, differing by torsion and sign; one is listed). Saturation at three certified fibres gives index 1, so H is primitive in E^(d)(Q(w)) modulo torsion. R_D is invariant and H anti-invariant, so they are independent, and the geometric rank 2 forces both ranks to be exactly 1 and every other twist to have rank 0. The specialisation bounds confirm rank 0 directly for most d'.
 
-∎ *(written proof with computer-algebra certificates (`sevenline_mw_case{1..5}.out`); PARI `ellrank` upper bounds and mwrank saturation are rigorous; unrefereed. Case 1 agrees with the refereed result in the normal-form coordinate p (rank 1 at p = 11, R1 primitive).)*
+∎ *(written proof with computer-algebra certificates (`sevenline_mw_case{1..5}.out`); PARI `ellrank` upper bounds and mwrank saturation are rigorous; independently refereed as a statement about the Jacobians, `reviews/quotients-part3/REPORT.md` §1.)*
 
 Not covered: whether E(Q(√d)(w)) contains halves of R_D ± H, which would make the index of ⟨R_D, H⟩ in the geometric group a power of 2 greater than 1. The lift tests in 1.3 cover only the combinations listed there.
 
@@ -72,17 +72,17 @@ Not covered: whether E(Q(√d)(w)) contains halves of R_D ± H, which would make
 | 2, 5 | ±R_D ± 4H, 3R_D ± 2H, 3R_D ± 4H | Q(√-2) | yes | 18, 14, 26 | >= 2 | not defined over Q |
 | 4 | ±R_D ± 2H, ±R_D ± 4H, 3R_D ± 2H, 3R_D ± 4H | Q(i) | yes | 10, 34, 14, 38 | >= 2 | not defined over Q |
 
-The sign of a multiple does not change T(R). Over Q the sections of D are exactly the odd multiples of R_D (Theorem 17), so this table is complete up to 7R_D. No section with b <= 4 other than the degenerate one appeared, so no obstruction class had to be computed. A section defined over Q(√d) but not over Q has a lift whose rational points lie in its intersection with the conjugate curve, a finite set.
+The sign of a multiple does not change T(R). In cases 1, 2, 3, 5 the sections of D over Q are exactly the odd multiples of R_D (Theorem 17), so the table is complete up to 7R_D; the exclusion is checked for the listed multiples only. In case 4 the rows concern lifts of the image curves q^2 = T(R) on the cubic model, not sections of D (which has none over Q). No section with b <= 4 other than the degenerate one appeared, so no obstruction class had to be computed. A section defined over Q(√d) but not over Q has a lift whose rational points lie in its intersection with the conjugate curve, a finite set.
 
 *(Computer algebra, exact. An earlier run of the script lost the two forced branch points of g1 over Q(√d) and printed b = 4 for R_D ± 2H. That was a string-conversion bug, fixed before any claim; the corrected value is 6.)*
 
 ### 1.4 Corollary 18 (the known board and sections)
 
-**Corollary 18.** *In each of the five fibrations, Bremner's point lies on no section of φ_u defined over any number field.*
+**Corollary 18.** *In each of the five fibrations, Bremner's point lies on no section of the genus-one fibration φ_u defined over any number field.*
 
-*Proof.* Let R0 in E_{w0}(Q) be the image of Bremner's point on its fibre (w0 is rational in all five cases). Suppose a section P over a finite Galois extension L/Q satisfies P(w0) = R0. Every σ in Gal(L/Q) fixes w0 and R0, so (σP)(w0) = R0. Hence Tr P = Σ σP lies in E(Q(w)) and specialises to [L:Q]·R0. By Theorem 17, Tr P = n R_D + t, so [L:Q]·R0 - n R_D(w0) is torsion. But R0 and R_D(w0) are independent: the height-pairing determinant is 21.0664811905936309... in cases 1, 3, 4 (the same pencil at (1:0:1) and the same fibre) and 42.1198306299372596... in cases 2, 5, computed to 38 digits. ∎
+*Proof.* Let R0 in E_{w0}(Q) be the image of Bremner's point on its fibre (w0 is rational in all five cases), under the map D -> E, (q, r, s) -> (q^2, qrs), which is defined over Q. Map a hypothetical section through Bremner's point to E; this gives P over a finite Galois extension L/Q with P(w0) = R0. Every σ in Gal(L/Q) fixes w0 and R0, so (σP)(w0) = R0. Hence Tr P = Σ σP lies in E(Q(w)) and specialises to [L:Q]·R0. By Theorem 17, Tr P = n R_D + t, so [L:Q]·R0 - n R_D(w0) is torsion. But R0 and R_D(w0) are independent, exactly: reduction onto the 3-part of E(F_l) at l = 11, 53 (cases 1, 3, 4: the same pencil at (1:0:1) and the same fibre) and l = 19, 43 (cases 2, 5) gives F_3-rows of full rank (`sevenline_mw_exact.out`; the referee's certificates, `reviews/quotients-part3/REPORT.md` §2, agree). ∎
 
-*(Written proof; the independence is numerics, PARI `ellheightmatrix`. The PART2 referee's exact certificate, reduction modulo 11 and 29, covers case 1, and the same fibre occurs in cases 3 and 4. An exact certificate for cases 2 and 5 is a Next item.)*
+*(Written proof with exact certificates; independently refereed.)*
 
 ## 2. The known board as a guide (task 2)
 
@@ -102,7 +102,7 @@ On each of the five quotients the lowest curves through Bremner's image are as f
 | 5 | 28 | 26 | -2(w-1) | 2 - w^2 |
 
 The two rank-one twists are the classes of g1 = (w^2+1)/(2w^2) and g1 = (2-w^2)/w^2 respectively. On the conic C1: z^2 = δ(w), g1 is a square, so a D-bisection over C1 lifts to X_7b as the double cover given by sqrt(g2) alone. This is the most favourable shape for a low-genus lift.
-- The 3x3 height determinant of (R_D(w0), P(w0), R0) is 281.168979294427... in both cases (numerics), so **Bremner's point lies on no bisection over C1**.
+- R_D(w0), P(w0), R0 are independent, exactly (reduction onto the 3-part at l = 19, 43, 113; `sevenline_mw_exact.out`, and the referee's certificates in `reviews/quotients-part3/REPORT.md`), so **Bremner's point lies on no bisection over C1**. *(Refereed.)*
 - The D-bisections (2a+1)R_D + 2bP' over C1, with |2a+1| <= 3 and 1 <= |b| <= 3, have b = 16, 32, 64, 80, 144, 160 (`sevenline_mw_g1cover_case{2,5}.out`). Their lifts (double covers of C1 branched at b points) have genus b/2 - 1 >= 7.
 
 Not done: trisections (cubic base changes split at w0), the pencil φ_v at the second Q4 crossing, and the seven undetermined twists.
@@ -150,7 +150,7 @@ Bidegree (2,2) curves have arithmetic genus 1. A smooth one lifts to genus 1 onl
 
 *In all 19 cases X_A -> Y is étale outside the Q4 points above the Q4 crossings: eight above two crossings, or twelve above three crossings for `7a` (M = m), `7c` (M = m+S+D) and `7f`. With P = k1 p^2, Q = k2 q^2 the two bilinear conditions define Y, and the two linear ones are the remaining square roots g1, g2.*
 
-*(Computer algebra, exact (sympy), including a GF(2) check that the six products span the same square classes as all c·a2. The ramification statement is Proposition 11(a), with its written proof, checked per case by `special_points`. ρ(Y) = ρ of the |T| = 6 character is a written argument: H^{2,0} lies in that eigenspace. For the three-Q4 cases the normal form uses two of the three crossings, and Proposition 11(b, c) needs a third generator g3.)*
+*(Computer algebra, exact (sympy), including a GF(2) check that the six products span the same square classes as all c·a2. The ramification statement is Proposition 11(a), with its written proof, checked per case by `special_points`. ρ(Y) = ρ of the |T| = 6 character is a written argument: H^{2,0} lies in that eigenspace. For the three-Q4 cases the normal form uses two of the three crossings; the two field generators g1, g2 also suffice there, since W = ⟨P, Q, ε1, ε2⟩ in every case.)*
 
 The `7b` rows reproduce `PART2.md` Proposition 12 and its table of normal forms.
 

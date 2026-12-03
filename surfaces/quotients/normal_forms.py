@@ -14,11 +14,13 @@ two linear conditions are the remaining square roots g1, g2 (Proposition 11).
 
 Run:  python normal_forms.py [7a ... 7h | all]
 """
+import json
+import os
 import sys
 
 import sympy as sp
 
-from arrangement import bits, cellname, cross, form
+from arrangement import CELLS, bits, cellname, cross, form
 from sevenline_k3 import named_A, quotient_rows, special_points
 
 # Picard numbers of the six-square K3 surfaces (refereed, reviews/picard-k3); rho of a
@@ -119,7 +121,49 @@ def normal_form(A, row):
     return a, b, cells, conds
 
 
+def v2(n, cap):
+    """2-adic valuation of the integer n, or None if n = 0 mod 2^cap (not determined)."""
+    if n % (1 << cap) == 0:
+        return None
+    v = 0
+    while n % 2 == 0:
+        n //= 2; v += 1
+    return v
+
+
+def disc2(a, b, kmax=8):
+    """The 2-adic disc of Theorem L in the coordinates P = 1 + 8x, Q = 1 + 8y (x, y in Z_2; every
+    point of the disc has P, Q in 1 + 8Z_2): the classes (x, y) mod 2^k all of whose points satisfy
+    S/m, D/m in 8Z_2 for (m:S:D) = (a1 - P a2) x (b1 - Q b2).  Returns (k, inside classes)."""
+    def ptv(P_, Q_):
+        l1 = [x - P_ * y for x, y in zip(form(a[0]), form(a[1]))]
+        l2 = [x - Q_ * y for x, y in zip(form(b[0]), form(b[1]))]
+        return cross(l1, l2)
+    for k in range(0, kmax + 1):
+        inside, undecided = [], 0
+        for x in range(1 << k):
+            for y in range(1 << k):
+                m_, S_, D_ = ptv(1 + 8 * x, 1 + 8 * y)    # known modulo 2^(k+3)
+                cap = k + 3
+                vm, vS, vD = v2(m_, cap), v2(S_, cap), v2(D_, cap)
+                if vm is None:
+                    undecided += 1; continue
+                ok = True
+                for vX in (vS, vD):
+                    if vX is None:
+                        if cap - vm < 3: ok = None
+                    elif vX - vm < 3:
+                        ok = False
+                    if ok is False: break
+                if ok is None: undecided += 1
+                elif ok: inside.append((x, y))
+        if undecided == 0:
+            return k, inside
+    return None, None
+
+
 def main(names):
+    records = []
     for nm in names:
         A = named_A(nm)
         rows = [row for row in quotient_rows(A) if row[0] == 4]
@@ -140,6 +184,19 @@ def main(names):
             for c in bits(A):
                 print(f'      {cellname(c):>7} = {sp.factor(cells[c])}')
             print(f'   square conditions: ' + ';  '.join(show(cl) for cl in basis))
+            k2, ins = disc2(a, b)
+            print(f'   2-adic disc (P = 1 + 8x, Q = 1 + 8y): classes (x, y) mod 2^{k2}: '
+                  + ('all' if len(ins) == 4 ** k2 else str(ins)) + '; 3-adic disc: P, Q in 1 + 3Z_3')
+            records.append({'disc2': [k2, ins],
+                'config': nm, 'M': list(CELLS[Mcell]), 'a': [list(CELLS[c]) for c in a],
+                'b': [list(CELLS[c]) for c in b],
+                'rest': [list(CELLS[c]) for c in bits(A) if c not in a + b + [Mcell]],
+                'q4': [list(x) for x in q],
+                'conditions': [[int(k), [str(f) for f in fs]] for k, fs in basis],
+                'six': sixes, 'rho': RHO6[sixes[0]] if len(sixes) == 1 else None})
+    if len(names) == 8:
+        json.dump(records, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'normal_forms.json'), 'w'),
+                  indent=1)
 
 
 if __name__ == '__main__':

@@ -435,7 +435,8 @@ if len(sys.argv) > 2 and sys.argv[2] == 'sections':
             if gv == 0: continue
             c_ = ZZ(gv.numerator() * gv.denominator()).squarefree_part()
             cps = [q for q, _ in ZZ(c_).factor()]
-            certs = [t for t in CAND if gt_ok(t, extra=gs, extra_consts=cps)][:6]
+            DEEP = len(sys.argv) > 3 and sys.argv[3] == 'deep'
+            certs = [t for t in CAND if gt_ok(t, extra=gs, extra_consts=cps)][:(40 if DEEP else 6)]
             best = None
             for w1 in certs:
                 dv = c_ * g(w1)
@@ -443,10 +444,10 @@ if len(sys.argv) > 2 and sys.argv[2] == 'sections':
                 if best is None or int(rk[1]) < best[2]: best = (w1, int(rk[0]), int(rk[1]))
                 if best[2] == 0: break
             results.append((c_, gs, best))
-            print(f"     delta = {c_} * {g.factor()}: rank of E^delta over Q(w) <= {best[2] if best else '?'} (w1 = {best[0] if best else '-'})")
+            print(f"     delta = {c_} * {g.factor()}: rank of E^delta over Q(w) <= {best[2] if best else '?'} (w1 = {best[0] if best else '-'}; {len(certs)} certified points tried)")
             if best and best[2] >= 1:
                 dl = c_ * g
-                pts_dl = search(dl, Bs=2, xdeg=6)
+                pts_dl = search(dl, Bs=(3 if DEEP else 2), xdeg=6)
                 print(f"       search on E^delta: {len(pts_dl)} points")
                 for xw in pts_dl[:4]:
                     xv = QQ(xw.numerator()(w0) / xw.denominator()(w0)) if xw.denominator()(w0) != 0 else None
@@ -555,3 +556,44 @@ if len(sys.argv) > 2 and sys.argv[2] == 'g1cover':
                 print(f"        g2 odd part: {o2.factor() if o2.degree() > 0 else 1}; leading class {ZZ(lc.numerator() * lc.denominator()).squarefree_part()}")
             best.append((bnum, a_, b_))
     print("   minimum b:", min(best))
+
+# ======================================================================
+# Part 4 (second argument 'exact'): exact independence certificate on Bremner's fibre for
+# R_D(w0), R0 (and, in cases 2 and 5, the point P(w0) of the rank-one g1-twist used for the
+# bisections, PART3.md section 2).  Method: for a good prime l with q || #E(F_l) (q = 3,
+# prime to the rational torsion), multiplication by #E(F_l)/q maps E_{w0}(Q) onto the
+# cyclic q-part of E(F_l); a relation sum a_i P_i = torsion with not all a_i divisible by q
+# (which exists if any relation does, the torsion being a 2-group) gives a vanishing
+# F_q-combination of the discrete logarithms.  Rows from several l of full rank exclude it.
+if len(sys.argv) > 2 and sys.argv[2] == 'exact':
+    def at0(f):
+        f = Kw(f)
+        return QQ(f.numerator()(w0) / f.denominator()(w0))
+    xRD = next(xw for (Lv, xw, cls, Tsq) in points if Lv == (0, 0, 1))
+    pts = [E0.lift_x(at0(xRD)), R0]; labels = ['R_D(w0)', 'R0']
+    XP = {2: 2 * (wv**2 - 1), 5: -(wv**2 - 1) * (wv**2 - 2)}   # PART3 section 2, sevenline_mw_g1cover_case*.out
+    if CASE in XP:
+        pts.append(E0.lift_x(at0(XP[CASE]))); labels.append('P(w0)')
+    Em = E0.minimal_model(); phi = E0.isomorphism_to(Em); pts = [phi(P_) for P_ in pts]
+    tor = Em.torsion_order(); q = 3
+    assert tor % q != 0
+    print(f"   exact certificate: points {labels} on the minimal model {Em.a_invariants()}, torsion order {tor}")
+    rows, cert = [], []
+    for l in primes(5, 20000):
+        if Em.discriminant() % l == 0: continue
+        El = Em.change_ring(GF(l)); N = El.order()
+        if N % q != 0 or N % q**2 == 0: continue
+        imgs = []
+        for P_ in pts:
+            xx, yy = P_.xy()
+            imgs.append(El(0) if xx.denominator() % l == 0 else El(GF(l)(xx), GF(l)(yy)))
+        imgs = [(N // q) * I for I in imgs]
+        g = next((I for I in imgs if I != 0), None)
+        if g is None: continue
+        logs = [next(k for k in range(q) if k * g == I) for I in imgs]
+        if matrix(GF(q), rows + [logs]).rank() > (matrix(GF(q), rows).rank() if rows else 0):
+            rows.append(logs); cert.append((l, N, logs))
+        if len(rows) == len(pts): break
+    for l, N, logs in cert:
+        print(f"     l = {l}: #E(F_l) = {N}, logs of (#E/3) * points w.r.t. a generator of the 3-part: {logs}")
+    print(f"   rank over F_3 of the certificate matrix: {matrix(GF(q), rows).rank()} of {len(pts)} => points independent: {matrix(GF(q), rows).rank() == len(pts)}")
