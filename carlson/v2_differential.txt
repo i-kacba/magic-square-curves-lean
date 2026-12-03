@@ -1,0 +1,32 @@
+(1) formula (1) = formula (2) restricted to m = 1: identity holds
+    eta_4 is invariant under S -> -S and S <-> D (the order-8 symmetry group)
+(2) cell (-1, -1), L0=m, s=S/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (-1, -1), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (-1, 0), L0=m, s=D/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (-1, 0), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (-1, 1), L0=m, s=S/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (-1, 1), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (0, -1), L0=m, s=S/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (0, -1), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (0, 0), L0=S, s=D/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, oo, 0, -1, 0]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, oo, 2, 1, 4]; OK
+(2) cell (0, 0), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, 0, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 2, 1, 2]; OK
+(2) cell (0, 1), L0=m, s=S/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (0, 1), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (1, -1), L0=m, s=S/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (1, -1), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (1, 0), L0=m, s=D/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (1, 0), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (1, 1), L0=m, s=S/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+(2) cell (1, 1), L0=D - S + 3*m, s=2*D + S + m/L0: ord_L of coeff of df^k ds^(4-k), k=0..4: [0, 0, -1, -1, -1]; bound [0, 0, -1, -1, -2]; upstairs w-orders (dw^k ds^(4-k)) [0, 1, 0, 1, 2]; OK
+    Lemma 3.2 condition holds along all nine cell lines (both choices of s)
+(3) triple point (1, 1, 0) grid line (-1, -1),(-1, 0),(-1, 1): e=3, o=1, nu(Lemma 3.5)=4; (R1) t-orders [0, 1, 2, 3, 4] (chart l_(0, -1)=1), dt^4 coeff on E_q = (s - 1)**2*(s + 1)**2; (R2) nu direct = 4 (orders [4, 4, 4, 4, 4])
+(3) triple point (1, 0, 1) grid line (-1, -1),(0, -1),(1, -1): e=3, o=1, nu(Lemma 3.5)=4; (R1) t-orders [0, 1, 2, 3, 4] (chart l_(-1, 0)=1), dt^4 coeff on E_q = (s - 1)**2*(s + 1)**2; (R2) nu direct = 4 (orders [4, 4, 4, 4, 4])
+(3) triple point (0, 1, -1) grid line (-1, -1),(0, 0),(1, 1): e=4, o=2, nu(Lemma 3.5)=4; (R1) t-orders [0, 1, 2, 3, 4] (chart l_(-1, 0)=1), dt^4 coeff on E_q = -2*(s**4 + 4*s**2 + 1); (R2) nu direct = 4 (orders [4, 4, 4, 4, 4])
+(3) triple point (0, 0, 1) grid line (-1, 0),(0, 0),(1, 0): e=4, o=2, nu(Lemma 3.5)=4; (R1) t-orders [0, 1, 2, 3, 4] (chart l_(-1, -1)=1), dt^4 coeff on E_q = 4*(s - 1)**2*(s + 1)**2; (R2) nu direct = 4 (orders [4, 4, 4, 4, 4])
+(3) triple point (0, 1, 1) grid line (-1, 1),(0, 0),(1, -1): e=4, o=2, nu(Lemma 3.5)=4; (R1) t-orders [0, 1, 2, 3, 4] (chart l_(-1, -1)=1), dt^4 coeff on E_q = -8*(s**4 + 4*s**2 + 1); (R2) nu direct = 4 (orders [4, 4, 4, 4, 4])
+(3) triple point (1, 0, -1) grid line (-1, 1),(0, 1),(1, 1): e=3, o=1, nu(Lemma 3.5)=4; (R1) t-orders [0, 1, 2, 3, 4] (chart l_(-1, -1)=1), dt^4 coeff on E_q = 4*(s - 1)**2*(s + 1)**2; (R2) nu direct = 4 (orders [4, 4, 4, 4, 4])
+(3) triple point (0, 1, 0) grid line (0, -1),(0, 0),(0, 1): e=4, o=2, nu(Lemma 3.5)=4; (R1) t-orders [0, 1, 2, 3, 4] (chart l_(-1, -1)=1), dt^4 coeff on E_q = 4*(s - 1)**2*(s + 1)**2; (R2) nu direct = 4 (orders [4, 4, 4, 4, 4])
+(3) triple point (1, -1, 0) grid line (1, -1),(1, 0),(1, 1): e=3, o=1, nu(Lemma 3.5)=4; (R1) t-orders [0, 1, 2, 3, 4] (chart l_(-1, -1)=1), dt^4 coeff on E_q = 4*(s - 1)**2*(s + 1)**2; (R2) nu direct = 4 (orders [4, 4, 4, 4, 4])
+    omega_4 is regular along every exceptional curve (three independent ways), and not identically 0 on E_q
+(4) Appendix B coefficients c_0..c_4 at (0:0:1) agree with the recomputation: [True, True, True, True, True]
+v2_differential: all assertions passed

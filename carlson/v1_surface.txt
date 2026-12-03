@@ -1,0 +1,12 @@
+Lemma 2.1: 20 intersection points: 8 triple, 12 double
+  triple points (m:S:D): [(0, 0, 1), (0, 1, -1), (0, 1, 0), (0, 1, 1), (1, -1, 0), (1, 0, -1), (1, 0, 1), (1, 1, 0)]
+  corner-cell line: (triple, double) points = {(2, 4)}
+  edge-cell line: (triple, double) points = {(3, 2)}
+  centre-cell line: (triple, double) points = {(4, 0)}
+Lemma 2.2: rank of the Jacobian (out of 6) by type of point: {'off the lines': {6}, 'one line': {6}, 'double point': {6}, 'triple point': {5}}
+  at each triple point the tangent cone is sum mu_c z_c^2 over the 3 vanishing cells, all mu_c != 0: A1
+  nodes: 8 triple points x 2^6/2 sign classes = 256
+  the eight affine forms 1 + i a + j b are distinct linear (hence irreducible, pairwise non-associated) polynomials
+Lemma 2.3: the 128 parametrised conics (64 over S=0, 64 over D=0) lie on V and are pairwise distinct
+  each conic passes through 2 points with y_j = 0 for each j: 6 nodes (over the 3 triple points on its line)
+v1_surface: all assertions passed

@@ -1,0 +1,20 @@
+identity (3): F(a,p,u) = Q(a, ap-u; 1, p) = 2apu(p^2-1) + (u^2-1)(u^2-3p^2)  [holds]
+Lemma 5.2: non-vertical integral lines b = p0 a - u0: 11 solutions (p0,u0) = [(-1, -1), (-1, -sqrt(3)), (-1, 1), (-1, sqrt(3)), (0, -1), (0, 0), (0, 1), (1, -1), (1, -sqrt(3)), (1, 1), (1, sqrt(3))]
+  vertical lines a = a0: Q = a0**2*db**4*(a0 - 1)*(a0 + 1); integral iff a0 in [-1, 0, 1]
+  line at infinity m = 0 (centre line): N~ vanishes identically -> integral
+  total 15 lines; 9 of them are cell lines; the others: [(-sqrt(3), 1, 1), (sqrt(3), 1, 1), (0, 0, 1), (-sqrt(3), -1, 1), (sqrt(3), -1, 1), (0, 1, 0)]
+Lemma 5.3: d kappa/dp + a d kappa/du = -F/(u^2-1)^2  [holds]
+  (equivalently: the 4 web directions at x are the 4 critical points of kappa on the pencil of lines through x)
+Lemma 5.4: elimination ideal for singular members in the chart c0 = 1: [lambda**2 - 1]
+  K_+1 = -(c1 - c2)*(c0**2 - c1**2 - c1*c2 - c2**2)
+  K_-1 = -(c1 + c2)*(c0**2 - c1**2 + c1*c2 - c2**2)
+  K_0 = -c1*(c0 - c1)*(c0 + c1);  K_oo = -c2*(c0 - c2)*(c0 + c2)
+  rational elliptic surface: e = 12 = 4 + 4 + 2 + 2 (types IV, IV, I2, I2) [consistency]
+  dual of the conic of K_+1: -3*E**2 + 4*alpha**2 - 4*alpha*beta + 4*beta**2 = 0, i.e. Gamma_+: 4(S^2 - SD + D^2) = 3 m^2
+  Gamma_+ is an integral curve: Q(gamma(t); gamma'(t)) = 0 identically (parametrisation a = (2*t**2 - 2*t - 1)/(2*(t**2 - t + 1)), b = (t**2 - 4*t + 1)/(2*(t**2 - t + 1)))
+  kappa = 1 along Gamma_+
+  dual of the conic of K_-1: -3*E**2 + 4*alpha**2 + 4*alpha*beta + 4*beta**2 = 0, i.e. Gamma_-: 4(S^2 + SD + D^2) = 3 m^2
+  Gamma_- is an integral curve: Q(gamma(t); gamma'(t)) = 0 identically (parametrisation a = (2*t**2 + 2*t - 1)/(2*(t**2 + t + 1)), b = -(t**2 + 4*t + 1)/(2*(t**2 + t + 1)))
+  kappa = -1 along Gamma_-
+converse check: the dual curve of the smooth cubic K_2 satisfies F = 0 (it is a genus-1 integral curve)
+v3_web: all assertions passed

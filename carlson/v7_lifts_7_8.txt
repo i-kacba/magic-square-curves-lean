@@ -1,0 +1,190 @@
+Lifts of the 17 rational leaves of the web (15 lines, Gamma_+-) to X_A, |A| = 8 and 7
+(k, released cells, curve: b, r, genus, components, non-square constant classes => not defined over Q)
+k=8 released=[(1, 1)] S=0: b=3 r=2 genus=0 comps=32, components over Q  <-- genus <= 1
+k=8 released=[(1, 1)] D=0: b=3 r=2 genus=0 comps=32, components over Q  <-- genus <= 1
+k=8 released=[(1, 1)] S+D=sqrt3*m: b=7 r=6 genus=49 comps=2, line not over Q
+k=8 released=[(1, 1)] S-D=sqrt3*m: b=6 r=5 genus=17 comps=4, line not over Q
+k=8 released=[(1, 1)] S+D=-sqrt3*m: b=7 r=6 genus=49 comps=2, line not over Q
+k=8 released=[(1, 1)] S-D=-sqrt3*m: b=6 r=5 genus=17 comps=4, line not over Q
+k=8 released=[(1, 1)] Gamma_+: b=4 r=2 genus=1 comps=32, needs sqrt of ['3']  <-- genus <= 1
+k=8 released=[(1, 1)] Gamma_-: b=6 r=3 genus=5 comps=16, needs sqrt of ['3']
+k=8 released=[(1, 1)] cell(-1, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=8 released=[(1, 1)] cell(-1, 0): b=5 r=4 genus=5 comps=4, needs sqrt of ['-1', '-2', '2']
+k=8 released=[(1, 1)] cell(-1, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=8 released=[(1, 1)] cell(0, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['-1', '-2', '2']
+k=8 released=[(1, 1)] cell(0, 0): b=4 r=3 genus=1 comps=8, needs sqrt of ['-1']  <-- genus <= 1
+k=8 released=[(1, 1)] cell(0, 1): b=6 r=5 genus=17 comps=2, needs sqrt of ['2']
+k=8 released=[(1, 1)] cell(1, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=8 released=[(1, 1)] cell(1, 0): b=6 r=5 genus=17 comps=2, needs sqrt of ['2']
+k=8 released=[(1, 1)] cell(1, 1): b=5 r=4 genus=5 comps=8, needs sqrt of ['2']
+k=8 released=[(1, 0)] S=0: b=3 r=2 genus=0 comps=32, components over Q  <-- genus <= 1
+k=8 released=[(1, 0)] D=0: b=3 r=2 genus=0 comps=32, components over Q  <-- genus <= 1
+k=8 released=[(1, 0)] S+D=sqrt3*m: b=6 r=5 genus=17 comps=4, line not over Q
+k=8 released=[(1, 0)] S-D=sqrt3*m: b=6 r=5 genus=17 comps=4, line not over Q
+k=8 released=[(1, 0)] S+D=-sqrt3*m: b=6 r=5 genus=17 comps=4, line not over Q
+k=8 released=[(1, 0)] S-D=-sqrt3*m: b=6 r=5 genus=17 comps=4, line not over Q
+k=8 released=[(1, 0)] Gamma_+: b=6 r=3 genus=5 comps=16, needs sqrt of ['3']
+k=8 released=[(1, 0)] Gamma_-: b=6 r=3 genus=5 comps=16, needs sqrt of ['3']
+k=8 released=[(1, 0)] cell(-1, -1): b=4 r=3 genus=1 comps=8, needs sqrt of ['2']  <-- genus <= 1
+k=8 released=[(1, 0)] cell(-1, 0): b=6 r=5 genus=17 comps=2, needs sqrt of ['-1']
+k=8 released=[(1, 0)] cell(-1, 1): b=4 r=3 genus=1 comps=8, needs sqrt of ['2']  <-- genus <= 1
+k=8 released=[(1, 0)] cell(0, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['-1', '-2', '2']
+k=8 released=[(1, 0)] cell(0, 0): b=4 r=3 genus=1 comps=8, needs sqrt of ['-1']  <-- genus <= 1
+k=8 released=[(1, 0)] cell(0, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['-1', '-2', '2']
+k=8 released=[(1, 0)] cell(1, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=8 released=[(1, 0)] cell(1, 0): b=6 r=5 genus=17 comps=4, needs sqrt of ['-1', '-2', '2']
+k=8 released=[(1, 0)] cell(1, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=8 released=[(0, 0)] S=0: b=3 r=2 genus=0 comps=32, components over Q  <-- genus <= 1
+k=8 released=[(0, 0)] D=0: b=3 r=2 genus=0 comps=32, components over Q  <-- genus <= 1
+k=8 released=[(0, 0)] S+D=sqrt3*m: b=7 r=6 genus=49 comps=2, line not over Q
+k=8 released=[(0, 0)] S-D=sqrt3*m: b=7 r=6 genus=49 comps=2, line not over Q
+k=8 released=[(0, 0)] S+D=-sqrt3*m: b=7 r=6 genus=49 comps=2, line not over Q
+k=8 released=[(0, 0)] S-D=-sqrt3*m: b=7 r=6 genus=49 comps=2, line not over Q
+k=8 released=[(0, 0)] Gamma_+: b=4 r=2 genus=1 comps=32, needs sqrt of ['3']  <-- genus <= 1
+k=8 released=[(0, 0)] Gamma_-: b=4 r=2 genus=1 comps=32, needs sqrt of ['3']  <-- genus <= 1
+k=8 released=[(0, 0)] cell(-1, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=8 released=[(0, 0)] cell(-1, 0): b=6 r=5 genus=17 comps=2, needs sqrt of ['-1']
+k=8 released=[(0, 0)] cell(-1, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=8 released=[(0, 0)] cell(0, -1): b=6 r=5 genus=17 comps=2, needs sqrt of ['-1']
+k=8 released=[(0, 0)] cell(0, 0): b=4 r=3 genus=1 comps=16, needs sqrt of ['-1']  <-- genus <= 1
+k=8 released=[(0, 0)] cell(0, 1): b=6 r=5 genus=17 comps=2, needs sqrt of ['-1']
+k=8 released=[(0, 0)] cell(1, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=8 released=[(0, 0)] cell(1, 0): b=6 r=5 genus=17 comps=2, needs sqrt of ['-1']
+k=8 released=[(0, 0)] cell(1, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=7 released=[(1, 0), (1, 1)] S=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(1, 0), (1, 1)] D=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(1, 0), (1, 1)] S+D=sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(1, 0), (1, 1)] S-D=sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(1, 0), (1, 1)] S+D=-sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(1, 0), (1, 1)] S-D=-sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(1, 0), (1, 1)] Gamma_+: b=4 r=2 genus=1 comps=16, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(1, 0), (1, 1)] Gamma_-: b=6 r=3 genus=5 comps=8, needs sqrt of ['3']
+k=7 released=[(1, 0), (1, 1)] cell(-1, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(1, 0), (1, 1)] cell(-1, 0): b=5 r=4 genus=5 comps=2, needs sqrt of ['-1']
+k=7 released=[(1, 0), (1, 1)] cell(-1, 1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(1, 0), (1, 1)] cell(0, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1', '-2', '2']  <-- genus <= 1
+k=7 released=[(1, 0), (1, 1)] cell(0, 0): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1']  <-- genus <= 1
+k=7 released=[(1, 0), (1, 1)] cell(0, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(1, 0), (1, 1)] cell(1, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(1, 0), (1, 1)] cell(1, 0): b=6 r=5 genus=17 comps=2, needs sqrt of ['2']
+k=7 released=[(1, 0), (1, 1)] cell(1, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=7 released=[(1, -1), (1, 1)] S=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(1, -1), (1, 1)] D=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(1, -1), (1, 1)] S+D=sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(1, -1), (1, 1)] S-D=sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(1, -1), (1, 1)] S+D=-sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(1, -1), (1, 1)] S-D=-sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(1, -1), (1, 1)] Gamma_+: b=4 r=2 genus=1 comps=16, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(1, -1), (1, 1)] Gamma_-: b=4 r=2 genus=1 comps=16, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(1, -1), (1, 1)] cell(-1, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(1, -1), (1, 1)] cell(-1, 0): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1', '-2', '2']  <-- genus <= 1
+k=7 released=[(1, -1), (1, 1)] cell(-1, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(1, -1), (1, 1)] cell(0, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(1, -1), (1, 1)] cell(0, 0): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1']  <-- genus <= 1
+k=7 released=[(1, -1), (1, 1)] cell(0, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(1, -1), (1, 1)] cell(1, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=7 released=[(1, -1), (1, 1)] cell(1, 0): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(1, -1), (1, 1)] cell(1, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=7 released=[(0, 1), (1, 0)] S=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, 1), (1, 0)] D=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, 1), (1, 0)] S+D=sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, 1), (1, 0)] S-D=sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, 1), (1, 0)] S+D=-sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, 1), (1, 0)] S-D=-sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, 1), (1, 0)] Gamma_+: b=6 r=3 genus=5 comps=8, needs sqrt of ['3']
+k=7 released=[(0, 1), (1, 0)] Gamma_-: b=6 r=3 genus=5 comps=8, needs sqrt of ['3']
+k=7 released=[(0, 1), (1, 0)] cell(-1, -1): b=3 r=2 genus=0 comps=8, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, 1), (1, 0)] cell(-1, 0): b=5 r=4 genus=5 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, 1), (1, 0)] cell(-1, 1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, 1), (1, 0)] cell(0, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, 1), (1, 0)] cell(0, 0): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1']  <-- genus <= 1
+k=7 released=[(0, 1), (1, 0)] cell(0, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['-1', '-2', '2']
+k=7 released=[(0, 1), (1, 0)] cell(1, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, 1), (1, 0)] cell(1, 0): b=5 r=4 genus=5 comps=4, needs sqrt of ['-1', '-2', '2']
+k=7 released=[(0, 1), (1, 0)] cell(1, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(0, 1), (1, -1)] S=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, 1), (1, -1)] D=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, 1), (1, -1)] S+D=sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, 1), (1, -1)] S-D=sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(0, 1), (1, -1)] S+D=-sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, 1), (1, -1)] S-D=-sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(0, 1), (1, -1)] Gamma_+: b=6 r=3 genus=5 comps=8, needs sqrt of ['3']
+k=7 released=[(0, 1), (1, -1)] Gamma_-: b=4 r=2 genus=1 comps=16, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(0, 1), (1, -1)] cell(-1, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, 1), (1, -1)] cell(-1, 0): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1', '-2', '2']  <-- genus <= 1
+k=7 released=[(0, 1), (1, -1)] cell(-1, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(0, 1), (1, -1)] cell(0, -1): b=6 r=5 genus=17 comps=1, components over Q
+k=7 released=[(0, 1), (1, -1)] cell(0, 0): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1']  <-- genus <= 1
+k=7 released=[(0, 1), (1, -1)] cell(0, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['-1', '-2', '2']
+k=7 released=[(0, 1), (1, -1)] cell(1, -1): b=4 r=3 genus=1 comps=8, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, 1), (1, -1)] cell(1, 0): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(0, 1), (1, -1)] cell(1, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(0, 0), (1, 1)] S=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, 0), (1, 1)] D=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, 0), (1, 1)] S+D=sqrt3*m: b=7 r=6 genus=49 comps=1, line not over Q
+k=7 released=[(0, 0), (1, 1)] S-D=sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(0, 0), (1, 1)] S+D=-sqrt3*m: b=7 r=6 genus=49 comps=1, line not over Q
+k=7 released=[(0, 0), (1, 1)] S-D=-sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(0, 0), (1, 1)] Gamma_+: b=2 r=1 genus=0 comps=32, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 1)] Gamma_-: b=4 r=2 genus=1 comps=16, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 1)] cell(-1, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 1)] cell(-1, 0): b=5 r=4 genus=5 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, 0), (1, 1)] cell(-1, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(0, 0), (1, 1)] cell(0, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, 0), (1, 1)] cell(0, 0): b=4 r=3 genus=1 comps=8, needs sqrt of ['-1']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 1)] cell(0, 1): b=6 r=5 genus=17 comps=1, components over Q
+k=7 released=[(0, 0), (1, 1)] cell(1, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(0, 0), (1, 1)] cell(1, 0): b=6 r=5 genus=17 comps=1, components over Q
+k=7 released=[(0, 0), (1, 1)] cell(1, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=7 released=[(0, 0), (1, 0)] S=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, 0), (1, 0)] D=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, 0), (1, 0)] S+D=sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(0, 0), (1, 0)] S-D=sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(0, 0), (1, 0)] S+D=-sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(0, 0), (1, 0)] S-D=-sqrt3*m: b=6 r=5 genus=17 comps=2, line not over Q
+k=7 released=[(0, 0), (1, 0)] Gamma_+: b=4 r=2 genus=1 comps=16, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 0)] Gamma_-: b=4 r=2 genus=1 comps=16, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 0)] cell(-1, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 0)] cell(-1, 0): b=5 r=4 genus=5 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, 0), (1, 0)] cell(-1, 1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 0)] cell(0, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, 0), (1, 0)] cell(0, 0): b=4 r=3 genus=1 comps=8, needs sqrt of ['-1']  <-- genus <= 1
+k=7 released=[(0, 0), (1, 0)] cell(0, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, 0), (1, 0)] cell(1, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(0, 0), (1, 0)] cell(1, 0): b=6 r=5 genus=17 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, 0), (1, 0)] cell(1, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(0, -1), (0, 1)] S=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, -1), (0, 1)] D=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(0, -1), (0, 1)] S+D=sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, -1), (0, 1)] S-D=sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, -1), (0, 1)] S+D=-sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, -1), (0, 1)] S-D=-sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(0, -1), (0, 1)] Gamma_+: b=6 r=3 genus=5 comps=8, needs sqrt of ['3']
+k=7 released=[(0, -1), (0, 1)] Gamma_-: b=6 r=3 genus=5 comps=8, needs sqrt of ['3']
+k=7 released=[(0, -1), (0, 1)] cell(-1, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, -1), (0, 1)] cell(-1, 0): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1', '-2', '2']  <-- genus <= 1
+k=7 released=[(0, -1), (0, 1)] cell(-1, 1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, -1), (0, 1)] cell(0, -1): b=6 r=5 genus=17 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, -1), (0, 1)] cell(0, 0): b=3 r=2 genus=0 comps=8, needs sqrt of ['-1']  <-- genus <= 1
+k=7 released=[(0, -1), (0, 1)] cell(0, 1): b=6 r=5 genus=17 comps=2, needs sqrt of ['-1']
+k=7 released=[(0, -1), (0, 1)] cell(1, -1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(0, -1), (0, 1)] cell(1, 0): b=4 r=3 genus=1 comps=4, needs sqrt of ['-1', '-2', '2']  <-- genus <= 1
+k=7 released=[(0, -1), (0, 1)] cell(1, 1): b=4 r=3 genus=1 comps=4, needs sqrt of ['2']  <-- genus <= 1
+k=7 released=[(-1, 1), (1, -1)] S=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(-1, 1), (1, -1)] D=0: b=3 r=2 genus=0 comps=16, components over Q  <-- genus <= 1
+k=7 released=[(-1, 1), (1, -1)] S+D=sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(-1, 1), (1, -1)] S-D=sqrt3*m: b=7 r=6 genus=49 comps=1, line not over Q
+k=7 released=[(-1, 1), (1, -1)] S+D=-sqrt3*m: b=5 r=4 genus=5 comps=4, line not over Q
+k=7 released=[(-1, 1), (1, -1)] S-D=-sqrt3*m: b=7 r=6 genus=49 comps=1, line not over Q
+k=7 released=[(-1, 1), (1, -1)] Gamma_+: b=6 r=3 genus=5 comps=8, needs sqrt of ['3']
+k=7 released=[(-1, 1), (1, -1)] Gamma_-: b=2 r=1 genus=0 comps=32, needs sqrt of ['3']  <-- genus <= 1
+k=7 released=[(-1, 1), (1, -1)] cell(-1, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(-1, 1), (1, -1)] cell(-1, 0): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(-1, 1), (1, -1)] cell(-1, 1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=7 released=[(-1, 1), (1, -1)] cell(0, -1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(-1, 1), (1, -1)] cell(0, 0): b=3 r=2 genus=0 comps=8, needs sqrt of ['-1']  <-- genus <= 1
+k=7 released=[(-1, 1), (1, -1)] cell(0, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(-1, 1), (1, -1)] cell(1, -1): b=5 r=4 genus=5 comps=4, needs sqrt of ['2']
+k=7 released=[(-1, 1), (1, -1)] cell(1, 0): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+k=7 released=[(-1, 1), (1, -1)] cell(1, 1): b=5 r=4 genus=5 comps=2, needs sqrt of ['2']
+v7_lifts_7_8: done

@@ -1,0 +1,10 @@
+4.1(1) corner line: ds^4, df ds^3 coefficients = -2f(s-f)(f^2-1), 6f(s-f)(f^2-1): True
+4.1(1) edge line: ds^4, df ds^3 coefficients = -2f(f-1)(f-2)(s+1-f), 6f(f-1)(f-2)(s+1-f): True
+4.1(1) centre line: coefficients of dg^4, dE dg^3, dE^2 dg^2, dE^3 dg, dE^4 as printed: True
+4.1(2) at (1:1:0): o = 1, degree-1 part = 2u dv^4 - 6u du^2 dv^2 + 4v du^3 dv: True
+4.1(2) at (0:0:1): o = 2, degree-2 part = u^2 dv^4 - 3u^2 du^2 dv^2 + 2uv du^3 dv: True
+4.1(2) at (0:1:1): o = 2, degree-2 part = u^2 dv^4 - 4uv du^3 dv + 3u^2 du^4: True
+Remark 4.3: prod_(c != centre) l_c = gamma^2 (1-gamma^2)^2 at m = 0 and omega_4|R = dgamma^4/(gamma^2 (gamma^2-1)^2): True
+Remark 5.6: disc_p Q(a,b;1,p) = -432 a^2 b^2 D T, T = (a^2-b^2)^2 + 2(a^2+b^2) - 3: True; factor over Q: [(a**4 - 2*a**2*b**2 + 2*a**2 + b**4 + 2*b**2 - 3, 1)]
+Remark 5.6: eta_4 vanishes as a tensor in the chart m = 1 exactly at [(-1, 0), (0, -1), (0, 1), (1, 0)]
+v2b_printed_formulas: all assertions passed
