@@ -1,0 +1,71 @@
+/-
+Statements proposed by the track `nine/genus-one` (REPORT.md, section 10).
+NOT compiled by this track (it does not run `lake`); intended for the Lean track to adapt.
+Everything here is finite or a polynomial identity.
+-/
+import Mathlib
+
+namespace MagicSquareCurves.NineGenusOne
+
+/-- The nine cells of the index grid. -/
+abbrev Cell := Fin 3 × Fin 3
+
+/-- Three cells are collinear in the affine index grid (coordinates 0,1,2 instead of -1,0,1). -/
+def collinear (a b c : Cell) : Bool :=
+  ((b.1.val : Int) - a.1.val) * ((c.2.val : Int) - a.2.val)
+    == ((b.2.val : Int) - a.2.val) * ((c.1.val : Int) - a.1.val)
+
+/-- Eight unordered collinear triples: 48 ordered triples of distinct collinear cells. -/
+theorem collinear_triples_count :
+    ((Finset.univ : Finset (Cell × Cell × Cell)).filter
+      (fun t => t.1 ≠ t.2.1 ∧ t.1 ≠ t.2.2 ∧ t.2.1 ≠ t.2.2 ∧ collinear t.1 t.2.1 t.2.2)).card = 48 := by
+  decide
+
+/-- Euler numbers: the nine-square surface, its resolution and the double cover at the nodes. -/
+theorem euler_numbers :
+    256 * 13 - 128 * 30 + 64 * 12 + 32 * 8 = (512 : Int) ∧ (576 + 768 : Int) = 12 * 112 ∧
+    (1152 + (2 * 512 - 256) : Int) = 12 * 160 := by
+  decide
+
+/-- Riemann-Roch for symmetric powers on the resolution W (K^2 = 576, c_2 = 768), times 12. -/
+theorem chi_sym_W (m : Int) :
+    (m + 1) * ((2 * m ^ 2 - 2 * m + 1) * 576 - (2 * m ^ 2 + 4 * m - 1) * 768)
+      = 12 * (-16 * (m + 1) * (2 * m ^ 2 + 22 * m - 7)) := by
+  ring
+
+/-- The identity behind the double cover: on the surface, z_P^2 + z_Q^2 = 2 z_M^2. -/
+theorem factor_identity (zP zQ zM : ℂ) (h : zP ^ 2 + zQ ^ 2 = 2 * zM ^ 2) :
+    (zP + Complex.I * zQ) * (zP - Complex.I * zQ) = 2 * zM ^ 2 := by
+  have : (zP + Complex.I * zQ) * (zP - Complex.I * zQ) = zP ^ 2 - Complex.I ^ 2 * zQ ^ 2 := by ring
+  rw [this, Complex.I_sq]; linear_combination h
+
+/-- The local chart of a node: the cone is the quotient of the plane by -1. -/
+theorem cone_chart (x y s : ℂ) (hs : s ^ 2 = 2) :
+    (x ^ 2 + y ^ 2) ^ 2 + (-Complex.I * (x ^ 2 - y ^ 2)) ^ 2 = 2 * (s * x * y) ^ 2 ∧
+    (x ^ 2 + y ^ 2) + Complex.I * (-Complex.I * (x ^ 2 - y ^ 2)) = 2 * x ^ 2 := by
+  constructor
+  · have h1 : (-Complex.I * (x ^ 2 - y ^ 2)) ^ 2 = Complex.I ^ 2 * (x ^ 2 - y ^ 2) ^ 2 := by ring
+    rw [h1, Complex.I_sq]; linear_combination (-2 * x ^ 2 * y ^ 2) * hs
+  · have h2 : Complex.I * (-Complex.I * (x ^ 2 - y ^ 2)) = -(Complex.I ^ 2) * (x ^ 2 - y ^ 2) := by ring
+    rw [h2, Complex.I_sq]; ring
+
+/-- First integral of the web of omega_3 (REPORT.md 7.5), cleared of denominators:
+    with kappa3 = p^2 (u^2-1) / (u^2 (p^2-1)) and M3 = a p (1-p^2) + u (u^2-1),
+    numerator(d kappa3/dp + a d kappa3/du) = -2 p M3 over the denominator u^3 (p^2-1)^2. -/
+theorem kappa3_identity (a p u : ℚ) :
+    (2 * p * (u ^ 2 - 1) * (p ^ 2 - 1) - p ^ 2 * (u ^ 2 - 1) * (2 * p)) * u
+      + a * (2 * p ^ 2 * (p ^ 2 - 1))
+      = -2 * p * (a * p * (1 - p ^ 2) + u * (u ^ 2 - 1)) := by
+  ring
+
+/-- The leaves of the web of omega_3: the cubing map of the conic Y0^2 = lam Y1^2 + (1-lam) Y2^2
+    lands on the quartic Q_lam after the substitution c_i = 1/Y_i (cleared of denominators). -/
+theorem quartic_from_conic (lam Y0 Y1 Y2 : ℚ) (h : Y0 ^ 2 = lam * Y1 ^ 2 + (1 - lam) * Y2 ^ 2) :
+    (1 - lam) * (Y1 * Y2) ^ 2 * (Y0 * Y2) ^ 2 - (Y0 * Y2) ^ 2 * (Y0 * Y1) ^ 2
+      + lam * (Y1 * Y2) ^ 2 * (Y0 * Y1) ^ 2 = 0 := by
+  have : (1 - lam) * (Y1 * Y2) ^ 2 * (Y0 * Y2) ^ 2 - (Y0 * Y2) ^ 2 * (Y0 * Y1) ^ 2
+      + lam * (Y1 * Y2) ^ 2 * (Y0 * Y1) ^ 2
+      = Y0 ^ 2 * Y1 ^ 2 * Y2 ^ 2 * (lam * Y1 ^ 2 + (1 - lam) * Y2 ^ 2 - Y0 ^ 2) := by ring
+  rw [this, h]; ring
+
+end MagicSquareCurves.NineGenusOne
