@@ -1,0 +1,18 @@
+cell arrangement: multiplicity -> number of points: {2: 12, 3: 8}
+B3 arrangement:              multiplicity -> number of points: {2: 6, 3: 4, 4: 3}
+cell lines after (m,a,b)->(m+a,m-a,b): {2: 12, 3: 8}  (projective invariant, as it must be)
+  lines: [('0', '1', '-1'), ('0', '1', '0'), ('0', '1', '1'), ('1/2', '1/2', '-1'), ('1/2', '1/2', '0'), ('1/2', '1/2', '1'), ('1', '0', '-1'), ('1', '0', '0'), ('1', '0', '1')]
+c2/n^6 = 13*n**2 - 38*n + 36   c1^2/n^6 = 28*n**2 - 76*n + 49   (3c2-c1^2)/n^6 = 11*n**2 - 38*n + 59
+discriminant of 11n^2 - 38n + 59 = -1152 < 0: 3c2 > c1^2 for every n, no uniform ball quotient
+  check complete quadrilateral n=5: c1^2 = 3 c2 ? True
+  check Hesse n=3: c1^2 = 3 c2 ? True
+six-subsets of the grid on a smooth conic: 2
+   ((-1, -1), (-1, 0), (0, -1), (0, 1), (1, 0), (1, 1))  conic: -x**2 + x*y - y**2 + 1 = 0;  missing cells: [(-1, 1), (0, 0), (1, -1)]
+     seventh cell (-1, 1): passes through 2 nodes [((-1, -1), (-1, 0)), ((0, 1), (1, 1))]
+     seventh cell (0, 0): passes through 3 nodes [((-1, -1), (1, 1)), ((-1, 0), (1, 0)), ((0, -1), (0, 1))]
+     seventh cell (1, -1): passes through 2 nodes [((-1, -1), (0, -1)), ((1, 0), (1, 1))]
+   ((-1, 0), (-1, 1), (0, -1), (0, 1), (1, -1), (1, 0))  conic: -x**2 - x*y - y**2 + 1 = 0;  missing cells: [(-1, -1), (0, 0), (1, 1)]
+     seventh cell (-1, -1): passes through 2 nodes [((-1, 0), (-1, 1)), ((0, -1), (1, -1))]
+     seventh cell (0, 0): passes through 3 nodes [((-1, 0), (1, 0)), ((-1, 1), (1, -1)), ((0, -1), (0, 1))]
+     seventh cell (1, 1): passes through 2 nodes [((-1, 1), (0, 1)), ((1, -1), (1, 0))]
+conic six-sets inside the seven square cells of the known example: []

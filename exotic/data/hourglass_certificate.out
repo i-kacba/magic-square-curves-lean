@@ -1,0 +1,13 @@
+(A) z = zeta^0 = 1:  identity holds: True
+(A) z = zeta^1 = w:  identity holds: True
+(A) z = zeta^2 = w - 1:  identity holds: True
+(A) z = zeta^3 = -1:  identity holds: True
+(A) z = zeta^4 = -w:  identity holds: True
+(A) z = zeta^5 = 1 - w:  identity holds: True
+(B) solution space dimension over Q: 2  free: [k6_a, k6_b]
+    M = [[0, 1, 0], [w - 1, 0, -w], [-w, 0, w - 1]]
+    kappa (T0 cells in hexagon order, then centre) = [-1, w - 1, w, 1, 1 - w, -w, 1]
+    det M = 2*w - 1
+    verified: T0 cells are constant multiples of q(z_c); the centre is a constant multiple of t1
+(C) Jacobian determinant at u1=2, u2=3: 44921*sqrt(546)/6643182 (nonzero: Phi is dominant)
+ALL CHECKS PASSED

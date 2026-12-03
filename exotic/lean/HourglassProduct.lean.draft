@@ -1,0 +1,56 @@
+/-
+Exotic track: Lean statements proposed for the Lean track (NOT compiled here; the exotic track does not run
+`lake` in the shared checkout).  The proofs given are the intended ones; all are closed by `ring` /
+`linear_combination` except `three_mul_sq_eq_sq`, which needs the irrationality of sqrt 3.
+See exotic/REPORT.md, section "Statements for Lean".
+-/
+import Mathlib
+
+namespace MagicSquareCurves.Exotic
+
+/-- The parametrisation of the hourglass plane by `E1 × E2`:
+`E1 : v1^2 = u1^3 - 1`, `E2 : v2^2 = u2 (u2^3 - 1)`, binary form `q = t0 Z^2 - t1 Z + t2`. -/
+def t0 (u1 u2 : ℚ) : ℚ := u1 ^ 2 * u2 - 2 * u1 * u2 ^ 2 + 1
+def t1 (v1 v2 : ℚ) : ℚ := -2 * v1 * v2
+def t2 (u1 u2 : ℚ) : ℚ := -(u1 ^ 2 * u2 ^ 2 + u1 - 2 * u2)
+
+/-- Key identity (exotic/REPORT.md, (A)), as an identity in any commutative ring: modulo the two curve
+equations and `z^6 = 1`, the binary form `q` at a sixth root of unity `z` is
+`-(Psi)^2 / (u2 (u1 - z^2)(u2 - z^2))`.  Pure polynomial identity; `ring` closes it. -/
+theorem key_identity {R : Type*} [CommRing R] (u1 v1 u2 v2 z : R) :
+    u2 * (u1 - z ^ 2) * (u2 - z ^ 2) *
+        ((u1 ^ 2 * u2 - 2 * u1 * u2 ^ 2 + 1) * z ^ 2 + 2 * v1 * v2 * z - (u1 ^ 2 * u2 ^ 2 + u1 - 2 * u2))
+      + (u2 * v1 * (z ^ 2 - u2) - z * v2 * (z ^ 2 - u1)) ^ 2
+    = u2 ^ 2 * (z ^ 2 - u2) ^ 2 * (v1 ^ 2 - (u1 ^ 3 - 1))
+      + z ^ 2 * (z ^ 2 - u1) ^ 2 * (v2 ^ 2 - u2 * (u2 ^ 3 - 1))
+      + u2 ^ 2 * (u1 - u2) ^ 2 * (z ^ 6 - 1) := by
+  ring
+
+/-- On the conic `4(S^2 + S D + D^2) = 3 m^2` (the conic tangent to the six cell lines of the hourglass
+six-set) the product of the antipodal cells `m + S`, `m - S` is one third of a square. -/
+theorem conic_pair_S (m S D : ℚ) (h : 4 * (S ^ 2 + S * D + D ^ 2) = 3 * m ^ 2) :
+    3 * ((m + S) * (m - S)) = (S + 2 * D) ^ 2 := by
+  linear_combination (-1 : ℚ) * h
+
+theorem conic_pair_D (m S D : ℚ) (h : 4 * (S ^ 2 + S * D + D ^ 2) = 3 * m ^ 2) :
+    3 * ((m + D) * (m - D)) = (2 * S + D) ^ 2 := by
+  linear_combination (-1 : ℚ) * h
+
+theorem conic_pair_SD (m S D : ℚ) (h : 4 * (S ^ 2 + S * D + D ^ 2) = 3 * m ^ 2) :
+    3 * ((m + (S + D)) * (m - (S + D))) = (S - D) ^ 2 := by
+  linear_combination (-1 : ℚ) * h
+
+/-- `3` is not the square of a rational: if `3 x^2 = y^2` then `x = 0`.  (Needs irrationality of sqrt 3,
+e.g. via `Nat.Prime.irrational_sqrt` or a 3-adic valuation argument.) -/
+theorem three_mul_sq_eq_sq (x y : ℚ) (h : 3 * x ^ 2 = y ^ 2) : x = 0 := by
+  sorry
+
+/-- Hence on that conic two antipodal cells are never both non-zero rational squares
+(stated for the pair `m ± S`; the pairs `m ± D`, `m ± (S + D)` are identical). -/
+theorem conic_no_square_pair (m S D a b : ℚ) (h : 4 * (S ^ 2 + S * D + D ^ 2) = 3 * m ^ 2)
+    (ha : m + S = a ^ 2) (hb : m - S = b ^ 2) : a * b = 0 := by
+  have h3 := conic_pair_S m S D h
+  rw [ha, hb] at h3
+  exact three_mul_sq_eq_sq (a * b) (S + 2 * D) (by rw [← h3]; ring)
+
+end MagicSquareCurves.Exotic

@@ -1,0 +1,30 @@
+configuration hourglass square cells [(-1, -1), (-1, 0), (0, -1), (0, 0), (0, 1), (1, 0), (1, 1)]
+columns: omitted cell c (Y_T with T = cells - {c})
+p=   5       2        2        2       10*       2        2        2    inert in Q(sqrt-3)
+p=   7       4        4        4        2        4        4        4    inert in Q(i)
+p=  11      14       14       14       22*      14       14       14    inert in Q(sqrt-3); inert in Q(i)
+p=  13       4        4        4       30        4        4        4    
+p=  17      34*      34*      34*      34*      34*      34*      34*   inert in Q(sqrt-3)
+p=  19      36       36       36       26       36       36       36    inert in Q(i)
+p=  23      14       14       14       46*      14       14       14    inert in Q(sqrt-3); inert in Q(i)
+p=  29      50       50       50       58*      50       50       50    inert in Q(sqrt-3)
+p=  31       4        4        4      -46        4        4        4    inert in Q(i)
+p=  37      36       36       36      174       36       36       36    
+p=  41      50       50       50       82*      50       50       50    inert in Q(sqrt-3)
+p=  43       4        4        4      -22        4        4        4    inert in Q(i)
+p=  47     -34      -34      -34       94*     -34      -34      -34    inert in Q(sqrt-3); inert in Q(i)
+p=  53      34       34       34      106*      34       34       34    inert in Q(sqrt-3)
+p=  59     110      110      110      118*     110      110      110    inert in Q(sqrt-3); inert in Q(i)
+p=  61       4        4        4      318        4        4        4    
+p=  67       4        4        4      122        4        4        4    inert in Q(i)
+p=  71     110      110      110      142*     110      110      110    inert in Q(sqrt-3); inert in Q(i)
+p=  73      36       36       36      246       36       36       36    
+p=  79     196      196      196     -142      196      196      196    inert in Q(i)
+p=  83     158      158      158      166*     158      158      158    inert in Q(sqrt-3); inert in Q(i)
+p=  89    -110     -110     -110      178*    -110     -110     -110    inert in Q(sqrt-3)
+p=  97     100      100      100      390      100      100      100    
+p= 101     194      194      194      202*     194      194      194    inert in Q(sqrt-3)
+p= 103     196      196      196      194      196      196      196    inert in Q(i)
+p= 107     142      142      142      214*     142      142      142    inert in Q(sqrt-3); inert in Q(i)
+p= 109     324      324      324      222      324      324      324    
+'*' marks A_T(p) divisible by p

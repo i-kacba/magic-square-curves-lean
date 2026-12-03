@@ -1,0 +1,19 @@
+reduction identity holds modulo the curve equations: True
+sixth roots: [1, e, e - 1, -1, -e, -e + 1]
+slice u2 = 2  field degree 4  odd places of Phi on E1:
+     Place (1/U, 1/U^2*W)  multiplicity 1
+     Place (U + 2/59*a^3 + 3/59*a^2 - 22/59*a + 18/59, W)  multiplicity 1
+     Place (U - 2/59*a^3 - 3/59*a^2 + 22/59*a + 41/59, W)  multiplicity 1
+     Place (U - 1, W)  multiplicity 1
+slice u2 = 3  field degree 4  odd places of Phi on E1:
+     Place (1/U, 1/U^2*W)  multiplicity 1
+     Place (U - 1, W)  multiplicity 1
+     Place (U - 2/315*a^3 - 1/105*a^2 + 10/21*a + 233/315, W)  multiplicity 1
+     Place (U + 2/315*a^3 + 1/105*a^2 - 10/21*a + 82/315, W)  multiplicity 1
+slice u2 = -1/2  field degree 2  odd places of Phi on E1:
+     Place (1/U, 1/U^2*W)  multiplicity 1
+     Place (U - 1, W)  multiplicity 1
+     Place (U - e + 1, W)  multiplicity 1
+     Place (U + e, W)  multiplicity 1
+
+
