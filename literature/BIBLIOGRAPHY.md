@@ -1,0 +1,74 @@
+# Bibliography
+
+Read = primary text read by the literature track on 2026-12-03 (version stated). Secondary = statement known only
+through the cited secondary source. Not obtained = paywalled or unavailable. Status: R = peer reviewed,
+P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
+
+## Core
+
+| Ref | Citation | URL / id | Read? | Status |
+|---|---|---|---|---|
+| Car26 | D. Carlson, Rational curves on the surface of 3×3 magic squares of squares, aiXiv:2612.00004v1 (submitted 2026-12-01; dated 30 Nov 2026), 22 pp. | https://aixiv.online/abs/2612.00004 ; repo https://github.com/drew2apps/magic-square-of-squares-lean | Read (LaTeX source, sha256 1211b25a…4b98) | P, AI-derived |
+| AS26 | A. Auel, B. Singer, The algebraic geometry of 3-by-3 magic squares of squares, arXiv:2609.09351v1 (8 Sep 2026), 43 pp. | https://arxiv.org/abs/2609.09351 | Read v1 | P |
+| BTVA22 | N. Bruin, J. Thomas, A. Várilly-Alvarado, Explicit computation of symmetric differentials and its application to quasi-hyperbolicity, Algebra Number Theory 16 (2022), 1377–1405, doi:10.2140/ant.2022.16.1377 | arXiv:1912.08908 | Read arXiv v3 | R |
+| Bre99 | A. Bremner, On squares of squares, Acta Arith. 88 (1999), 289–297, doi:10.4064/aa-88-3-289-297 | http://www.multimagie.com/Bremner1.pdf | Read (journal scan) | R |
+| Bre01 | A. Bremner, On squares of squares II, Acta Arith. 99 (2001), 289–308, doi:10.4064/aa99-3-6 | http://www.multimagie.com/Bremner2.pdf | Read (journal scan) | R |
+| MN26 | MagicNumbers (Ofer Tiber Labs), research archive, snapshot 2026-10-04 (213 documents) | https://labs.ofertiber.com/magic-square/research.html | Read | W, AI |
+| Boy05 | C. Boyer, Some notes on the magic squares of squares problem, Math. Intelligencer 27 (2005), no. 2, 52–64, doi:10.1007/BF02985794 | multimagie.com (beginning only) | Not obtained (full text) | R |
+| Boy-web | C. Boyer, multimagie.com pages: Magic squares of squares; Latest research (Last-Modified 2020-06-04); Enigmas (2020-06-02); Problems | http://www.multimagie.com/English/SquaresOfSquaresSearch.htm , …/Enigmas.htm | Read | W |
+| Boy04 | C. Boyer, A search for 3x3 magic squares having more than six square integers…, draft v2, 16 Sep 2004 | http://www.multimagie.com/Search.pdf | Partly (figures not machine-readable) | W |
+| Cha19 | B. Chaffin, Searching for a magic square of (mostly) squares, 17 Nov 2019 | https://benchaffin.com/magic-squares/magic-squares.html | Read | W |
+| Rob96 | J. P. Robertson, Magic squares of squares, Math. Mag. 69 (1996), 289–293, doi:10.1080/0025570X.1996.11996457 | — | Not obtained (secondary: Bre99) | R |
+| Rab02 | L. W. Rabern, Properties of magic squares of squares, manuscript July 2002 (Rose-Hulman Undergrad. Math. J. 4 (2003)) | https://landon.github.io/graphdata/Papers/magic.pdf | Read (manuscript) | P |
+| Sal97 | L. Sallows, The lost theorem, Math. Intelligencer 19 (1997), no. 4, 51–54 | http://www.multimagie.com/Sallows.pdf | Read | R |
+| Bue | D. A. Buell, A search for a magic hourglass, preprint (1999, posted 2004) | http://www.multimagie.com/Buell.pdf | Scan unreadable | P |
+| PTZ15 | P. Pierrat, F. Thiriet, P. Zimmermann, Magic squares of squares, note, 13 Mar 2015 | https://members.loria.fr/PZimmermann/papers/squares.pdf | Read | P |
+| Hil26 | O. Hill, On arithmetic progressions and a proof of the nonexistence of magic squares of squares, arXiv:2510.08286v3 [math.GM] (7 Apr 2026) | arXiv | Abstract/intro only | P, disputed |
+| PPL081 | Prize Problem Ledger, PPL 081: Boyer enigma #1 (checked 2026.07.27) | https://prizeproblems.org/problems/081/ | Read | W |
+
+## Methods that transfer
+
+| Ref | Citation | URL / id | Read? | Status |
+|---|---|---|---|---|
+| Hir83 | F. Hirzebruch, Arrangements of lines and algebraic surfaces, Arithmetic and Geometry II, Progr. Math. 36, Birkhäuser 1983, 113–140 | — | Not obtained; formula via Suc00 | R |
+| Suc00 | A. Suciu, Fundamental groups of line arrangements: enumerative aspects, arXiv:math/0010105v2 (Contemp. Math.) | arXiv | Read Thm 6.3 | R |
+| Pok18 | P. Pokora, Hirzebruch-Kummer covers of algebraic surfaces, arXiv:1805.01215v2 (Turkish J. Math. 43) | arXiv | Skimmed | R |
+| Par91 | R. Pardini, Abelian covers of algebraic varieties, J. reine angew. Math. 417 (1991), 191–213 | doi:10.1515/crll.1991.417.191 | Not obtained | R |
+| Des79 | M. Deschamps, Courbes de genre géométrique borné sur une surface de type général [d'après F. A. Bogomolov], Sém. Bourbaki 1977/78 exp. 519, LNM 710 (1979), 233–247 | https://www.numdam.org/item/SB_1977-1978__20__233_0.pdf | Read (OCR partly garbled) | R |
+| BDO06 | F. Bogomolov, B. De Oliveira, Hyperbolicity of nodal hypersurfaces, J. reine angew. Math. 596 (2006) | — | Not obtained (flaw noted in BTVA Rem. 4.3) | R |
+| RR14 | X. Roulleau, E. Rousseau, Canonical surfaces with big cotangent bundle, Duke Math. J. 163 (2014), 1337–1351 | arXiv:1303.3377 | Read v1 | R |
+| BIX25 | N. Bruin, N. Ilten, Z. Xu, Local Euler characteristics of A_n-singularities and their application to hyperbolicity, Épijournal Géom. Algébrique 9 (2025) | arXiv:2312.01722 | Downloaded, skimmed | R |
+| BDR26 | D. Brotbek, B. de Oliveira, E. Rousseau, Surfaces of general type with extremal cotangent dimension, arXiv:2609.18798 (16 Sep 2026) | arXiv | Abstract | P |
+| Xu26 | W.-Y. Xu, Symmetric differentials on weighted hypersurfaces, arXiv:2609.27625 (23 Sep 2026) | arXiv | Abstract | P |
+| Voj00 | P. Vojta, Diagonal quadratic forms and Hilbert's tenth problem, Contemp. Math. 270 (2000), 261–274, doi:10.1090/conm/270/04378 | — | Not obtained | R |
+| GF18 | N. García-Fritz, Quadratic sequences of powers and Mohanty's conjecture, Int. J. Number Theory 14 (2018), 479–507 | arXiv:1610.05340 | Read v1 | R |
+| GFU20 | N. García-Fritz, G. Urzúa, Families of explicit quasi-hyperbolic and hyperbolic surfaces, Math. Z. 296 (2020), 573–593, doi:10.1007/s00209-019-02439-x | arXiv:1804.07671 | Read v1 | R |
+| ALT14 | M. Artebani, A. Laface, D. Testa, On Büchi's K3 surface, arXiv:1212.1426v2 | arXiv | Abstract/intro | R |
+| ST | M. Stoll, D. Testa, Curves on the surface of cuboids (formerly The surface parametrizing cuboids), arXiv:1009.0388v3 (24 Sep 2026, accepted version) | arXiv | Read v3 | P (accepted) |
+| vL00 | R. van Luijk, On perfect cuboids, Doctoraalscriptie, Universiteit Utrecht, June 2000 | https://pub.math.leidenuniv.nl/~luijkrmvan/ps/cuboids.pdf | Read §3.4 | thesis |
+| EJSS26 | B. Enriquez, D. Jarossay, F. M. Saettone, Y. Svoray, The fundamental group of surfaces parametrizing cuboids, arXiv:2310.12710v3 (6 Jul 2026) | arXiv | Read Thm 2.1 | P |
+| FSM16 | E. Freitag, R. Salvati Manni, Parameterization of the box variety by theta functions, Michigan Math. J. 65 (2016), 675–691 | — | Not obtained | R |
+| BvG95 | F. Beukers, B. van Geemen, Rational cuboids, unpublished notes, Utrecht 1995 | — | Not obtained | — |
+| MSY92 | K. Matsumoto, T. Sasaki, M. Yoshida, The monodromy of the period map of a 4-parameter family of K3 surfaces and the hypergeometric function of type (3,6), Internat. J. Math. 3 (1992), 1–164 | — | Not obtained | R |
+| Miy08 | Y. Miyaoka, The orbibundle Miyaoka-Yau-Sakai inequality and an effective Bogomolov-McQuillan theorem, Publ. RIMS 44 (2008) | — | Not obtained (key input of Carlson's G1-B) | R |
+
+## Conjectures and theorems
+
+| Ref | Citation | Read? |
+|---|---|---|
+| Fal83 | G. Faltings, Endlichkeitssätze für abelsche Varietäten über Zahlkörpern, Invent. Math. 73 (1983), 349–366 | Not obtained; statement via Jav20 Thm 3.6 |
+| CHM97 | L. Caporaso, J. Harris, B. Mazur, Uniformity of rational points, J. AMS 10 (1997), 1–35 | Not obtained; statements via vL00 §3.4 |
+| Lan86 | S. Lang, Hyperbolic and Diophantine analysis, Bull. AMS 14 (1986), 159–205 | Not obtained (403) |
+| Jav20 | A. Javanpeykar, The Lang-Vojta conjectures on projective pseudo-hyperbolic varieties, arXiv:2002.11981v1 | Read §3 |
+
+## Other rings, near misses, related
+
+| Ref | Citation | URL / id | Read? |
+|---|---|---|---|
+| RY25 | N. Rome, S. Yamagishi, On the existence of magic squares of powers, Res. Number Theory 11 (2025), no. 4, 91 | arXiv:2406.09364v2 | Downloaded; statement via AS26 |
+| Cai19 | O. M. Cain, Gaussian integers, rings, finite fields, and the magic square of squares, arXiv:1908.03236v2 | arXiv | Read §1–4 headings |
+| JGE26 | J. Jääskeläinen, J. Gebra Eyesus, Complex magic squares and the squared Gaussian integer lattice, Math. Mag. (2026), doi:10.1080/0025570X.2026.2627855 | — | Abstract only |
+| HLL21 | S. Hengeveld, G. Labruna, A. Li, Magic squares of squares over a finite field, Contemp. Math. 773 (2021), 111–122, doi:10.1090/conm/773/15536 | — | Not obtained |
+| MR19 | P. Michaud-Rodgers, Magic squares of squares, Warwick student talk, 26 Feb 2019 | https://warwick.ac.uk/fac/sci/maths/people/staff/michaud/magisquarestalk.pdf | Read |
+| K71 | Kepler71, magic-square-of-squares (working record, Sep 2026) | https://github.com/Kepler71/magic-square-of-squares | Read README, two notes |
+| UWS | uwe-schwarz, magic-squares-of-squares (AI-generated archive) | https://github.com/uwe-schwarz/magic-squares-of-squares | Not read |
