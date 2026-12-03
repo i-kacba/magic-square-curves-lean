@@ -4,7 +4,7 @@
 \[
 (T(8a),T(8b),T(8c))=(9,10,8).
 \]
-Using the six-line ranks of Theorem K2 in surfaces/picard/REPORT.md, the nine-square surface has geometric Picard number **426**, and the three eight-square root surfaces have geometric Picard numbers **164, 157, 150** in the order 8a, 8b, 8c. Their geometric Picard numbers are \(35,34,36\), respectively. The eight-line ranks are proved here independently of the six-line ranks. The four root-surface counts use K2 as a prior written input pending independent review.
+The eight-line double planes have geometric Picard numbers \(35,34,36\), respectively. Using the six-line ranks of Theorem K2, the nine-square surface has geometric Picard number **426**, and the three eight-square root surfaces have geometric Picard numbers **164, 157, 150** in the order 8a, 8b, 8c. [Theorem K2](../../surfaces/picard/REPORT.md)
 
 | Surface | \(b_2\) | Six-line transcendental sum | Eight-line transcendental sum | Geometric Picard number |
 |---|---:|---:|---:|---:|
@@ -13,7 +13,7 @@ Using the six-line ranks of Theorem K2 in surfaces/picard/REPORT.md, the nine-sq
 | Eight-square root surface 8c | 254 | 96 | 8 | 150 |
 | Nine-square root surface | 766 | 256 | \(4\cdot9+4\cdot10+8=84\) | 426 |
 
-**Status.** The eight-line ranks and quotient calculations are a written proof, unrefereed, with exact finite-field certificates. The root-surface numbers follow by the character decomposition and are conditional on K2 as an input to this report. The polynomial and arrangement computations are computer algebra / numerics only. The count 426 is independent of the supplied 1204-by-1204 curve matrix.
+**Status — written proof, independently refereed.** The eight-line ranks have exact finite-field certificates. The root-surface numbers use the refereed six-line ranks of Theorem K2 and the character decomposition. [Eight-line review](../../reviews/nine-picard/REPORT.md) · [K2 review](../../reviews/picard-k3/REPORT.md) · [Character decomposition](../../reviews/picard-conflict/REPORT.md)
 
 ## 1. Reflection quotients
 
@@ -59,14 +59,23 @@ For the displayed cubic models, discriminants and \(c_4\) are computed by the po
 
 The values \(\chi=2\) give K3 surfaces. In particular \(T(E_0)=2\). The trivial lattice gives upper bounds \(4,5,4,6\) for \(T\) on the first four surfaces. For 8c the following split curves strengthen the geometric bound.
 
-- The line \(m=0\) splits with sheets \(w=\pm SD(S^2-D^2)\).
-- The conic \(m^2=S^2+D^2\) splits with sheets \(w=\pm2\mathrm i S^2D^2\).
+- The line \(m=0\) splits with sheets \(w=\pm SD(S^2-D^2)\) over \(\mathbf Q\), giving the trivial Galois character.
+- The conic \(m^2=S^2+D^2\) splits with sheets \(w=\pm2\mathrm i S^2D^2\) over \(\mathbf Q(\mathrm i)\), giving the character \(\chi_{-4}\).
 
-The differences between the two sheet classes are anti-invariant under the deck involution. They have negative self-intersection. Indeed, the sheets on the resolved double cover of the blown-up plane are graphs over the smooth strict transforms, so they are rational curves, and their canonical degrees are 1 and 2. Adjunction gives self-intersections \(-3\) and \(-4\) for the individual sheets, and intersection numbers between distinct sheets are nonnegative. The differences pair to zero. The only two plane intersections are \((0:1:\pm\mathrm i)\), both transverse and off the branch lines. The ratio of the two indicated square roots is \(-1\) at \(D=\mathrm i\) and \(+1\) at \(D=-\mathrm i\), giving opposite contributions. Thus the differences give two independent algebraic classes outside the 33-dimensional pullback and exceptional lattice. It follows that \(T(8c)\le44-35=9\). The decomposition \(2+2T(E_+)\) makes \(T(8c)\) even, so \(T(E_+)\le3\).
+The differences between the two sheet classes are anti-invariant under the deck involution. On the resolved double cover of the blown-up plane, the sheets are graphs over the smooth strict transforms. They are rational curves of canonical degree 1 for the line and 2 for the conic. Adjunction gives self-intersections \(-3\) and \(-4\), respectively. Since distinct sheets have nonnegative intersection, each difference has negative square.
+
+**Remark.** A third split curve is the conic \(m^2=S^2-3D^2\). On it the octic restricts to
+\[
+12D^4(m^2-D^2)^2
+=\frac{4}{27}\bigl((S^2-m^2)(S^2-4m^2)\bigr)^2.
+\]
+The two sheets are defined over \(\mathbf Q(\sqrt3)\), so their difference has Galois character \(\chi_{12}\). The same adjunction calculation gives a nonzero difference. The characters \(1,\chi_{-4},\chi_{12}\) are distinct, so the three differences are independent. They belong to the anti-invariant part and augment the 33-dimensional invariant lattice of the pullback of a line and the exceptional curves. This gives \(T(8c)\le44-36=8\) directly and hence \(T(E_+)\le3\). [Explicit split classes](../../reviews/nine-picard/REPORT.md)
 
 ## 3. Frobenius and specialization
 
-The plane arrangements keep their incidences in the primes used below. Their good-reduction models come from blowing up double and triple points, adding the exceptional branch curve over each triple, then blowing up the three new branch crossings over it. The double cover with disjoint branch components gives a smooth projective family. The sign and reflection actions extend to this construction. For the reflection quotients used in the arithmetic, the order is prime to the residue characteristic. Locally at a fixed point, averaging coordinates gives a trivial or sign action in each relative coordinate. The fixed locus is smooth over the base, and blowing up its isolated fixed points gives a smooth quotient family. The generic and special quotients are birational to the respective elliptic models. Their additional exceptional classes are algebraic and have Frobenius eigenvalues \(q\) times roots of unity. The absolute geometric discriminant square class is also invariant under such birational modifications between smooth surfaces.
+The plane arrangements keep their incidences at the primes used below. Blowing up the double and triple points and then the three branch crossings over each triple gives smooth projective double-plane resolutions in these characteristics.
+
+For the elliptic quotients, the Weierstrass fibre check recomputes the valuations of \(\Delta,c_4,c_6\) in the finite and minimal infinity charts. The configurations in §2 persist at \(7,11,13\), and at \(19\) for 8b \(E_+\). In each model used for specialization the three cubic roots are explicit polynomials on the finite chart and integral in the chart at infinity. Their pairwise differences retain their orders of vanishing at every bad fibre. Over the local ring at a prime used for that model, one can therefore separate the three root graphs in the ruled surface by the same successive blow-ups in both fibres. Including the exceptional curves of odd branch multiplicity and blowing up any remaining branch crossings gives a smooth projective double-cover model, birational in each fibre to the corresponding Weierstrass resolution. Any additional exceptional classes are algebraic. Blow-ups preserve the absolute geometric discriminant square class. [Referee's fibre check](../../reviews/nine-picard/REPORT.md#b-the-elliptic-surfaces) · [Exact calculation](../../reviews/nine-picard/check_geometry.py)
 
 For the full eight-line double plane, the obvious lattice has rank \(1+t_2+4t_3\). All its classes are defined over the residue field in the primes used. Resolving a rational double point replaces one point by \(q+1\) points. Over a rational triple point the four exceptional rational curves form a tree, increasing the count by \(4q\). In the canonical double-cover construction each nonbranch exceptional line is covered by a conic with two rational branch points and hence \(q+1\) points. Therefore the trace on the complement of the obvious lattice is \(\sum_{\mathbf P^2(\mathbf F_q)}\chi_q(\prod\ell_c)\). This sum assigns zero to branch points, as required after subtracting the base-plane point count. Its complementary dimensions are 9, 10 and 11. traces.json gives exact sums for \(p=5,7,11,13\). The elliptic quotient sums at \(7,11,13\) are in elliptic_traces.json. At \(p=5\) the noncyclotomic degrees are \(6,8,4\), and at \(p=7\) they are \(6,6,6\). For 8c at \(p=7\) the first five moments alone admit an additional polynomial of noncyclotomic degree 10. The elliptic decomposition excludes that polynomial, since the two equal K3 summands give noncyclotomic degree two each and \(E_0\) has complement dimension two.
 
@@ -103,7 +112,7 @@ The classes differ in each row. Under the assumed rank, the characteristic-zero 
 
 Consequently the ranks of the eight-line double planes are \(4+5=9,\ 4+6=10,\ 2+2\cdot3=8\). The eight-subset counts are four, four and one by the released cell orbit. The six-subset rank sum of 256 and the corresponding three sums 81, 87 and 96 are recomputed by certificate.py using the ranks in Theorem K2. [Six-line ranks](../../surfaces/picard/REPORT.md) · [Eight-subset character decomposition](../../reviews/picard-conflict/REPORT.md)
 
-## Reproduction and statements for Lean
+## Reproduction
 
 The certificate checker uses the stored exact traces for the table and recomputes the polynomials, discriminant classes and composition sums. Use Python with NumPy and SymPy. To recompute the finite-field traces before checking, pass --recount.
 
@@ -119,9 +128,10 @@ cc -std=c17 -O3 -o ./count-eight-planes nine/picard/count.c
 .venv/bin/python -B -I nine/picard/frobenius.py ./count-eight-planes eight-planes.json 5:6 7:5 11:4 13:4
 ~~~
 
-The finite-field computations are deterministic. The program uses a primitive polynomial basis from surfaces/picard/frobenius.py and counts characters in two affine charts plus their remaining point. A degree-\(r\) call uses \(O(p^{2r})\) additions and character lookups, with field additions split into two base-\(p\) digit blocks. The point-count input and all rank arithmetic use integers or rationals. The frame normalization, Weierstrass identities, reciprocal polynomial reconstruction, square classes and orbit-weighted rank calculations can be formalized separately in Lean. The quotient Hodge comparison, fibre classification, specialization and Artin–Tate are named geometric inputs.
+The finite-field computations are deterministic. The program uses a primitive polynomial basis from surfaces/picard/frobenius.py and counts characters in two affine charts plus their remaining point. A degree-\(r\) call uses \(O(p^{2r})\) additions and character lookups, with field additions split into two base-\(p\) digit blocks. The point-count input and all rank arithmetic use integers or rationals.
 
-## Next
+## Statements for Lean
 
-1. Independently review the quotient and specialization argument, including the conditional use of Artin–Tate for the elliptic surface with \(\chi=3\).
-2. Integrate the four root-surface numbers with Theorem K2 and its six-line verification. The companion curve matrix rank 424 leaves two dimensions compared with the nine-square Picard number.
+- Enumerate the six-subset orbits to obtain 20, 40 and 24 subsets of Picard rank 20, 19 and 18, respectively. Enumerate the eight-subset types with multiplicities \(4,4,1\). Given the geometric ranks, check \(20\cdot2+40\cdot3+24\cdot4=256\), \(4\cdot9+4\cdot10+8=84\), and \(766-256-84=426\).
+- Verify the three split-curve identities in §2 by polynomial reduction modulo the line or conic equation.
+- Verify the equations for \(E_+,E_-,E_0\) by substitution and clearing denominators. The quotient Hodge comparison, fibre classification, specialization and Artin–Tate remain named geometric inputs.
