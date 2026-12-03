@@ -40,17 +40,20 @@ P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
 | BIX25 | N. Bruin, N. Ilten, Z. Xu, Local Euler characteristics of A_n-singularities and their application to hyperbolicity, Épijournal Géom. Algébrique 9 (2025) | arXiv:2312.01722 | Downloaded, skimmed | R |
 | BDR26 | D. Brotbek, B. de Oliveira, E. Rousseau, Surfaces of general type with extremal cotangent dimension, arXiv:2609.18798 (16 Sep 2026) | arXiv | Abstract | P |
 | Xu26 | W.-Y. Xu, Symmetric differentials on weighted hypersurfaces, arXiv:2609.27625 (23 Sep 2026) | arXiv | Abstract | P |
-| Voj00 | P. Vojta, Diagonal quadratic forms and Hilbert's tenth problem, Contemp. Math. 270 (2000), 261–274, doi:10.1090/conm/270/04378 | — | Not obtained | R |
+| Voj00 | P. Vojta, Diagonal quadratic forms and Hilbert's tenth problem, Contemp. Math. 270 (2000), 261–274, doi:10.1090/conm/270/04378 | — | Not obtained (AMS bot challenge); Theorem quoted verbatim via GF15 | R |
+| GF15 | N. C. García Fritz, Curves of low genus on surfaces and applications to Diophantine problems, PhD thesis, Queen's University, Aug 2015 | http://hdl.handle.net/1974/13545 | Read (Thm 2.9 = Vojta, Thm 5.2) | thesis |
+| GF18b | N. García-Fritz, Sequences of powers with second differences equal to two and hyperbolicity, Trans. AMS 370 (2018), 3441–3466 | — | Not read; statements via GF15 | R |
+| CGF25 | J. Caro, N. García-Fritz, Linear x-coordinate relations of triples on elliptic curves, J. Number Theory 271 (2025), 109–121 | arXiv:2310.17592v1 | Read (Thm 1.2 checked on page image) | R |
 | GF18 | N. García-Fritz, Quadratic sequences of powers and Mohanty's conjecture, Int. J. Number Theory 14 (2018), 479–507 | arXiv:1610.05340 | Read v1 | R |
 | GFU20 | N. García-Fritz, G. Urzúa, Families of explicit quasi-hyperbolic and hyperbolic surfaces, Math. Z. 296 (2020), 573–593, doi:10.1007/s00209-019-02439-x | arXiv:1804.07671 | Read v1 | R |
 | ALT14 | M. Artebani, A. Laface, D. Testa, On Büchi's K3 surface, arXiv:1212.1426v2 | arXiv | Abstract/intro | R |
-| ST | M. Stoll, D. Testa, Curves on the surface of cuboids (formerly The surface parametrizing cuboids), arXiv:1009.0388v3 (24 Sep 2026, accepted version) | arXiv | Read v3 | P (accepted) |
+| ST | M. Stoll, D. Testa, Curves on the surface of cuboids (v1/v2 title: The surface parametrizing cuboids), arXiv:1009.0388v3 (24 Sep 2026, accepted version); Magma code [Sto25] https://www.mathe2.uni-bayreuth.de/stoll/magma/index.html#Cuboids | arXiv | Read v3 in full; digest STOLL-TESTA.md | P (accepted) |
 | vL00 | R. van Luijk, On perfect cuboids, Doctoraalscriptie, Universiteit Utrecht, June 2000 | https://pub.math.leidenuniv.nl/~luijkrmvan/ps/cuboids.pdf | Read §3.4 | thesis |
 | EJSS26 | B. Enriquez, D. Jarossay, F. M. Saettone, Y. Svoray, The fundamental group of surfaces parametrizing cuboids, arXiv:2310.12710v3 (6 Jul 2026) | arXiv | Read Thm 2.1 | P |
 | FSM16 | E. Freitag, R. Salvati Manni, Parameterization of the box variety by theta functions, Michigan Math. J. 65 (2016), 675–691 | — | Not obtained | R |
 | BvG95 | F. Beukers, B. van Geemen, Rational cuboids, unpublished notes, Utrecht 1995 | — | Not obtained | — |
 | MSY92 | K. Matsumoto, T. Sasaki, M. Yoshida, The monodromy of the period map of a 4-parameter family of K3 surfaces and the hypergeometric function of type (3,6), Internat. J. Math. 3 (1992), 1–164 | — | Not obtained | R |
-| Miy08 | Y. Miyaoka, The orbibundle Miyaoka-Yau-Sakai inequality and an effective Bogomolov-McQuillan theorem, Publ. RIMS 44 (2008) | — | Not obtained (key input of Carlson's G1-B) | R |
+| Miy08 | Y. Miyaoka, The orbibundle Miyaoka-Yau-Sakai inequality and an effective Bogomolov-McQuillan theorem, Publ. RIMS 44 (2008), no. 2, 403–417, doi:10.2977/PRIMS/1210167331 | https://www.kurims.kyoto-u.ac.jp/~prims/pdf/44-2/44-2-15.pdf | Read in full; MIYAOKA.md | R |
 
 ## Conjectures and theorems
 
@@ -67,8 +70,11 @@ P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
 |---|---|---|---|
 | RY25 | N. Rome, S. Yamagishi, On the existence of magic squares of powers, Res. Number Theory 11 (2025), no. 4, 91 | arXiv:2406.09364v2 | Downloaded; statement via AS26 |
 | Cai19 | O. M. Cain, Gaussian integers, rings, finite fields, and the magic square of squares, arXiv:1908.03236v2 | arXiv | Read §1–4 headings |
-| JGE26 | J. Jääskeläinen, J. Gebra Eyesus, Complex magic squares and the squared Gaussian integer lattice, Math. Mag. (2026), doi:10.1080/0025570X.2026.2627855 | — | Abstract only |
-| HLL21 | S. Hengeveld, G. Labruna, A. Li, Magic squares of squares over a finite field, Contemp. Math. 773 (2021), 111–122, doi:10.1090/conm/773/15536 | — | Not obtained |
+| JGE26 | J. Jääskeläinen, J. Gebra Eyesus, Complex magic squares and the squared Gaussian integer lattice, Math. Mag. (2026), doi:10.1080/0025570X.2026.2627855 (open access) | — | Abstract only (publisher and Helsinki portal serve bot challenges) |
+| HLL21 | S. Hengeveld, G. Labruna, A. Li, Magic squares of squares over a finite field, Contemp. Math. 773 (2021), 111–122, doi:10.1090/conm/773/15536 | — | Not obtained (AMS bot challenge); Labruna's 2018 thesis (Montclair) also 403 |
 | MR19 | P. Michaud-Rodgers, Magic squares of squares, Warwick student talk, 26 Feb 2019 | https://warwick.ac.uk/fac/sci/maths/people/staff/michaud/magisquarestalk.pdf | Read |
+| MR19d | P. Michaud-Rodgers, Magic Squares of Squares, MA4K9 dissertation, University of Warwick, April 2019 (hourglass surface: 24 nodes, no lines, 32 conics over Q(√3), degree-4 curves over Q(i, √3)) | https://warwick.ac.uk/fac/sci/maths/people/staff/michaud/fourthyearproject.pdf | Read §5 (undergraduate thesis) |
+| Mor11 | L. Morgenstern, notes on multimagie.com (Dec 2011–Jan 2012): Magic 7-Square and 2-Negative; Semi-Magic Hourglass; Magic Squares of Gaussian Integers; Magic Squares of Squares Modulo 2^N | http://www.multimagie.com/English/Morgenstern12.htm (…13, 16, 17) | Read 12, 13, 16 |
+| Gut | E. Gutierrez, seven-square magic squares with Gaussian-integer roots (received Apr 2016, Apr 2018), reported on multimagie.com; http://www.oddwheel.com/ | multimagie Latest-research page | Read (as reported) |
 | K71 | Kepler71, magic-square-of-squares (working record, Sep 2026) | https://github.com/Kepler71/magic-square-of-squares | Read README, two notes |
 | UWS | uwe-schwarz, magic-squares-of-squares (AI-generated archive) | https://github.com/uwe-schwarz/magic-squares-of-squares | Not read |

@@ -28,19 +28,30 @@ Carlson and X_ms of Bruin-Thomas-Várilly-Alvarado.
    2020-06-02/04). Exhaustive seven-square searches: Chaffin (square centre cell up to 10^28, non-square centre
    up to 10^14, ~2008, reported 2019); MagicNumbers (square centre root up to 10^8, non-square centre up to
    5·10^10, 2026). Bremner's 1999/2001 example remains the only one.
-5. **Genus 1 on X_9 is under active (unrefereed, AI-written) attack in Carlson's public repository**: a
-   double cover of X_9 branched exactly at the 256 nodes with K^2 = 1152 > c2 = 768, a degree bound
-   d ≤ 152 for plane images of genus-1 curves *given* a remark of Miyaoka (2008) that nobody has checked,
-   and no genus-1 curve over a plane quintic (Magma). See A.10. Stage IV should referee this first.
+5. **Genus 1 on X_9: a degree bound d ≤ 152 for plane images of genus-1 curves**, from Carlson's public
+   repository (AI-written, unrefereed): a double cover of X_9 branched exactly at the 256 nodes
+   (K^2 = 1152 > c2 = 768) plus Miyaoka, Publ. RIMS 44 (2008), Theorem 1.3 (i) and Remark G. We obtained
+   Miyaoka's paper, confirmed Remark G verbatim, checked the argument line by line and reproduced the bound
+   exactly (`MIYAOKA.md`, `miyaoka_bound.py`): no significant issues; the step still to referee is the
+   node-branched double cover. The same method gives partial bounds on the 96-node eight-square surface and
+   nothing on the seven-square surfaces.
 6. **The conditional finiteness theorem (section C.2) is prior art**, not new: Stoll-Testa §7 for cuboids;
    Kepler71's note of 14 Sep 2026 and Carlson's repository (C1) for this surface. We give an exact draft and
    list what it does not give.
 7. **The closest model for X_7 is the perfect-cuboid surface** (4 quadrics in P^6, K^2 = 16 < c2 = 80, 48
    nodes): even there, finiteness of genus-≤1 curves is open (Stoll-Testa Question 7.5, accepted Sep 2026).
-   Their Picard-lattice method is the realistic template for classifying low-degree curves on X_7.
+   Their Picard-lattice method is the realistic template for classifying low-degree curves on X_7
+   (digest: `STOLL-TESTA.md`; the cuboid surface is itself a Kummer cover of the plane branched along seven
+   lines with six triple points, and is not isomorphic to any seven-square surface).
+8. **Curves of genus 0 on a seven-square surface are known over a quadratic field.** Michaud-Rodgers
+   (Warwick dissertation, 2019) found 32 conics over Q(√3) on the magic-hourglass surface (configuration 7.I),
+   giving a one-parameter family of hourglasses with seven distinct square entries over Q(√3), and curves of
+   degree 4 over Q(i, √3). Over Q, the only known seven-square example is still Bremner's (configuration 7.IV).
+   Section E lists, per configuration, what is known and what has been searched.
 
 The sections below are ordered as requested: A (core papers), then B (methods that transfer),
-C (conjectures and the conditional theorem), D (other rings, near misses), Gaps.
+C (conjectures and the conditional theorem), D (other rings, near misses), E (the eight seven-cell
+configurations), Gaps. Separate digests: `MIYAOKA.md`, `STOLL-TESTA.md`.
 
 ---
 
@@ -417,7 +428,7 @@ Placed in section A because it settles finiteness on X_9.
   non-square entries may be negative or zero; the known example has all entries positive. Treat
   positivity of all nine entries as required to be safe.
 - **Currency of the status.** The site was last modified in June 2020; its last search-log entry is dated
-  "Received May 18, 2020". No newer statement from the sponsor was found. the project brief's "Prize Problem Ledger"
+  "Received May 18, 2020". No newer statement from the sponsor was found. The project brief's "Prize Problem Ledger"
   was not located (see Gaps). MagicNumbers (research page, further-reading list) also mentions
   "Numberphile, 'A Magic Square Breakthrough' (2025) … and the announcement of Matt Parker's US$10,000 prize"
   — not verified at the primary source yet (Gaps).
@@ -501,7 +512,9 @@ recent claims on genus 1 and on families, and the project must not redo them bli
   - Not safe per their own review: anything about genus-1 curves of degree 6 ≤ d ≤ 152 ("not classified"), or
     "that the 16 are the only ones (that hypothesis, H16, is open)".
   Reference for Miyaoka: Y. Miyaoka, *The orbibundle Miyaoka-Yau-Sakai inequality and an effective
-  Bogomolov-McQuillan theorem*, Publ. RIMS 44 (2008) — **not obtained by us**; it is the key input to check.
+  Bogomolov-McQuillan theorem*, Publ. RIMS 44 (2008), 403–417 — **read in full; see `MIYAOKA.md`**: Remark G
+  (p. 408) reads as quoted, the use of it is legitimate, and our independent recomputation reproduces
+  d ≤ 152 and the table D(S1).
 - **Kepler71** https://github.com/Kepler71/magic-square-of-squares (created 2026-09-12, last push 2026-09-26;
   "working record of a two-day computational study … The problem is not solved here."). Claims (proved (SW)):
   exclusion of three edge-pair ratio families at every scale via genus-2 curves, Weil restriction and elliptic
@@ -614,9 +627,18 @@ recent claims on genus 1 and on families, and the project must not redo them bli
 
 - **Vojta.** P. Vojta, *Diagonal quadratic forms and Hilbert's tenth problem*, in Hilbert's Tenth Problem:
   Relations with Arithmetic and Algebraic Geometry (Ghent, 1999), Contemp. Math. 270, AMS 2000, 261–274,
-  doi:10.1090/conm/270/04378. **Primary text not obtained** (AMS paywall). Content as summarised by
-  García-Fritz (arXiv:1610.05340, introduction): Vojta found all curves of genus 0 or 1 on the Büchi surfaces
-  with an explicit symmetric differential and thereby solved Büchi's problem conditionally on Bombieri-Lang.
+  doi:10.1090/conm/270/04378. **Primary text not obtained** (AMS paywall; the AMS site also serves a bot
+  challenge to scripted and headless-browser access). Statement as quoted verbatim in N. C. García Fritz, *Curves
+  of low genus on surfaces and applications to Diophantine problems*, PhD thesis, Queen's University, August
+  2015, http://hdl.handle.net/1974/13545 (secondary; read): the Büchi surface is
+  B_n: 2x0^2 = x_{i}^2 − 2x_{i+1}^2 + x_{i+2}^2 (i = 1, …, n − 2) in P^n, and "Theorem 2.9 (Vojta). For n ≥ 8,
+  the only curves of genus 0 or 1 on B_n are the 2^n lines ±x1 = ±x2 − x0 = . . . = ±xn − (n − 1)x0." The thesis
+  continues: "Under the Bombieri-Lang conjecture for the surface B_n, we thus obtain that all but finitely many
+  rational points on B_n lie on these curves." The k-th power version, thesis Theorem 5.2 (= García-Fritz,
+  *Sequences of powers with second differences equal to two and hyperbolicity*, Trans. AMS 370 (2018),
+  3441–3466; journal version not read): "(a) For k > 2 and n ≥ 8, there are no curves of genus 0 or 1 on
+  X_{n,k}. (b) For k ≥ 6 and n ≥ 4, there are no curves of genus 0 or 1 on X_{n,k}." Thesis Theorem 1.5: "For
+  n ≥ 11, the only curves of genus 0 or 1 on X_n are the trivial" [lines].
 - **García-Fritz.** N. García-Fritz, *Quadratic sequences of powers and Mohanty's conjecture*, Int. J. Number
   Theory 14 (2018), no. 2, 479–507, arXiv:1610.05340. Verbatim: "Theorem 5. • If k ≥ 3 and n > 5/(k−1) + 5,
   then there are no curves of genus 0 or 1 on X_{n,k}. • If k = 2 and n ≥ 11, then the only curves of genus
@@ -653,7 +675,47 @@ recent claims on genus 1 and on families, and the project must not redo them bli
 - **Pasten** (Büchi problem via ABC; function-field analogues): primary texts not read in this pass;
   García-Fritz notes "it is not clear that his method can be adapted to the general case". Low relevance.
 
-### B.5 Perfect cuboid surface: the closest numerical twin of X_7
+### B.5 Linear relations among x-coordinates of triples on an elliptic curve (Caro-García-Fritz)
+
+- **Citation.** J. Caro, N. García-Fritz, *Linear x-coordinate relations of triples on elliptic curves*,
+  J. Number Theory 271 (2025), 109–121; arXiv:2310.17592v1 (26 Oct 2023; only version; text read, formulas
+  checked on the rendered page because the text layer garbles case (c)). Status `written proof, independently
+  refereed`.
+- **Setting.** E: y^2 = x^3 + Ax^2 + Bx + C over C, e_E its origin, (c1, c2, c3) non-zero; X_{c1,c2,c3} ⊂ E^3 is the
+  preimage under x × x × x: E^3 → (P^1)^3 of the closure of c1x1 + c2x2 + c3x3 = 0 ("a projective surface, and
+  F|X : X → (P^1)^3 is a surjective, flat, and finite morphism of degree 8", Lemma 2.1).
+- **Theorem 1.2 (verbatim).** "Let E be an elliptic curve defined over C and let (c1, c2, c3) be a triple of
+  non-zero complex numbers. Then, the images of all the non-constant morphisms Φ: E → X_{c1,c2,c3} ⊂ E^3 are
+  classified into the following cases:
+  (a) {(P, e_E, e_E): P ∈ E}, and every coordinate permutation of this elliptic curve.
+  (b) {(P, [u]P, R): P ∈ E} with R ∈ E and u a unit in End(E), satisfying respectively
+      x(R) = −A(c1 + c2)/(3c3) and c1 + u^2 c2 = 0, and every coordinate permutation of this scenario,
+  (c) {(P, [u]P, [v]P): P ∈ E} where u, v are units in End(E) satisfying c1 + c2/u^2 + c3/v^2 = 0, and
+  (d) {([√−2]P, ±P, ±P + (a, 0)): P ∈ E}, whenever E: y^2 = x^3 + ax^2 − 3a^2x + a^3 for any non-zero a ∈ C^× and
+      c1 = 2c2 = 2c3, and every coordinate permutation of this scenario.
+  Here, we identify End(E) with a subring of C."
+- **Theorem 1.3 (verbatim).** "There exists an absolute constant D such that for any elliptic curve E/C, triple
+  (c1, c2, c3) of non-zero complex numbers, and any finite rank subgroup Γ of E^3(C) the following holds:
+  #(X_{c1,c2,c3} \ Z_{c1,c2,c3})(C) ∩ Γ ≤ D^{rk(Γ)+1}." (Z = the "Kawamata locus", the union of the translates
+  of positive-dimensional abelian subvarieties in X.)
+- **Corollary 1.1 (verbatim).** "There exists an absolute constant D such that the following holds: Let E/C be a
+  non-CM elliptic curve, and let (c1, c2, c3) be a triple of non-zero complex numbers such that no subsum of
+  c1 + c2 + c3 is equal to zero. Let Γ be a subgroup of E(C) of finite rank r. The number of triples
+  (P1, P2, P3) ∈ (Γ \ {e_E})^3 satisfying c1x(P1) + c2x(P2) + c3x(P3) = 0 is at most D^{r+1}."
+- **Relevance.** For the magic-square progressions (x-coordinates of doubled points on y^2 = x^3 − n^2 x in
+  arithmetic progression: c = (1, −2, 1), A = 0, CM by Z[i], units ±1, ±i, x([i]P) = −x(P)): case (b) with the
+  free coordinate in the middle needs 1 + u^2(−2) = 0, impossible for a unit; with the free coordinate at an end,
+  e.g. {(P, R, [u]P)}, it needs c1 + u^2c3 = 1 + u^2 = 0, so u = ±i, and x(R) = −A(c1 + c3)/(3c2) = 0: the
+  progressions x, 0, −x (middle term 0, i.e. centre entry 0 — the degenerate centre-zero locus, matching
+  Auel-Singer's genus-1 curves over M = 0); case (c) needs 1 − 2/u^2 + 1/v^2 = 0 with u^2, v^2 ∈ {±1}, only
+  u^2 = v^2 = 1: the diagonals {(P, ±P, ±P)}, all three x-coordinates equal; case (d) needs c1 = 2c2 = 2c3, not
+  our coefficients. So, by Theorem 1.2, every elliptic curve on the one-axis progression surface
+  X_{1,−2,1} ⊂ E^3 for E: y^2 = x^3 − n^2x is degenerate: a coordinate fixed at the origin, a centre-zero
+  progression, or a constant progression (our reading; `written proof, unrefereed`, to be checked by the
+  `seven/marks` track, which also has to translate the "doubled points" condition into this setting —
+  elliptic curves on the preimage under multiplication by 2 map to elliptic curves or points on X).
+
+### B.6 Perfect cuboid surface: the closest numerical twin of X_7
 
 The cuboid surface S̄ is a complete intersection of 4 quadrics in P^6 with 48 nodes (K^2 = 16, c2 = 80): the
 same numerical type as every seven-square surface X_7 (16–40 nodes).
@@ -674,6 +736,8 @@ same numerical type as every seven-square surface X_7 (16–40 nodes).
   be expected. The **method** — explicit Picard lattice (maximal rank), enumeration of classes of small
   degree with C·K ≤ 6 and non-negative intersection with known curves, push-forward to a K3 quotient
   (their K̄_c) — transfers verbatim and is the realistic route for "all curves of low degree" on X_7.
+  Full method digest, the cuboid surface as a Kummer cover of P^2 (7 lines, 6 triple points), and the
+  Picard-rank formula ρ(X̃_7) = 78 − Σ_T (22 − ρ(X̃_6(T))) over the seven six-cell subsets: `STOLL-TESTA.md`.
 - **van Luijk.** R. van Luijk, *On perfect cuboids*, Doctoraalscriptie, Universiteit Utrecht, June 2000,
   https://pub.math.leidenuniv.nl/~luijkrmvan/ps/cuboids.pdf. "Proposition 3.3.31 The surface Υ is of general
   type." "Proposition 3.4.7 For the surface Υ̃ we have c1(Υ̃)^2 = 16 and c2(Υ̃) = 80." Lists 8 conics in A = 0
@@ -688,7 +752,7 @@ same numerical type as every seven-square surface X_7 (16–40 nodes).
 - **Beukers-van Geemen**, *Rational cuboids*, unpublished notes, Utrecht 1995 — not obtained; described by
   van Luijk (face-cuboid surface as quotient of E × E).
 
-### B.6 Double planes branched along six lines; Kummer surfaces
+### B.7 Double planes branched along six lines; Kummer surfaces
 
 - **Matsumoto-Sasaki-Yoshida**, *The monodromy of the period map of a 4-parameter family of K3 surfaces and
   the hypergeometric function of type (3,6)*, Internat. J. Math. 3 (1992), 1–164 — **not obtained**
@@ -798,7 +862,7 @@ infinitely many Q-points need be excluded from U.
 4. It does not cover seven or eight squares: for X_7 and X_8 the same argument works verbatim with X_k in
    place of V and the corresponding open set U_k (seven/eight chosen entries nonzero squares, nine distinct
    entries), but hypothesis (D) for X_k is unknown and finiteness of the genus-≤1 curves on X_k is itself
-   unknown (A.3, B.5). If X_7 carries a genus-0 curve, or a genus-1 curve of positive rank, meeting U_7, the
+   unknown (A.3, B.6). If X_7 carries a genus-0 curve, or a genus-1 curve of positive rank, meeting U_7, the
    seven-square conclusion is false, which is the project's constructive goal.
 5. Under the strong Lang conjecture together with BTVA one gets the uniform version: for every number field
    L, only finitely many L-points of Ṽ lie outside the finite union Ξ of genus-≤1 curves. Again ineffective.
@@ -850,33 +914,132 @@ infinitely many Q-points need be excluded from U.
 
 ---
 
+## E. The eight seven-cell configurations: what is known for each
+
+Labels 7.I–7.VIII are Boyer's (C. Boyer, *A search for 3x3 magic squares having more than six square integers
+among their nine distinct integers*, draft v2, 16 Sep 2004, fig. 5, read on the rendered page), used also by
+Chaffin and by Pierrat-Thiriet-Zimmermann (PTZ). Bremner's layout (Bremner II eq. (3)) is identical to ours
+(a = S, b = D, c = m). "Released" = the two cells that need not be squares, as (row, column) of the displayed
+square and as our index (i, j) of the entry m + iS + jD. Nodes from `hirzebruch_check.py` (2^3 per kept grid
+line). Boyer's square-centre configurations are 7.I–7.VI, non-square centre 7.VII–7.VIII.
+
+| Boyer | released (row,col) | released (i,j) | shape | kept grid lines / nodes |
+|---|---|---|---|---|
+| 7.I (Buell's "magic hourglass") | (2,1), (2,3) | (−1,1), (1,−1) | the two side cells of the middle row | 3 / 24 |
+| 7.II | (2,3), (3,2) | (1,−1), (1,1) | two adjacent edge midpoints | 3 / 24 |
+| 7.III | (3,2), (3,3) | (1,1), (−1,0) | edge midpoint + adjacent corner | 3 / 24 |
+| 7.IV (Bremner-Sallows) | (2,1), (3,3) | (−1,1), (−1,0) | edge midpoint + non-adjacent corner | 4 / 32 |
+| 7.V | (3,1), (3,3) | (0,−1), (−1,0) | two corners on one side | 4 / 32 |
+| 7.VI | (1,3), (3,1) | (0,1), (0,−1) | two opposite corners | 5 / 40 |
+| 7.VII | (2,2), (3,2) | (0,0), (1,1) | centre + edge midpoint | 2 / 16 |
+| 7.VIII | (2,2), (3,3) | (0,0), (−1,0) | centre + corner | 3 / 24 |
+
+(Check: Bremner's square has non-squares 360721 at (2,1) and 222121 at (3,3), and Boyer: "This example is of
+configuration 7.IV"; in index form (−1,1), (−1,0), with (m : S : D) = (180625 : −41496 : 138600) — see
+`prior/squares/`.)
+
+**Known examples (over Q, distinct entries).** Only 7.IV: Bremner's square (Bremner I, 1999; Sallows
+independently, per Boyer). No example is known for any other configuration over Q; no eight- or nine-square
+example over Q.
+
+**Examples outside the problem (other fields, signs, repeated entries).**
+- 7.I over Q(√3): a whole one-parameter family on a conic. P. Michaud-Rodgers, *Magic Squares of Squares*,
+  MA4K9 dissertation, University of Warwick, April 2019 (unrefereed undergraduate dissertation),
+  https://warwick.ac.uk/fac/sci/maths/people/staff/michaud/fourthyearproject.pdf, §5: "Theorem 5.5. The variety
+  H ∈ P6 is of dimension 2 and degree 16. It contains no lines. It has 24 singular points" (H = the hourglass
+  surface); projecting from d he finds 32 lines on the image and lifts one to the conic c = a + b,
+  e = α(a − b), f = α(2a + b), g = α(a + 2b), (2/3)(a^2 + b^2 + ab) = d^2 with α = 1/√3, i.e. the hourglass
+  [a^2, b^2, (a + b)^2; ·, (2/3)(a^2 + ab + b^2), ·; (a − b)^2/3, (2a + b)^2/3, (a + 2b)^2/3] — "This is a magic
+  hourglass with seven distinct entries in Q(√3)!" (example a = 7 + √3, b = 7 − √3, centre 10^2). "Unfortunately,
+  since α = 1/√3 ∉ Q, this conic will not pass through any rational points on our surface, and checking the
+  other 31 lines leads to the same conclusion." He also finds curves of degree 4 on H over Q(i, √3)
+  (a = √−1·αg, d = −αg, e = √−1·f, b^2 + f^2 = (2/3)g^2, c^2 − f^2 = (2/3)g^2) — intersections of two quadrics in a
+  P^3, so presumably of genus 1 (our reading). We re-checked the conic family with SymPy: all eight line sums
+  equal 3d^2 identically, and the example has nine distinct entries (one of them, −44 + 14√3, negative)
+  (`computer algebra / numerics only`). Its plane image is a conic of the type 4(a^2 ± ab + b^2) = 3m^2 discussed
+  in the project brief; this is the same structure that gives Bremner's nine-square example over
+  Q(√3, √133) (Michaud-Rodgers §5, eq. (20)).
+- 7.VII and 7.VIII over Q(√3): Bremner II §4 gives an infinite family of *eight*-square magic squares over Q(√3)
+  with non-square centre (configuration 8.III), from the rank-1 curve Y^2 = X(X^2 + 8X + 4), e.g. centre
+  2^2·7·19; each contains seven-square boards for 7.VII and 7.VIII. And a two-parameter family from
+  Y^2 = X(X^2 + 2X − 2) with eight squares where the ninth (m23) is not a square.
+- Over Q(√3, √133) and Q(i, √(μ^3 − μ)) (Bremner I), Q(i, √5), Q(i, √6) (Auel-Singer §3.2): nine squares, so
+  every configuration.
+- Gaussian integers: Sallows (2010, on multimagie) — a 7.I hourglass over Z[i] with centre 0 and non-squares
+  6, −6 (degenerate: centre zero). Gutierrez (multimagie, received April 2016 and April 2018): rational magic
+  squares whose seven "square" cells are squares of Gaussian integers, i.e. ± rational squares —
+  [113^2, (121i)^2, 132^2; 9839, 72^2, 23^2; (84i)^2, 25009, (49i)^2] (non-squares at (2,1), (3,2): configuration
+  7.II; three negative cells) and [806425, (697i)^2, 678^2; −86641, 510^2, 779^2; 246^2, 1003^2, (535i)^2]
+  (non-squares at (1,1), (2,1): 7.III). These are Q(i)-points of X_7 (equivalently Q-points of sign twists).
+- Repeated entries: Boyer's page states that with nine square cells and repetitions allowed "any solution uses
+  only 1 or 3 squared integers" (the 128 conics). We found no statement about seven squares with repetitions.
+- Modular near-solutions: 7.I modulo 2^46 (Buell), 2^52 (Pech), 2^57 (PTZ); 7.VI modulo 2^59 (PTZ); Morgenstern
+  builds full magic squares of squares modulo 2^N for every N (multimagie, 2012). PTZ: for all 7.I–7.VIII the
+  square cells of a primitive solution are 1 mod 24 (local conditions never exclude a configuration).
+
+**Searches (none found anything new), per configuration.**
+- All of 7.I–7.VI (square centre): Boyer 2004 (centre c^2 for many factorisation types of c, up to ~10^30 for
+  some types); Chaffin (~2008, square centre cell ≤ 10^28); MagicNumbers 2026 (centre root ≤ 10^8, non-square
+  cells allowed negative); Rathbun 2010 (> 1.16·10^8 six-square squares tested); Rabern 2007 (method as Boyer).
+- 7.VII–7.VIII (non-square centre): Boyer 2004 (centre up to ~3·10^17 for some types); Chaffin (centre ≤ 10^14);
+  MagicNumbers (centre ≤ 5·10^10; three full opposite pairs needed).
+- 7.I: Buell (centre < 25·10^24, coprime lines only), Pech (centre root ≤ 10^13), Morgenstern (three more
+  searches, 2014), PTZ (A ≤ 5·10^12 modular).
+- 7.II: PTZ partial search to A = 6.5·10^9 (A = centre root). 7.III: PTZ to A = 1.69·10^10. 7.V: PTZ to
+  A = 1.6·10^10. 7.VI: PTZ modular search to A = 6.15·10^11.
+- 7.I, 7.III, 7.IV: Bremner II's Category VII search. Category VII has non-squares at (1,1), (1,2), (3,2)
+  (Bremner's a + c, −a − b + c, a + b + c); requiring one more of them to be square gives 7.I (release (1,2),
+  (3,2)), 7.IV (release (1,1), (3,2)) or 7.III (release (1,1), (1,2)); searched over p + q + num(λ) + den(λ) ≤ 1000;
+  only λ = 13, (p, q) = (9, 2), the known 7.IV square.
+
+**Which pairs can be the two non-squares (Bremner).** Bremner II does not classify the pairs; it states that
+for all sixteen six-square configurations there are infinite families and that a seventh square is a
+hyperelliptic condition "in general of high genus". No author excludes any configuration: existence is open
+for all eight, and for 7.I it is open even in the weak sense of curves over Q. The MagicNumbers chart analysis
+(square centre ⇒ two full opposite pairs; non-square centre ⇒ three full opposite pairs) is consistent with
+Boyer's counts D1/D2 of solutions of x^2 + y^2 = 2C.
+
+---
+
 ## Gaps (searched for, not found) and the search record
 
 **Not found anywhere (as of 2026-12-03):**
 1. Any classification, or even a finiteness theorem, for curves of geometric genus 0 or 1 on the **seven-square**
-   or **eight-square** surfaces X_7, X_8 (any of the 8 resp. 3 configurations). Closest: Bremner II's
+   or **eight-square** surfaces X_7, X_8 (any of the 8 resp. 3 configurations). Individual curves are known:
+   Michaud-Rodgers' 32 conics over Q(√3) and degree-4 curves over Q(i, √3) on the 7.I surface (section E);
+   finiteness of genus-≤1 curves on the 96-node X_8 *whose lift to the node-branched cover keeps genus ≤ 1*
+   follows from Miyaoka's Corollary 1.2 (`MIYAOKA.md` §4, our deduction). Closest classifications: Bremner II's
    enumeration of rational curves up to degree 14 on one six-square K3 (Category III); MN's genus-5 curves along
    19 congruent-number fibres (curves of genus 5, not ≤ 1); MN's degree-≥4 bound for rational formulas through
    the known example in its own pattern; Kepler71's slope census (genus-49 curves on X_9). The analogous
    question is open for the cuboid surface (Stoll-Testa Question 7.5), which has the numerical type of X_7.
 2. Quasi-hyperbolicity of X_7 or X_8: no published criterion applies (BTVA threshold 73/145 nodes vs. ≤ 40/96;
    Bogomolov c1^2 > c2 fails; Roulleau-Rousseau fails).
-3. A classification of curves of genus 1 on X_9 beyond the 16 centre curves: only the unrefereed, Miyaoka-
-   conditional degree bound d ≤ 152 and the quintic exclusion in Carlson's repository.
+3. A classification of curves of genus 1 on X_9 beyond the 16 centre curves: only the degree bound d ≤ 152
+   (Carlson's repository; checked here against Miyaoka 2008, modulo the unrefereed node-branched double cover)
+   and the quintic exclusion (Magma) in Carlson's repository.
 4. Explicit symmetric differentials on X_7/X_8, or a check whether Carlson's ω_4 descends to / is regular on
    them: nothing.
 5. Elliptic fibrations of the seven-square surfaces, intermediate (K3/elliptic) quotients of X_7 by subgroups
    of (Z/2)^6: no published computation found (Auel-Singer treat projections X_9 → X_6, X_5, X_4 only).
 6. A second rational seven-square example, any eight-square example over Q: none.
 
-**Primary texts we could not obtain (statements above are from secondary sources and marked so):**
-Hirzebruch 1983; Barthel-Hirzebruch-Höfer 1987; Pardini 1991; Vojta 2000; Bogomolov 1977 (used Deschamps'
-Bourbaki exposé instead); Bogomolov-De Oliveira 2006; Caporaso-Harris-Mazur 1997 and Lang 1986 (AMS pages
-return 403 to scripted access); Faltings 1983; Matsumoto-Sasaki-Yoshida 1992; Matsumoto-Terasoma 2012;
-Hosono-Lian-Yau 2021; Robertson 1996; Boyer 2005 (full article); Hengeveld-Labruna-Li 2021; Jääskeläinen-Gebra
-Eyesus 2026 (abstract only; Taylor & Francis returns 403); Beukers-van Geemen 1995 (unpublished);
-Freitag-Salvati Manni 2016; Miyaoka 2008 (the key input of Carlson's G1-B — highest priority to obtain);
-Buell's preprint (unreadable scan); the "Kummer surface of six lines tangent to a conic" fact at a primary source.
+**Primary texts obtained in the second pass:** Miyaoka 2008 (free from the journal archive at RIMS; `MIYAOKA.md`);
+Caro-García-Fritz 2023/2025 (arXiv v1); García-Fritz's 2015 thesis (Queen's QSpace; gives Vojta's theorem
+verbatim, as a secondary source); Stoll's Magma code for the cuboid surface; Michaud-Rodgers' dissertation
+(2019); Morgenstern's multimagie notes; Boyer's 2004 search note (figures read from the rendered page).
+
+**Primary texts still not obtained (statements above are from secondary sources and marked so), with what was
+tried:** Hirzebruch 1983 and Barthel-Hirzebruch-Höfer 1987 (Birkhäuser/Vieweg books, no free copy found);
+Pardini 1991 (De Gruyter paywall; EuDML record 153330 has no full-text link); Vojta 2000, Caporaso-Harris-Mazur
+1997, Lang 1986, Hengeveld-Labruna-Li 2021 (AMS: HTTP 403 to scripts and a bot challenge that a headless browser
+did not pass); Faltings 1983 (Springer; not tried further); Bogomolov 1977 (Russian, Doklady; Deschamps' exposé
+used); Bogomolov-De Oliveira 2006; Matsumoto-Sasaki-Yoshida 1992, Matsumoto-Terasoma 2012, Hosono-Lian-Yau 2021
+(paywalls); Robertson 1996 (Taylor & Francis paywall); Boyer 2005 (Springer paywall; only the beginning is on
+multimagie.com); Jääskeläinen-Gebra Eyesus 2026 (open access, but both Taylor & Francis and the Helsinki portal
+return 403 / a bot challenge; abstract only); Labruna's 2018 thesis (Montclair digital commons, 403);
+Beukers-van Geemen 1995 (unpublished); Freitag-Salvati Manni 2016; Buell's preprint (scan without a usable
+text layer; not OCRed); the "Kummer surface of six lines tangent to a conic" fact at a primary source.
 
 **Search record (2026-12-03).** Web searches (titles abbreviated): "aiXiv Carlson rational curves magic squares";
 "Bruin Thomas Várilly-Alvarado explicit symmetric differentials"; "Bremner On squares of squares II Acta
@@ -923,24 +1086,31 @@ and MN's reading list — not verified at the video itself.
 
 ## Next (proposed follow-up tasks, by expected value)
 
-1. **Obtain and read Miyaoka (Publ. RIMS 44, 2008), Remark G, pp. 408–416**, and referee Carlson's repository
-   G1-Z/G1-B (genus-1 degree bound ≤ 152 on X_9). If it holds, stage IV becomes a finite (if large) search;
-   the same double-cover trick (branch exactly at the nodes) should be tried on X_7, X_8 — check whether the
-   nodes of X_7 can be the exact branch locus of a double cover and what K^2, c2 of that cover are.
-2. **Port the Stoll-Testa method to X_7** (explicit Picard lattice, classes of small degree with C·K ≤ 6,
+1. **Referee Lemma G1-Z** (the double cover of X_9 branched exactly at the 256 nodes) by a person or a second
+   model family; with it, the genus-1 classification on X_9 reduces to plane curves of degree ≤ 152 with the
+   multiplicity profile of `MIYAOKA.md` (D(S1) table). Same for the 96-node X_8 cover (partial bounds only).
+2. **Lift Michaud-Rodgers' curves**: the 32 conics and the degree-4 curves on the 7.I surface over Q(√3),
+   Q(i, √3) — compute their twists and fields of definition on all eight X_7, and whether any Galois-twisted
+   copy is defined over Q; the same projection-and-lift method (eliminate a variable, find lines on the
+   projected intersection of quadrics, lift) should be run on all eight configurations.
+3. **Port the Stoll-Testa method to X_7** (digest `STOLL-TESTA.md`) (explicit Picard lattice, classes of small degree with C·K ≤ 6,
    push-forward to a K3 quotient). Start with the 40-node configuration (released (0,−1), (0,1)) and the
    16-node one (released (0,0), (1,1)).
-3. **Test Carlson's ω_4 on X_7 and X_8:** compute its pole/zero orders along the released cell lines; if a twist
+4. **Test Carlson's ω_4 on X_7 and X_8:** compute its pole/zero orders along the released cell lines; if a twist
    is regular, Carlson's first integral (15 lines, 2 conics) lists candidate rational curves on X_7 at once.
-4. **Intermediate quotients of X_7** via Pardini building data (characters = even subsets of the seven cells):
+5. **Intermediate quotients of X_7** via Pardini building data (characters = even subsets of the seven cells):
    list the K3 and elliptic quotients and their fibrations; pull back their sections. Cross-check against
    Auel-Singer's 14 octic K3 surfaces and Kepler71's claimed decomposition of H^{2,0}(X_9) into 84 K3 and
    9 Horikawa pieces.
-5. Obtain the missing primary texts listed in Gaps (Hirzebruch 1983 and Pardini 1991 first) and replace the
-   secondary quotations.
+6. Obtain the missing primary texts listed in Gaps (a library or a human with a subscription: Hirzebruch
+   1983, Pardini 1991, Vojta 2000 first) and replace the secondary quotations.
 
 ## Reproduction
 
 `python3 -I literature/hirzebruch_check.py` (standard library only; exact `Fraction` arithmetic; < 0.1 s).
 It prints Suciu's braid check, then for k = 6..9 every D4-orbit of chosen cells with its triple points,
 double points, node count and Hirzebruch Chern numbers next to the complete-intersection formulas.
+
+`python3 -I literature/miyaoka_bound.py` (standard library; about 90 s single-threaded): the Miyaoka
+Theorem 1.3 (i) + Remark G degree bounds for genus-1 curves on X_9, X_8 (96 nodes) and X_7 (40 nodes);
+see `MIYAOKA.md`.
