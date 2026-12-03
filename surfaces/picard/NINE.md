@@ -186,7 +186,7 @@ Write f_8c = (m² − S²)(m² − D²)((m² − S² − D²)² − 4S²D²) = F
 
 | piece | h^{2,0} | dim | T | reason |
 |---|---|---|---|---|
-| χ₀₀ | 0 | 2 | 0 | no (2,0)-part |
+| χ₀₀ | 0 | 2 | 0 | no (2,0)-part; spanned by the split classes of the circle m² = S² + D² (character of Q(i)) and of the conic m² = S² − 3D² (character of Q(√3)), as recorded by the referee (`reviews/nine-picard/`) |
 | χ_SD | 1 | 3 | **2** | contains the algebraic class δ_{m=0}; T ≥ 2 |
 | χ_S | 1 | 3 | **3** | van Luijk on the K3 quotient (below) |
 | χ_D | 1 | 3 | **3** | conjugate to χ_S by the board symmetry S ↔ D |
@@ -208,12 +208,21 @@ with invariant function y = S·w (degree adjusted by u). Its branch sextic has s
 (0:0:1), D₆ (1:0:1), A₃ (0:1:1), and A₁ at (0:1:0), (1:1:1), (1:1:0), (1:1:4), (1:4:1).
 - These keep their types mod every p ≥ 5, and the conic is smooth for odd p (determinant −4). So the
   minimal resolution has good reduction at p ≥ 5.
-- H²(K̃3_S) ⊗ Q_ℓ contains V_{χ₀₀} ⊕ V_{χ_S}, with algebraic complement. So its non-Tate Frobenius
-  roots are those of V_{χ_S}. At p = 5 the polynomial is (x + 5)(x² − 2x + 25), and at p = 11 it is
-  (x − 11)(x² + 14x + 121).
-- Hence ρ(K̃3_S ⊗ F̄_p) = 20 at both primes, with Artin–Tate classes −6 and −1 (`REPORT.md`, Lemma K4).
-  Further classes: −6 at 7, −3 at 13, −10 at 19.
+- H²(K̃3_S) ⊗ Q_ℓ contains V_{χ_S}, with algebraic complement. The complement contains the part of
+  H²(Õct)^+ invariant under σ_S and σ_D, but not V_{χ₀₀}: σ_Sι acts by −1 there. So the non-Tate
+  Frobenius roots of K̃3_S are those of V_{χ_S}. At p = 5 the polynomial is (x + 5)(x² − 2x + 25), and
+  at p = 11 it is (x − 11)(x² + 14x + 121).
+- Hence ρ(K̃3_S ⊗ F̄_p) = 20 at both primes. The algebraic classes of K̃3_S have quadratic Galois
+  characters, so all its Tate classes are defined over F_{p²}. Lemma K4 with n = 2 gives the Artin–Tate
+  classes −6 (p = 5) and −2 (p = 11).
+  - Further classes, also with n = 2: −6 at 7, −3 at 13, −10 at 19.
+  - Correction (referee, `reviews/nine-picard/`): an earlier version gave −1 at p = 11. That value used
+    n = 1, which is wrong because the complement has the eigenvalue −11. The conclusion is unchanged.
 - Two different classes exclude ρ(K̃3_S ⊗ Q̄) = 20 (van Luijk). So T(K3_S) = T(V_{χ_S}) = 3.
+- *Independent check* (`octic_8c_check.gp`). The plane character sum Σ_{P∈P²(F_p)} χ(f_S(P)) of K3_S
+  equals the twisted trace of the χ_S piece at every prime from 5 to 43. The values are −3, 3, −3, −9,
+  17, −17, 9, 21, 27, −1, 9, 39. The A₃ point contributes nothing once its exceptional chain is
+  counted correctly. This confirms that K3_S carries the χ_S piece. *(computer algebra)*
 
 So **T(8c) = 0 + 2 + 3 + 3 = 8**. *(computer algebra + written proof, unrefereed)*
 
@@ -240,3 +249,5 @@ All scripts are in this folder (times on a loaded machine).
 | `sage octic_pieces.sage 8a p=4 m=5` (and `8b p=4 m=6`, `8c 00=2 S=3 D=3 SD=3`) | `octic_pieces_*.json` | 10 s |
 | `gp -q octic_8a_check.gp` | essential traces of the elliptic model | 1 s |
 | `gp -q octic_8a_mw.gp` | condition (A) and ranks at λ₀ | 1 s |
+| `gp -q octic_8c_check.gp` | plane sums of the K3 model of χ_S | 1 s |
+| `sage octic_split.sage` | split lines and conics through crossing points: none for 8a and 8b; for 8c the line m = 0 (piece χ_SD) and one conic (piece χ₀₀), `octic_split.json` | 3 min |

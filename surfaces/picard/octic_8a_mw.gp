@@ -39,3 +39,4 @@ condA(s, t0) = {
     print("t0 = ", t0, ": condition (A) holds; rank bounds of E^(-6)_t0 over Q: ", r[1..2]);
     if (r[2] == 0, found++; if (found >= 3, break(2)))));
 }
+quit;

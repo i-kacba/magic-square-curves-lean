@@ -265,4 +265,4 @@ for name in ('8a', '8b', '8c'):
                     'sqrt_c': [str(ZZ(curves[i].c.numerator() * curves[i].c.denominator()).squarefree_part()) for i in good],
                     'gram': [[int(v) for v in row] for row in Mg], 'rank': int(rk),
                     'isotypic_ranks': iso}
-json.dump(result, open(os.path.join(HERE, 'octic_split.json'), 'w'), indent=1)
+json.dump(result, open(os.path.join(HERE, 'octic_split.json'), 'w'), indent=1, default=int)

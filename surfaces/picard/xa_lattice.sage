@@ -270,18 +270,35 @@ for P, Q in combinations(pts, 2):
         continue          # branch line of A
     curves.append(Curve(F, str(F)))
 sc = json.load(open(os.path.join(HERE, 'split_curves.json')))
+from grid import D4, IDX
+
+
+def board_map(g):
+    """Linear map x -> M x of (m, S, D) with l_{g(c)}(M x) = l_c(x) (it permutes the cell lines)."""
+    gij = [CELLS[g[c]] for c in range(9)]
+    N = matrix(QQ, [[gij[IDX[(1, 0)]][0], gij[IDX[(0, 1)]][0]],
+                    [gij[IDX[(1, 0)]][1], gij[IDX[(0, 1)]][1]]])
+    return block_diagonal_matrix(matrix(QQ, [[1]]), (N.transpose()).inverse())
+
+
+# split conics of every six-cell type, transported by the board symmetries to every six-subset of A
 for lab, rec in sc.items():
-    if not set(rec['cells']) <= Aset:
-        continue
-    for cv in rec['curves']:
-        if cv['type'] != 'conic':
+    rep = set(rec['cells'])
+    for g in D4:
+        Tg = {g[c] for c in rep}
+        if not Tg <= Aset:
             continue
-        F = R(cv['eq'])
-        F = F / F.lc()
-        if F in seen:
-            continue
-        seen.add(F)
-        curves.append(Curve(F, str(F)))
+        Mx = board_map(g)
+        for cv in rec['curves']:
+            if cv['type'] != 'conic':
+                continue
+            F = R(cv['eq'])
+            Fg = R(F(*list(Mx.inverse() * vector([m, S, D]))))
+            Fg = Fg / Fg.lc()
+            if Fg in seen:
+                continue
+            seen.add(Fg)
+            curves.append(Curve(Fg, str(Fg)))
 print(NAME, 'cells', A, 'triple points', len(TRIP), 'curves', len(curves),
       'components', sum(C.n for C in curves), f'{time.time() - t_start:.0f}s', flush=True)
 
@@ -352,6 +369,7 @@ for ci, C in enumerate(curves):
             M[i, off[ci] + k] = M[off[ci] + k, i] = v
 print('node block done', f'{time.time() - t_start:.0f}s', flush=True)
 flagged_pairs = []
+pairT = {}
 for ci, C in enumerate(curves):
     # self block
     ds = {T: delta_self(C, T) for T in C.W if T}
@@ -363,6 +381,7 @@ for ci, C in enumerate(curves):
     for cj in range(ci + 1, len(curves)):
         Cp = curves[cj]
         res, flags = pair_data(C, Cp)
+        pairT[(ci, cj)] = res
         if flags:
             flagged_pairs.append((ci, cj, len(flags)))
             dropped.add(cj)
@@ -374,6 +393,39 @@ for ci, C in enumerate(curves):
                 M[off[ci] + a, off[cj] + b] = M[off[cj] + b, off[ci] + a] = v / (C.n * Cp.n)
     if ci % 10 == 0:
         print('curve', ci, f'{time.time() - t_start:.0f}s', flush=True)
+# diagnostic: rank of the delta^T Gram matrix for every character T (curves only, no node curves)
+diag = {}
+for T in EVEN:
+    idx = [ci for ci, C in enumerate(curves) if T in C.W and ci not in dropped]
+    if not idx:
+        diag[','.join(map(str, sorted(T)))] = 0
+        continue
+    G = matrix(QQ, len(idx), len(idx))
+    for a, ci in enumerate(idx):
+        G[a, a] = delta_self(curves[ci], T)
+        for b in range(a + 1, len(idx)):
+            cj = idx[b]
+            v = pairT[(ci, cj)][T]
+            G[a, b] = G[b, a] = curves[ci].e_sign[T] * curves[cj].e_sign[T] * v
+    diag[','.join(map(str, sorted(T)))] = int(G.rank())
+trip_sets = TRIP
+def expected(T):
+    k0 = sum(1 for t in trip_sets if not (t & T))
+    k3 = sum(1 for t in trip_sets if t <= T)
+    if len(T) == 4:
+        return 1 - k3
+    if len(T) == 6:
+        return None
+    return 0
+short = {}
+for T in EVEN:
+    key = ','.join(map(str, sorted(T)))
+    e = expected(T)
+    if len(T) == 4 and diag[key] < e:
+        short[key] = (diag[key], e)
+    if len(T) == 6:
+        short.setdefault('six:' + key, (diag[key], bremner_label(set(T))))
+print('per-character ranks (|T| = 4 deficits and all |T| = 6):', short)
 nonint = [(i, j) for i in range(N) for j in range(N) if M[i, j] not in ZZ]
 print('non-integral entries:', len(nonint), 'flagged pairs:', len(flagged_pairs), 'dropped curves:', len(dropped))
 keep = list(range(len(nodes))) + [off[ci] + k for ci, C in enumerate(curves) if ci not in dropped for k in C.comps]
@@ -385,5 +437,29 @@ out = {'name': NAME, 'cells': A, 'rank': int(rk), 'n_nodes': len(nodes),
                    'sqrt_c': {','.join(map(str, sorted(T))): str(C.c[T]) for T in C.W if T},
                    'dropped': ci in dropped} for ci, C in enumerate(curves)],
        'non_integral_entries': len(nonint), 'flagged_pairs': flagged_pairs}
-save(Mk, os.path.join(HERE, f'xa_{NAME}_gram.sobj'))
+# Galois data for every kept generator (REPORT.md, Proposition L4):
+#   node (t, eps): sigma flips eps_d by the sign of sigma(sqrt(l_d(p))), then renormalise;
+#   component (C, psi): sigma multiplies psi by T -> sigma(sqrt(c_T))/sqrt(c_T) on the basis of W_C.
+def sqf(x):
+    x = QQ(x)
+    return int(ZZ(x.numerator() * x.denominator()).squarefree_part())
+meta = []
+for i in keep:
+    g = gens[i]
+    if g[0] == 'node':
+        t, eps = nodes[g[1]]
+        p = TRIP_PT[t]
+        meta.append({'kind': 'node', 'triple': sorted(int(c) for c in t),
+                     'eps': {str(d): int(v) for d, v in eps.items()},
+                     'sqf_l': {str(d): sqf(LF[d](*p)) for d in eps}})
+    else:
+        ci, k = g[1], g[2]
+        C = curves[ci]
+        meta.append({'kind': 'comp', 'curve': int(ci), 'eq': C.label, 'mask': int(k),
+                     'deg': int(C.e), 'n': int(C.n),
+                     'basis_c': [sqf(C.c[T]) for T in C.basis]})
+json.dump(meta, open(os.path.join(HERE, f'xa_{NAME}_gens.json'), 'w'))
+
+# integer Gram matrix as JSON too (rows/columns in the order of xa_<NAME>_gens.json)
+json.dump([[int(v) for v in row] for row in Mk], open(os.path.join(HERE, f'xa_{NAME}_gram.json'), 'w'))
 json.dump(out, open(os.path.join(HERE, f'xa_{NAME}.json'), 'w'), indent=1, default=str)

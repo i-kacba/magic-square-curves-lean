@@ -17,3 +17,4 @@ ess(p) = {
   -s;
 }
 forprime (p = 5, 43, print(p, " ", ess(p)));
+quit;
