@@ -11,7 +11,8 @@ alone bounds no degree. **New here:** (1) the order formula of Lemma 2 at every 
 independent of the normal forms; (2) the corrected pole order along the centre line (simple, not double), so
 the transversal-crossing exclusion holds on all nine lines; (3) the parity consequences (Corollary 3) and their
 effect on the region left by the degree bound 152 (`reviews/genus-one-degree-bound/REPORT.md`): the pairs
-(d, S1) compatible with a genus-one plane image drop from 2147 to 524. Everything below is a **written proof,
+(d, S1) compatible with a genus-one plane image drop from 2147 to 524 (largest d = 146; for rational plane
+images every degree from 6 to 152 survives, so 152 stays the degree bound). Everything below is a **written proof,
 unrefereed** unless marked.
 
 ## 1. The pole of η₄ along the centre line is simple
@@ -72,8 +73,9 @@ are no branch places, or g̃ = 0 and there are exactly four: Riemann–Hurwitz f
    the point is tangent; so **every branch at the 20 multiple points has even multiplicity**, hence every
    multiplicity m_P at the eight triple points is even, S1 = Σ m_P is even, and **d is even** (Bézout with any
    cell line: d = Σ_y ord_y ℓ_c).
-4. *Parity, g̃ = 0.* A branch of odd multiplicity at a multiple point has an odd order on at least two cell
-   lines, so it is a branch place; hence **at most four branches at the 20 multiple points have odd
+4. *Parity, g̃ = 0.* A branch of odd multiplicity at a multiple point has an odd order on at least one cell
+   line through the point (at a double crossing one line may be tangent to it, at a triple point at least two
+   lines are not), so it is a branch place; hence **at most four branches at the 20 multiple points have odd
    multiplicity**, and at most four of the eight m_P are odd. The four parity vectors sum to d·(1, …, 1)
    modulo 2 (Bézout on each cell line).
 
@@ -90,8 +92,10 @@ with the least S2 compatible with items 3–4 in place of the unconstrained leas
 | genus 1 (d even, all m_P even) | **524** | **146** |
 | rational (at most four odd m_P) | 2125 | 152 |
 
-So a genus-one curve over a genus-one plane curve has even plane degree ≤ 146 and a quarter of the former
-(d, S1) region; the rational-image case is barely cut. Item 4's mask condition and items 1–2 are not used in
+So a genus-one curve **whose plane image has genus one** has even plane degree ≤ 146 and lies in a quarter of
+the former (d, S1) region. This is not a new degree bound for genus-one curves: when the plane image is rational
+(four branch places) the numerical filters still admit every degree from 6 to 152, and the bound for all
+genus-one curves on the nine-square surface remains 152 (`reviews/differentials/REPORT.md`). Item 4's mask condition and items 1–2 are not used in
 the count; they act case by case in a branch census (the census tools of `search/branch-census/` encode the same
 kind of mask).
 

@@ -25,8 +25,8 @@ each triple point of A).
 - **Twists (§6).** Negative twists vanish identically in this range; logarithmic poles along the released lines
   give large spaces (upper bounds tabulated) but only control curves almost disjoint from those lines (such
   rational curves lift to the surface with one more square), so they were not pursued further.
-- **Riemann–Roch (§7).** On Z (K² = 256 > c₂ = 224) sections are forced only from m = 22 (920 at m = 22: 736
-  invariant, 184 anti-invariant); the explicit invariant quartics sit 18 degrees lower. On X_7 and on `8b`, `8c`
+- **Riemann–Roch (§7).** On Z (K² = 256 > c₂ = 224) the Euler-characteristic count first guarantees sections at
+  m = 22 (920 at m = 22: 736 invariant, 184 anti-invariant); explicit invariant quartics exist already at m = 4. On X_7 and on `8b`, `8c`
   no degree is forced (χ < 0 for every m).
 - Item 5 of the task (the genus-one filter on the nine-square surface) is `carlson/GENUS-ONE-FILTER.md`.
 
@@ -200,9 +200,13 @@ Which variants still say something about curves of genus ≤ 1, and what the sca
 1. **Poles along the exceptional curves** (S^mΩ(pE), the orbifold condition at the nodes). The space with the
    largest allowed pole p = ⌊m/2⌋ is the off-node space of §4, so every such variant is contained in it: zero for
    m ≤ 7 except the three quartics of §5, whose pole order is already 2 (no smaller p occurs). Covered.
-2. **Negative twists** S^mΩ(−jh) (and S^mΩ(−jh + pE)). These are subspaces of the spaces of §4. The only
-   candidates are the three quartics; `scan.py "7a 8a 8c" 4 … twist=1` gives 0 for every character
-   (`data/scan_twist1_m4.txt`). So there is **no** section of S^mΩ(−h + pE) for any p ≤ ⌊m/2⌋ and m ≤ 7 on any
+2. **Negative twists** S^mΩ(−jh) (and S^mΩ(−jh + pE)), h the hyperplane class of X_A ⊂ P^(k−1); the pull-back
+   of a line of the plane is 2h. These are subspaces of the spaces of §4. The only candidates are the three
+   quartics; `scan.py "7a 8a 8c" 4 … twist=1` lowers a by one, i.e. twists by the pull-back of a plane line
+   (−2h), and gives 0 for every character (`data/scan_twist1_m4.txt`). The twist −h vanishes as well (argument of
+   the referee, `reviews/differentials/REPORT.md`): a non-zero section of S^mΩ(−h + pE) times the k independent
+   hyperplane sections z_c would give k independent off-node sections, but every off-node space of §4 has
+   dimension < k for m ≤ 8. So there is **no** section of S^mΩ(−h + pE) for any p ≤ ⌊m/2⌋ and m ≤ 8 on any
    seven- or eight-square surface. Such sections are the ones that would kill genus-one curves (they force
    ν*ω = 0 on a genus-one curve with few node crossings); none exists in this range.
 3. **Logarithmic poles along the released lines** D (the preimages of the lines of the released cells, where
@@ -245,8 +249,8 @@ the six triple points of `8a` form an even set). Z is smooth, K_Z² = 256 > c₂
 (χ = 920 at m = 22, 3904 at m = 23). Splitting by the covering involution (96 fixed points): the invariant part
 is χ(X_8a, S^[m]) (sections over X_8a minus the nodes) = 736 at m = 22 and the anti-invariant part 184; both are
 negative for m ≤ 21. K_Z is the pull-back of an ample class, so T_Z is polystable and H² = H⁰(S^mT_Z ⊗ K_Z)* = 0
-for m ≥ 3 (the slope argument of `nine/genus-one/REPORT.md` §2.5). **So Riemann–Roch forces symmetric
-differentials on Z exactly from m = 22**, in both eigenspaces (**written proof, unrefereed**; arithmetic exact).
+for m ≥ 3 (the slope argument of `nine/genus-one/REPORT.md` §2.5). **So the Euler-characteristic count first
+guarantees symmetric differentials on Z at m = 22**, in both eigenspaces (explicit invariant ones exist from m = 4) (**written proof, unrefereed**; arithmetic exact).
 
 **Explicit ones far below that degree.** The invariant sections of S^mΩ_Z are exactly the sections of S^mΩ over
 X_8a minus the nodes (the cover is étale there, and a section on Z minus 96 points extends, Z being smooth). By
@@ -323,6 +327,9 @@ with these three packages works). From this folder, single-threaded:
 Every rank is computed modulo p = 268435399 (`symdiff.P_DEFAULT`); outputs are in `data/`.
 
 ## 10. Next (ordered by expected value)
+
+Continued in `PART2.md` (higher degree, the exact vanishing criterion, the webs of the quartics, state for
+resumption).
 
 1. **Referee Theorem 6** (`8a`): Lemma 1(c), Corollary 2 with pole order 2, the resultant factorisation and the
    point test (`resultant.py`, `resultant_points.py`); and the genus ≥ 1 of the curves over the cell lines.
