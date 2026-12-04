@@ -1,7 +1,11 @@
 # The Picard Numbers of Magic Square Surfaces
 
 Preprint by Kacper Bąk (version of 4 December 2026). Source: `main.tex`; compiled: `main.pdf` (36 pages).
-The state of the repository corresponding to this version is tagged `picard-preprint-aixiv-1`.
+Posted as [aiXiv:2612.01669](https://aixiv.online/abs/2612.01669), version 1, received 2026-12-04 09:02:48 UTC.
+The state of the repository corresponding to this version is tagged `picard-preprint-aixiv-1`. The PDF on aiXiv is
+`main.pdf` at that tag, and the source archive there (SHA-256
+`d584681695a4e6370bb123db811954e22b08e2be9cd1920aabacead34a6690cf`, the content hash of the aiXiv record) holds
+`main.tex`, `refs.bib` and `generated/` as they are at that tag.
 
 ## What the paper is
 
