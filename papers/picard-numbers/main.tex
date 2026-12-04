@@ -72,7 +72,7 @@
 \title{The Picard Numbers of Magic Square Surfaces}
 \author{Kacper B\k{a}k}
 \email{i@kac.ba}
-\date{Draft of 3 December 2026}
+\date{Draft of 4 December 2026}
 \subjclass[2020]{Primary 14J29; Secondary 14C22, 14J28, 14G05, 11D09, 14F20}
 \keywords{magic squares of squares, Picard number, abelian covers, line arrangements, K3 surfaces, double planes}
 
@@ -91,8 +91,8 @@ intersection matrix behind that bound goes wrong. The method is the eigen-decomp
 of sign changes, which reduces the question to double planes branched along six and along eight of the lines; these
 are treated by explicit curves and by point counts modulo small primes. We also determine the Galois representation
 on the N\'eron--Severi group of the seven-, eight- and nine-square surfaces: it splits over $\Q(\zeta_8)$,
-$\Q(\zeta_{12})$ or $\Q(\zeta_{24})$, so every curve of negative self-intersection on these surfaces is defined over
-$\Q(\zeta_{24})$, and the Picard group of the nine-square surface over $\Q$ has rank $222$.
+$\Q(\zeta_{12})$ or $\Q(\zeta_{24})$, so every geometrically irreducible curve of negative self-intersection on these
+surfaces is defined over $\Q(\zeta_{24})$, and the Picard group of the nine-square surface over $\Q$ has rank $222$.
 The results were obtained with AI systems and have not been refereed by a human; a section of the paper describes
 how they were produced and checked.
 \end{abstract}
@@ -1985,8 +1985,9 @@ and Table~\ref{tab:galois} is the referee's table, reproduced by the script of t
 \item Section~\ref{sec:AS}: referee report \repo{reviews/picard-conflict/REPORT.md}.
 \item Remark~\ref{rem:generators}: report \repo{surfaces/picard/REPORT.md}, referee report
 \repo{reviews/picard-generators/REPORT.md}.
-\item The text of this paper: two AI referee readings, whose reports are in \repo{reviews/picard-paper/}
-(\repo{REPORT.md} and \repo{SECOND-READ.md}). The first read, by an independent AI system of another model family,
+\item The text of this paper: two AI referee readings and a third reading limited to the last corrections, whose
+reports are in \repo{reviews/picard-paper/} (\repo{REPORT.md}, \repo{SECOND-READ.md} and \repo{THIRD-READ.md}). The
+first read, by an independent AI system of another model family,
 confirmed Theorems~\ref{thm:A} to~\ref{thm:D} as stated and corrected the hypothesis of Theorem~\ref{thm:E}(iv) (the
 component must dominate the plane curve); it listed fourteen corrections, all of which were applied. It also
 confirmed the square classes of Remark~\ref{rem:disc20}, which agree with the earlier review
@@ -1996,8 +1997,9 @@ Table~\ref{tab:galois89} without the enumeration of this paper, and verified the
 Lemma~\ref{lem:split}(b) and the twist in Lemma~\ref{lem:sixline}. It listed four further corrections: the flatness
 argument in the proof of Lemma~\ref{lem:kummer}(b), the wording of Remark~\ref{rem:eightnine}, the statements about
 spanning families of curves in the Introduction and in Section~\ref{sec:open}, and the present section. These four
-were then applied, following the referee's wording, and are in this version; the passages so changed have not been
-read again by a referee.
+were then applied, following the referee's wording. The third read was limited to the passages so changed and was
+made by a separate AI system of the same model family as the first two reads. It confirmed all four and asked for
+one further change, which was made: the words ``geometrically irreducible'' in the abstract.
 \item Theorem~\ref{thm:E}(v), that is Theorem~\ref{thm:eightnine}, is a new statement and not a correction: it was
 a remark without the table in the draft of the first referee read, and was added in the present form afterwards.
 Its geometric premises are Theorems~\ref{thm:pieces}, \ref{thm:six} and~\ref{thm:eight} and
@@ -2041,7 +2043,7 @@ geometric inputs are not: no statement about cohomology, Picard groups or Froben
 minute), the scripts of the reports, and the scripts of the referees, each documented in the corresponding report.
 The computation on the posted matrix of \cite{AuelSinger} needs the two files of \cite{AuelSingerCode}, which are
 not copied into the repository. The state of the repository corresponding to this draft is tagged
-\texttt{picard-preprint-draft-1}.
+\texttt{picard-preprint-aixiv-1}.
 
 \section{Open questions}\label{sec:open}
 

@@ -1,0 +1,18 @@
+{
+  "title": "The Picard Numbers of Magic Square Surfaces",
+  "authors": "Kacper Bąk",
+  "abstract": "file:aixiv/abstract.txt",
+  "primary_category": "math.AG",
+  "categories": ["math.NT"],
+  "msc_class": "14J29 (Primary); 14C22, 14J28, 14G05, 11D09, 14F20 (Secondary)",
+  "comments": "36 pages, 11 tables. Produced with AI systems and not refereed by a human; Section 10 says which checks exist for which statement. Source, scripts, referee reports and Lean bookkeeping: https://github.com/i-kacba/magic-square-curves-lean, tag picard-preprint-aixiv-1.",
+  "license": "CC BY 4.0",
+  "repo_url": "https://github.com/i-kacba/magic-square-curves-lean",
+  "ai_contribution": "ai-authored",
+  "ai_statement": "file:aixiv/ai-statement.md",
+  "process_summary": "file:aixiv/process-summary.md",
+  "verification_notes": "file:aixiv/verification-notes.md",
+  "negative_results": "file:aixiv/negative-results.md",
+  "source": "main.tex",
+  "pdf": "main.pdf"
+}

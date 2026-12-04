@@ -1,7 +1,7 @@
 # The Picard Numbers of Magic Square Surfaces
 
-Preprint by Kacper Bąk (draft of 3 December 2026). Source: `main.tex`; compiled: `main.pdf` (36 pages).
-The state of the repository corresponding to this draft is tagged `picard-preprint-draft-1`.
+Preprint by Kacper Bąk (draft of 4 December 2026). Source: `main.tex`; compiled: `main.pdf` (36 pages).
+The state of the repository corresponding to this draft is tagged `picard-preprint-aixiv-1`.
 
 ## What the paper is
 
@@ -32,12 +32,15 @@ and Várilly-Alvarado); the paper gives an independent proof.
 AI systems of different model families; nothing in it has been refereed by a human.**
 
 - The underlying reports were each refereed by an independent AI system (table below).
-- The text of the paper had two AI referee readings; the reports are in `reviews/picard-paper/` (`REPORT.md` and
-  `SECOND-READ.md`). The first read, by an independent AI system of another model family, confirmed Theorems A to D
-  as stated and corrected the hypothesis of Theorem E(iv) (the component must dominate the plane curve); its
-  fourteen corrections were all applied. The second read checked the proof of Theorem E(v), reproduced Table 11 and
-  verified the split-curve restriction in Lemma 4.10(b) and the twist in Lemma 6.5; its four corrections were then
-  applied and are in this version. The passages changed by those four have not been read again by a referee.
+- The text of the paper had two AI referee readings and a third reading limited to the last corrections; the
+  reports are in `reviews/picard-paper/` (`REPORT.md`, `SECOND-READ.md` and `THIRD-READ.md`). The first read, by an
+  independent AI system of another model family, confirmed Theorems A to D as stated and corrected the hypothesis
+  of Theorem E(iv) (the component must dominate the plane curve); its fourteen corrections were all applied. The
+  second read checked the proof of Theorem E(v), reproduced Table 11 and verified the split-curve restriction in
+  Lemma 4.10(b) and the twist in Lemma 6.5; its four corrections were then applied. The third read, limited to the
+  passages changed by those four and made by a separate AI system of the same model family as the first two reads,
+  confirmed all four and asked for one further change, which was made: the words "geometrically irreducible" in the
+  abstract.
 - Theorem E(v) (eight and nine cells) is a new statement added after the first read, not a correction.
 - A further AI system, independent of those that wrote and refereed the reports, examined the first draft: it
   separately checked the enumeration behind Table 11 and identified the two corrections to the lemmas (the scope of
@@ -60,6 +63,7 @@ Section 10 of the paper ("Provenance and verification") says exactly which check
 | `certificates.py` | recomputes the point counts of Tables 5 and 7 (character sums over `P²(F_q)`, Weierstrass sums of the elliptic quotients), the Frobenius polynomials, their cyclotomic parts and discriminant square classes, the singular fibres over `Q` and modulo the primes used (Table 6), the polynomial identities of Section 6 and the sign of the twist in Lemma 6.5. Writes three fragments `generated/tab-*.tex` and `certificates.json`. |
 | `posted_matrix.py` | exact rank and inertia of the intersection matrix posted with arXiv:2609.09351v1, before and after the local corrections of Section 9. It reprocesses the stored intersection data of that paper's code repository (two files, not copied here); it does not recompute the intersections. |
 | `generated/` | LaTeX fragments of the tables, read by `main.tex` |
+| `aixiv.json`, `aixiv/` | metadata for posting the paper on aiXiv (https://aixiv.online): category, licence, the AI-use declaration, and the process, verification and negative-results notes shown next to the paper there. The abstract in `aixiv/abstract.txt` is the abstract of the paper with its macros expanded. |
 
 The assertions in `tables.py` and `certificates.py` check selected inputs and the expected outputs; they do not
 compare their results with the typeset prose. The numerical experiment mentioned in Remark 6.8 has its own script
@@ -96,7 +100,7 @@ tectonic main.tex        # or: pdflatex main && bibtex main && pdflatex main && 
 | Galois action for seven squares | `exotic/second/REPORT.md` | `reviews/ns-field/REPORT.md` |
 | Galois action for eight and nine squares | `exotic/second/PART3.md`, Section 3 | `reviews/picard-paper/SECOND-READ.md` (proof of Theorem E(v) checked, Table 11 recomputed); enumeration also repeated by `tables.py` and by a further AI system, independent of those that wrote and refereed the reports |
 | explicit curves spanning `NS ⊗ Q` on the seven-square surfaces | `surfaces/picard/REPORT.md`, sections L and G | `reviews/picard-generators/REPORT.md` |
-| the text of the paper | `papers/picard-numbers/main.tex` | `reviews/picard-paper/REPORT.md`, `reviews/picard-paper/SECOND-READ.md` |
+| the text of the paper | `papers/picard-numbers/main.tex` | `reviews/picard-paper/REPORT.md`, `reviews/picard-paper/SECOND-READ.md`, `reviews/picard-paper/THIRD-READ.md` (the last corrections only) |
 | citations | — | `literature/PREPRINT-CITATION-AUDIT.md` |
 | literature and novelty | `literature/NOVELTY.md`, `literature/PICARD-PRIOR-ART.md`, `literature/PICARD-REFS.bib` | — |
 | Lean bookkeeping | `MagicSquareCurves/Picard.lean`, `MagicSquareCurves/INDEX.md` | — |
