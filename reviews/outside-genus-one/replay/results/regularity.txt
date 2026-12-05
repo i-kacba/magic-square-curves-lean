@@ -1,0 +1,22 @@
+perturbations: none
+max total degree of A_k per tensor: [72, 78, 78, 78, 78, 78, 78, 78, 78]
+max y-degree of A_k per tensor: [54, 64, 64, 64, 64, 64, 64, 64, 64]
+cell x=0             e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (0s)
+cell x=1             e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (1s)
+cell x=-1            e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (3s)
+cell y=0             e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (3s)
+cell y=1             e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (4s)
+cell y=-1            e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (5s)
+cell x+y=0           e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (7s)
+cell x+y=2           e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (12s)
+cell x+y=-2          e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (16s)
+line at infinity     e=1  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (17s)
+exc (0,0)            e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (17s)
+exc (1,1)            e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (19s)
+exc (-1,-1)          e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (22s)
+exc (-1,1)           e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (24s)
+exc (1,-1)           e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (27s)
+exc inf dir(1,0)     e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (27s)
+exc inf dir(0,1)     e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (27s)
+exc inf dir(1,-1)    e=2  min ord_w per tensor: [0, 0, 0, 0, 0, 0, 0, 0, 0]   (30s)
+VERDICT: REGULAR (all orders >= 0 at all 18 divisors)

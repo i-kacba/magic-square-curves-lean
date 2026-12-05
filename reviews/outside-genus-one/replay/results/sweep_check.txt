@@ -1,0 +1,29 @@
+slopes read: 560 (indices 0..559, max |c| 285); reference c = -2
+x=0          contents (12, 12, 12) lambda01/02 = 2809/2809  centres(01) inf:1105 [[0, 47], [23, 1], [24, 0]]
+             identical at 560 slopes (need > 234; > 192 with the sharp c-degree); differing: [] -> OK
+x=1          contents (3, 3, 3)    lambda01/02 = 2539/2539  centres(01) inf:2113 [[0, 65], [32, 1], [33, 0]]
+             identical at 560 slopes (need > 234; > 192 with the sharp c-degree); differing: [] -> OK
+x=-1         contents (3, 3, 3)    lambda01/02 = 2539/2539  centres(01) inf:2113 [[0, 65], [32, 1], [33, 0]]
+             identical at 560 slopes (need > 234; > 192 with the sharp c-degree); differing: [] -> OK
+y=0          contents (12, 12, 12) lambda01/02 = 2809/2809  centres(01) 0:1105 [[0, 47], [23, 1], [24, 0]]
+             identical at 560 slopes (need > 467; > 425 with the sharp c-degree); differing: [] -> OK
+y=1          contents (3, 3, 3)    lambda01/02 = 2539/2539  centres(01) 0:2113 [[0, 65], [32, 1], [33, 0]]
+             identical at 560 slopes (need > 467; > 425 with the sharp c-degree); differing: [] -> OK
+y=-1         contents (3, 3, 3)    lambda01/02 = 2539/2539  centres(01) 0:2113 [[0, 65], [32, 1], [33, 0]]
+             identical at 560 slopes (need > 467; > 425 with the sharp c-degree); differing: [] -> OK
+x+y=0        contents (3, 3, 3)    lambda01/02 = 2565/2565  centres(01) -1:2138 [[0, 66], [1, 63], [29, 7], [36, 0]]; 1:1 [[0, 1], [1, 0]]
+             identical at 560 slopes (need > 467; > 425 with the sharp c-degree); differing: [] -> OK
+x+y=2        contents (12, 12, 12) lambda01/02 = 2809/2809  centres(01) -1:1105 [[0, 47], [23, 1], [24, 0]]
+             identical at 560 slopes (need > 467; > 425 with the sharp c-degree); differing: [] -> OK
+x+y=-2       contents (12, 12, 12) lambda01/02 = 2809/2809  centres(01) -1:1105 [[0, 47], [23, 1], [24, 0]]
+             identical at 560 slopes (need > 467; > 425 with the sharp c-degree); differing: [] -> OK
+alpha=0      contents (0, 0, 0)    lambda01/02 = 295/295  centres(01) -1:4 [[0, 2], [2, 0]]; 1:291 [[0, 19], [1, 16], [17, 0]]
+             identical at 560 slopes (need > 467; > 425 with the sharp c-degree); differing: [] -> OK
+alpha=beta   contents (0, 0, 0)    lambda01/02 = 5/5  centres(01) 1:1 [[0, 1], [1, 0]]; tau:4 [[0, 2], [2, 0]]
+             identical at 560 slopes (need > 538; > 496 with the sharp c-degree); differing: [] -> OK
+alpha=-beta  contents (0, 0, 0)    lambda01/02 = 5/5  centres(01) 1:1 [[0, 1], [1, 0]]; tau:4 [[0, 2], [2, 0]]
+             identical at 560 slopes (need > 538; > 496 with the sharp c-degree); differing: [] -> OK
+infinity     contents (0, 0, 0)    lambda01/02 = 2922/2922  centres(01) curve:2922 [[0, 55], [2, 52], [52, 2], [56, 0]]; plain(u=c):2918 [[0, 55], [2, 52], [54, 0]]
+             identical at 560 slopes (need > 305; > 263 with the sharp c-degree); differing: [] -> OK
+sum of generic lower bounds: 27184; all points OK: True
+time per slope: median 14.6s, max 319.1s

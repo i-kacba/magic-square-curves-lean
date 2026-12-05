@@ -2,8 +2,8 @@
 
 5 December 2026. An independent reviewer of this project read the classification published by an
 outside project and reports here what it states, what it rests on, and how it relates to this
-repository. **Nothing of theirs was rerun here.** The judgement below is a reading, not a
-verification; an independent replay with this project's code is planned.
+repository. This note is a reading, not a verification. The computations were afterwards rerun
+independently, with new code: see [`replay/`](replay/REPORT.md).
 
 Source: [drew2apps/magic-square-of-squares-lean](https://github.com/drew2apps/magic-square-of-squares-lean),
 tag `v0.8.5`, commit `3aa8602` (4 December 2026). Everything there is written and reviewed by AI

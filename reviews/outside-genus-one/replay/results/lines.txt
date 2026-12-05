@@ -1,0 +1,16 @@
+Per-line squeeze: exact lower bound (sum over the 13 special points of min(lambda_01, lambda_02)) and the upper bound
+D_p = degree of the homogeneous gcd of R_01, R_02 modulo p.  Each row is reproduced by
+  python3 certify_line.py c1 c0 --primes=P [--cseed=1]      (pencil line: c1 = c, c0 = 5 - 2c)
+
+line                             c1 c0          seed      p           deg R01/R02   affine gcd   z-power   D_p         non-special / exact lower
+pencil c = -2 (reference)        -2 9           8675309   2013265921  30164/30164   24262        2922      27184       0 / 27184
+pencil c = -2 (reference)        -2 9           8675309   469762049   30164/30164   24262        2922      27184       0 / 27184
+pencil c = -2, second matrices   -2 9           1         998244353   30164/30164   24262        2922      27184       0 / 27184
+pencil c = 13                    13 -21         8675309   998244353   30164/30164   24262        2922      27184       0 / 27184
+pencil c = -57                   -57 119        8675309   998244353   30164/30164   24262        2922      27184       0 / 27184
+pencil c = 277                   277 -549       8675309   998244353   30164/30164   24262        2922      27184       0 / 27184
+pencil c = 1001                  1001 -1997     8675309   2013265921  30164/30164   24262        2922      27184       0 / 27184
+pencil c = 1001                  1001 -1997     8675309   469762049   30164/30164   24262        2922      27184       0 / 27184
+pencil c = -4093                 -4093 8191     8675309   2013265921  30164/30164   24262        2922      27184       0 / 27184
+pencil c = -4093                 -4093 8191     8675309   469762049   30164/30164   24262        2922      27184       0 / 27184
+line y = 7x + 3                  7 3            8675309   2013265921  30164/30164   24262        2922      27184       0 / 27184

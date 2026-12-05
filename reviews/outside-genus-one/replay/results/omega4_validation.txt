@@ -1,0 +1,8 @@
+omega_4 -> REGULAR
+    cell x=0:0; cell x=1:0; cell x=-1:0; cell y=0:0; cell y=1:0; cell y=-1:0; cell x+y=0:0; cell x+y=2:0; cell x+y=-2:0; line at infinity:0; exc (0,0):0; exc (1,1):0; exc (-1,-1):0; exc (-1,1):0; exc (1,-1):0; exc inf dir(1,0):0; exc inf dir(0,1):0; exc inf dir(1,-1):0
+omega_4^6 (degree 24) -> REGULAR
+    cell x=0:0; cell x=1:0; cell x=-1:0; cell y=0:0; cell y=1:0; cell y=-1:0; cell x+y=0:0; cell x+y=2:0; cell x+y=-2:0; line at infinity:0; exc (0,0):0; exc (1,1):0; exc (-1,-1):0; exc (-1,1):0; exc (1,-1):0; exc inf dir(1,0):0; exc inf dir(0,1):0; exc inf dir(1,-1):0
+CONTROL omega_4 / l_(1,0)  [y] -> NOT REGULAR (min -2)
+    cell x=0:0; cell x=1:0; cell x=-1:0; cell y=0:-2; cell y=1:0; cell y=-1:0; cell x+y=0:0; cell x+y=2:0; cell x+y=-2:0; line at infinity:1; exc (0,0):-2; exc (1,1):0; exc (-1,-1):0; exc (-1,1):0; exc (1,-1):0; exc inf dir(1,0):0; exc inf dir(0,1):2; exc inf dir(1,-1):2
+CONTROL omega_4 * (x - 3)  [pole at infinity] -> NOT REGULAR (min -2)
+    cell x=0:0; cell x=1:0; cell x=-1:0; cell y=0:0; cell y=1:0; cell y=-1:0; cell x+y=0:0; cell x+y=2:0; cell x+y=-2:0; line at infinity:-1; exc (0,0):0; exc (1,1):0; exc (-1,-1):0; exc (-1,1):0; exc (1,-1):0; exc inf dir(1,0):-2; exc inf dir(0,1):0; exc inf dir(1,-1):-2
