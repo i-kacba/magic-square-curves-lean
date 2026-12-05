@@ -1,0 +1,4 @@
+block |U|=0: 40 rows, non-zero residuals 0
+block |U|=4: 40 rows, non-zero residuals 0
+old convention, U={}: non-zero residuals 40
+quadric control passed

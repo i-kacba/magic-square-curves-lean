@@ -1,0 +1,1 @@
+p=65521 m=1 J=6 S=(1, 4), ambient 2848; rank 800; kernel 2048; RR 2048

@@ -1,0 +1,302 @@
+[
+ {
+  "S": [
+   0,
+   1
+  ],
+  "dim_T_S": 56,
+  "dim_L": 226,
+  "npts": 148,
+  "stepA_groups": 16,
+  "stepA_deficient": [
+   [
+    55,
+    1856,
+    1840
+   ],
+   [
+    62,
+    1832,
+    1808
+   ],
+   [
+    182,
+    1088,
+    1080
+   ]
+  ],
+  "stepB_cross_groups": 3,
+  "stepB_cross_deficient": [],
+  "stepB_single_blocks_deficient": [
+   [
+    1,
+    20,
+    210,
+    209
+   ]
+  ],
+  "no_rank_one": false,
+  "seconds": 356.9
+ },
+ {
+  "S": [
+   0,
+   4
+  ],
+  "dim_T_S": 72,
+  "dim_L": 226,
+  "npts": 244,
+  "stepA_groups": 16,
+  "stepA_deficient": [
+   [
+    151,
+    3288,
+    3100
+   ]
+  ],
+  "stepB_cross_groups": 10,
+  "stepB_cross_deficient": [],
+  "stepB_single_blocks_deficient": [
+   [
+    1,
+    48,
+    1176,
+    1175
+   ]
+  ],
+  "no_rank_one": false,
+  "seconds": 494.2
+ },
+ {
+  "S": [
+   1,
+   6
+  ],
+  "dim_T_S": 60,
+  "dim_L": 226,
+  "npts": 199,
+  "stepA_groups": 16,
+  "stepA_deficient": [
+   [
+    313,
+    2616,
+    2452
+   ]
+  ],
+  "stepB_cross_groups": 3,
+  "stepB_cross_deficient": [],
+  "stepB_single_blocks_deficient": [
+   [
+    1,
+    36,
+    666,
+    659
+   ]
+  ],
+  "no_rank_one": false,
+  "seconds": 571.4
+ },
+ {
+  "S": [
+   0,
+   6
+  ],
+  "dim_T_S": 64,
+  "dim_L": 226,
+  "npts": 225,
+  "stepA_groups": 16,
+  "stepA_deficient": [
+   [
+    279,
+    3000,
+    2844
+   ]
+  ],
+  "stepB_cross_groups": 6,
+  "stepB_cross_deficient": [],
+  "stepB_single_blocks_deficient": [
+   [
+    1,
+    40,
+    820,
+    814
+   ]
+  ],
+  "no_rank_one": false,
+  "seconds": 680.8
+ },
+ {
+  "S": [
+   0,
+   3
+  ],
+  "dim_T_S": 80,
+  "dim_L": 226,
+  "npts": 221,
+  "stepA_groups": 16,
+  "stepA_deficient": [
+   [
+    79,
+    2948,
+    2888
+   ],
+   [
+    94,
+    2272,
+    2248
+   ],
+   [
+    334,
+    2468,
+    2464
+   ],
+   [
+    351,
+    1800,
+    1776
+   ]
+  ],
+  "stepB_cross_groups": 7,
+  "stepB_cross_deficient": [],
+  "stepB_single_blocks_deficient": [],
+  "no_rank_one": false,
+  "seconds": 834.7
+ },
+ {
+  "S": [
+   6,
+   7
+  ],
+  "dim_T_S": 80,
+  "dim_L": 226,
+  "npts": 250,
+  "stepA_groups": 16,
+  "stepA_deficient": [
+   [
+    341,
+    3856,
+    3364
+   ]
+  ],
+  "stepB_cross_groups": 10,
+  "stepB_cross_deficient": [],
+  "stepB_single_blocks_deficient": [
+   [
+    1,
+    48,
+    1176,
+    1152
+   ]
+  ],
+  "no_rank_one": false,
+  "seconds": 1051.1
+ },
+ {
+  "S": [
+   1,
+   4
+  ],
+  "dim_T_S": 88,
+  "dim_L": 226,
+  "npts": 225,
+  "stepA_groups": 16,
+  "stepA_deficient": [
+   [
+    185,
+    1900,
+    1884
+   ],
+   [
+    186,
+    3000,
+    2700
+   ],
+   [
+    188,
+    1900,
+    1884
+   ],
+   [
+    248,
+    1900,
+    1884
+   ],
+   [
+    254,
+    1056,
+    1008
+   ],
+   [
+    440,
+    1900,
+    1884
+   ],
+   [
+    443,
+    1056,
+    1008
+   ],
+   [
+    511,
+    312,
+    308
+   ]
+  ],
+  "stepB_cross_groups": 15,
+  "stepB_cross_deficient": [
+   [
+    441,
+    256,
+    246
+   ],
+   [
+    252,
+    256,
+    246
+   ],
+   [
+    509,
+    16,
+    14
+   ]
+  ],
+  "stepB_single_blocks_deficient": [
+   [
+    2,
+    48,
+    1176,
+    1154
+   ]
+  ],
+  "no_rank_one": false,
+  "seconds": 1257.5
+ },
+ {
+  "S": [
+   0,
+   2
+  ],
+  "dim_T_S": 112,
+  "dim_L": 226,
+  "npts": 250,
+  "stepA_groups": 16,
+  "stepA_deficient": [
+   [
+    471,
+    2328,
+    2324
+   ]
+  ],
+  "stepB_cross_groups": 12,
+  "stepB_cross_deficient": [
+   [
+    430,
+    224,
+    223
+   ]
+  ],
+  "stepB_single_blocks_deficient": [],
+  "no_rank_one": false,
+  "seconds": 1598.7
+ }
+]

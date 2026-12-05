@@ -1,0 +1,8 @@
+A: S^2 Omega(2h): dim L_{} = 6, dim L_{g xor g'} = 2
+A1 membership: theta_g^2 True, theta_g'^2 True, theta_g theta_g' True
+A2 on V: (theta_g+theta_g')^2 minors vanish at 1280/1280 points; theta_g^2+theta_g'^2 minors non-zero at 1280/1280
+A3 blocks (|U|, columns, rank): [(0, 24, 14), (4, 12, 9)]
+A3 step 1 full: False, step 2 per character (cols, rank): [(21, 13), (3, 3)] -> certificate False (must be False)
+B omega_4: regular space dim 1, minors at a point non-zero: True
+B omega_3: space dim 1, minors at a point non-zero: True
+validation passed

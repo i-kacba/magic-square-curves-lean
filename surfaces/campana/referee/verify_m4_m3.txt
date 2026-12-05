@@ -1,0 +1,11 @@
+degree 4, twist 0, prime 65521, points 80, characters 11, off 16, regular 1
+trivial block rank 25 of 31 all single characters full
+nontrivial blocks, columns, rank, deficient, touched pairs: (49, 105, 105, 0, 0)
+cliques (size, variables): []
+degree 4, twist -1, prime 65521, points 80, characters 1, off 1, regular 0
+tau sample (29983, 6822) normalized (27489, 64137, 29269, 64137, 27489) J 9154
+tau sample (65008, 62485) normalized (3124, 38104, 38643, 38104, 3124) J 31151
+degree 3, twist 0, prime 65521, points 80, characters 1, off 1, regular 0
+trivial block rank 1 of 1 all single characters full
+nontrivial blocks, columns, rank, deficient, touched pairs: (0, 0, 0, 0, 0)
+cliques (size, variables): []

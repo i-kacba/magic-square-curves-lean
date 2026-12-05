@@ -1,0 +1,16 @@
+3 orbits 33 positive characters 0 sum of twisted dimensions 0
+4 orbits 33 positive characters 28 sum of twisted dimensions 112
+6 orbits 33 positive characters 54 sum of twisted dimensions 2600
+RR rows [[0, 1], [0, 3], [0, 6], [1, 4], [6, 7], [0, 1, 2, 3], [0, 1, 3, 4], [0, 3, 6, 7], [0, 1, 2, 3, 4, 5, 6, 7]]
+index two [0, 1] cross B deficiency count 0
+index two [0, 4] cross B deficiency count 0
+index two [1, 6] cross B deficiency count 0
+index two [0, 6] cross B deficiency count 0
+index two [0, 3] cross B deficiency count 0
+index two [6, 7] cross B deficiency count 0
+index two [1, 4] cross B deficiency count 3
+index two [0, 2] cross B deficiency count 1
+closed from zero twist 73 closed with active twist 8 mixed GB interrupted 12 mixed GB unattempted 34
+single block (0, 1) vars 20 quadrics 209 standalone squares missing []
+additional equations containing missing squares []
+single block (1, 6) vars 36 quadrics 659 standalone squares missing []

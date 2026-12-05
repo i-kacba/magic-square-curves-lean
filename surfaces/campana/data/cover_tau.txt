@@ -1,0 +1,14 @@
+hexagon four-point invariants I^3/J^2: [380103, 508651] (J = 0 occurs: True)
+  tau at (18828,363820): disc True, J True, 4th power False, I^3/J^2 in hexagon set: False
+  tau at (221430,336308): disc True, J True, 4th power False, I^3/J^2 in hexagon set: False
+  tau at (138169,67448): disc True, J True, 4th power False, I^3/J^2 in hexagon set: False
+  tau at (317712,59617): disc True, J True, 4th power False, I^3/J^2 in hexagon set: False
+  tau at (62980,342540): disc True, J True, 4th power False, I^3/J^2 in hexagon set: False
+S=[0, 1]: dim T_S^4 = 4 (rank 4), dim Q_S = 4 (tau*Q_S rank 4), rank of both 4 -> T_S^4 = tau*Q_S
+S=[0, 2]: dim T_S^4 = 4 (rank 4), dim Q_S = 4 (tau*Q_S rank 4), rank of both 4 -> T_S^4 = tau*Q_S
+S=[0, 3]: dim T_S^4 = 4 (rank 4), dim Q_S = 4 (tau*Q_S rank 4), rank of both 4 -> T_S^4 = tau*Q_S
+S=[0, 4]: dim T_S^4 = 4 (rank 4), dim Q_S = 4 (tau*Q_S rank 4), rank of both 4 -> T_S^4 = tau*Q_S
+S=[0, 6]: dim T_S^4 = 4 (rank 4), dim Q_S = 4 (tau*Q_S rank 4), rank of both 4 -> T_S^4 = tau*Q_S
+S=[1, 4]: dim T_S^4 = 4 (rank 4), dim Q_S = 4 (tau*Q_S rank 4), rank of both 4 -> T_S^4 = tau*Q_S
+S=[1, 6]: dim T_S^4 = 4 (rank 4), dim Q_S = 4 (tau*Q_S rank 4), rank of both 4 -> T_S^4 = tau*Q_S
+S=[6, 7]: dim T_S^4 = 4 (rank 4), dim Q_S = 4 (tau*Q_S rank 4), rank of both 4 -> T_S^4 = tau*Q_S

@@ -1,0 +1,567 @@
+[
+ {
+  "S": [
+   0,
+   1
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 1,
+  "dim": 56,
+  "ambient_dim": 3124,
+  "rr_prediction_large_twist": -672,
+  "blocks": 16,
+  "max_block_unknowns": 242
+ },
+ {
+  "S": [
+   0,
+   2
+  ],
+  "orbit_size": 2,
+  "m": 6,
+  "J": 0,
+  "n": 1,
+  "dim": 112,
+  "ambient_dim": 3124,
+  "rr_prediction_large_twist": -672,
+  "blocks": 16,
+  "max_block_unknowns": 247
+ },
+ {
+  "S": [
+   0,
+   3
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 1,
+  "dim": 80,
+  "ambient_dim": 3124,
+  "rr_prediction_large_twist": -672,
+  "blocks": 16,
+  "max_block_unknowns": 261
+ },
+ {
+  "S": [
+   0,
+   4
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 1,
+  "dim": 72,
+  "ambient_dim": 3124,
+  "rr_prediction_large_twist": -672,
+  "blocks": 16,
+  "max_block_unknowns": 269
+ },
+ {
+  "S": [
+   0,
+   6
+  ],
+  "orbit_size": 8,
+  "m": 6,
+  "J": 0,
+  "n": 1,
+  "dim": 64,
+  "ambient_dim": 3124,
+  "rr_prediction_large_twist": -672,
+  "blocks": 16,
+  "max_block_unknowns": 276
+ },
+ {
+  "S": [
+   1,
+   4
+  ],
+  "orbit_size": 1,
+  "m": 6,
+  "J": 0,
+  "n": 1,
+  "dim": 88,
+  "ambient_dim": 3124,
+  "rr_prediction_large_twist": -672,
+  "blocks": 16,
+  "max_block_unknowns": 253
+ },
+ {
+  "S": [
+   1,
+   6
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 1,
+  "dim": 60,
+  "ambient_dim": 3124,
+  "rr_prediction_large_twist": -672,
+  "blocks": 16,
+  "max_block_unknowns": 269
+ },
+ {
+  "S": [
+   6,
+   7
+  ],
+  "orbit_size": 1,
+  "m": 6,
+  "J": 0,
+  "n": 1,
+  "dim": 80,
+  "ambient_dim": 3124,
+  "rr_prediction_large_twist": -672,
+  "blocks": 16,
+  "max_block_unknowns": 283
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 0,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 1,
+  "max_block_unknowns": 7072
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "orbit_size": 2,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 16,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 1,
+  "max_block_unknowns": 7072
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   6
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 0,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 1,
+  "max_block_unknowns": 7072
+ },
+ {
+  "S": [
+   0,
+   1,
+   3,
+   4
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 32,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 2,
+  "max_block_unknowns": 3684
+ },
+ {
+  "S": [
+   0,
+   1,
+   3,
+   5
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 8,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 2,
+  "max_block_unknowns": 3686
+ },
+ {
+  "S": [
+   0,
+   1,
+   3,
+   6
+  ],
+  "orbit_size": 8,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 0,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 2,
+  "max_block_unknowns": 3686
+ },
+ {
+  "S": [
+   0,
+   1,
+   3,
+   7
+  ],
+  "orbit_size": 8,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 0,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 4,
+  "max_block_unknowns": 1914
+ },
+ {
+  "S": [
+   0,
+   1,
+   4,
+   6
+  ],
+  "orbit_size": 8,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 0,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 2,
+  "max_block_unknowns": 3684
+ },
+ {
+  "S": [
+   0,
+   1,
+   6,
+   7
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 0,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 2,
+  "max_block_unknowns": 3686
+ },
+ {
+  "S": [
+   0,
+   2,
+   3,
+   5
+  ],
+  "orbit_size": 1,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 72,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 2,
+  "max_block_unknowns": 3688
+ },
+ {
+  "S": [
+   0,
+   2,
+   3,
+   6
+  ],
+  "orbit_size": 8,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 0,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 2,
+  "max_block_unknowns": 3686
+ },
+ {
+  "S": [
+   0,
+   2,
+   4,
+   6
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 32,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 4,
+  "max_block_unknowns": 1916
+ },
+ {
+  "S": [
+   0,
+   2,
+   6,
+   7
+  ],
+  "orbit_size": 2,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 32,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 4,
+  "max_block_unknowns": 1916
+ },
+ {
+  "S": [
+   0,
+   3,
+   6,
+   7
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 16,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 4,
+  "max_block_unknowns": 1944
+ },
+ {
+  "S": [
+   0,
+   4,
+   6,
+   7
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 16,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 4,
+  "max_block_unknowns": 1916
+ },
+ {
+  "S": [
+   1,
+   4,
+   6,
+   7
+  ],
+  "orbit_size": 1,
+  "m": 6,
+  "J": 0,
+  "n": 2,
+  "dim": 0,
+  "ambient_dim": 7072,
+  "rr_prediction_large_twist": -784,
+  "blocks": 1,
+  "max_block_unknowns": 7072
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "orbit_size": 1,
+  "m": 6,
+  "J": 0,
+  "n": 3,
+  "dim": 40,
+  "ambient_dim": 11536,
+  "rr_prediction_large_twist": -896,
+  "blocks": 1,
+  "max_block_unknowns": 11536
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   6
+  ],
+  "orbit_size": 8,
+  "m": 6,
+  "J": 0,
+  "n": 3,
+  "dim": 0,
+  "ambient_dim": 11536,
+  "rr_prediction_large_twist": -896,
+  "blocks": 1,
+  "max_block_unknowns": 11536
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 3,
+  "dim": 0,
+  "ambient_dim": 11536,
+  "rr_prediction_large_twist": -896,
+  "blocks": 1,
+  "max_block_unknowns": 11536
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   3,
+   6,
+   7
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 3,
+  "dim": 0,
+  "ambient_dim": 11536,
+  "rr_prediction_large_twist": -896,
+  "blocks": 1,
+  "max_block_unknowns": 11536
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   4,
+   6,
+   7
+  ],
+  "orbit_size": 2,
+  "m": 6,
+  "J": 0,
+  "n": 3,
+  "dim": 0,
+  "ambient_dim": 11536,
+  "rr_prediction_large_twist": -896,
+  "blocks": 1,
+  "max_block_unknowns": 11536
+ },
+ {
+  "S": [
+   0,
+   1,
+   3,
+   4,
+   6,
+   7
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 3,
+  "dim": 0,
+  "ambient_dim": 11536,
+  "rr_prediction_large_twist": -896,
+  "blocks": 1,
+  "max_block_unknowns": 11536
+ },
+ {
+  "S": [
+   0,
+   1,
+   3,
+   5,
+   6,
+   7
+  ],
+  "orbit_size": 4,
+  "m": 6,
+  "J": 0,
+  "n": 3,
+  "dim": 0,
+  "ambient_dim": 11536,
+  "rr_prediction_large_twist": -896,
+  "blocks": 2,
+  "max_block_unknowns": 5936
+ },
+ {
+  "S": [
+   0,
+   2,
+   3,
+   5,
+   6,
+   7
+  ],
+  "orbit_size": 1,
+  "m": 6,
+  "J": 0,
+  "n": 3,
+  "dim": 0,
+  "ambient_dim": 11536,
+  "rr_prediction_large_twist": -896,
+  "blocks": 1,
+  "max_block_unknowns": 11536
+ },
+ {
+  "S": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "orbit_size": 1,
+  "m": 6,
+  "J": 0,
+  "n": 4,
+  "dim": 0,
+  "ambient_dim": 16464,
+  "rr_prediction_large_twist": -1008,
+  "blocks": 1,
+  "max_block_unknowns": 16464
+ }
+]
