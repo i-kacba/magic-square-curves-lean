@@ -11,7 +11,8 @@ Where we looked, for every item (in addition to the item-specific searches below
 - aiXiv (https://aixiv.online): API searches `q=magic square`, `magic squares of squares`, `hourglass`,
   `Campedelli`, `Picard number magic`. Hits on the topic: 2612.00004 (Carlson) and 2610.00154 (O. Babanskyy,
   *Near-miss constructions, interaction surfaces, and prime-support obstructions for the 3x3 magic square of
-  squares*, 3 Oct 2026, AI-assisted; read: abstract, theorem statements, references).
+  squares*, 3 Oct 2026, AI-assisted; read in full, and its four listed results re-run by an independent reviewer of
+  this project on 5 Dec 2026).
 - Public repositories, read-only shallow clones at their current heads: drew2apps/magic-square-of-squares-lean
   (d477b59, release 0.8.4, 2026-12-03), Kepler71/magic-square-of-squares (d18639c, 2026-09-26),
   BenSinger2005/A-Geometric-Approach-to-3-x-3-Magic-Squares-of-Squares (558c999, 2026-08-16; and its issue
@@ -158,7 +159,9 @@ curves genus classification".
 - What was not found: any classification of lines, smooth conics or genus-one quartics on X_7 or X_8 over Q, the
   genus criterion with square-class obstructions, or the statement that seven-square families exist over Q(i) and
   Q(√2) (Gutierrez's Q(i) examples are isolated boards, not families; Michaud-Rodgers covers Q(√3) only).
-  Babanskyy's "eight square entries" families are near misses with seven equal line sums, a different problem.
+  Babanskyy's "eight square entries" families have only seven equal line sums, a weaker object than the magic
+  squares with seven or eight square entries studied here. His interaction surface (three progressions with a
+  common variable difference, modulo scale) is the nine-square surface in other coordinates.
 - Verdict: **not found** as a classification; **partially known** for the special pencils and curves listed. When
   stating the result, cite MagicNumbers (lines through triple points), Michaud-Rodgers (Q(√3) conics) and Bremner II.
 

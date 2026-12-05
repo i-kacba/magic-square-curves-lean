@@ -79,7 +79,7 @@ P = preprint/unrefereed, W = web page / working record, AI = largely AI-written.
 | K71 | Kepler71, magic-square-of-squares (working record, Sep 2026) | https://github.com/Kepler71/magic-square-of-squares | Read README, two notes |
 | UWS | uwe-schwarz, magic-squares-of-squares (AI-generated archive) | https://github.com/uwe-schwarz/magic-squares-of-squares | Grepped (novelty audit) |
 | Sing-i1 | JorisT78, "IntersectionMatrix.m has 63 positive eigenvalues", issue #1 on BenSinger2005/A-Geometric-Approach-to-3-x-3-Magic-Squares-of-Squares, 2026-10-01, open, no author reply | https://github.com/BenSinger2005/A-Geometric-Approach-to-3-x-3-Magic-Squares-of-Squares/issues/1 | Read (issue and comment) |
-| Bab26 | O. Babanskyy, Near-miss constructions, interaction surfaces, and prime-support obstructions for the 3x3 magic square of squares, aiXiv:2610.00154v1 (3 Oct 2026; AI-assisted) | https://aixiv.online/abs/2610.00154 | Read: abstract, theorem statements, references |
+| Bab26 | O. Babanskyy, Near-miss constructions, interaction surfaces, and prime-support obstructions for the 3x3 magic square of squares, aiXiv:2610.00154v1 (3 Oct 2026; AI-assisted) | https://aixiv.online/abs/2610.00154 | Read in full; its four listed results re-run by an independent reviewer of this project (5 Dec 2026): all four reproduced, no error found in the parts checked; the interaction surface is the nine-square surface in other coordinates |
 
 ## Added in the novelty audit (surfaces)
 
