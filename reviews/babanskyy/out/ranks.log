@@ -1,0 +1,6 @@
+fibre 841 quotient E_-: ellrank [0, 0]  torsion [4, [2, 2]]
+Bremner shadow quotient: ellrank [0, 0] torsion [4, [2, 2]] conductor 345345
+balanced central quotient: ellrank [0, 0] torsion [4, [2, 2]]
+E_840: ellrank [2, 2]; Q=(1960,78400) on curve 1 R=(1176,28224) on curve 1
+  2Q = [841, -1189]  2R = [1369, -39997]
+  Gram det of (Q,R) > 0: 1

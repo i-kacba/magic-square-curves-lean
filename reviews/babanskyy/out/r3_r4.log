@@ -1,0 +1,46 @@
+=== R3: primitive triangles with omega(area) <= 3, m <= 4000 (sanity; the proof is elementary)
+[(2, 1, 6, 6), (3, 2, 30, 30), (4, 1, 60, 15), (4, 3, 84, 21), (5, 4, 180, 5), (8, 1, 504, 14), (9, 8, 1224, 34)]
+=== R3: progressions of squares by difference d <= 10^9 (via triangles); multiplicity vs omega(d)
+differences <= 1e9 carrying >= 2 progressions: 4245  of them with omega(d) <= 3: 0
+least such d with omega = 4: [840, 3360, 5280, 7560, 13440] -> 840 progressions [(1, 29, 41), (23, 37, 47)]
+least d <= 1e9 carrying >= 3 progressions: [3360, 13440, 30240, 43680, 53760] omega: [4, 4, 4, 5, 4] factor: [2^5 * 3 * 5 * 7, 2^7 * 3 * 5 * 7, 2^5 * 3^3 * 5 * 7]
+min omega among d carrying >= 3 progressions: 4
+=== Controls
+Bremner board (rows i=-1,0,1; columns j=-1,0,1): [[83521, 222121, 360721], [42025, 180625, 319225], [529, 139129, 277729]]
+  squares: [[True, False, False], [True, True, True], [True, True, True]]
+  |S| = 2^3 * 3 * 7 * 13 * 19  omega 5 ; |D| = 2^3 * 3^2 * 5^2 * 7 * 11  omega 5
+  full D-progressions (rows): [[42025, 180625, 319225], [529, 139129, 277729]]
+  full S-progressions (columns): [[83521, 42025, 529]]
+K-board entries: [[17, 121, 225], [321, 425, 529], [625, 729, 833]]
+  squares in K: True  squares in Q: [[False, True, True], [False, False, True], [True, True, False]]
+  S = 2^4 * 19 omega 2 ; D = 2^3 * 13 omega 2 ; both 19-smooth: True
+=== R4(i): retraction family N_n
+  the paper's two square identities hold on the invariant conic
+  seven line sums = 3(4z^4+3z^2+1) modulo the two recurrence invariants: True ; antidiagonal = 3(4z^4-z^2+1): True
+  invariants preserved: True True
+  n=1 (x,y,z)=(11,3,4) gcd(roots)=1 sum=3219 defect=192
+  n=2 (x,y,z)=(41,11,15) gcd(roots)=2 sum=609528 defect=2700
+  n=3 (x,y,z)=(153,41,56) gcd(roots)=1 sum=118042179 defect=37632
+  n=4 (x,y,z)=(571,153,209) gcd(roots)=2 sum=22896750264 defect=524172
+  n = 1..40: eight distinct positive squares + nonsquare centre, seven equal lines, defect 12 z^2; odd n root-primitive: OK
+=== R4(ii): least pair-closing shift (complete divisor classification, n = 1..6)
+  n=1 z=4  (C,E,G)=(265,1105,1945)  closing shifts=4  least=9  6z^2=96
+  n=2 z=15  (C,E,G)=(28906,203626,378346)  closing shifts=10  least=1350  6z^2=1350
+  n=3 z=56  (C,E,G)=(5295025,39353665,73412305)  closing shifts=17  least=18816  6z^2=18816
+  n=4 z=209  (C,E,G)=(1022854570,7632337450,14241820330)  closing shifts=52  least=262086  6z^2=262086
+  n=5 z=780  (C,E,G)=(198367885561,1480605282001,2762842678441)  closing shifts=67  least=3650400  6z^2=3650400
+  n=6 z=2911  (C,E,G)=(38481502812490,287229390826570,535977278840650)  closing shifts=83  least=50843526  6z^2=50843526
+=== R4(iii): bridge array
+  line sums: [9291, 9291, 9291, 9291, 9291, 9291, 9291, 2523]  squares: [[False, True, True], [True, True, True], [True, True, True]]
+  completions (b,n,c) of bridge (23,37,47): [(79, 65, 89), (23, 37, 47)]
+=== R4(iv): orbit lift on E: y^2 = x^3 - 840^2 x
+  rank (PARI ellrank via Sage): skipped  P order: +Infinity
+  admissible indices among 1..400: 263 (fraction 0.6575); first: [1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 20, 21]
+  first 25 lifts: (8,7), entry-primitive, distinct centres: OK
+  delta (quadrature) = 0.658527149827121308007742827107  (incomplete beta) = 0.658527149827121307552506827301
+=== R4 surface: quintic and Galois group
+  c - (sw + r) vanishes exactly on Q(r)=0: -2*a*r^4 + b*r^4 + r^5 + a*b*r^2 - a^2*r - b^2*r + 4*a*r^2 - 2*b*r^2 - 2*r^3 + a*b - 2*a + b + r
+  specialisation (A,B,C)=(5,1,7): -T^5 + 49*T^4 + 2*T^3 - 123*T^2 + 625*T + 24  irreducible: True  disc: -24364389070416096000
+  mod 7: (6) * (T^5 + 5*T^3 + 4*T^2 + 5*T + 4)  | mod 29 degrees: [1, 1, 1, 2]
+  Galois group (PARI polgalois): [120, -1, 5, "S5"]
+  F factorisation over Q: (-1) * (-2*RR^2*SS^2 + RR^2*WW^2 + SS^2*WW^2 + RR^2 + SS^2 - 2*WW^2)
