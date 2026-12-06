@@ -87,10 +87,11 @@ after an independent referee has read it; computations are labelled as computati
   any other rational point over which the surface has a rational point, has all obstruction classes
   trivial (refereed). In degree 4 exactly three such curves through (1 : 0 : 0) with lifts of genus ≤ 1
   exist (on `7a`, `7e`, `7c`); all three lifts are elliptic curves of rank 0, so they carry no board, but
-  nothing forces rank 0 in general. A first look beyond that point (computed, unrefereed): no quartic with a
-  rational branch at the known board has a lift of genus ≤ 1; a fourth quartic with trivial classes exists
-  on `7h`, away from (1 : 0 : 0), again of rank 0; degree 5 through (1 : 0 : 0) is settled for 14 of 76
-  pattern systems (all empty). Open: the other 62 systems of degree 5, 234 systems of the quartic census
+  nothing forces rank 0 in general. A first look beyond that point (computed, unrefereed; "empty" here is the
+  verdict of a modular algorithm, strong evidence but not a certificate over Q): no quartic with a
+  rational branch at the known board and a lift of genus ≤ 1 was found (all 160 pattern systems come out
+  empty); a fourth quartic with trivial classes exists on `7h`, away from (1 : 0 : 0), again of rank 0;
+  in degree 5 through (1 : 0 : 0), 14 of 76 pattern systems come out empty. Open: the other 62 systems of degree 5, 234 systems of the quartic census
   at other seed points, degree 6: [`search/origin/PART2.md`](search/origin/PART2.md).
 - **Open main questions.** A curve of genus 0, or genus 1 of positive rank, with trivial classes; finiteness
   of curves of genus ≤ 1 with non-negative self-intersection on a seven-square surface.

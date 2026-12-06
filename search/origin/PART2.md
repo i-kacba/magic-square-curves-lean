@@ -41,12 +41,15 @@ factor; a curve over `Q` with a rational place over a seed has trivial classes (
    components carries at most eight rational points, and none was found. On no curve found is there a seed on `S = 0` or `D = 0` other than
    `P0`.
 3. **Degree 5 through `P0` (§A): only partly settled.** Of the 76 pattern systems left by Lemma O1, the 14
-   with three odd places are empty (Theorem A1). The 62 with four odd places are **undecided**: the two
+   with three odd places come out empty with `modStd` (Theorem A1; not certified over `Q`). The 62 with four odd places are **undecided**: the two
    formulations of `REPORT.md` do not finish them, and the new variant was tried on four of them with a
    90 s limit without result. No quintic was found.
-4. **Method.** The seeded systems are solved with a certified modular standard basis (Singular `modStd`,
-   one process, `--cpus=1`) after an up-front Rabinowitsch equation; this is 10 to 100 times faster than
-   the direct computation used in `REPORT.md`. All counts below are from single-process runs.
+4. **Method.** The seeded systems are solved with a modular standard basis (Singular `modStd`, one
+   process, `--cpus=1`) after an up-front Rabinowitsch equation; this is 10 to 100 times faster than
+   the direct computation used in `REPORT.md`. For these inhomogeneous systems `modStd` certifies a
+   non-unit result (the system is not empty) but not a unit result. So "empty" in this part means: unit
+   ideal by `modStd`, strong evidence without a certificate over `Q` (see the note on `modStd` in the
+   status section). All counts below are from single-process runs.
 
 No new magic square with seven square entries was found, and nothing of the prize shape.
 
@@ -62,7 +65,7 @@ linear form of the line along the curve it computes the standard basis of the ro
 Rabinowitsch equation `1 − T·(differences of the places)·λ_k` (five ideals per system; `modStd`). The
 image lies in the line iff all `λ_k` vanish, so the pattern has no curve iff all five are the unit ideal.
 
-| degree | configuration | pattern orbits | O1 | system empty over `Q` | non-empty | not settled |
+| degree | configuration | pattern orbits | O1 | unit ideal by `modStd` | non-empty | not settled |
 |---:|---|---:|---:|---:|---:|---:|
 | 5 | `7a` | 98 | 91 | 2 | 0 | 5 |
 | 5 | `7b` | 253 | 239 | 2 | 0 | 12 |
@@ -74,8 +77,9 @@ image lies in the line iff all `λ_k` vanish, so the pattern has no curve iff al
 | 5 | `7h` | 89 | 82 | 1 | 0 | 6 |
 | **5** | **all** | 1,095 | 1,019 | 14 | 0 | 62 |
 
-*Status: computer algebra / numerics only (exact; `modStd` with its final verification).* The 14 settled
-systems took 10 s to 150 s each (single process). The 62 open ones are listed in `census_origin.json`
+*Status: computer algebra / numerics only. The unit ideals are verdicts of `modStd`: for these
+inhomogeneous systems that is strong evidence, not a certificate over `Q`.* The 14 systems
+took 10 s to 150 s each (single process). The 62 open ones are listed in `census_origin.json`
 (`7x_d5`, key `not_empty_or_not_settled`); resume with
 `python search/origin/origin_roots.py --degree 5 --rab --b 4 --out RAW5 --timeout 600`.
 
@@ -128,7 +132,7 @@ the line (Bezout: `2 + 2 + 1 > 4`): 42 patterns; they were run with the seed lin
 
 Seed moving on `S = 0` (`TT`, `TP`, `PP` = two triples, a triple and a pair, two pairs):
 
-| configuration | shape | patterns | excluded (crossings on the line) | empty over Q | non-empty | undecided | of the undecided: empty mod p |
+| configuration | shape | patterns | excluded (crossings on the line) | unit ideal by `modStd` | non-empty | undecided | of the undecided: empty mod p |
 |---|---|---:|---:|---:|---:|---:|---:|
 | `7a` | TT | 5 | 1 | 3 | 1 | 0 | 0 |
 | `7a` | TP | 11 | 2 | 7 | 0 | 2 | 1 |
@@ -160,7 +164,7 @@ Seed moving on `S = 0` (`TT`, `TP`, `PP` = two triples, a triple and a pair, two
 
 The patterns excluded above (both crossings on `S = 0`), run with the seed moving on `D = 0`:
 
-| | shape | patterns | excluded | empty over Q | non-empty | undecided | of the undecided: empty mod p |
+| | shape | patterns | excluded | unit ideal by `modStd` | non-empty | undecided | of the undecided: empty mod p |
 |---|---|---:|---:|---:|---:|---:|---:|
 | **all** | **TT** | 2 | 0 | 1 | 0 | 1 | 0 |
 | **all** | **TP** | 10 | 0 | 5 | 0 | 5 | 0 |
@@ -169,7 +173,7 @@ The patterns excluded above (both crossings on `S = 0`), run with the seed movin
 The known board on `7b` (all degree-4 patterns passing O1 and O2; `other` = patterns not of the two-line
 shape):
 
-| | shape | patterns | excluded | empty over Q | non-empty | undecided | of the undecided: empty mod p |
+| | shape | patterns | excluded | unit ideal by `modStd` | non-empty | undecided | of the undecided: empty mod p |
 |---|---|---:|---:|---:|---:|---:|---:|
 | **all** | **TT** | 3 | 0 | 3 | 0 | 0 | 0 |
 | **all** | **TP** | 30 | 0 | 30 | 0 | 0 | 0 |
@@ -177,13 +181,14 @@ shape):
 | **all** | **other** | 81 | 0 | 81 | 0 | 0 | 0 |
 
 
-`modStd` certificates as in part A. "Empty mod p" is the verdict of the same system modulo 32003 (plain
-standard basis, from a run that was interrupted after 101 systems): evidence only, shown for systems that
-the exact run did not reach or finish. The exact runs were bounded batches (45 to 60 s per system); they
+`modStd` verdicts as in part A: a non-empty verdict is certified, a unit ideal is not. "Empty mod p" is
+the verdict of the same system modulo 32003 (plain standard basis, from a run that was interrupted after
+101 systems): weaker evidence from one prime, shown for systems that the `modStd` run did not reach or
+finish. The `modStd` runs were bounded batches (45 to 60 s per system); they
 reached `7a`, `7b` and part of `7c` for the shapes `TP` and `PP`, so the other configurations are open there. Per-pattern records:
 `seed_census_S0.json`, `seed_census_D0_complement.json`, `seed_census_bremner.json`.
-*Status: computer algebra / numerics only (exact where "empty over Q" or "non-empty"; the last column is
-evidence).*
+*Status: computer algebra / numerics only (certified where "non-empty"; a unit ideal by `modStd` is not
+certified over `Q`; the last column is evidence from one prime).*
 
 ### B.3 The curves found
 
@@ -260,17 +265,24 @@ and `4z² = 3`; `Ω₂` at `z = 0` and `z = 3/5`; `Ω₃` at `z = 0` and the roo
 
 | statement | status |
 |---|---|
-| Theorem S1 (no quartic of the prize shape through the known board) | computer algebra / numerics only (160 exact unit ideals) on top of unrefereed lemmas |
-| Theorem A1 (degree 5 through `P0`, three odd places) | computer algebra / numerics only (14 systems) |
+| Theorem S1 (no quartic of the prize shape through the known board) | computer algebra / numerics only (160 unit ideals by `modStd`, not certified over `Q`) on top of unrefereed lemmas |
+| Theorem A1 (degree 5 through `P0`, three odd places) | computer algebra / numerics only (14 unit ideals by `modStd`, not certified over `Q`) |
 | degree 5 through `P0`, four odd places | open for the systems of the last column of the table in §A |
-| two-line quartics: the list of §B.3 is complete for the patterns counted "empty" or "non-empty" in §B.2 | computer algebra / numerics only |
+| two-line quartics: the list of §B.3 is complete for the patterns counted "empty" or "non-empty" in §B.2 | computer algebra / numerics only (the "empty" verdicts are unit ideals by `modStd`, not certified over `Q`) |
 | two-line patterns in the column "undecided" | open (evidence modulo 32003 where stated) |
 | `Ω₄` on `7h`: trivial classes, Jacobian of conductor 15, rank 0 | computer algebra / numerics only (2-descent; analytic rank 0) |
 | "a moving seed on a line finds every quartic with the pattern" | written proof, unrefereed (§B.1) |
 
-`modStd` is Singular's modular standard-basis algorithm with its final verification switched on
-(default `exactness = 1`); the unit ideals of this part rest on that verification, not on a direct
-standard basis over `Q` as in `REPORT.md`. A first round of these runs used `modStd` with its default
+`modStd` is Singular's modular standard-basis algorithm, run with its final verification (default
+`exactness = 1`). By the [Singular manual](https://www.singular.uni-kl.de/Manual/latest/sing_1411.htm),
+that verification shows that the result is a standard basis and contains the ideal; it is a standard basis
+of the ideal itself only when the generators are homogeneous or the ordering is local, and otherwise only
+with high probability. The systems of this part contain a Rabinowitsch equation and are not homogeneous.
+So a non-unit result certifies that a system is not empty, while a unit ideal is evidence and not a
+certificate over `Q`, unlike the direct standard bases of `REPORT.md`. (An earlier version of this page
+called these unit ideals exact; that was wrong.) To certify one, compute a standard basis over `Q`
+directly, or homogenise the generators and apply `modStd` to the homogeneous ideal: the system is empty
+exactly when a power of the homogenising variable lies in it. A first round of these runs used `modStd` with its default
 parallel workers and was interrupted; nothing from that round is counted here. Every number in this
 part comes from the single-process rerun (`origin_census.run_singular` starts Singular with `--cpus=1`
 in its own session and kills the process group when the run ends).
@@ -281,7 +293,7 @@ Elementary (polynomial identities, `ring`): the seven cell identities of `Ω₄`
 vanishing of its equation on the parametrisation; for `Ψ₁`, `Ψ₂`, `Ψ₃` the identities "product of the cells of
 a relation = class × square" behind the classes 3, 2, −2 (data in `seed_curves.json`, key `relations`).
 Finite: the count 354 of two-line patterns and the 160 patterns of Theorem S1. Not elementary: rank 0 of
-the curve of conductor 15; the unit ideals (certificates not exported).
+the curve of conductor 15; the unit ideals (verdicts of `modStd`, not certified over `Q`).
 
 ## State for resumption
 
