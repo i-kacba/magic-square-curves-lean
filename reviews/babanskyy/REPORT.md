@@ -23,8 +23,9 @@ nine distinct positive integer squares, written m + iS + jD (i, j ∈ {−1, 0, 
   **S and D each have at least four distinct prime factors.**
 - **R4 (two infinite families of arrays with eight square entries and seven equal line sums; the eighth-line
   surface and its quintic): verified symbolically and on many members.** Family (i) is proved for all n by an
-  ideal-membership computation and checked exactly for n ≤ 40. The orbit lift (iv) was checked on the first 400
-  multiples. The quintic has Galois group S₅ at a specialisation, hence generically. The surface is the nine-square
+  ideal-membership computation and checked exactly for n ≤ 40. For the orbit lift (iv), admissibility was computed
+  for the first 400 multiples and the first 25 arrays were built and checked. The quintic has Galois group S₅ at a
+  specialisation, hence generically. The surface is the nine-square
   surface in other coordinates (§6).
 - What was not checked is listed in §7.
 
